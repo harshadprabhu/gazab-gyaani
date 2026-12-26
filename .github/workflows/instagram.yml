@@ -1,0 +1,73 @@
+name: Instagram job
+
+# Checks the Instagram key, or posts one Reel to Gazab Gyaani.
+# Started by hand (or by Claude after Harshad's okay). This repo is public, so
+# its logs are public: the script never prints the key or any stats.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "check, stage (upload but don't publish) or post"
+        required: true
+        default: check
+      video:
+        description: "Video path inside the media branch, e.g. drafts/octopus-three-hearts.mp4"
+        required: false
+        default: ""
+      caption:
+        description: "Post caption"
+        required: false
+        default: ""
+      approved:
+        description: "Harshad approved this exact post"
+        type: boolean
+        default: false
+      media_ref:
+        description: "Branch with the video file (checked out into media/)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: instagram-job
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get video files
+        if: ${{ inputs.media_ref != '' }}
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.media_ref }}
+          path: media
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run
+        env:
+          GG_IG_ACCESS_TOKEN: ${{ secrets.GG_IG_ACCESS_TOKEN }}
+          GG_IG_USER_ID: ${{ secrets.GG_IG_USER_ID }}
+          GG_IG_ROUTE: ${{ vars.GG_IG_ROUTE }}
+          ACTION: ${{ inputs.action }}
+          VIDEO: ${{ inputs.video }}
+          CAPTION: ${{ inputs.caption }}
+          APPROVED: ${{ inputs.approved }}
+        run: |
+          case "$ACTION" in
+            check) python -I tools/igpost.py check ;;
+            stage|post)
+              printf '%s' "$CAPTION" > "$RUNNER_TEMP/caption.txt"
+              case "$VIDEO" in *..*|/*) echo "bad video path"; exit 1 ;; esac
+              if [ "$ACTION" = "post" ] && [ "$APPROVED" = "true" ]; then
+                python -I tools/igpost.py post "media/$VIDEO" "$RUNNER_TEMP/caption.txt" --approved
+              else
+                python -I tools/igpost.py "$ACTION" "media/$VIDEO" "$RUNNER_TEMP/caption.txt"
+              fi ;;
+            *) echo "action must be check, stage or post"; exit 1 ;;
+          esac

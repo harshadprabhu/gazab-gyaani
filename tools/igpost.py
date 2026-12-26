@@ -1,0 +1,130 @@
+#!/usr/bin/env python3
+"""Gazab Gyaani on Instagram: check the key, or post one Reel.
+
+Runs in GitHub Actions (this workspace can't reach Meta's hosts). This repo is public,
+so its logs are public: the script never prints the key, and prints no stats.
+
+usage:
+  igpost.py check
+      Confirms the key works and shows which Instagram account it reaches.
+      If GG_IG_USER_ID is not set yet, it lists the Instagram account id(s) linked to the key.
+  igpost.py post VIDEO.mp4 CAPTION_FILE --approved
+      Uploads the video as a Reel and publishes it. Refuses without --approved,
+      which is set only after Harshad has said yes to this exact post.
+  igpost.py stage VIDEO.mp4 CAPTION_FILE
+      Uploads and lets Instagram process the video, but does NOT publish it.
+      A dry run: nothing appears on the account.
+
+Secrets (environment): GG_IG_ACCESS_TOKEN, GG_IG_USER_ID
+Route (environment, optional): GG_IG_ROUTE=facebook (default: Facebook Page + system user key)
+                                or GG_IG_ROUTE=instagram (Instagram login key, no Page)
+"""
+import json, os, sys, time, urllib.error, urllib.parse, urllib.request
+
+VER = os.environ.get("GG_IG_API_VERSION", "v21.0")
+ROUTE = os.environ.get("GG_IG_ROUTE", "facebook").strip().lower()
+GRAPH = f"https://graph.instagram.com/{VER}" if ROUTE == "instagram" else f"https://graph.facebook.com/{VER}"
+RUPLOAD = f"https://rupload.facebook.com/ig-api-upload/{VER}"
+TOKEN = os.environ.get("GG_IG_ACCESS_TOKEN", "").strip()
+IG_ID = os.environ.get("GG_IG_USER_ID", "").strip()
+
+
+def scrub(text):
+    return text.replace(TOKEN, "***") if TOKEN else text
+
+
+def call(method, path, params=None, raw=None, headers=None, base=None):
+    url = (base or GRAPH) + "/" + path.lstrip("/")
+    params = dict(params or {})
+    h = dict(headers or {})
+    body = raw
+    if raw is None:
+        params["access_token"] = TOKEN
+        if method == "GET":
+            url += "?" + urllib.parse.urlencode(params)
+        else:
+            body = urllib.parse.urlencode(params).encode()
+    r = urllib.request.Request(url, data=body, method=method, headers=h)
+    try:
+        with urllib.request.urlopen(r, timeout=600) as resp:
+            txt = resp.read().decode() or "{}"
+            return json.loads(txt)
+    except urllib.error.HTTPError as e:
+        msg = scrub(e.read().decode()[:600])
+        raise SystemExit(f"{method} {url.split('?')[0]} failed: HTTP {e.code} {msg}")
+
+
+def need_token():
+    if not TOKEN:
+        raise SystemExit("GG_IG_ACCESS_TOKEN is not set (add it as a repository secret)")
+
+
+def check():
+    need_token()
+    if not IG_ID:
+        if ROUTE == "instagram":
+            me = call("GET", "me", {"fields": "user_id,username,account_type"})
+            print(json.dumps({"route": ROUTE, "ig_user_id": me.get("user_id"), "username": me.get("username"),
+                              "account_type": me.get("account_type")}, indent=2))
+        else:
+            pages = call("GET", "me/accounts", {"fields": "name,instagram_business_account{id,username}"})
+            out = [{"page": p.get("name"), "ig_user_id": (p.get("instagram_business_account") or {}).get("id"),
+                    "username": (p.get("instagram_business_account") or {}).get("username")}
+                   for p in pages.get("data", [])]
+            print(json.dumps({"route": ROUTE, "linked_accounts": out}, indent=2))
+        print("GG_IG_USER_ID is not set yet: save the ig_user_id above as that secret.")
+        return
+    info = call("GET", IG_ID, {"fields": "username,media_count"})
+    lim = call("GET", f"{IG_ID}/content_publishing_limit", {"fields": "quota_usage,config"})
+    print(json.dumps({"route": ROUTE, "username": info.get("username"), "posts": info.get("media_count"),
+                      "posts_used_last_24h": (lim.get("data") or [{}])[0].get("quota_usage")}, indent=2))
+    print("Key works.")
+
+
+def upload(video, caption_file):
+    need_token()
+    if not IG_ID:
+        raise SystemExit("GG_IG_USER_ID is not set")
+    if not os.path.exists(video):
+        raise SystemExit(f"no video at {video}")
+    caption = open(caption_file, encoding="utf-8").read().strip()[:2200]
+    c = call("POST", f"{IG_ID}/media", {"media_type": "REELS", "upload_type": "resumable",
+                                          "caption": caption, "share_to_feed": "true"})
+    cid = c["id"]
+    size = os.path.getsize(video)
+    call("POST", cid, raw=open(video, "rb").read(), base=RUPLOAD,
+         headers={"Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(size)})
+    for _ in range(20):  # Meta suggests about one check a minute
+        st = call("GET", cid, {"fields": "status_code,status"})
+        if st.get("status_code") == "FINISHED":
+            return cid
+        if st.get("status_code") in ("ERROR", "EXPIRED"):
+            raise SystemExit(f"Instagram couldn't process the video: {st}")
+        time.sleep(30)
+    raise SystemExit("Instagram is still processing after 10 minutes; nothing was published")
+
+
+def main(argv):
+    args = [a for a in argv if not a.startswith("--")]
+    flags = [a for a in argv if a.startswith("--")]
+    if not args:
+        raise SystemExit(__doc__)
+    if args[0] == "check":
+        return check()
+    if args[0] in ("stage", "post") and len(args) == 3:
+        if args[0] == "post" and "--approved" not in flags:
+            raise SystemExit("Refusing to publish without --approved (Harshad's yes to this exact post)")
+        cid = upload(args[1], args[2])
+        if args[0] == "stage":
+            print(json.dumps({"staged": True, "published": False}, indent=2))
+            print("Video processed fine. Nothing was published.")
+            return
+        pub = call("POST", f"{IG_ID}/media_publish", {"creation_id": cid})
+        info = call("GET", pub["id"], {"fields": "permalink"})
+        print(json.dumps({"published": True, "id": pub["id"], "url": info.get("permalink")}, indent=2))
+        return
+    raise SystemExit(__doc__)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])
