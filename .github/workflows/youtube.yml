@@ -18,6 +18,10 @@ on:
         description: "Harshad approved this change"
         type: boolean
         default: false
+      media_ref:
+        description: "Branch with the video file (checked out into media/)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -32,6 +36,12 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - name: Get video files
+        if: ${{ inputs.media_ref != '' }}
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.media_ref }}
+          path: media
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
