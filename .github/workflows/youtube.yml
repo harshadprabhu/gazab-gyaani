@@ -1,0 +1,54 @@
+name: YouTube job
+
+# Runs one youtube-studio-mcp tool against the Gazab Gyaani channel.
+# Started by hand (or by Claude after Harshad's okay). This repo is public, so
+# its logs are public: the script refuses stats and revenue tools here.
+on:
+  workflow_dispatch:
+    inputs:
+      tool:
+        description: "Tool name, or 'check'"
+        required: true
+        default: check
+      args:
+        description: "Tool arguments as JSON"
+        required: false
+        default: "{}"
+      approved:
+        description: "Harshad approved this change"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: youtube-job
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install youtube-studio-mcp 0.3.1 (reviewed version)
+        run: python -m pip install --quiet "youtube-studio-mcp==0.3.1"
+      - name: Run
+        env:
+          GG_YT_CLIENT_ID: ${{ secrets.GG_YT_CLIENT_ID }}
+          GG_YT_CLIENT_SECRET: ${{ secrets.GG_YT_CLIENT_SECRET }}
+          GG_YT_REFRESH_TOKEN: ${{ secrets.GG_YT_REFRESH_TOKEN }}
+          GG_PUBLIC_LOGS: "1"
+          TOOL: ${{ inputs.tool }}
+          ARGS: ${{ inputs.args }}
+          APPROVED: ${{ inputs.approved }}
+        run: |
+          if [ "$APPROVED" = "true" ]; then
+            python -I tools/ytmanage.py "$TOOL" "$ARGS" --approved
+          else
+            python -I tools/ytmanage.py "$TOOL" "$ARGS"
+          fi
