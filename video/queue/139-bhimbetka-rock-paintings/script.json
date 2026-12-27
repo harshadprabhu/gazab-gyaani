@@ -1,0 +1,201 @@
+{
+ "slug": "bhimbetka-rock-paintings",
+ "topic": "The Rock Shelters of Bhimbetka at the foothills of the Vindhyas in Madhya Pradesh hold paintings that appear to date from the Mesolithic period onward; UNESCO World Heritage since 2003",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   44,
+   26,
+   14
+  ],
+  "bg_bottom": [
+   10,
+   5,
+   3
+  ],
+  "accent": [
+   240,
+   170,
+   110
+  ],
+  "accent2": [
+   160,
+   220,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "UNESCO World Heritage Centre: Rock Shelters of Bhimbetka",
+   "url": "https://whc.unesco.org/en/list/0925/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? मध्य प्रदेश में, पत्थर युग की पेंटिंग्स आज भी मौजूद हैं!",
+   "cap": [
+    "Did you know?",
+    "STONE AGE paintings survive",
+    "in MADHYA PRADESH!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cave painting",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "STONE AGE ART!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये हैं, भीमबेटका की चट्टानी गुफ़ाएँ, विंध्य पहाड़ों के पास।",
+   "cap": [
+    "These are the BHIMBETKA rock shelters,",
+    "near the VINDHYA hills."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "rock shelter cliff",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BHIMBETKA",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "यहाँ की चट्टानों पर बनी पेंटिंग्स, मध्य पाषाण काल से शुरू होकर, ऐतिहासिक काल तक की लगती हैं।",
+   "cap": [
+    "The paintings seem to date from the MESOLITHIC",
+    "right through to historical times."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ancient rock art",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MESOLITHIC ART",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "यानी, हज़ारों साल पहले के इंसानों ने, यहाँ अपनी कहानियाँ बनाईं।",
+   "cap": [
+    "Humans painted their stories here",
+    "THOUSANDS of years ago."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "red ochre painting",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "STORIES ON STONE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "दो हज़ार तीन से, ये यूनेस्को की विश्व धरोहर है।",
+   "cap": [
+    "It's been a UNESCO World Heritage Site",
+    "since 2003."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 2003,
+    "top": "WORLD HERITAGE SINCE",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "india landscape hills",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो दीवार पर ड्रॉइंग करने का शौक, बहुत पुराना है, पर घर की दीवार पर मत करना!",
+   "cap": [
+    "So drawing on walls is an ANCIENT hobby,",
+    "just not on YOUR walls at home!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WALL ART?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ANCIENT HOBBY!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "child drawing"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "cave art"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "STONE AGE ART",
+    "size": 160
+   },
+   {
+    "text": "IN INDIA!",
+    "size": 180,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Bhimbetka: pathar yug ki painting! 🎨 #Shorts",
+  "description": "Madhya Pradesh ke Bhimbetka rock shelters mein Mesolithic kaal se lekar aitihasik kaal tak ki paintings hain. 2003 se ye UNESCO World Heritage hai!",
+  "hashtags": [
+   "#Bhimbetka",
+   "#MadhyaPradesh",
+   "#History",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

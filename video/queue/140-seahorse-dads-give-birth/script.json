@@ -1,0 +1,200 @@
+{
+ "slug": "seahorse-dads-give-birth",
+ "topic": "The female seahorse places her eggs in the male's pouch, where he carries them for about two to four weeks and then releases from a few dozen to about 1,000 babies (NOAA)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   30,
+   20,
+   44
+  ],
+  "bg_bottom": [
+   6,
+   4,
+   10
+  ],
+  "accent": [
+   255,
+   190,
+   120
+  ],
+  "accent2": [
+   140,
+   220,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NOAA National Ocean Service: Are seahorses fish?",
+   "url": "https://oceanservice.noaa.gov/facts/seahorse.html"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? समुद्री घोड़े में, बच्चे पापा पैदा करते हैं!",
+   "cap": [
+    "Did you know?",
+    "SEAHORSE DADS",
+    "give birth!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "seahorse",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DAD GIVES BIRTH!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मादा सीहॉर्स, अपने अंडे, नर की थैली में डाल देती है।",
+   "cap": [
+    "The female puts her eggs",
+    "into the male's POUCH."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "seahorse pair",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "EGGS TO DAD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "फिर पापा, करीब दो से चार हफ़्ते तक, उन्हें अपनी थैली में रखते हैं।",
+   "cap": [
+    "Dad carries them for about",
+    "2 to 4 WEEKS."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 4,
+    "top": "DAD CARRIES EGGS UP TO",
+    "label": "WEEKS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "seahorse coral"
+   }
+  },
+  {
+   "hi": "और फिर, कुछ दर्जन से लेकर, करीब एक हज़ार बच्चे, पानी में छोड़ देते हैं!",
+   "cap": [
+    "Then he releases from a few dozen",
+    "to about 1,000 BABIES!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "1,000",
+    "top": "BABIES, UP TO",
+    "label": "AT ONCE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "tiny fish swarm",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "लेकिन इनमें से, बहुत कम ही, बड़े हो पाते हैं।",
+   "cap": [
+    "But very few of them",
+    "grow up."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ocean underwater",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TOUGH OCEAN",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "तो फ़ादर्स डे पर, सबसे बड़ा थैंक्यू, सीहॉर्स पापा को!",
+   "cap": [
+    "On Father's Day,",
+    "the BIGGEST thanks goes to seahorse dads!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "HAPPY",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FATHER'S DAY!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "seahorse close up"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "seahorse"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "SEAHORSE DADS",
+    "size": 160
+   },
+   {
+    "text": "GIVE BIRTH!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Seahorse mein papa bachche paida karte hain! 🌊 #Shorts",
+  "description": "Maada seahorse apne ande nar ki thaili mein daalti hai. Papa 2-4 hafte unhe rakhte hain aur phir 1,000 tak bachche chhodte hain!",
+  "hashtags": [
+   "#Seahorse",
+   "#Ocean",
+   "#Animals",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

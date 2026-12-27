@@ -1,0 +1,212 @@
+{
+ "slug": "aryabhata-first-satellite",
+ "topic": "India's first satellite, Aryabhata, named after the famous Indian astronomer, was launched on 19 April 1975 by a Soviet Kosmos-3M rocket from Kapustin Yar; it weighed 360 kg (ISRO)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   20,
+   26,
+   50
+  ],
+  "bg_bottom": [
+   4,
+   5,
+   11
+  ],
+  "accent": [
+   255,
+   180,
+   100
+  ],
+  "accent2": [
+   140,
+   230,
+   160
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "ISRO: Aryabhata",
+   "url": "https://www.isro.gov.in/ISRO_EN/aryabhata_1.html"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? भारत का पहला सैटेलाइट, दूसरे देश से लॉन्च हुआ था!",
+   "cap": [
+    "Did you know?",
+    "India's FIRST SATELLITE was launched",
+    "from ANOTHER country!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "satellite space",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "INDIA'S FIRST!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम था, आर्यभट, महान भारतीय खगोलशास्त्री के नाम पर।",
+   "cap": [
+    "It was named ARYABHATA,",
+    "after the great Indian astronomer."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ARYABHATA",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "आर्यभट",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "stars night sky india"
+   }
+  },
+  {
+   "hi": "उन्नीस अप्रैल, उन्नीस सौ पचहत्तर को, इसे सोवियत रॉकेट से, अंतरिक्ष में भेजा गया।",
+   "cap": [
+    "On 19 APRIL 1975, a SOVIET rocket",
+    "carried it into space."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1975,
+    "top": "ARYABHATA LAUNCHED",
+    "label": "19 APRIL",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "rocket launch"
+   }
+  },
+  {
+   "hi": "इसका वज़न था, तीन सौ साठ किलो।",
+   "cap": [
+    "It weighed",
+    "360 KG."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 360,
+    "top": "SATELLITE WEIGHT",
+    "label": "KG",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "space technology",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और आज, भारत ख़ुद, चाँद और मंगल तक, यान भेजता है!",
+   "cap": [
+    "And today, India sends its own missions",
+    "to the MOON and MARS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moon mars planets",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MOON AND MARS!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "एक सैटेलाइट से शुरू हुआ सफ़र, अब कहाँ से कहाँ पहुँच गया!",
+   "cap": [
+    "From ONE satellite",
+    "to the MOON and beyond!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "1975: ONE STEP",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "TODAY: THE MOON!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "earth from orbit"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "satellite"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "INDIA'S FIRST",
+    "size": 170
+   },
+   {
+    "text": "SATELLITE!",
+    "size": 180,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Bharat ka pehla satellite Aryabhata! 🛰️🇮🇳 #Shorts",
+  "description": "19 April 1975 ko Bharat ka pehla satellite Aryabhata ek Soviet rocket se launch hua. Iska vazan 360 kilo tha. Aur aaj Bharat chaand aur mangal tak jaata hai!",
+  "hashtags": [
+   "#Aryabhata",
+   "#ISRO",
+   "#India",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

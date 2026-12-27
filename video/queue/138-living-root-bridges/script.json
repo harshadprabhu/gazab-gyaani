@@ -1,0 +1,210 @@
+{
+ "slug": "living-root-bridges",
+ "topic": "Meghalaya's living root bridges (Jingkieng Jri) are Ficus-based structures grown by Khasi communities over generations, serving more than 75 remote villages; they are on UNESCO's Tentative List",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   20,
+   40,
+   20
+  ],
+  "bg_bottom": [
+   4,
+   9,
+   4
+  ],
+  "accent": [
+   170,
+   240,
+   150
+  ],
+  "accent2": [
+   255,
+   210,
+   140
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "UNESCO Tentative List: Jingkieng Jri, Living Root Bridge Cultural Landscapes",
+   "url": "https://whc.unesco.org/en/tentativelists/6606/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? मेघालय में, पेड़ों की जड़ों से, ज़िंदा पुल बनते हैं!",
+   "cap": [
+    "Did you know?",
+    "In MEGHALAYA, bridges are grown",
+    "from LIVING TREE ROOTS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "living root bridge",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LIVING BRIDGES!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इन्हें कहते हैं, जिंगकिएंग जरी, यानी जीवित जड़ पुल।",
+   "cap": [
+    "They're called JINGKIENG JRI,",
+    "living root bridges."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "JINGKIENG",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "JRI",
+      "size": "big",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ],
+    "clip_query": "forest stream"
+   }
+  },
+  {
+   "hi": "ख़ासी समुदाय के लोग, अंजीर परिवार के पेड़ों की जड़ों को, पीढ़ियों तक, धीरे धीरे मोड़कर पुल बनाते हैं।",
+   "cap": [
+    "KHASI communities slowly guide FICUS tree roots",
+    "over GENERATIONS into bridges."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "tree roots jungle",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "GROWN, NOT BUILT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये पुल, सदियों से चल रहे हैं, और पचहत्तर से ज़्यादा दूर के गाँवों को जोड़ते हैं।",
+   "cap": [
+    "They've lasted for CENTURIES and serve",
+    "more than 75 remote villages."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "75+",
+    "top": "VILLAGES SERVED",
+    "label": "REMOTE VILLAGES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "meghalaya village"
+   }
+  },
+  {
+   "hi": "और अब ये, यूनेस्को की, विश्व धरोहर वाली संभावित सूची में हैं।",
+   "cap": [
+    "And they're now on UNESCO's",
+    "TENTATIVE World Heritage list."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "waterfall meghalaya",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "UNESCO TENTATIVE LIST",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, यहाँ के इंजीनियर, सीमेंट नहीं, पेड़ इस्तेमाल करते हैं!",
+   "cap": [
+    "Here, the engineers use",
+    "TREES, not cement!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO CEMENT,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "JUST TREES!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "green forest bridge"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "root bridge"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "BRIDGES MADE OF",
+    "size": 150
+   },
+   {
+    "text": "LIVING ROOTS!",
+    "size": 160,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Meghalaya ke zinda jadon wale pul! 🌳🌉 #Shorts",
+  "description": "Meghalaya mein Khasi log ped ki jadon ko peedhiyon tak mod kar pul banate hain. Ye sadiyon se 75 se zyada gaon jodte hain aur UNESCO ki tentative list mein hain!",
+  "hashtags": [
+   "#Meghalaya",
+   "#RootBridge",
+   "#India",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
