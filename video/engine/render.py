@@ -354,7 +354,7 @@ def scene(k, t, dur, gt):
         stext(c, sc.get("title", "FOLLOW"), F_TITLE, W / 2, 330, t / 0.4, ACC)
         stext(c, sc.get("sub", "for facts that sound fake"), F_SUB, W / 2, 470, (t - 0.4) / 0.4)
         stext(c, sc.get("sub2", "but are 100% true"), F_SUB, W / 2, 545, (t - 0.7) / 0.4)
-        stext(c, "@gazabgyaani", F_SUB, W / 2, 640, (t - 1.0) / 0.4, ACC)
+        stext(c, "@gazabgyani", F_SUB, W / 2, 640, (t - 1.0) / 0.4, ACC)
     return c
 
 # ---------- captions: spread each line's chunks over its voice time by length ----------

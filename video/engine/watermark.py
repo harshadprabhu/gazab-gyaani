@@ -3,7 +3,7 @@ Drawn once as a transparent strip and placed near the top, clear of the captions
 Shorts/Reels buttons on the right and at the bottom."""
 from PIL import Image, ImageDraw, ImageFont
 
-HANDLES = [("youtube", "@gazabgyani"), ("instagram", "@gazab_gyaani"), ("facebook", "Gazab Gyani")]
+HANDLES = [("youtube", "@gazabgyani"), ("instagram", "@gazab_gyani"), ("facebook", "Gazab Gyani")]
 
 def _icon(kind, size):
     k = 4; s = size * k                      # draw large, then shrink for smooth edges
