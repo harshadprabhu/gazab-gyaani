@@ -1,0 +1,199 @@
+{
+ "slug": "you-blink-15000-times",
+ "topic": "Most adults blink about 14-17 times a minute, roughly 13,000-16,000 times in a waking day; blinking protects and moistens the eyes; at a screen the rate can drop to about 5 a minute (Cleveland Clinic)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   24,
+   30,
+   44
+  ],
+  "bg_bottom": [
+   5,
+   6,
+   10
+  ],
+  "accent": [
+   170,
+   220,
+   255
+  ],
+  "accent2": [
+   255,
+   200,
+   120
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Cleveland Clinic: Blinking",
+   "url": "https://my.clevelandclinic.org/health/body/blinking"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? आप दिन में, पंद्रह हज़ार बार तक पलकें झपकाते हो!",
+   "cap": [
+    "Did you know?",
+    "You blink up to about",
+    "16,000 TIMES a day!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "eye close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BLINK BLINK!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ज़्यादातर लोग, एक मिनट में, चौदह से सत्रह बार पलक झपकाते हैं।",
+   "cap": [
+    "Most adults blink",
+    "14 to 17 times a MINUTE."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 17,
+    "top": "BLINKS PER MINUTE, UP TO",
+    "label": "BLINKS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "woman eyes"
+   }
+  },
+  {
+   "hi": "जागते हुए, ये बन जाता है, करीब तेरह से सोलह हज़ार बार रोज़!",
+   "cap": [
+    "Awake all day, that's about",
+    "13,000 to 16,000 BLINKS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "16,000",
+    "top": "BLINKS A DAY, UP TO",
+    "label": "WHILE AWAKE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "busy street people"
+   }
+  },
+  {
+   "hi": "पलक झपकाना, आँखों को धूल से बचाता है, और उन्हें गीला रखता है।",
+   "cap": [
+    "Blinking guards your eyes from DUST",
+    "and keeps them MOIST."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "tears eye",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "EYE WIPERS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन स्क्रीन देखते वक़्त, हम सिर्फ़ करीब पाँच बार, प्रति मिनट झपकाते हैं!",
+   "cap": [
+    "But staring at a SCREEN,",
+    "we blink only about 5 times a minute!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 5,
+    "top": "BLINKS AT A SCREEN",
+    "label": "PER MINUTE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "laptop screen night",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो ये वीडियो देखते हुए भी, एक बार पलक झपका लो!",
+   "cap": [
+    "So while watching this,",
+    "go ahead and BLINK!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WATCHING THIS?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BLINK NOW!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "phone screen"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "eyes"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "YOU BLINK",
+    "size": 170
+   },
+   {
+    "text": "16,000 TIMES!",
+    "size": 160,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Aap din mein 16,000 baar palak jhapkaate ho! 👁️ #Shorts",
+  "description": "Zyada tar log minute mein 14 se 17 baar palak jhapkaate hain. Par screen dekhte waqt sirf 5 baar! To abhi ek baar blink kar lo!",
+  "hashtags": [
+   "#Eyes",
+   "#HumanBody",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

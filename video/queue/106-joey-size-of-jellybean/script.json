@@ -1,0 +1,211 @@
+{
+ "slug": "joey-size-of-jellybean",
+ "topic": "A newborn wallaby joey is about the size of a jellybean; it crawls into its mother's pouch and spends the first several months there (Smithsonian's National Zoo)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   40,
+   30,
+   20
+  ],
+  "bg_bottom": [
+   9,
+   6,
+   4
+  ],
+  "accent": [
+   240,
+   200,
+   150
+  ],
+  "accent2": [
+   255,
+   160,
+   200
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Smithsonian's National Zoo: Jumping for joy, meet the zoo's new baby wallaby",
+   "url": "https://www.nationalzoo.si.edu/node/17301"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? वॉलबी का बच्चा, पैदा होते वक़्त, एक जेली बीन जितना छोटा होता है!",
+   "cap": [
+    "Did you know?",
+    "A baby WALLABY is born",
+    "the size of a JELLYBEAN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "wallaby",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "JELLYBEAN BABY!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "वॉलबी, कंगारू का छोटा रिश्तेदार है, और इसके बच्चे को जोई कहते हैं।",
+   "cap": [
+    "Wallabies are small cousins of KANGAROOS,",
+    "and their babies are called JOEYS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "kangaroo",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MEET THE JOEY",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "पैदा होते ही, ये छोटा सा जोई, रेंगकर माँ की थैली में चला जाता है।",
+   "cap": [
+    "Right after birth, the tiny joey",
+    "CRAWLS into mum's pouch."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "kangaroo pouch",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "INTO THE POUCH",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और अगले कई महीने, वहीं बढ़ता है।",
+   "cap": [
+    "And it grows there for",
+    "SEVERAL MONTHS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "joey pouch head",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "POUCH LIFE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "बाहर आने के बाद भी, ये नाश्ते और नींद के लिए, वापस थैली में घुस जाता है!",
+   "cap": [
+    "Even after coming out, it pops back in",
+    "for SNACKS and NAPS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SNACK TIME?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BACK IN POUCH!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "baby animal sleeping"
+   }
+  },
+  {
+   "hi": "मतलब, माँ की गोद का मज़ा, इन्हें पॉकेट में मिलता है!",
+   "cap": [
+    "So for joeys, mum's lap",
+    "is a POCKET!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MUM'S LAP",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "= A POCKET!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "wallaby mother"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "wallaby"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "BORN THE SIZE",
+    "size": 160
+   },
+   {
+    "text": "OF A JELLYBEAN!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Wallaby ka bachcha jellybean jitna! 🦘 #Shorts",
+  "description": "Wallaby ka joey paida hote waqt jellybean jitna chhota hota hai. Ye maa ki thaili mein reng kar jaata hai aur kai mahine wahin badhta hai!",
+  "hashtags": [
+   "#Wallaby",
+   "#Kangaroo",
+   "#Animals",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "slug": "first-computer-mouse",
+ "topic": "The computer mouse came from Douglas Engelbart's team at SRI; Bill English built the first prototype in 1964 with two wheels and one button; it was named for looking like a mouse with a tail; shown publicly in 1968",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   30,
+   26,
+   20
+  ],
+  "bg_bottom": [
+   6,
+   5,
+   4
+  ],
+  "accent": [
+   230,
+   210,
+   170
+  ],
+  "accent2": [
+   140,
+   210,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "SRI International: 75 years of innovation, the computer mouse",
+   "url": "https://www.sri.com/story/75-years-of-innovation-the-computer-mouse/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? पहला कंप्यूटर माउस, दो पहियों पर चलता था!",
+   "cap": [
+    "Did you know?",
+    "The first COMPUTER MOUSE",
+    "ran on TWO WHEELS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "computer mouse",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WHEELS?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसे बनाया, डगलस एंगेलबार्ट की टीम ने, अमेरिका की एक रिसर्च लैब में।",
+   "cap": [
+    "It came from DOUGLAS ENGELBART'S team",
+    "at a research lab, SRI."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "vintage computer lab",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SRI LAB",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "पहला मॉडल, उन्नीस सौ चौंसठ में बना।",
+   "cap": [
+    "The first prototype",
+    "was built in 1964."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1964,
+    "top": "FIRST MOUSE PROTOTYPE",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "old technology"
+   }
+  },
+  {
+   "hi": "इसमें, दो पहिए और, सिर्फ़ एक बटन था!",
+   "cap": [
+    "It had TWO WHEELS",
+    "and just ONE BUTTON!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "2 WHEELS",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "1 BUTTON",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "mouse click"
+   }
+  },
+  {
+   "hi": "नाम माउस क्यों? क्योंकि ये पूँछ वाले चूहे जैसा दिखता था!",
+   "cap": [
+    "Why MOUSE?",
+    "It looked like a mouse with a TAIL!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cute mouse",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LOOKS LIKE A MOUSE!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार क्लिक करो, तो बोलना, थैंक्यू चूहे जी!",
+   "cap": [
+    "Next time you click,",
+    "say THANK YOU, Mr Mouse!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "CLICK CLICK,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "THANKS, MOUSE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "computer desk"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "computer"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "FIRST MOUSE HAD",
+    "size": 150
+   },
+   {
+    "text": "WHEELS!",
+    "size": 180,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Pehla computer mouse pahiyon par chalta tha! 🖱️ #Shorts",
+  "description": "1964 mein Douglas Engelbart ki team ne pehla mouse banaya, jisme 2 pahiye aur 1 button tha. Naam mouse kyunki ye poonchh wale chuhe jaisa dikhta tha!",
+  "hashtags": [
+   "#Mouse",
+   "#Technology",
+   "#Computer",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

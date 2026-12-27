@@ -1,0 +1,211 @@
+{
+ "slug": "starfish-not-fish",
+ "topic": "Sea stars ('starfish') are not fish: they have no gills, scales or fins; they are echinoderms with five-point symmetry, use seawater instead of blood, and can regrow lost arms (NOAA)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   50,
+   20,
+   30
+  ],
+  "bg_bottom": [
+   11,
+   4,
+   6
+  ],
+  "accent": [
+   255,
+   150,
+   160
+  ],
+  "accent2": [
+   120,
+   220,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NOAA National Ocean Service: Is a starfish a fish?",
+   "url": "https://oceanservice.noaa.gov/facts/starfish.html"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? स्टारफ़िश, मछली है ही नहीं!",
+   "cap": [
+    "Did you know?",
+    "A STARFISH",
+    "is NOT a fish!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "starfish",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NOT A FISH!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसके ना गलफड़े होते हैं, ना शल्क, ना पंख।",
+   "cap": [
+    "It has no GILLS,",
+    "no SCALES and no FINS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "starfish beach",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO GILLS, NO FINS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसलिए वैज्ञानिक इसे, सी स्टार कहते हैं।",
+   "cap": [
+    "That's why scientists",
+    "call it a SEA STAR."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SEA STAR",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "NOT STARFISH",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "sea star underwater"
+   }
+  },
+  {
+   "hi": "और इसके शरीर में ख़ून नहीं, बल्कि समुद्र का पानी, पोषण पहुँचाता है!",
+   "cap": [
+    "And instead of blood,",
+    "SEAWATER carries nutrients through its body!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "tide pool",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SEAWATER, NOT BLOOD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "अगर इसकी एक भुजा टूट जाए, तो ये नई उगा सकता है!",
+   "cap": [
+    "If it loses an arm,",
+    "it can GROW A NEW ONE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "starfish arms",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "REGROWS ARMS!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, नाम में फ़िश, पर काम में फ़िश नहीं!",
+   "cap": [
+    "So it's 'fish' in name only,",
+    "NOT a fish at all!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NAME: FISH",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "REALITY: NO!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "colorful starfish"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "ocean reef"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "STARFISH IS",
+    "size": 170
+   },
+   {
+    "text": "NOT A FISH!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Starfish machhli hai hi nahi! ⭐🐟 #Shorts",
+  "description": "Starfish ke na gills hote hain, na scales, na fins. Iske sharir mein khoon ki jagah samudra ka paani chalta hai aur ye tooti bhuja dobara uga sakti hai!",
+  "hashtags": [
+   "#Starfish",
+   "#Ocean",
+   "#Animals",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

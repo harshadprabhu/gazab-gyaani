@@ -1,0 +1,211 @@
+{
+ "slug": "mohenjo-daro-drains",
+ "topic": "Mohenjo-daro, a Mature Harappan city of the Indus civilisation, had mostly covered underground street drains of fitted brick; bathing floors drained into them, with settling pools cleaned regularly (Harappa.com)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   44,
+   30,
+   16
+  ],
+  "bg_bottom": [
+   10,
+   7,
+   3
+  ],
+  "accent": [
+   240,
+   190,
+   120
+  ],
+  "accent2": [
+   140,
+   210,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Harappa.com: Mohenjo-daro street drains",
+   "url": "https://www.harappa.com/blog/mohenjo-daro-street-drains"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? हज़ारों साल पहले, मोहनजोदड़ो में, ढकी हुई नालियाँ थीं!",
+   "cap": [
+    "Did you know?",
+    "Thousands of years ago, MOHENJO-DARO",
+    "had COVERED DRAINS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ancient ruins brick",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ANCIENT DRAINS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मोहनजोदड़ो, सिंधु घाटी सभ्यता का, एक बड़ा शहर था।",
+   "cap": [
+    "Mohenjo-daro was a big city",
+    "of the INDUS VALLEY civilisation."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "old brick city ruins",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "INDUS VALLEY",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "यहाँ की गलियों की नालियाँ, ज़्यादातर ढकी हुई थीं, और ज़मीन के नीचे छिपी थीं।",
+   "cap": [
+    "Its street drains were mostly COVERED",
+    "and hidden underground."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "brick drain",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "UNDERGROUND DRAINS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "घरों के नहाने की जगह का पानी, सीधे इन नालियों में जाता था।",
+   "cap": [
+    "Water from house BATHING AREAS",
+    "flowed straight into them."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ancient bath",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HOME TO DRAIN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और गंदगी रोकने के लिए, बीच बीच में गड्ढे थे, जिन्हें समय समय पर साफ़ किया जाता था!",
+   "cap": [
+    "And SETTLING PITS caught the dirt,",
+    "and were CLEANED regularly!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ANCIENT",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "PLUMBING!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "water flowing"
+   }
+  },
+  {
+   "hi": "तो जब बारिश में आज की सड़कें डूबें, तो सोचना, हमारे पूर्वज कितने स्मार्ट थे!",
+   "cap": [
+    "When today's roads flood in the rain,",
+    "remember how SMART our ancestors were!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "OUR ANCESTORS:",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "SUPER SMART!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "rain street flood"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "ancient ruins"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "MOHENJO-DARO HAD",
+    "size": 140
+   },
+   {
+    "text": "COVERED DRAINS!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Mohenjo-daro mein dhaki hui naaliyan thin! 🧱 #Shorts",
+  "description": "Sindhu ghati ke Mohenjo-daro mein gali ki naaliyan zyada tar dhaki aur zameen ke neeche thin. Gharon ka paani seedha unme jaata tha!",
+  "hashtags": [
+   "#MohenjoDaro",
+   "#IndusValley",
+   "#History",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
