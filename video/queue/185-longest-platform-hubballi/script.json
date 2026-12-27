@@ -1,0 +1,212 @@
+{
+ "slug": "longest-platform-hubballi",
+ "topic": "Hubballi's Shree Siddharoodha Swamiji Station in Karnataka has a 1,507-metre platform that set the Guinness World Records title for the world's longest railway platform in 2023; Gorakhpur's 1,366.33 m platform held the record in India before (Business Today)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   30,
+   30,
+   46
+  ],
+  "bg_bottom": [
+   6,
+   6,
+   10
+  ],
+  "accent": [
+   190,
+   200,
+   255
+  ],
+  "accent2": [
+   255,
+   210,
+   140
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Business Today (2023): Hubballi railway station sets Guinness record for world's longest railway platform",
+   "url": "https://businesstoday.in/visualstories/trending/hubballi-railway-station-in-karnataka-sets-guinness-record-for-worlds-longest-railway-platform-26376-15-03-2023"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? दुनिया का, सबसे लंबा रेलवे प्लेटफ़ॉर्म, भारत में है!",
+   "cap": [
+    "Did you know?",
+    "The world's LONGEST railway platform",
+    "is in INDIA!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "railway platform india",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WORLD RECORD!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये है, कर्नाटक के हुबली में, श्री सिद्धारूढ़ स्वामीजी स्टेशन पर।",
+   "cap": [
+    "It's at Shree Siddharoodha Swamiji Station,",
+    "HUBBALLI, Karnataka."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "train station",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HUBBALLI!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसकी लंबाई है, पंद्रह सौ सात मीटर, यानी, डेढ़ किलोमीटर से भी ज़्यादा!",
+   "cap": [
+    "Its length: 1,507 METRES,",
+    "over one and a half kilometres!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1507,
+    "top": "PLATFORM LENGTH",
+    "label": "METRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "long platform",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "दो हज़ार तेईस में, इसने, गिनीज़ वर्ल्ड रिकॉर्ड बनाया।",
+   "cap": [
+    "In 2023 it set a",
+    "GUINNESS WORLD RECORD."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "GUINNESS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "WORLD RECORD!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "trophy"
+   }
+  },
+  {
+   "hi": "इससे पहले, गोरखपुर का प्लेटफ़ॉर्म, करीब तेरह सौ छियासठ मीटर के साथ, देश में सबसे लंबा था।",
+   "cap": [
+    "Before that, Gorakhpur's platform,",
+    "about 1,366 m, was India's longest."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "indian train",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "GORAKHPUR BEFORE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, यहाँ, ट्रेन पकड़ने से पहले, मॉर्निंग वॉक भी, हो जाए!",
+   "cap": [
+    "So here, catching a train",
+    "counts as your MORNING WALK!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TRAIN +",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "MORNING WALK!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "person walking station"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "railway"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "WORLD'S LONGEST",
+    "size": 150
+   },
+   {
+    "text": "PLATFORM: INDIA!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Duniya ka sabse lamba railway platform India mein! 🚉 #Shorts",
+  "description": "Hubballi (Karnataka) ke Shree Siddharoodha Swamiji Station ka 1,507 metre lamba platform 2023 mein Guinness World Record bana. Train pakdo aur morning walk bhi ho jaaye!",
+  "hashtags": [
+   "#IndianRailways",
+   "#Karnataka",
+   "#WorldRecord",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
