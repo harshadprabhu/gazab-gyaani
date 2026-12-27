@@ -1,0 +1,212 @@
+{
+ "slug": "eyes-ten-million-colors",
+ "topic": "Humans can distinguish up to 10 million colors; most people have three cone types sensitive to red, green and blue light, and about 6 million cones and 110 million rods (American Academy of Ophthalmology)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   20,
+   30,
+   50
+  ],
+  "bg_bottom": [
+   4,
+   6,
+   11
+  ],
+  "accent": [
+   150,
+   210,
+   255
+  ],
+  "accent2": [
+   255,
+   170,
+   210
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "American Academy of Ophthalmology: How humans see in color",
+   "url": "https://aao.org/eye-health/diseases/how-humans-see-in-color"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? आपकी आँखें, करीब एक करोड़ रंग, पहचान सकती हैं!",
+   "cap": [
+    "Did you know?",
+    "Your eyes can tell apart",
+    "up to 10 MILLION colors!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "colorful paint",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "10 MILLION COLORS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये कमाल करती हैं, आँख की, कोन कोशिकाएँ।",
+   "cap": [
+    "The magic comes from",
+    "CONE CELLS in your eyes."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "eye close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CONE CELLS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ज़्यादातर लोगों में, तीन तरह के कोन होते हैं: लाल, हरा, और नीला।",
+   "cap": [
+    "Most people have 3 types:",
+    "RED, GREEN and BLUE."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "RED · GREEN",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "· BLUE",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "rgb lights"
+   }
+  },
+  {
+   "hi": "और इनकी गिनती? करीब साठ लाख कोन!",
+   "cap": [
+    "How many? About",
+    "6 MILLION cones!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 6000000,
+    "top": "CONE CELLS",
+    "label": "CONES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "eye macro",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "साथ में, करीब ग्यारह करोड़ रॉड्स, जो कम रोशनी में देखने में मदद करती हैं।",
+   "cap": [
+    "Plus about 110 MILLION rods,",
+    "for seeing in dim light."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "night city lights",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "110 MILLION RODS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार, होली के रंग देखो, तो अपनी आँखों को, शाबाशी देना!",
+   "cap": [
+    "Next time you see HOLI colors,",
+    "give your eyes a pat on the back!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WELL DONE,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "EYES!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "holi colors"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "colorful"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "YOUR EYES SEE",
+    "size": 160
+   },
+   {
+    "text": "10 MILLION COLORS!",
+    "size": 140,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Aapki aankhein 1 crore rang dekh sakti hain! 👁️🌈 #Shorts",
+  "description": "Insaan kareeb 1 crore (10 million) rang pehchaan sakta hai. Aankh mein laal, hare aur neele cone hote hain, kareeb 60 lakh!",
+  "hashtags": [
+   "#Eyes",
+   "#Colors",
+   "#HumanBody",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

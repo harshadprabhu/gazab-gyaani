@@ -1,0 +1,212 @@
+{
+ "slug": "kangaroo-rat-no-water",
+ "topic": "Kangaroo rats rarely, if ever, drink water; they get water from dry seeds and from metabolizing them, make highly concentrated urine, and some can jump eight feet in one bound (National Park Service)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   50,
+   36,
+   20
+  ],
+  "bg_bottom": [
+   11,
+   8,
+   4
+  ],
+  "accent": [
+   255,
+   220,
+   160
+  ],
+  "accent2": [
+   160,
+   210,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "National Park Service, White Sands: Kangaroo Rats",
+   "url": "https://www.nps.gov/whsa/learn/nature/kangaroo-rats.htm"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? एक चूहा, शायद ही कभी, पानी पीता है!",
+   "cap": [
+    "Did you know?",
+    "One little rodent",
+    "RARELY EVER DRINKS WATER!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "desert rodent",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO WATER?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम है, कंगारू रैट, और ये रेगिस्तान में रहता है।",
+   "cap": [
+    "It's the KANGAROO RAT,",
+    "a desert animal."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "desert sand dunes",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "KANGAROO RAT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये, सूखे बीज खाता है, और पानी, उन्हीं से निकाल लेता है।",
+   "cap": [
+    "It eats DRY SEEDS,",
+    "and gets its water from them."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "seeds close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WATER FROM SEEDS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और पानी बचाने के लिए, इसका पेशाब भी, बहुत गाढ़ा होता है!",
+   "cap": [
+    "To save water, its urine is",
+    "SUPER CONCENTRATED!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SAVE",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "EVERY DROP!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "water drop"
+   }
+  },
+  {
+   "hi": "ये, कंगारू की तरह, दो पिछले पैरों पर, कूदता है। कुछ तो, एक छलांग में, आठ फ़ुट तक!",
+   "cap": [
+    "It hops on 2 back legs like a kangaroo.",
+    "Some jump EIGHT FEET in one bound!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 8,
+    "top": "ONE JUMP",
+    "label": "FEET",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "kangaroo jumping",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "मतलब, ना पानी की बोतल, ना कोई टेंशन, बस छलांग!",
+   "cap": [
+    "No water bottle, no worries,",
+    "just JUMPS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO BOTTLE,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "JUST JUMPS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "desert night"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "desert animal"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "THIS RAT",
+    "size": 180
+   },
+   {
+    "text": "SKIPS WATER!",
+    "size": 160,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Ye chooha shayad hi kabhi paani peeta hai! 🐭🏜️ #Shorts",
+  "description": "Registaan ka kangaroo rat sookhe beejon se paani nikaal leta hai aur paani bachaata hai. Kuch to ek chhalaang mein 8 feet tak koodte hain!",
+  "hashtags": [
+   "#KangarooRat",
+   "#Desert",
+   "#Animals",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

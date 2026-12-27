@@ -1,0 +1,211 @@
+{
+ "slug": "qutub-minar",
+ "topic": "The Qutb Minar in Delhi is a 72.5 m red sandstone tower begun in the early 13th century, tapering from 14.32 m at the base to 2.75 m at the top; the complex became a UNESCO World Heritage Site in 1993 and also holds the Iron Pillar (UNESCO)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   54,
+   24,
+   16
+  ],
+  "bg_bottom": [
+   12,
+   5,
+   3
+  ],
+  "accent": [
+   255,
+   180,
+   140
+  ],
+  "accent2": [
+   255,
+   220,
+   150
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "UNESCO World Heritage Centre: Qutb Minar and its Monuments, Delhi",
+   "url": "https://whc.unesco.org/en/list/233/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? दिल्ली की कुतुब मीनार, करीब साढ़े बहत्तर मीटर ऊँची है!",
+   "cap": [
+    "Did you know?",
+    "Delhi's QUTB MINAR is",
+    "72.5 METRES tall!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "qutub minar",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "QUTB MINAR!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये, लाल बलुआ पत्थर से बनी है।",
+   "cap": [
+    "It's made of",
+    "RED SANDSTONE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "red sandstone carving",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "RED SANDSTONE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसका काम, तेरहवीं सदी की शुरुआत में, शुरू हुआ था।",
+   "cap": [
+    "Work on it began in the",
+    "early 13th CENTURY."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ancient tower delhi",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "800+ YEARS OLD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "नीचे से ये, करीब चौदह मीटर चौड़ी है, और ऊपर, सिर्फ़ पौने तीन मीटर!",
+   "cap": [
+    "About 14 m wide at the base,",
+    "just 2.75 m at the top!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "14.32 m",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "→ 2.75 m",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "tower looking up"
+   }
+  },
+  {
+   "hi": "और इसी परिसर में, वो लोहे का खंभा भी है, जिसकी बात हमने पहले की थी!",
+   "cap": [
+    "And the same complex has the",
+    "famous IRON PILLAR!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "iron pillar delhi",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IRON PILLAR TOO!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "उन्नीस सौ तिरानवे से, ये यूनेस्को धरोहर है। अगली बार दिल्ली जाओ, तो गर्दन ऊपर करके देखना!",
+   "cap": [
+    "UNESCO World Heritage since 1993.",
+    "In Delhi? Look UP!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SINCE 1993:",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "WORLD HERITAGE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "delhi monument"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "qutub minar"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "QUTB MINAR:",
+    "size": 170
+   },
+   {
+    "text": "72.5 METRES!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Qutub Minar 72.5 metre oonchi hai! 🏛️ #Shorts",
+  "description": "Delhi ki Qutb Minar laal sandstone se bani 72.5 metre oonchi meenar hai, jiska kaam 13vi sadi ki shuruaat mein shuru hua. 1993 se UNESCO World Heritage!",
+  "hashtags": [
+   "#QutubMinar",
+   "#Delhi",
+   "#IndianHistory",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "slug": "venus-hottest-planet",
+ "topic": "Venus is the hottest planet, about 467 C at the surface, hot enough to melt lead, because its thick carbon dioxide atmosphere traps heat; Mercury is closer to the Sun but cooler; Venus surface pressure is about 93 times Earth's (NASA)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   54,
+   26,
+   10
+  ],
+  "bg_bottom": [
+   12,
+   5,
+   2
+  ],
+  "accent": [
+   255,
+   190,
+   110
+  ],
+  "accent2": [
+   255,
+   120,
+   80
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NASA Science: Venus facts",
+   "url": "https://science.nasa.gov/venus/facts"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? सबसे गर्म ग्रह, बुध नहीं, शुक्र है!",
+   "cap": [
+    "Did you know?",
+    "The HOTTEST planet is",
+    "VENUS, not Mercury!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "venus planet",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HOTTEST PLANET!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "बुध, सूरज के ज़्यादा पास है, फिर भी, शुक्र से ठंडा है।",
+   "cap": [
+    "Mercury is CLOSER to the Sun,",
+    "but it's COOLER than Venus."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sun surface",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CLOSER BUT COOLER",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "शुक्र की सतह, करीब चार सौ सड़सठ डिग्री गर्म है!",
+   "cap": [
+    "Venus's surface is about",
+    "467°C!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 467,
+    "top": "VENUS SURFACE",
+    "label": "°C",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "lava",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "इतनी गर्मी में, सीसा यानी लेड भी, पिघल जाए!",
+   "cap": [
+    "Hot enough to",
+    "MELT LEAD!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "molten metal",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LEAD MELTS!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "वजह है, इसका मोटा, कार्बन डाइऑक्साइड वाला वायुमंडल, जो गर्मी को, अंदर ही क़ैद कर लेता है।",
+   "cap": [
+    "Its thick CARBON DIOXIDE atmosphere",
+    "TRAPS the heat inside."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "CO₂",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "HEAT TRAP!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "thick clouds"
+   }
+  },
+  {
+   "hi": "और वहाँ हवा का दबाव, धरती से करीब तिरानवे गुना है! मतलब, शुक्र पर, पिकनिक का प्लान, कैंसल!",
+   "cap": [
+    "And the air pressure is about 93 TIMES Earth's!",
+    "Picnic on Venus? CANCELLED!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "93x PRESSURE,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "PICNIC CANCELLED!",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "picnic"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "venus"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "VENUS IS THE",
+    "size": 170
+   },
+   {
+    "text": "HOTTEST PLANET!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Sabse garam grah Shukra hai, Budh nahi! 🔥 #Shorts",
+  "description": "Mercury Sun ke zyada paas hai, phir bhi Venus zyada garam hai: lagbhag 467°C! Iska mota carbon dioxide wala vaayumandal garmi ko kaid kar leta hai.",
+  "hashtags": [
+   "#Venus",
+   "#Space",
+   "#NASA",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
