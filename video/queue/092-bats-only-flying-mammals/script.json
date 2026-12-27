@@ -1,0 +1,198 @@
+{
+ "slug": "bats-only-flying-mammals",
+ "topic": "Bats are the only flying mammals (flying squirrels only glide); there are over 1,400 species; a bat can eat its body mass in insects in a night; Bracken Cave holds over 15 million bats",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   20,
+   14,
+   34
+  ],
+  "bg_bottom": [
+   4,
+   3,
+   8
+  ],
+  "accent": [
+   200,
+   170,
+   255
+  ],
+  "accent2": [
+   255,
+   210,
+   120
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "U.S. Department of the Interior: 13 awesome facts about bats",
+   "url": "https://doi.gov/blog/13-facts-about-bats"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? चमगादड़, अकेला ऐसा स्तनधारी है, जो सच में उड़ता है!",
+   "cap": [
+    "Did you know?",
+    "BATS are the ONLY mammals",
+    "that truly FLY!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bat flying",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ONLY FLYING MAMMAL",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "उड़ने वाली गिलहरी? वो बस थोड़ी दूर, हवा में सरकती है, उड़ती नहीं।",
+   "cap": [
+    "Flying squirrels? They only GLIDE",
+    "short distances."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "squirrel tree",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "GLIDING ≠ FLYING",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "दुनिया में चमगादड़ की, चौदह सौ से ज़्यादा प्रजातियाँ हैं।",
+   "cap": [
+    "There are over",
+    "1,400 SPECIES of bats."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "1,400+",
+    "top": "BAT SPECIES",
+    "label": "WORLDWIDE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "bats cave"
+   }
+  },
+  {
+   "hi": "और एक चमगादड़, एक रात में, अपने वज़न जितने कीड़े खा सकता है!",
+   "cap": [
+    "And a bat can eat its OWN BODY WEIGHT",
+    "in insects in one night!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "insects night light",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BUG BUFFET!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "अमेरिका की एक गुफ़ा में, डेढ़ करोड़ से ज़्यादा चमगादड़ रहते हैं!",
+   "cap": [
+    "One cave in Texas holds over",
+    "15 MILLION bats!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "15 M+",
+    "top": "BATS IN ONE CAVE",
+    "label": "BRACKEN CAVE, TEXAS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "bats swarm sunset"
+   }
+  },
+  {
+   "hi": "तो मच्छर कम हों, तो थैंक्यू बोलो, अपने पड़ोसी चमगादड़ को!",
+   "cap": [
+    "Fewer mosquitoes?",
+    "Thank your neighbourhood BAT!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "FEWER BUGS?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "THANK A BAT!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "night sky"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "bat"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "BATS: THE ONLY",
+    "size": 160
+   },
+   {
+    "text": "FLYING MAMMALS!",
+    "size": 140,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Chamgadad akela udne wala mammal! 🦇 #Shorts",
+  "description": "Chamgadad akela mammal hai jo sach mein udta hai. Duniya mein 1,400 se zyada prajatiyan hain aur ek raat mein ye apne vazan jitne keede kha sakta hai!",
+  "hashtags": [
+   "#Bats",
+   "#Animals",
+   "#Nature",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

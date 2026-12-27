@@ -1,0 +1,210 @@
+{
+ "slug": "jellyfish-no-brain",
+ "topic": "Jellyfish have no brain, blood or heart; a simple nerve net lets them sense light and smells; their bodies are about 95% water (NOAA)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   30,
+   14,
+   50
+  ],
+  "bg_bottom": [
+   6,
+   3,
+   11
+  ],
+  "accent": [
+   220,
+   160,
+   255
+  ],
+  "accent2": [
+   120,
+   230,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NOAA National Ocean Service: What is a jellyfish?",
+   "url": "https://oceanservice.noaa.gov/facts/jellyfish.html"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? जेलीफ़िश का, दिमाग़ ही नहीं होता!",
+   "cap": [
+    "Did you know?",
+    "JELLYFISH have",
+    "NO BRAIN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "jellyfish",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO BRAIN?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ना दिमाग़, ना दिल, और ना ही ख़ून!",
+   "cap": [
+    "No brain, no heart,",
+    "and NO BLOOD!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO BRAIN",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NO HEART, NO BLOOD",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.4,
+      "dy": 140
+     }
+    ],
+    "clip_query": "jellyfish glowing"
+   }
+  },
+  {
+   "hi": "फिर भी, एक आसान सा नसों का जाल, इन्हें रोशनी और गंध महसूस करने देता है।",
+   "cap": [
+    "But a simple NERVE NET",
+    "lets them sense light and smells."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "jellyfish tentacles",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NERVE NET",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और इनका शरीर, करीब पंचानवे प्रतिशत पानी है!",
+   "cap": [
+    "And their body is about",
+    "95% WATER!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "95%",
+    "top": "JELLYFISH BODY",
+    "label": "WATER",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "jellyfish ocean blue"
+   }
+  },
+  {
+   "hi": "मतलब, ये समुद्र में तैरता हुआ, पानी का गुब्बारा है!",
+   "cap": [
+    "So it's basically a floating",
+    "WATER BALLOON!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "jellyfish swarm",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WATER BALLOON!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "और फिर भी, ये समुद्र में मज़े से तैरती हैं! दिमाग़ हो, ये ज़रूरी नहीं!",
+   "cap": [
+    "And still they float along just fine!",
+    "Who needs a BRAIN anyway?"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WHO NEEDS",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "A BRAIN?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "jellyfish aquarium"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "jellyfish"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "JELLYFISH HAVE",
+    "size": 150
+   },
+   {
+    "text": "NO BRAIN!",
+    "size": 180,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Jellyfish ka dimaag hi nahi hota! 🪼 #Shorts",
+  "description": "Jellyfish ka na dimaag hota hai, na dil, na khoon. Ek nerve net se ye roshni aur gandh mehsoos karti hai, aur iska sharir 95% paani hai!",
+  "hashtags": [
+   "#Jellyfish",
+   "#Ocean",
+   "#Animals",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

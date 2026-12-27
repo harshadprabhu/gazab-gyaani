@@ -1,0 +1,212 @@
+{
+ "slug": "first-youtube-video-zoo",
+ "topic": "The first YouTube video, 'Me at the zoo', uploaded by co-founder Jawed Karim on 23 April 2005, is 18 seconds long and shows the elephants at the San Diego Zoo",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   50,
+   10,
+   10
+  ],
+  "bg_bottom": [
+   11,
+   2,
+   2
+  ],
+  "accent": [
+   255,
+   80,
+   80
+  ],
+  "accent2": [
+   255,
+   220,
+   140
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NBC News: 20 years ago, an 18-second video recorded at the San Diego Zoo launched YouTube",
+   "url": "https://www.nbcwashington.com/news/national-international/20-years-ago-an-18-second-video-recorded-at-the-san-diego-zoo-launched-youtube/3898015/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? यूट्यूब का पहला वीडियो, सिर्फ़ अठारह सेकंड का था!",
+   "cap": [
+    "Did you know?",
+    "The FIRST YouTube video was",
+    "just 18 SECONDS long!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "elephants zoo",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FIRST VIDEO EVER",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम था, मी एट द ज़ू, यानी मैं चिड़ियाघर में।",
+   "cap": [
+    "It was called",
+    "'ME AT THE ZOO'."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "'ME AT",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "THE ZOO'",
+      "size": "big",
+      "color": "accent",
+      "at": 0.4,
+      "dy": 180
+     }
+    ],
+    "clip_query": "zoo entrance"
+   }
+  },
+  {
+   "hi": "इसे, यूट्यूब के को फ़ाउंडर, जावेद करीम ने, तेईस अप्रैल, दो हज़ार पाँच को अपलोड किया।",
+   "cap": [
+    "Co-founder JAWED KARIM uploaded it",
+    "on 23 APRIL 2005."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 2005,
+    "top": "FIRST UPLOAD",
+    "label": "23 APRIL",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "laptop upload"
+   }
+  },
+  {
+   "hi": "वीडियो में बस हाथी थे, और उनकी लंबी सूँड की बात!",
+   "cap": [
+    "The video just showed ELEPHANTS,",
+    "and talked about their long TRUNKS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "elephant trunk",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LONG TRUNKS!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और आज, हर दिन, अनगिनत वीडियो अपलोड होते हैं।",
+   "cap": [
+    "And today, countless videos",
+    "go up EVERY DAY."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 18,
+    "top": "THE FIRST VIDEO",
+    "label": "SECONDS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "video editing",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो अपना पहला वीडियो छोटा लगे, तो याद रखना, यूट्यूब भी अठारह सेकंड से शुरू हुआ!",
+   "cap": [
+    "If your first video feels small,",
+    "remember YouTube began with 18 SECONDS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "START SMALL,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "DREAM BIG!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "camera recording"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "elephants"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "YOUTUBE'S FIRST",
+    "size": 150
+   },
+   {
+    "text": "VIDEO: 18 SEC!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "YouTube ka pehla video sirf 18 second ka! ▶️ #Shorts",
+  "description": "23 April 2005 ko Jawed Karim ne 'Me at the zoo' upload kiya, 18 second ka video jismein haathi aur unki lambi soond thi!",
+  "hashtags": [
+   "#YouTube",
+   "#Technology",
+   "#History",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
