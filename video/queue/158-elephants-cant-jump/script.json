@@ -1,0 +1,212 @@
+{
+ "slug": "elephants-cant-jump",
+ "topic": "Elephants can't jump: adults average about 8,000 pounds, their leg bones point straight down with no upward spring, and they generally avoid lifting two feet off the ground at once (Smithsonian)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   40,
+   36,
+   30
+  ],
+  "bg_bottom": [
+   9,
+   8,
+   6
+  ],
+  "accent": [
+   230,
+   210,
+   180
+  ],
+  "accent2": [
+   150,
+   220,
+   170
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Smithsonian Magazine: Ask Smithsonian, Can elephants jump?",
+   "url": "https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-can-elephants-jump-180957921/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? हाथी, कूद नहीं सकता!",
+   "cap": [
+    "Did you know?",
+    "ELEPHANTS",
+    "CAN'T JUMP!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "elephant walking",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO JUMPING!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "एक बड़ा हाथी, औसतन, करीब छत्तीस सौ किलो का होता है।",
+   "cap": [
+    "An adult elephant averages",
+    "about 3,600 KG."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 3600,
+    "top": "AVERAGE ADULT",
+    "label": "KG",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "elephant herd",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "इसके पैरों की हड्डियाँ, सीधी नीचे की तरफ़ होती हैं।",
+   "cap": [
+    "Its leg bones all point",
+    "STRAIGHT DOWN."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "elephant legs",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "STRAIGHT LEGS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इससे भारी वज़न तो संभलता है, पर, ऊपर उछलने वाली स्प्रिंग नहीं मिलती।",
+   "cap": [
+    "Great for holding weight,",
+    "but there's no SPRING for jumping."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "SPRING!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "spring bounce"
+   }
+  },
+  {
+   "hi": "और हाथी, आम तौर पर, दो पैर एक साथ, ज़मीन से नहीं उठाता।",
+   "cap": [
+    "And elephants usually avoid lifting",
+    "TWO FEET off the ground at once."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "elephant baby",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FEET ON GROUND",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "पर टेंशन नहीं, इतने बड़े को, कूदने की ज़रूरत ही क्या है? सब इसको, रास्ता दे देते हैं!",
+   "cap": [
+    "But why jump when you're this big?",
+    "Everyone just MOVES ASIDE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WHY JUMP?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "MAKE WAY!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "elephant road"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "elephant"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "ELEPHANTS",
+    "size": 180
+   },
+   {
+    "text": "CAN'T JUMP!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Haathi kood nahi sakta! 🐘 #Shorts",
+  "description": "Haathi ke pairon ki haddiyan seedhi neeche hoti hain, isliye uchhalne ki spring nahi milti. Par itne bade ko koodne ki zaroorat hi kya hai?",
+  "hashtags": [
+   "#Elephant",
+   "#Animals",
+   "#Wildlife",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

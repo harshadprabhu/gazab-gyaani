@@ -1,0 +1,212 @@
+{
+ "slug": "strawberry-not-berry",
+ "topic": "Strawberries are not true berries, since berries must have seeds inside; each tiny seed on a strawberry's surface is classified as a separate fruit with its own seed, an average strawberry has about 200, and strawberries are in the rose family (Michigan State University Extension)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   54,
+   16,
+   22
+  ],
+  "bg_bottom": [
+   12,
+   3,
+   5
+  ],
+  "accent": [
+   255,
+   150,
+   160
+  ],
+  "accent2": [
+   170,
+   240,
+   170
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Michigan State University Extension: Plant science at the dinner table, Strawberries",
+   "url": "https://www.canr.msu.edu/news/strawberries_and_the_science_behind_them"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? स्ट्रॉबेरी, असल में, बेरी नहीं है!",
+   "cap": [
+    "Did you know?",
+    "A STRAWBERRY",
+    "is NOT a berry!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "strawberry close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NOT A BERRY!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "बेरी कहलाने के लिए, बीज, फल के अंदर होने चाहिए।",
+   "cap": [
+    "To be a true berry,",
+    "seeds must be INSIDE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "blueberries grapes",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SEEDS INSIDE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "पर स्ट्रॉबेरी के बीज, बाहर की तरफ़ होते हैं!",
+   "cap": [
+    "But a strawberry's seeds",
+    "are on the OUTSIDE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "strawberry macro",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SEEDS OUTSIDE!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और कमाल, वैज्ञानिक, हर छोटे बीज को, एक अलग फल मानते हैं, जिसके अंदर, अपना बीज होता है!",
+   "cap": [
+    "Botanists count each tiny 'seed' as a",
+    "SEPARATE FRUIT with its own seed!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "EACH DOT =",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ONE FRUIT!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "strawberries pile"
+   }
+  },
+  {
+   "hi": "एक स्ट्रॉबेरी पर, औसतन, करीब दो सौ बीज होते हैं।",
+   "cap": [
+    "An average strawberry has",
+    "about 200 seeds."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 200,
+    "top": "SEEDS PER STRAWBERRY",
+    "label": "SEEDS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "strawberry field",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और ये, गुलाब के परिवार की है! यानी, एक स्ट्रॉबेरी खाई, तो दो सौ फल खा लिए!",
+   "cap": [
+    "And it's in the ROSE family!",
+    "Eat one strawberry, eat 200 fruits!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "1 STRAWBERRY,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "200 FRUITS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "rose flower"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "strawberry"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "STRAWBERRY IS",
+    "size": 160
+   },
+   {
+    "text": "NOT A BERRY!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Strawberry asal mein berry nahi hai! 🍓 #Shorts",
+  "description": "Berry ke beej andar hote hain, strawberry ke bahar. Har chhota beej ek alag phal maana jaata hai, aur ek strawberry par lagbhag 200 hote hain!",
+  "hashtags": [
+   "#Strawberry",
+   "#Food",
+   "#Plants",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "slug": "nalanda-ancient-university",
+ "topic": "Nalanda Mahavihara in Bihar, with remains from about the 3rd century BCE to the 13th century CE, is described by UNESCO as the most ancient university of the Indian subcontinent; it passed on knowledge for 800 years and was inscribed in 2016",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   50,
+   30,
+   18
+  ],
+  "bg_bottom": [
+   11,
+   7,
+   4
+  ],
+  "accent": [
+   255,
+   200,
+   140
+  ],
+  "accent2": [
+   180,
+   220,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "UNESCO World Heritage Centre: Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar",
+   "url": "https://whc.unesco.org/en/list/1502"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? भारत के बिहार में, दुनिया की, बहुत पुरानी यूनिवर्सिटीज़ में से एक थी!",
+   "cap": [
+    "Did you know?",
+    "One of the world's OLDEST universities",
+    "was in BIHAR, India!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ancient ruins brick",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NALANDA!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम है, नालंदा महाविहार।",
+   "cap": [
+    "It's called",
+    "NALANDA MAHAVIHARA."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NALANDA",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "नालंदा",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "ancient temple ruins"
+   }
+  },
+  {
+   "hi": "यूनेस्को इसे, भारतीय उपमहाद्वीप की, सबसे प्राचीन यूनिवर्सिटी कहता है।",
+   "cap": [
+    "UNESCO calls it the most ancient university",
+    "of the Indian subcontinent."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "old library books",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "OLDEST IN THE REGION",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "यहाँ, आठ सौ साल तक, लगातार पढ़ाई और ज्ञान का काम चला!",
+   "cap": [
+    "For 800 YEARS, knowledge was passed on here",
+    "without a break!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 800,
+    "top": "YEARS OF LEARNING",
+    "label": "YEARS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "monks walking",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "इसके अवशेष, ईसा पूर्व तीसरी सदी से, तेरहवीं सदी तक के हैं।",
+   "cap": [
+    "Its remains date from about the 3rd century BCE",
+    "to the 13th century CE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "archaeological site",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "2,000+ YEARS OLD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "दो हज़ार सोलह में, ये यूनेस्को धरोहर बना। मतलब, पढ़ाई में, बिहार बहुत पहले से टॉपर है!",
+   "cap": [
+    "UNESCO World Heritage since 2016.",
+    "Bihar was a TOPPER long ago!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SINCE 2016:",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "WORLD HERITAGE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "students studying"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "ancient ruins"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "NALANDA:",
+    "size": 180
+   },
+   {
+    "text": "ANCIENT UNIVERSITY!",
+    "size": 130,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Nalanda: Bharat ki prachin university! 📚🏛️ #Shorts",
+  "description": "Bihar ka Nalanda Mahavihara, UNESCO ke hisaab se Indian subcontinent ki sabse prachin university hai. Yahan 800 saal tak gyaan ka kaam chala!",
+  "hashtags": [
+   "#Nalanda",
+   "#Bihar",
+   "#IndianHistory",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
