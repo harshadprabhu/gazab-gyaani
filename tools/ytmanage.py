@@ -40,6 +40,15 @@ PUBLIC_LOGS = os.environ.get("GG_PUBLIC_LOGS") == "1"
 PRIVATE_PREFIXES = ("youtube_analytics_", "youtube_reporting_")
 
 
+STAT_WORDS = ("view", "like", "dislike", "favorite", "comment_count", "commentcount", "subscriber", "statistics", "revenue", "watch")
+def _hide_stats(o):
+    if isinstance(o, dict):
+        return {k: _hide_stats(v) for k, v in o.items() if not any(w in k.lower() for w in STAT_WORDS)}
+    if isinstance(o, list):
+        return [_hide_stats(v) for v in o]
+    return o
+
+
 def secrets():
     s = {}
     f = os.environ.get("GG_SECRETS_FILE")
@@ -121,7 +130,10 @@ def main():
         if name in WRITE_TOOLS and not approved:
             sys.exit(json.dumps({"error": f"{name} changes the channel; needs Harshad's okay and --approved"}))
         kwargs = json.loads(args[1]) if len(args) > 1 else {}
-        print(json.dumps(fns[name](**kwargs), indent=2, ensure_ascii=False, default=str))
+        out = fns[name](**kwargs)
+        if PUBLIC_LOGS:
+            out = _hide_stats(out)  # public logs: keep view, like, comment and subscriber counts out
+        print(json.dumps(out, indent=2, ensure_ascii=False, default=str))
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 
