@@ -1,0 +1,200 @@
+{
+ "slug": "kaziranga-rhinos",
+ "topic": "Kaziranga National Park in Assam has the single largest population of greater one-horned rhinos, estimated at over 2,000; it also has tigers, Asian elephants and wild water buffalo; World Heritage since 1985 (UNESCO)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   26,
+   40,
+   20
+  ],
+  "bg_bottom": [
+   5,
+   9,
+   4
+  ],
+  "accent": [
+   190,
+   240,
+   150
+  ],
+  "accent2": [
+   255,
+   200,
+   120
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "UNESCO World Heritage Centre: Kaziranga National Park",
+   "url": "https://whc.unesco.org/en/list/00337/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? दुनिया में एक सींग वाले गैंडों की, सबसे बड़ी आबादी, असम में है!",
+   "cap": [
+    "Did you know?",
+    "The world's biggest group of ONE-HORNED RHINOS",
+    "lives in ASSAM!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "rhinoceros",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "RHINO HOME!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये है, काज़ीरंगा नेशनल पार्क, ब्रह्मपुत्र नदी की घाटी में।",
+   "cap": [
+    "It's KAZIRANGA NATIONAL PARK,",
+    "in the BRAHMAPUTRA valley."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "grassland wetland india",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "KAZIRANGA",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "यहाँ, दो हज़ार से ज़्यादा, एक सींग वाले गैंडे रहते हैं!",
+   "cap": [
+    "It's home to over",
+    "2,000 one-horned rhinos!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2,000+",
+    "top": "ONE-HORNED RHINOS",
+    "label": "IN KAZIRANGA",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "rhino grass"
+   }
+  },
+  {
+   "hi": "और साथ में, बाघ, हाथी, और जंगली भैंसे भी!",
+   "cap": [
+    "Plus TIGERS, ELEPHANTS",
+    "and WILD WATER BUFFALO!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "wild buffalo",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "AND MORE!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "उन्नीस सौ पचासी से, ये यूनेस्को की विश्व धरोहर है।",
+   "cap": [
+    "It's been a UNESCO World Heritage Site",
+    "since 1985."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1985,
+    "top": "WORLD HERITAGE SINCE",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "elephant forest",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो गैंडे से मिलना हो, तो सीधा असम चलो, पर दूर से ही नमस्ते करना!",
+   "cap": [
+    "Want to meet a rhino? Head to ASSAM,",
+    "but say namaste from FAR AWAY!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MEET A RHINO?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FROM FAR AWAY!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "jeep safari"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "rhino"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "RHINO CAPITAL:",
+    "size": 160
+   },
+   {
+    "text": "ASSAM!",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Ek seeng wale gaindon ka sabse bada ghar Assam! 🦏 #Shorts",
+  "description": "Assam ke Kaziranga mein ek seeng wale gaindon ki sabse badi aabadi hai, 2,000 se zyada! Yahan baagh, haathi aur jungli bhains bhi hain.",
+  "hashtags": [
+   "#Kaziranga",
+   "#Assam",
+   "#Rhino",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "slug": "diamond-and-pencil-same-stuff",
+ "topic": "Diamond and graphite (pencil 'lead') are both pure carbon: in diamond each atom bonds to four others in a rigid 3D structure, while graphite's flat sheets slide apart easily (Scientific American)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   24,
+   30,
+   40
+  ],
+  "bg_bottom": [
+   5,
+   6,
+   9
+  ],
+  "accent": [
+   200,
+   230,
+   255
+  ],
+  "accent2": [
+   255,
+   210,
+   140
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Scientific American: How can graphite and diamond be so different if they are both composed of pure carbon?",
+   "url": "https://www.scientificamerican.com/article/how-can-graphite-and-diam/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? हीरा और पेंसिल की नोक, एक ही चीज़ से बने हैं!",
+   "cap": [
+    "Did you know?",
+    "A DIAMOND and pencil 'lead'",
+    "are made of the SAME stuff!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "diamond",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SAME STUFF?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "दोनों हैं, शुद्ध कार्बन।",
+   "cap": [
+    "Both are",
+    "PURE CARBON."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "DIAMOND = C",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "GRAPHITE = C",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "pencil lead"
+   }
+  },
+  {
+   "hi": "फ़र्क है, कार्बन के परमाणु कैसे जुड़े हैं।",
+   "cap": [
+    "The difference is how the",
+    "carbon ATOMS are arranged."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "molecule model",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IT'S THE ARRANGEMENT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "हीरे में, हर परमाणु, चार दूसरों से मज़बूती से जुड़ा है, इसलिए ये बहुत सख़्त है।",
+   "cap": [
+    "In diamond, each atom locks to FOUR others,",
+    "so it's SUPER HARD."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "diamond sparkle",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LOCKED TIGHT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और ग्रेफ़ाइट में, परमाणु चपटी परतों में हैं, जो आसानी से फिसल जाती हैं, इसलिए पेंसिल से लिखा जाता है।",
+   "cap": [
+    "In graphite, atoms sit in FLAT SHEETS that slide apart,",
+    "so it leaves marks on paper."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "pencil sketch drawing",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SLIDING SHEETS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार पेंसिल छीलो, तो बोलना: मेरे पास भी हीरे का भाई है!",
+   "cap": [
+    "Next time you sharpen a pencil, say:",
+    "I own a DIAMOND'S BROTHER!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "PENCIL =",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "DIAMOND'S BHAI!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "pencil sharpener"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "diamond ring"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "DIAMOND & PENCIL",
+    "size": 140
+   },
+   {
+    "text": "SAME STUFF!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Heera aur pencil ek hi cheez se bane hain! 💎✏️ #Shorts",
+  "description": "Heera aur pencil ka graphite dono shuddh carbon hain. Fark bas atoms ke judne ke tareeke mein hai: heere mein mazboot 3D jaal, graphite mein phisalti paratein!",
+  "hashtags": [
+   "#Diamond",
+   "#Chemistry",
+   "#Science",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

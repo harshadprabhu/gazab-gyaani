@@ -1,0 +1,211 @@
+{
+ "slug": "ada-lovelace-first-program",
+ "topic": "In 1843 Ada Lovelace published notes on Charles Babbage's never-built Analytical Engine; her Note G method for Bernoulli numbers is often called the first computer program, and she saw machines could handle symbols like music (BBC Science Focus)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   30,
+   20,
+   40
+  ],
+  "bg_bottom": [
+   6,
+   4,
+   9
+  ],
+  "accent": [
+   230,
+   190,
+   255
+  ],
+  "accent2": [
+   140,
+   220,
+   200
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "BBC Science Focus: How Ada Lovelace's notes on the Analytical Engine created the first computer program",
+   "url": "https://www.sciencefocus.com/future-technology/how-ada-lovelaces-notes-on-the-analytical-engine-created-the-first-computer-program"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? पहला कंप्यूटर प्रोग्राम, एक ऐसी मशीन के लिए लिखा गया, जो कभी बनी ही नहीं!",
+   "cap": [
+    "Did you know?",
+    "The first COMPUTER PROGRAM was written for",
+    "a machine that was NEVER BUILT!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "old gears machine",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NEVER BUILT?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "अठारह सौ तैंतालीस में, एडा लवलेस ने, एक मशीन पर लंबे नोट्स लिखे।",
+   "cap": [
+    "In 1843, ADA LOVELACE wrote",
+    "long notes about a machine."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1843,
+    "top": "ADA'S NOTES",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "old manuscript writing"
+   }
+  },
+  {
+   "hi": "ये मशीन थी, चार्ल्स बैबेज का एनालिटिकल इंजन, भाप से चलने वाला कंप्यूटर।",
+   "cap": [
+    "It was CHARLES BABBAGE'S Analytical Engine,",
+    "a STEAM-POWERED computer design."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "steam engine gears",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ANALYTICAL ENGINE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "उनके एक नोट में, ख़ास नंबर निकालने का तरीका था, जिसे अक्सर, पहला कंप्यूटर प्रोग्राम कहते हैं।",
+   "cap": [
+    "One note showed how to work out special numbers,",
+    "often called the FIRST COMPUTER PROGRAM."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NOTE G",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "= FIRST PROGRAM",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "mathematics formulas"
+   }
+  },
+  {
+   "hi": "और उन्होंने सोचा, कि ऐसी मशीन, नंबरों के अलावा, संगीत जैसी चीज़ें भी संभाल सकती है!",
+   "cap": [
+    "And she imagined such a machine could handle",
+    "more than numbers, even MUSIC!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "piano keys",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "EVEN MUSIC!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "आज हर ऐप, हर गेम में, एडा की उस सोच की झलक है!",
+   "cap": [
+    "Today every app and game",
+    "carries a bit of ADA'S idea!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "EVERY APP",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "THANKS ADA!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "coding laptop"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "computer code"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "FIRST PROGRAM",
+    "size": 160
+   },
+   {
+    "text": "FOR A DREAM MACHINE!",
+    "size": 120,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Pehla computer program ek kabhi na bani machine ke liye! 💻 #Shorts",
+  "description": "1843 mein Ada Lovelace ne Babbage ke Analytical Engine par notes likhe. Unka Note G aksar pehla computer program kaha jaata hai, aur machine kabhi bani hi nahi!",
+  "hashtags": [
+   "#AdaLovelace",
+   "#Coding",
+   "#History",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

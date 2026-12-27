@@ -1,0 +1,211 @@
+{
+ "slug": "camel-hump-is-fat",
+ "topic": "A camel's hump stores fat, not water; the camel uses it for energy when food is scarce, and can drink up to about 20 gallons at once, storing water in its bloodstream (Library of Congress)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   54,
+   40,
+   20
+  ],
+  "bg_bottom": [
+   12,
+   9,
+   4
+  ],
+  "accent": [
+   255,
+   210,
+   140
+  ],
+  "accent2": [
+   140,
+   210,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Library of Congress, Everyday Mysteries: How much water does a camel's hump hold?",
+   "url": "https://www.loc.gov/everyday-mysteries/zoology/item/how-much-water-does-a-camels-hump-hold/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? ऊँट के कूबड़ में, पानी नहीं होता!",
+   "cap": [
+    "Did you know?",
+    "A CAMEL'S HUMP",
+    "has NO WATER in it!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "camel",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO WATER?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "कूबड़ में, असल में, चर्बी यानी फ़ैट जमा होता है।",
+   "cap": [
+    "The hump actually stores",
+    "FAT."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "HUMP =",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FAT!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "camel desert"
+   }
+  },
+  {
+   "hi": "जब खाना नहीं मिलता, तो ऊँट इसी फ़ैट से ऊर्जा लेता है।",
+   "cap": [
+    "When food is scarce,",
+    "the camel burns it for ENERGY."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "desert sand dunes",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ENERGY RESERVE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और फ़ैट इस्तेमाल होने पर, कूबड़ ढीला होकर, लटक जाता है!",
+   "cap": [
+    "As the fat gets used up,",
+    "the hump goes FLOPPY!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "camel close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FLOPPY HUMP!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ऊँट एक बार में, करीब बीस गैलन, यानी लगभग पचहत्तर लीटर पानी पी सकता है!",
+   "cap": [
+    "A camel can drink up to 20 GALLONS at once,",
+    "about 75 LITRES!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 75,
+    "top": "WATER IN ONE GO",
+    "label": "LITRES, UP TO",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "camel drinking water"
+   }
+  },
+  {
+   "hi": "तो ऊँट का कूबड़, पानी की टंकी नहीं, टिफ़िन बॉक्स है!",
+   "cap": [
+    "So the hump isn't a WATER TANK,",
+    "it's a TIFFIN BOX!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NOT A TANK,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "A TIFFIN!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "camel caravan"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "camel"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "CAMEL HUMPS",
+    "size": 170
+   },
+   {
+    "text": "STORE FAT!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Oont ke koobad mein paani nahi hota! 🐫 #Shorts",
+  "description": "Oont ke koobad mein fat jama hota hai, paani nahi. Khana na mile to oont isse energy leta hai. Aur ek baar mein 75 litre tak paani pee sakta hai!",
+  "hashtags": [
+   "#Camel",
+   "#Desert",
+   "#Animals",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
