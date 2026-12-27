@@ -1,0 +1,199 @@
+{
+ "slug": "earth-core-6000-degrees",
+ "topic": "A 2013 study at the ESRF synchrotron estimated the temperature at Earth's inner core boundary at about 6000°C (±500), roughly as hot as the Sun's surface",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   54,
+   20,
+   8
+  ],
+  "bg_bottom": [
+   12,
+   4,
+   2
+  ],
+  "accent": [
+   255,
+   140,
+   60
+  ],
+  "accent2": [
+   255,
+   220,
+   120
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "European Synchrotron Radiation Facility (2013): Earth's centre is 1000 degrees hotter than previously thought",
+   "url": "https://www.esrf.fr/news/general/Earth-Center-Hotter"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? धरती का केंद्र, लगभग सूरज की सतह जितना गर्म है!",
+   "cap": [
+    "Did you know?",
+    "Earth's CORE is about as hot",
+    "as the SUN'S SURFACE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "lava",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUPER HOT CORE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "धरती के अंदर, सबसे बीच में, लोहे का एक ठोस गोला है, जिसे इनर कोर कहते हैं।",
+   "cap": [
+    "Deep inside Earth is a solid ball,",
+    "the INNER CORE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "earth layers",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE INNER CORE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "दो हज़ार तेरह की एक रिसर्च के मुताबिक़, वहाँ का तापमान, करीब छह हज़ार डिग्री सेल्सियस है!",
+   "cap": [
+    "A 2013 study puts it at about",
+    "6000°C!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "6000°C",
+    "top": "INNER CORE BOUNDARY",
+    "label": "ABOUT",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "molten metal"
+   }
+  },
+  {
+   "hi": "वैज्ञानिकों ने, लोहे को हीरे के बीच दबाकर, और लेज़र से गर्म करके, ये पता लगाया।",
+   "cap": [
+    "Scientists squeezed iron between DIAMONDS",
+    "and heated it with LASERS to find out."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "laser beam",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DIAMONDS + LASERS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और सूरज की सतह? वो भी करीब, साढ़े पाँच से छह हज़ार डिग्री के आस पास है।",
+   "cap": [
+    "The Sun's surface is",
+    "about the same!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sun surface",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LIKE THE SUN!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, हम सब, एक छोटे से सूरज के ऊपर रह रहे हैं!",
+   "cap": [
+    "So we're all living on top of",
+    "a little SUN!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WE LIVE ON",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "A HIDDEN SUN!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "volcano eruption"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "earth"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "EARTH'S CORE",
+    "size": 170
+   },
+   {
+    "text": "= 6000°C!",
+    "size": 180,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Dharti ka core sooraj jitna garam! 🌍🔥 #Shorts",
+  "description": "2013 ki research ke mutabik dharti ke inner core ki seema par taapmaan kareeb 6000°C hai, lagbhag sooraj ki satah jitna!",
+  "hashtags": [
+   "#Earth",
+   "#Science",
+   "#Geology",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

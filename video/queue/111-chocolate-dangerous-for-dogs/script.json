@@ -1,0 +1,222 @@
+{
+ "slug": "chocolate-dangerous-for-dogs",
+ "topic": "Chocolate is toxic to dogs because of theobromine and caffeine, which dogs process slowly; darker chocolate and cocoa powder are most dangerous; call a vet immediately if a dog eats any (Cornell University College of Veterinary Medicine)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   40,
+   22,
+   12
+  ],
+  "bg_bottom": [
+   9,
+   5,
+   3
+  ],
+  "accent": [
+   230,
+   160,
+   110
+  ],
+  "accent2": [
+   255,
+   110,
+   110
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Cornell University College of Veterinary Medicine: Chocolate toxicity",
+   "url": "https://vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/chocolate-toxicity-what-should-i-do-if-my-dog-eats-chocolate"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? चॉकलेट, कुत्तों के लिए ज़हरीली होती है!",
+   "cap": [
+    "Did you know?",
+    "CHOCOLATE is toxic",
+    "to DOGS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "dog",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO CHOCOLATE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "चॉकलेट में, थियोब्रोमीन और कैफ़ीन होते हैं।",
+   "cap": [
+    "Chocolate has THEOBROMINE",
+    "and CAFFEINE."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "THEOBROMINE",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "+ CAFFEINE",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "chocolate pieces"
+   }
+  },
+  {
+   "hi": "हम इन्हें आसानी से पचा लेते हैं, लेकिन कुत्तों के शरीर में, ये बहुत देर तक रहते हैं।",
+   "cap": [
+    "We handle them fine, but in dogs",
+    "they STAY in the body much longer."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "dog sad",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DOGS CAN'T HANDLE IT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "जितनी डार्क चॉकलेट, उतना ज़्यादा ख़तरा, और कोको पाउडर सबसे ख़तरनाक।",
+   "cap": [
+    "The DARKER the chocolate, the bigger the danger.",
+    "COCOA POWDER is the worst."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cocoa powder",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DARK = DANGER",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "अगर कुत्ता गलती से चॉकलेट खा ले, तो तुरंत डॉक्टर, यानी वेट को फ़ोन करो, चाहे थोड़ी सी ही हो।",
+   "cap": [
+    "If your dog eats any, call a VET",
+    "RIGHT AWAY, even for a little."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "DOG ATE CHOCOLATE?",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "CALL A VET!",
+      "size": "big",
+      "color": "red",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "veterinarian dog"
+   }
+  },
+  {
+   "hi": "तो प्यार से, चॉकलेट नहीं, उसका अपना ट्रीट खिलाओ!",
+   "cap": [
+    "Show love with a DOG TREAT,",
+    "not chocolate!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "LOVE YOUR DOG?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NO CHOCOLATE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "happy dog treat"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "puppy"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "CHOCOLATE IS",
+    "size": 160
+   },
+   {
+    "text": "BAD FOR DOGS!",
+    "size": 160,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Chocolate kutton ke liye zehreeli hai! 🐶🍫 #Shorts",
+  "description": "Chocolate mein theobromine aur caffeine hote hain jo kutton ke sharir mein der tak rehte hain. Dark chocolate aur cocoa powder sabse khatarnak. Kutta kha le to turant vet ko phone karo!",
+  "hashtags": [
+   "#Dogs",
+   "#PetCare",
+   "#Chocolate",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

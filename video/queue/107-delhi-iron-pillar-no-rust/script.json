@@ -1,0 +1,210 @@
+{
+ "slug": "delhi-iron-pillar-no-rust",
+ "topic": "The roughly 1,600-year-old iron pillar near Delhi's Qutab Minar resists rust thanks to a thin misawite film, formed with the help of high phosphorus (about 1%) in its iron (IIT Kanpur, R Balasubramaniam)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   40,
+   30,
+   20
+  ],
+  "bg_bottom": [
+   9,
+   6,
+   4
+  ],
+  "accent": [
+   230,
+   180,
+   130
+  ],
+  "accent2": [
+   140,
+   210,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Down To Earth: Iron mask (IIT Kanpur study of Delhi's iron pillar)",
+   "url": "https://www.downtoearth.org.in/environment/iron-mask-15049"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? दिल्ली के लोहे के खंभे पर, सोलह सौ साल में भी ज़ंग नहीं लगा!",
+   "cap": [
+    "Did you know?",
+    "Delhi's IRON PILLAR hasn't rusted",
+    "in about 1,600 YEARS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "iron pillar ancient",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO RUST?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये खंभा, क़ुतुब मीनार के पास खड़ा है।",
+   "cap": [
+    "It stands near",
+    "the QUTAB MINAR."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "qutub minar delhi",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NEAR QUTAB MINAR",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "आई आई टी कानपुर के वैज्ञानिकों ने, इसका राज़ खोला।",
+   "cap": [
+    "Scientists at IIT KANPUR",
+    "cracked the secret."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "laboratory india",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IIT KANPUR",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इस पर, मिसावाइट नाम की, एक बहुत पतली परत बनी है, जो लोहे को बचाती है।",
+   "cap": [
+    "A very thin layer called MISAWITE",
+    "protects the iron."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MISAWITE",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "SHIELD!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "metal texture"
+   }
+  },
+  {
+   "hi": "और ये परत बनी, क्योंकि इस लोहे में, फ़ॉस्फ़ोरस बहुत ज़्यादा है, करीब एक प्रतिशत!",
+   "cap": [
+    "It formed because this iron has lots of",
+    "PHOSPHORUS, about 1%!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "1%",
+    "top": "PHOSPHORUS IN THE PILLAR",
+    "label": "TODAY'S IRON: UNDER 0.05%",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "blacksmith forge"
+   }
+  },
+  {
+   "hi": "मतलब, हमारे पुराने लोहारों का, जुगाड़ नहीं, पूरा विज्ञान था!",
+   "cap": [
+    "So our ancient smiths had",
+    "real SCIENCE, not just luck!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ANCIENT SMITHS:",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "GENIUS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "india monument"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "delhi"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "1,600 YEARS,",
+    "size": 170
+   },
+   {
+    "text": "NO RUST!",
+    "size": 180,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Delhi ka loha khamba 1600 saal se bina zang! 🏛️ #Shorts",
+  "description": "Qutub Minar ke paas ka iron pillar kareeb 1600 saal purana hai aur ispar zang nahi laga. IIT Kanpur ke mutabik phosphorus ki wajah se misawite ki parat bani jo ise bachati hai!",
+  "hashtags": [
+   "#IronPillar",
+   "#Delhi",
+   "#India",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

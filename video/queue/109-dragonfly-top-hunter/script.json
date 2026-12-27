@@ -1,0 +1,200 @@
+{
+ "slug": "dragonfly-top-hunter",
+ "topic": "Dragonflies catch flying prey in midair more than 95% of the time, steering onto a collision course; they have the largest insect eyes and date back about 300 million years (National Wildlife Federation)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   14,
+   40,
+   40
+  ],
+  "bg_bottom": [
+   3,
+   9,
+   9
+  ],
+  "accent": [
+   120,
+   240,
+   220
+  ],
+  "accent2": [
+   255,
+   200,
+   120
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "National Wildlife Federation: Dragonflies are dangerous beauties",
+   "url": "https://nwf.org/Magazines/National-Wildlife/2014/AugSept/Animals/Dragonflies"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? ड्रैगनफ़्लाई, दुनिया के सबसे सफल शिकारियों में से एक है!",
+   "cap": [
+    "Did you know?",
+    "The DRAGONFLY is one of",
+    "the BEST HUNTERS on Earth!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "dragonfly",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TOP HUNTER!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये हवा में उड़ते कीड़ों को, पंचानवे प्रतिशत से ज़्यादा बार, पकड़ लेती है!",
+   "cap": [
+    "It catches flying insects in midair",
+    "MORE THAN 95% of the time!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "95%",
+    "top": "HUNTING SUCCESS",
+    "label": "OR MORE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "dragonfly flying"
+   }
+  },
+  {
+   "hi": "इसका तरीका: शिकार को, नज़र में एक ही जगह पर रखकर, सीधा टक्कर का रास्ता पकड़ना।",
+   "cap": [
+    "Its trick: keep the prey fixed in view",
+    "and fly a COLLISION COURSE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "insects flying",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LOCK ON!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसकी आँखें, कीड़ों की दुनिया में, सबसे बड़ी हैं, और लगभग चारों तरफ़ देख सकती हैं।",
+   "cap": [
+    "Its eyes are the BIGGEST in the insect world,",
+    "seeing almost all around."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "dragonfly eyes close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "GIANT EYES",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और ये, करीब तीस करोड़ साल से, धरती पर हैं!",
+   "cap": [
+    "And dragonflies go back about",
+    "300 MILLION YEARS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 300,
+    "top": "DRAGONFLY HISTORY",
+    "label": "MILLION YEARS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "pond nature",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो मच्छर से परेशान हो? ड्रैगनफ़्लाई को दोस्त बना लो!",
+   "cap": [
+    "Bothered by bugs?",
+    "Make a DRAGONFLY your friend!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BUG PROBLEM?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "CALL DRAGONFLY!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "dragonfly leaf"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "dragonfly"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "DRAGONFLIES",
+    "size": 170
+   },
+   {
+    "text": "WIN 95% HUNTS!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Dragonfly 95% shikaar jeet leti hai! 🪰 #Shorts",
+  "description": "Dragonfly hawa mein udte keedon ko 95% se zyada baar pakad leti hai. Iski aankhen keedon mein sabse badi hain aur ye 30 crore saal se dharti par hai!",
+  "hashtags": [
+   "#Dragonfly",
+   "#Insects",
+   "#Nature",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

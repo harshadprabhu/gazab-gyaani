@@ -1,0 +1,201 @@
+{
+ "slug": "sharks-regrow-teeth",
+ "topic": "Unlike humans with two sets of teeth, sharks regenerate teeth throughout life; in some species a new set develops every two weeks (Florida Museum, Dr Gareth Fraser)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   14,
+   30,
+   44
+  ],
+  "bg_bottom": [
+   3,
+   6,
+   10
+  ],
+  "accent": [
+   160,
+   220,
+   255
+  ],
+  "accent2": [
+   255,
+   230,
+   200
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Florida Museum of Natural History: A shark's infinite regeneration of teeth",
+   "url": "https://www.floridamuseum.ufl.edu/sharks/blog/a-sharks-infinite-regeneration-of-teeth/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? शार्क के दाँत, ज़िंदगी भर, बार बार उगते रहते हैं!",
+   "cap": [
+    "Did you know?",
+    "SHARKS keep growing",
+    "new TEETH all their lives!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "shark",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ENDLESS TEETH!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "हम इंसानों को, ज़िंदगी में, बस दो सेट दाँत मिलते हैं।",
+   "cap": [
+    "We humans get just",
+    "TWO SETS of teeth."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 2,
+    "top": "HUMAN TEETH SETS",
+    "label": "IN A LIFETIME",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "smile teeth"
+   }
+  },
+  {
+   "hi": "लेकिन शार्क के दाँत, लगातार नए आते रहते हैं।",
+   "cap": [
+    "But sharks keep",
+    "REGROWING theirs."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "shark jaws",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ALWAYS REGROWING",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "कुछ शार्क में तो, हर दो हफ़्ते में, दाँतों का एक नया सेट बन जाता है!",
+   "cap": [
+    "In some sharks, a NEW SET of teeth",
+    "grows every TWO WEEKS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 2,
+    "top": "NEW SET EVERY",
+    "label": "WEEKS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "shark swimming ocean",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "यानी, शार्क ज़िंदगी भर में, ढेरों दाँत इस्तेमाल कर लेती है।",
+   "cap": [
+    "So a shark goes through",
+    "LOTS of teeth in its life."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "beach sand shells",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LOTS OF TEETH",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "काश हमारे भी ऐसे दाँत होते, फिर डेंटिस्ट की छुट्टी!",
+   "cap": [
+    "If only we had shark teeth,",
+    "no more DENTIST visits!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SHARK TEETH?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BYE DENTIST!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "dentist chair"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "shark"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "SHARKS NEVER",
+    "size": 160
+   },
+   {
+    "text": "RUN OUT OF TEETH!",
+    "size": 140,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Shark ke daant zindagi bhar ugte rehte hain! 🦈 #Shorts",
+  "description": "Insaanon ko sirf 2 set daant milte hain, par shark ke daant baar baar ugte hain. Kuch shark mein har 2 hafte naya set!",
+  "hashtags": [
+   "#Shark",
+   "#Ocean",
+   "#Animals",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

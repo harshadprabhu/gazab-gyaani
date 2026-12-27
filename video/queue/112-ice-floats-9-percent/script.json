@@ -1,0 +1,198 @@
+{
+ "slug": "ice-floats-9-percent",
+ "topic": "Ice floats because freezing makes water about 9% less dense; because water is densest near 4°C, lakes freeze from the top, not the bottom (USGS)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   16,
+   34,
+   50
+  ],
+  "bg_bottom": [
+   3,
+   7,
+   11
+  ],
+  "accent": [
+   180,
+   230,
+   255
+  ],
+  "accent2": [
+   255,
+   210,
+   140
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "U.S. Geological Survey, Water Science School: Water density",
+   "url": "https://www.usgs.gov/water-science-school/science/water-density"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? बर्फ़, पानी पर क्यों तैरती है?",
+   "cap": [
+    "Why does ICE",
+    "FLOAT on water?"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ice cubes water",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ICE FLOATS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ज़्यादातर चीज़ें, जमने पर भारी, यानी ज़्यादा घनी हो जाती हैं।",
+   "cap": [
+    "Most things get DENSER",
+    "when they freeze."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "frozen",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MOST THINGS SINK",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन पानी उल्टा है: जमने पर, बर्फ़ करीब नौ प्रतिशत कम घनी हो जाती है!",
+   "cap": [
+    "But water is the opposite: frozen, it becomes",
+    "about 9% LESS DENSE!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "9%",
+    "top": "ICE IS LESS DENSE BY",
+    "label": "ABOUT",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "iceberg"
+   }
+  },
+  {
+   "hi": "इसलिए बर्फ़, पानी के ऊपर तैरती है।",
+   "cap": [
+    "That's why ice",
+    "FLOATS on top."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ice floating lake",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FLOATS ON TOP",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और इसीलिए, झीलें ऊपर से जमती हैं, नीचे से नहीं, और नीचे पानी बचा रहता है।",
+   "cap": [
+    "And that's why lakes freeze from the TOP,",
+    "not the bottom, leaving water below."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "frozen lake winter",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TOP FREEZES FIRST",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "अगर बर्फ़ डूबती, तो झीलें नीचे से जम जातीं! शुक्र है, पानी थोड़ा अजीब है!",
+   "cap": [
+    "If ice sank, lakes would freeze from the bottom!",
+    "Thank goodness water is WEIRD!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WEIRD WATER",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "SAVES LAKES!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "lake mountains"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "ice"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "WHY ICE",
+    "size": 180
+   },
+   {
+    "text": "FLOATS!",
+    "size": 180,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Barf paani par kyun tairti hai? 🧊 #Shorts",
+  "description": "Jamne par paani kareeb 9% kam ghana ho jaata hai, isliye barf tairti hai. Aur isiliye jheelein upar se jamti hain, neeche se nahi!",
+  "hashtags": [
+   "#Ice",
+   "#Water",
+   "#Physics",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
