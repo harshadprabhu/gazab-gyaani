@@ -1,0 +1,211 @@
+{
+ "slug": "raja-harishchandra-first-film",
+ "topic": "Raja Harishchandra (1913) by Dhundiraj Govind 'Dadasaheb' Phalke, the father of Indian cinema, was a black-and-white silent film with an all-male cast, some playing women's roles (NPR)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   30,
+   26,
+   20
+  ],
+  "bg_bottom": [
+   6,
+   5,
+   4
+  ],
+  "accent": [
+   240,
+   220,
+   180
+  ],
+  "accent2": [
+   255,
+   160,
+   110
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NPR (2013): Bollywood's early roots in a silent film",
+   "url": "https://www.npr.org/sections/codeswitch/2013/05/03/180810745/bollywoods-early-roots-in-a-silent-film"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? भारत की पहली फ़ीचर फ़िल्म में, एक भी शब्द नहीं बोला गया!",
+   "cap": [
+    "Did you know?",
+    "India's first feature film had",
+    "NOT ONE spoken word!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "old film projector",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A SILENT START",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम था, राजा हरिश्चंद्र, और ये आई थी, उन्नीस सौ तेरह में।",
+   "cap": [
+    "It was RAJA HARISHCHANDRA,",
+    "released in 1913."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1913,
+    "top": "RAJA HARISHCHANDRA",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "vintage cinema"
+   }
+  },
+  {
+   "hi": "इसे बनाया, धुंडिराज गोविंद फाल्के ने, जिन्हें भारतीय सिनेमा का पिता कहते हैं।",
+   "cap": [
+    "It was made by DHUNDIRAJ GOVIND PHALKE,",
+    "the father of Indian cinema."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "film reel",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FATHER OF INDIAN CINEMA",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये ब्लैक एंड व्हाइट, मूक फ़िल्म थी।",
+   "cap": [
+    "It was a BLACK-AND-WHITE",
+    "SILENT film."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BLACK & WHITE",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "+ SILENT",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "black white film"
+   }
+  },
+  {
+   "hi": "और मज़ेदार बात, इसमें सारे कलाकार पुरुष थे, यहाँ तक कि महिलाओं के रोल भी, पुरुषों ने निभाए!",
+   "cap": [
+    "Fun part: the whole cast was MEN,",
+    "even the women's roles!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "theatre stage",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ALL-MALE CAST!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और आज? बॉलीवुड में, गानों के बिना फ़िल्म अधूरी लगती है!",
+   "cap": [
+    "And today? A Bollywood film",
+    "feels incomplete WITHOUT songs!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "1913: SILENCE",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "TODAY: SONGS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "dance celebration india"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "cinema"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "INDIA'S FIRST FILM",
+    "size": 130
+   },
+   {
+    "text": "WAS SILENT!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Bharat ki pehli film mein ek bhi shabd nahi! 🎬 #Shorts",
+  "description": "1913 ki Raja Harishchandra, Dadasaheb Phalke ki banayi black and white mook film thi. Isme saare kalakar purush the, mahilaon ke role bhi!",
+  "hashtags": [
+   "#IndianCinema",
+   "#Bollywood",
+   "#History",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

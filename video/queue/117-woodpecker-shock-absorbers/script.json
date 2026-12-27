@@ -1,0 +1,211 @@
+{
+ "slug": "woodpecker-shock-absorbers",
+ "topic": "Woodpeckers survive hammering because the brain sits above the direct impact, bones at the base of the bill plus muscles act as shock absorbers, and their long tongue curls up around the back of the skull (Audubon)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   36,
+   24,
+   14
+  ],
+  "bg_bottom": [
+   8,
+   5,
+   3
+  ],
+  "accent": [
+   255,
+   120,
+   90
+  ],
+  "accent2": [
+   230,
+   210,
+   160
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Audubon: Why woodpeckers can safely slam their faces into trees",
+   "url": "https://www.audubon.org/magazine/why-woodpeckers-can-safely-slam-their-faces-trees"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? कठफोड़वा, पेड़ पर सिर मारता है, फिर भी उसे चोट नहीं लगती!",
+   "cap": [
+    "Did you know?",
+    "WOODPECKERS slam their heads into trees",
+    "WITHOUT getting hurt!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "woodpecker",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HOW?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ज़्यादातर जानवर, इतनी ज़ोर से पेड़ से टकराएँ, तो बेहोश हो जाएँ।",
+   "cap": [
+    "Most animals would be knocked out",
+    "hitting a tree that hard."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "tree trunk bark",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "KNOCKOUT SPEED",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन कठफोड़वे का दिमाग़, टक्कर वाली जगह से, थोड़ा ऊपर रहता है।",
+   "cap": [
+    "But a woodpecker's brain sits",
+    "ABOVE the line of impact."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "woodpecker head",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BRAIN STAYS HIGH",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और चोंच के नीचे की हड्डियाँ और माँसपेशियाँ, शॉक एब्ज़ॉर्बर का काम करती हैं।",
+   "cap": [
+    "And bones and muscles at the base of the bill",
+    "work as SHOCK ABSORBERS."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BUILT-IN",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "SHOCK ABSORBER!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "woodpecker pecking"
+   }
+  },
+  {
+   "hi": "और इसकी लंबी जीभ, खोपड़ी के पीछे से घूमकर, आँखों तक जाती है, कीड़े पकड़ने के लिए!",
+   "cap": [
+    "And its long TONGUE curls around the back of the skull",
+    "up to its eyes, for catching bugs!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "woodpecker tree hole",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WRAP-AROUND TONGUE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, कठफोड़वा, कुदरत का हेलमेट पहनकर पैदा होता है!",
+   "cap": [
+    "So a woodpecker is born",
+    "wearing nature's HELMET!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BORN WITH",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "A HELMET!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "forest birds"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "woodpecker"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "WOODPECKERS HAVE",
+    "size": 140
+   },
+   {
+    "text": "SHOCK ABSORBERS!",
+    "size": 140,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Kathfodwa sir maarta hai par chot nahi lagti! 🐦 #Shorts",
+  "description": "Kathfodwe ka dimaag takkar se upar rehta hai, aur chonch ke neeche ki haddiyan shock absorber hain. Iski jeebh khopdi ke peeche se ghoom kar aankhon tak jaati hai!",
+  "hashtags": [
+   "#Woodpecker",
+   "#Birds",
+   "#Nature",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

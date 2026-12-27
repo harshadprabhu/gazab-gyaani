@@ -1,0 +1,200 @@
+{
+ "slug": "sunlight-is-ancient",
+ "topic": "Energy made in the Sun's core takes thousands to hundreds of thousands of years to reach the surface (estimates from about 5,000 to over half a million years), then about eight minutes to reach Earth (National Geographic)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   60,
+   34,
+   6
+  ],
+  "bg_bottom": [
+   14,
+   7,
+   1
+  ],
+  "accent": [
+   255,
+   200,
+   80
+  ],
+  "accent2": [
+   255,
+   120,
+   80
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "National Geographic: Sunshine's crazy, sloppy path to you",
+   "url": "https://www.nationalgeographic.com/science/article/sunshines-crazy-sloppy-path-to-you"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? आज की धूप, हज़ारों साल पुरानी हो सकती है!",
+   "cap": [
+    "Did you know?",
+    "Today's SUNSHINE may be",
+    "THOUSANDS of years old!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sunlight",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ANCIENT SUNSHINE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "सूरज की ऊर्जा, उसके बीच में, यानी कोर में बनती है।",
+   "cap": [
+    "The Sun's energy is made",
+    "deep in its CORE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sun surface",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BORN IN THE CORE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन वहाँ से सतह तक आने में, उसे बहुत लंबा, टेढ़ा मेढ़ा रास्ता तय करना पड़ता है।",
+   "cap": [
+    "But to reach the surface, it takes",
+    "a long, ZIGZAG path."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "maze",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A ZIGZAG ROAD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "अंदाज़े हैं, पाँच हज़ार साल से लेकर, पाँच लाख साल से भी ज़्यादा!",
+   "cap": [
+    "Estimates range from about 5,000 YEARS",
+    "to over HALF A MILLION!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "5,000+",
+    "top": "CORE TO SURFACE",
+    "label": "YEARS, AT LEAST",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "sun flare space"
+   }
+  },
+  {
+   "hi": "और फिर सतह से धरती तक? बस करीब आठ मिनट!",
+   "cap": [
+    "And from the surface to Earth?",
+    "Just about 8 MINUTES!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 8,
+    "top": "SURFACE TO EARTH",
+    "label": "MINUTES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "sunrise earth",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो धूप सेको, तो सोचना, ये रोशनी, इतिहास से भी पुरानी सफ़र करके आई है!",
+   "cap": [
+    "So when you sit in the sun, remember:",
+    "that light took an ANCIENT journey!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SUNSHINE:",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "AN OLD TRAVELLER!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "person sun beach"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "sun"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "SUNLIGHT IS",
+    "size": 170
+   },
+   {
+    "text": "ANCIENT!",
+    "size": 180,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Aaj ki dhoop hazaron saal purani! ☀️ #Shorts",
+  "description": "Sooraj ke core se satah tak aane mein energy ko 5,000 se 5 lakh saal tak lag sakte hain. Phir dharti tak sirf 8 minute!",
+  "hashtags": [
+   "#Sun",
+   "#Space",
+   "#Light",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

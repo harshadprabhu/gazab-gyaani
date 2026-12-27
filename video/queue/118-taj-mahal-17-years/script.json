@@ -1,0 +1,201 @@
+{
+ "slug": "taj-mahal-17-years",
+ "topic": "The Taj Mahal, built by Shah Jahan in memory of Mumtaz Mahal, was constructed from 1631 to 1648 (mosque, guest house and gateway by 1653) with white marble inlaid with precious stones; UNESCO World Heritage since 1983",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   30,
+   34,
+   44
+  ],
+  "bg_bottom": [
+   6,
+   7,
+   10
+  ],
+  "accent": [
+   245,
+   245,
+   255
+  ],
+  "accent2": [
+   255,
+   190,
+   140
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "UNESCO World Heritage Centre: Taj Mahal",
+   "url": "https://whc.unesco.org/en/list/252/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? ताजमहल बनने में, सत्रह साल लगे!",
+   "cap": [
+    "Did you know?",
+    "The TAJ MAHAL took about",
+    "17 YEARS to build!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "taj mahal",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "17 YEARS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसे बनवाया, मुग़ल बादशाह शाहजहाँ ने, अपनी पत्नी मुमताज़ महल की याद में।",
+   "cap": [
+    "Mughal emperor SHAH JAHAN built it",
+    "in memory of his wife MUMTAZ MAHAL."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "taj mahal garden",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A MONUMENT OF LOVE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "काम चला, सोलह सौ इकतीस से, सोलह सौ अड़तालीस तक।",
+   "cap": [
+    "Construction ran from",
+    "1631 to 1648."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1648,
+    "top": "TOMB COMPLETED",
+    "label": "STARTED 1631",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "agra india"
+   }
+  },
+  {
+   "hi": "और मस्जिद, मेहमानख़ाना और दरवाज़ा, सोलह सौ तिरपन तक बने।",
+   "cap": [
+    "The mosque, guest house and gateway",
+    "were done by 1653."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1653,
+    "top": "WHOLE COMPLEX BY",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "red sandstone gate",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "सफ़ेद संगमरमर पर, कीमती पत्थरों की नक्काशी, और कारीगर, दूर दूर के देशों से आए थे।",
+   "cap": [
+    "White MARBLE inlaid with precious stones,",
+    "by artisans from far and wide."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "marble inlay",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MARBLE + GEMS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "उन्नीस सौ तिरासी से, ये यूनेस्को की विश्व धरोहर है। तो आगरा जाओ, तो फ़ुरसत से देखना!",
+   "cap": [
+    "A UNESCO World Heritage Site since 1983.",
+    "Visit Agra and take your TIME!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WORLD HERITAGE",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "SINCE 1983!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "taj mahal sunrise"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "taj mahal"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "TAJ MAHAL TOOK",
+    "size": 160
+   },
+   {
+    "text": "17 YEARS!",
+    "size": 180,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Taj Mahal banne mein 17 saal lage! 🕌 #Shorts",
+  "description": "Shah Jahan ne Mumtaz Mahal ki yaad mein Taj Mahal 1631 se 1648 tak banwaya. Masjid aur darwaza 1653 tak bane. 1983 se ye UNESCO World Heritage hai!",
+  "hashtags": [
+   "#TajMahal",
+   "#Agra",
+   "#India",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

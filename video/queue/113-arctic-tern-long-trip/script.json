@@ -1,0 +1,211 @@
+{
+ "slug": "arctic-tern-long-trip",
+ "topic": "Arctic terns have been known to fly nearly 50,000 miles (about 80,000 km) a year, stops included (National Wildlife Federation)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   20,
+   34,
+   50
+  ],
+  "bg_bottom": [
+   4,
+   7,
+   11
+  ],
+  "accent": [
+   220,
+   240,
+   255
+  ],
+  "accent2": [
+   255,
+   120,
+   100
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "National Wildlife Federation blog: 6 birds that are champion flyers",
+   "url": "https://blog.nwf.org/2015/01/6-birds-that-are-champion-flyers"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? एक छोटा पक्षी, साल में, अस्सी हज़ार किलोमीटर तक उड़ता है!",
+   "cap": [
+    "Did you know?",
+    "A small bird can fly about",
+    "80,000 KM in a year!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "arctic tern bird",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUPER FLYER!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम है, आर्कटिक टर्न।",
+   "cap": [
+    "It's called the",
+    "ARCTIC TERN."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ARCTIC",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "TERN",
+      "size": "big",
+      "color": "accent",
+      "at": 0.4,
+      "dy": 180
+     }
+    ],
+    "clip_query": "seabird flying"
+   }
+  },
+  {
+   "hi": "ये हर साल, धरती के उत्तर से दक्षिण तक, लंबी यात्रा करता है।",
+   "cap": [
+    "Every year it makes a huge journey",
+    "between the far NORTH and far SOUTH."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "arctic ice sea",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NORTH TO SOUTH",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "रुकते रुकाते, ये साल में करीब पचास हज़ार मील उड़ लेता है, यानी लगभग अस्सी हज़ार किलोमीटर!",
+   "cap": [
+    "With stops, it can fly nearly 50,000 MILES a year,",
+    "about 80,000 KM!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "80,000",
+    "top": "FLOWN IN A YEAR",
+    "label": "KILOMETRES, NEARLY",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "birds flying ocean"
+   }
+  },
+  {
+   "hi": "ये धरती के चारों तरफ़, दो बार घूमने जितना है!",
+   "cap": [
+    "That's like going around the Earth",
+    "TWICE!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 2,
+    "top": "LIKE CIRCLING EARTH",
+    "label": "TIMES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "earth from space",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और हम? ऑफ़िस तक जाने में, थक जाते हैं!",
+   "cap": [
+    "And us?",
+    "We get tired going to the OFFICE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BIRD: 80,000 KM",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "US: TIRED!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "traffic commute"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "seabird"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "THIS BIRD FLIES",
+    "size": 150
+   },
+   {
+    "text": "80,000 KM A YEAR!",
+    "size": 130,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Ye pakshi saal mein 80,000 km udta hai! 🐦 #Shorts",
+  "description": "Arctic tern har saal uttar se dakshin tak udta hai, kareeb 50,000 mile yaani 80,000 km! Ye dharti ke do chakkar jitna hai.",
+  "hashtags": [
+   "#ArcticTern",
+   "#Birds",
+   "#Migration",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
