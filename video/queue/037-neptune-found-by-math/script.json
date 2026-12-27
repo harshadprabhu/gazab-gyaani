@@ -1,0 +1,211 @@
+{
+ "slug": "neptune-found-by-math",
+ "topic": "Neptune was predicted by calculation from irregularities in Uranus's orbit (Le Verrier, Adams), and Johann Galle found it on 23-24 September 1846 within about 1 degree of the predicted spot",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   10,
+   20,
+   54
+  ],
+  "bg_bottom": [
+   2,
+   4,
+   12
+  ],
+  "accent": [
+   110,
+   170,
+   255
+  ],
+  "accent2": [
+   255,
+   220,
+   120
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NASA: 175 years ago, astronomers discover Neptune, the eighth planet",
+   "url": "https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? नेपच्यून ग्रह, दूरबीन से पहले गणित से मिला था!",
+   "cap": [
+    "Did you know?",
+    "NEPTUNE was found with",
+    "MATHS before a telescope!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "neptune planet",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FOUND BY MATHS?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "वैज्ञानिकों ने देखा, कि यूरेनस ग्रह अपने रास्ते पर, थोड़ा अजीब तरीके से चल रहा था।",
+   "cap": [
+    "Scientists noticed URANUS",
+    "wasn't moving quite as expected."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "planet orbit",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SOMETHING'S OFF",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "उन्होंने सोचा, कोई और ग्रह, उसे अपनी तरफ़ खींच रहा है।",
+   "cap": [
+    "They guessed another planet",
+    "was PULLING on it."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "gravity space",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A HIDDEN PLANET?",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "फ्रांस के ले वेरिए ने, गणित से हिसाब लगाया, कि वो ग्रह कहाँ होना चाहिए।",
+   "cap": [
+    "France's LE VERRIER used maths",
+    "to work out WHERE it should be."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "PEN + PAPER",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "= NEW PLANET",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "math equations"
+   }
+  },
+  {
+   "hi": "फिर तेईस सितंबर, अठारह सौ छियालीस को, जर्मनी के गाले ने दूरबीन घुमाई, और ग्रह, अंदाज़े से बस एक डिग्री दूर मिला!",
+   "cap": [
+    "On 23 September 1846, Germany's GALLE looked,",
+    "and found it just 1 DEGREE from the prediction!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1846,
+    "top": "NEPTUNE SPOTTED",
+    "label": "23 SEPTEMBER",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "telescope night"
+   }
+  },
+  {
+   "hi": "तो जो बोलते हैं गणित किस काम का, उन्हें नेपच्यून दिखा दो!",
+   "cap": [
+    "To anyone asking what maths is good for,",
+    "show them NEPTUNE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MATHS IS USELESS?",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ASK NEPTUNE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "starry sky"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "galaxy"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "NEPTUNE WAS",
+    "size": 160
+   },
+   {
+    "text": "FOUND BY MATHS!",
+    "size": 140,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Neptune grah ganit se mila tha! 🔭🧮 #Shorts",
+  "description": "Uranus ki chaal ajeeb thi, to Le Verrier ne ganit se naye grah ki jagah bataai. 23 September 1846 ko Galle ne Neptune ko bas 1 degree door paaya!",
+  "hashtags": [
+   "#Neptune",
+   "#Space",
+   "#Maths",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

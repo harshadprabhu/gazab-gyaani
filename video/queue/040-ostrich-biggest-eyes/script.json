@@ -1,0 +1,200 @@
+{
+ "slug": "ostrich-biggest-eyes",
+ "topic": "Ostriches have the largest eye of any land animal, nearly 2 inches (about 5 cm) across, and can run up to about 43 mph (about 70 km/h)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   40,
+   30,
+   18
+  ],
+  "bg_bottom": [
+   9,
+   6,
+   3
+  ],
+  "accent": [
+   255,
+   210,
+   130
+  ],
+  "accent2": [
+   140,
+   220,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "PBS Nature: Ostrich fact sheet",
+   "url": "https://www.pbs.org/wnet/nature/blog/ostrich-fact-sheet"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? ज़मीन पर रहने वाले जानवरों में, सबसे बड़ी आँख शुतुरमुर्ग की है!",
+   "cap": [
+    "Did you know?",
+    "The OSTRICH has the biggest eye",
+    "of any LAND ANIMAL!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ostrich",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BIGGEST EYES!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसकी आँख, लगभग पाँच सेंटीमीटर चौड़ी होती है।",
+   "cap": [
+    "Its eye is nearly",
+    "5 CM across."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 5,
+    "top": "OSTRICH EYE",
+    "label": "CENTIMETRES ACROSS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "ostrich head close up"
+   }
+  },
+  {
+   "hi": "यानी, लगभग एक गोल्फ़ बॉल जितनी!",
+   "cap": [
+    "That's about the size",
+    "of a GOLF BALL!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "golf ball",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "GOLF BALL SIZE",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "और ये पक्षी उड़ नहीं सकता, लेकिन दौड़ता बहुत तेज़ है।",
+   "cap": [
+    "This bird can't fly,",
+    "but it RUNS super fast."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ostrich running",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CAN'T FLY, CAN RUN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "शुतुरमुर्ग, करीब सत्तर किलोमीटर प्रति घंटा तक दौड़ सकता है!",
+   "cap": [
+    "An ostrich can run up to",
+    "about 70 KM/H!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 70,
+    "top": "TOP SPEED",
+    "label": "KM PER HOUR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "ostrich savanna"
+   }
+  },
+  {
+   "hi": "मतलब, बड़ी आँखों से रास्ता भी दिखता है, और भागने में कोई पकड़ भी नहीं सकता!",
+   "cap": [
+    "Big eyes to spot danger,",
+    "fast legs to ESCAPE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BIG EYES +",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FAST LEGS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "ostrich group"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "ostrich"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "OSTRICH HAS",
+    "size": 160
+   },
+   {
+    "text": "THE BIGGEST EYES!",
+    "size": 140,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Shuturmurg ki aankh sabse badi! 👁️ #Shorts",
+  "description": "Zameen ke jaanwaron mein sabse badi aankh shuturmurg ki hai, lagbhag 5 cm. Aur ye 70 km/h tak daudta hai!",
+  "hashtags": [
+   "#Ostrich",
+   "#Animals",
+   "#Birds",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

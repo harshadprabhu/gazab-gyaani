@@ -1,0 +1,200 @@
+{
+ "slug": "microwave-from-melted-chocolate",
+ "topic": "Percy Spencer at Raytheon noticed a chocolate bar in his pocket melting near a magnetron; he then popped popcorn with it; the first Radarange (1947) cost $3,000 and was about six feet tall",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   44,
+   20,
+   14
+  ],
+  "bg_bottom": [
+   10,
+   4,
+   3
+  ],
+  "accent": [
+   255,
+   170,
+   110
+  ],
+  "accent2": [
+   140,
+   220,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Lemelson-MIT Program: Percy Spencer",
+   "url": "https://lemelson.mit.edu/resources/percy-spencer"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? माइक्रोवेव ओवन, एक पिघली चॉकलेट से बना!",
+   "cap": [
+    "Did you know?",
+    "The MICROWAVE OVEN started",
+    "with a MELTED CHOCOLATE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "microwave oven",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MELTED CHOCOLATE?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "पर्सी स्पेंसर, एक लैब में रडार मशीन के पास काम कर रहे थे।",
+   "cap": [
+    "PERCY SPENCER was working",
+    "near a radar machine."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "electronics lab",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "RADAR LAB",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "अचानक उन्होंने देखा, कि जेब में रखी चॉकलेट, पिघलने लगी है!",
+   "cap": [
+    "Suddenly he noticed the chocolate bar",
+    "in his pocket was MELTING!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "melting chocolate",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "OOPS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "फिर उन्होंने मक्के के दाने रखे, और वो पॉपकॉर्न बन गए!",
+   "cap": [
+    "Then he tried corn kernels,",
+    "and they became POPCORN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "popcorn popping",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "POP POP POP!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "पहला माइक्रोवेव, रडारेंज, करीब छह फ़ुट ऊँचा था, और तीन हज़ार डॉलर का था!",
+   "cap": [
+    "The first one, the RADARANGE, was about 6 FEET tall",
+    "and cost $3,000!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 6,
+    "top": "FIRST MICROWAVE HEIGHT",
+    "label": "FEET",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "kitchen appliance"
+   }
+  },
+  {
+   "hi": "आज वही चीज़, हमारे किचन के कोने में, मैगी गरम करती है!",
+   "cap": [
+    "Today it sits in our kitchen corner",
+    "heating up our MAGGI!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "RADAR LAB",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "TO YOUR KITCHEN!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "noodles bowl"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "chocolate"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "MICROWAVE BORN",
+    "size": 150
+   },
+   {
+    "text": "FROM CHOCOLATE!",
+    "size": 140,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Microwave ek pighli chocolate se bana! 🍫 #Shorts",
+  "description": "Percy Spencer ki jeb mein chocolate radar machine ke paas pighal gayi. Phir popcorn bhi ban gaye! Pehla microwave Radarange 6 foot uncha tha.",
+  "hashtags": [
+   "#Microwave",
+   "#Invention",
+   "#Science",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
