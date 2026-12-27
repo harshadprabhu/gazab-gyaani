@@ -1,0 +1,1014 @@
+{
+ "slug": "long-space-23",
+ "topic": "Six fact-checked facts on space, joined from Shorts: 114-sunlight-is-ancient; 120-saturn-rings-are-ice; 127-iss-16-sunrises; 131-neptune-wildest-winds; 137-potatoes-grew-in-space; 141-neutron-star-sugar-cube",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   60,
+   34,
+   6
+  ],
+  "bg_bottom": [
+   14,
+   7,
+   1
+  ],
+  "accent": [
+   255,
+   200,
+   80
+  ],
+  "accent2": [
+   255,
+   120,
+   80
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "National Geographic: Sunshine's crazy, sloppy path to you",
+   "url": "https://www.nationalgeographic.com/science/article/sunshines-crazy-sloppy-path-to-you"
+  },
+  {
+   "name": "NASA Science (Cassini): Saturn's rings",
+   "url": "https://science.nasa.gov/mission/cassini/science/rings/"
+  },
+  {
+   "name": "NASA: International Space Station facts and figures",
+   "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+  },
+  {
+   "name": "NASA Science: Neptune facts",
+   "url": "https://science.nasa.gov/neptune/facts"
+  },
+  {
+   "name": "University of Wisconsin-Madison News: Spuds redux",
+   "url": "https://news.wisc.edu/spuds-redux"
+  },
+  {
+   "name": "NASA Imagine the Universe: Neutron stars",
+   "url": "https://imagine.gsfc.nasa.gov/science/objects/pulsars1.html"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज हम चलेंगे, अंतरिक्ष की सैर पर। सीट बेल्ट बाँध लो, क्योंकि ये छह फ़ैक्ट्स, आपका दिमाग़, ग्रहों की तरह घुमा देंगे!",
+   "cap": [
+    "Hello friends! Today we're off to SPACE.",
+    "Seat belts on! These 6 facts",
+    "will spin your brain like a planet!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "sunlight",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "SPACE",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "sunlight",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "आज की धूप, हज़ारों साल पुरानी हो सकती है!",
+   "cap": [
+    "Today's SUNSHINE may be",
+    "THOUSANDS of years old!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sunlight",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ANCIENT SUNSHINE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "सूरज की ऊर्जा, उसके बीच में, यानी कोर में बनती है।",
+   "cap": [
+    "The Sun's energy is made",
+    "deep in its CORE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sun surface",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BORN IN THE CORE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन वहाँ से सतह तक आने में, उसे बहुत लंबा, टेढ़ा मेढ़ा रास्ता तय करना पड़ता है।",
+   "cap": [
+    "But to reach the surface, it takes",
+    "a long, ZIGZAG path."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "maze",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A ZIGZAG ROAD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "अंदाज़े हैं, पाँच हज़ार साल से लेकर, पाँच लाख साल से भी ज़्यादा!",
+   "cap": [
+    "Estimates range from about 5,000 YEARS",
+    "to over HALF A MILLION!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "5,000+",
+    "top": "CORE TO SURFACE",
+    "label": "YEARS, AT LEAST",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "sun flare space"
+   }
+  },
+  {
+   "hi": "और फिर सतह से धरती तक? बस करीब आठ मिनट!",
+   "cap": [
+    "And from the surface to Earth?",
+    "Just about 8 MINUTES!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 8,
+    "top": "SURFACE TO EARTH",
+    "label": "MINUTES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "sunrise earth",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो धूप सेको, तो सोचना, ये रोशनी, इतिहास से भी पुरानी सफ़र करके आई है!",
+   "cap": [
+    "So when you sit in the sun, remember:",
+    "that light took an ANCIENT journey!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SUNSHINE:",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "AN OLD TRAVELLER!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "person sun beach"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "saturn rings",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "शनि के छल्ले, बर्फ़ के टुकड़ों से बने हैं!",
+   "cap": [
+    "SATURN'S RINGS are made of",
+    "chunks of ICE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "saturn rings",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ICE RINGS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये छल्ले, लगभग पूरी तरह, पानी की बर्फ़ के, अरबों टुकड़ों से बने हैं।",
+   "cap": [
+    "They're made almost entirely of",
+    "BILLIONS of chunks of WATER ICE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ice crystals",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BILLIONS OF CHUNKS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "कुछ टुकड़े, रेत के दाने से भी छोटे हैं, और कुछ, पहाड़ जितने बड़े!",
+   "cap": [
+    "Some are smaller than a GRAIN OF SAND,",
+    "some as big as a MOUNTAIN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ice mountain",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SAND TO MOUNTAIN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और ये छल्ले, आम तौर पर, सिर्फ़ करीब दस मीटर मोटे हैं!",
+   "cap": [
+    "And the rings are generally",
+    "only about 10 METRES thick!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 10,
+    "top": "RING THICKNESS",
+    "label": "METRES, ABOUT",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "space planets"
+   }
+  },
+  {
+   "hi": "यानी, एक तीन मंज़िला इमारत जितने!",
+   "cap": [
+    "About as tall as a",
+    "3-STOREY building!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "building",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUPER THIN!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मतलब, शनि ने बर्फ़ का, सबसे बड़ा हार पहन रखा है!",
+   "cap": [
+    "So Saturn wears the world's",
+    "biggest ICE NECKLACE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SATURN'S",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ICE NECKLACE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "saturn"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "space station",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "अंतरिक्ष यात्री, एक दिन में, सोलह बार सूरज उगते देखते हैं!",
+   "cap": [
+    "Astronauts see",
+    "16 SUNRISES a day!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "space station",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "16 SUNRISES!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "अंतरराष्ट्रीय अंतरिक्ष स्टेशन, धरती का एक चक्कर, करीब नब्बे मिनट में लगाता है।",
+   "cap": [
+    "The SPACE STATION circles Earth",
+    "about every 90 MINUTES."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 90,
+    "top": "ONE ORBIT",
+    "label": "MINUTES, ABOUT",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "earth orbit"
+   }
+  },
+  {
+   "hi": "यानी चौबीस घंटे में, सोलह चक्कर!",
+   "cap": [
+    "That's 16 ORBITS",
+    "in 24 hours!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 16,
+    "top": "ORBITS A DAY",
+    "label": "",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "earth from space"
+   }
+  },
+  {
+   "hi": "और हर चक्कर में, एक सूर्योदय और एक सूर्यास्त!",
+   "cap": [
+    "And every orbit brings one SUNRISE",
+    "and one SUNSET!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sunrise from space",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUNRISE, SUNSET",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये करीब आठ किलोमीटर प्रति सेकंड की रफ़्तार से चलता है, और लगभग एक फ़ुटबॉल मैदान जितना लंबा है।",
+   "cap": [
+    "It moves about 8 KM EVERY SECOND,",
+    "and it's about as long as a FOOTBALL FIELD."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 8,
+    "top": "SPEED",
+    "label": "KM PER SECOND",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "football field",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो वहाँ गुड मॉर्निंग बोलो, तो दिन में सोलह बार बोलना पड़ेगा!",
+   "cap": [
+    "Up there, you'd have to say GOOD MORNING",
+    "16 TIMES a day!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "GOOD MORNING",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "× 16!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "astronaut window"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "neptune planet",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नेपच्यून पर, दो हज़ार किलोमीटर प्रति घंटा की हवा चलती है!",
+   "cap": [
+    "NEPTUNE has winds over",
+    "2,000 KM/H!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "neptune planet",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WILD WINDS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "सौर मंडल की सबसे तेज़ हवाएँ, नेपच्यून पर चलती हैं।",
+   "cap": [
+    "The strongest winds in the solar system",
+    "blow on NEPTUNE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "blue planet storm",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "STRONGEST WINDS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये, दो हज़ार किलोमीटर प्रति घंटा से भी तेज़ हैं!",
+   "cap": [
+    "They top",
+    "2,000 KM/H!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2,000",
+    "top": "WIND SPEED, OVER",
+    "label": "KM PER HOUR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "hurricane clouds"
+   }
+  },
+  {
+   "hi": "धरती की सबसे तेज़ हवाओं से, करीब नौ गुना तेज़!",
+   "cap": [
+    "About NINE TIMES",
+    "Earth's strongest winds!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "9x",
+    "top": "FASTER THAN",
+    "label": "EARTH'S STRONGEST WINDS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "storm trees wind",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और नेपच्यून का एक साल, धरती के करीब एक सौ पैंसठ साल का है!",
+   "cap": [
+    "And one Neptune year lasts about",
+    "165 EARTH YEARS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 165,
+    "top": "ONE NEPTUNE YEAR",
+    "label": "EARTH YEARS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "stars night sky"
+   }
+  },
+  {
+   "hi": "तो नेपच्यून पर पतंग उड़ाओगे, तो पतंग के साथ, आप भी उड़ जाओगे!",
+   "cap": [
+    "Fly a kite on Neptune,",
+    "and YOU'D fly away too!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "KITE ON NEPTUNE?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "YOU FLY TOO!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "kite flying"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "potatoes",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "आलू, अंतरिक्ष में भी उगाए जा चुके हैं!",
+   "cap": [
+    "POTATOES have been grown",
+    "in SPACE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "potatoes",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SPACE ALOO!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "उन्नीस सौ पंचानवे में, अंतरिक्ष में, आलू उगाने का प्रयोग हुआ।",
+   "cap": [
+    "In 1995, scientists tried growing",
+    "potatoes in SPACE."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1995,
+    "top": "SPACE POTATO EXPERIMENT",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "space shuttle launch"
+   }
+  },
+  {
+   "hi": "इसके लिए, अमेरिका की विस्कॉन्सिन यूनिवर्सिटी ने, एक ख़ास बक्सा बनाया, जिसका नाम था एस्ट्रोकल्चर।",
+   "cap": [
+    "The University of WISCONSIN built a special chamber",
+    "called ASTROCULTURE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "laboratory plants",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ASTROCULTURE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसमें तापमान, रोशनी, नमी और पोषण, सब कंट्रोल होता था।",
+   "cap": [
+    "It controlled TEMPERATURE, LIGHT,",
+    "HUMIDITY and NUTRIENTS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "greenhouse led lights",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FULL CONTROL",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और नतीजा? अंतरिक्ष में भी, आलू के कंद, आराम से बने!",
+   "cap": [
+    "The result? Potato tubers grew",
+    "just FINE in space!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SPACE POTATO:",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "SUCCESS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "potato plant"
+   }
+  },
+  {
+   "hi": "तो अगला सवाल: अंतरिक्ष में, आलू पराठा कब बनेगा?",
+   "cap": [
+    "Next question:",
+    "when do we get ALOO PARATHA in space?"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ALOO PARATHA",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "IN SPACE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "paratha food"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "neutron star space",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "एक चीनी के टुकड़े जितना न्यूट्रॉन स्टार, सौ करोड़ टन का होगा!",
+   "cap": [
+    "A SUGAR CUBE of neutron star",
+    "would weigh a BILLION TONS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "neutron star space",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUPER HEAVY!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "न्यूट्रॉन स्टार, एक बहुत बड़े तारे के, फटने के बाद बचा हुआ हिस्सा है।",
+   "cap": [
+    "A NEUTRON STAR is what's left",
+    "after a giant star explodes."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "supernova explosion",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "STAR LEFTOVER",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसमें, लगभग सूरज जितना द्रव्यमान, बस करीब बीस किलोमीटर के गोले में दबा होता है!",
+   "cap": [
+    "It squeezes about a SUN'S MASS",
+    "into a ball about 20 KM across!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 20,
+    "top": "NEUTRON STAR WIDTH",
+    "label": "KM, ABOUT",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "city aerial"
+   }
+  },
+  {
+   "hi": "यानी, एक शहर जितना छोटा!",
+   "cap": [
+    "That's about the size",
+    "of a CITY!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "city skyline night",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CITY-SIZED STAR",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसलिए, इसका एक चीनी के टुकड़े जितना हिस्सा, धरती पर, करीब एक अरब टन का होगा!",
+   "cap": [
+    "So one SUGAR CUBE of it",
+    "would weigh about 1 BILLION TONS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "1 B",
+    "top": "ONE SUGAR CUBE WEIGHS",
+    "label": "TONS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "sugar cubes",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो चाय में, न्यूट्रॉन स्टार वाली चीनी, मत डालना!",
+   "cap": [
+    "So DON'T put neutron star sugar",
+    "in your chai!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NEUTRON SUGAR?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NO THANKS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "tea cup"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "neutron star space",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "sunlight"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "SPACE",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Space ke 6 gazab facts jo dimaag ghuma denge! 🪐",
+  "description": "Aaj ke 6 gazab facts:\n1. Aaj ki dhoop hazaron saal purani! ☀️\n2. Shani ke chhalle barf ke bane hain! 🪐🧊\n3. Space station par din mein 16 baar sooraj ugta hai! 🚀🌅\n4. Neptune par 2000 km/h ki hawa! 🌬️🪐\n5. Aloo space mein bhi ug chuke hain! 🥔🚀\n6. Neutron star ka cheeni ka tukda 1 arab ton! ⭐\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Sun",
+   "#Space",
+   "#Light",
+   "#Saturn",
+   "#NASA",
+   "#ISS",
+   "#Neptune",
+   "#Potato",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "114-sunlight-is-ancient",
+  "120-saturn-rings-are-ice",
+  "127-iss-16-sunrises",
+  "131-neptune-wildest-winds",
+  "137-potatoes-grew-in-space",
+  "141-neutron-star-sugar-cube"
+ ]
+}

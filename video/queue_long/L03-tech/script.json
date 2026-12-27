@@ -1,0 +1,1027 @@
+{
+ "slug": "long-tech-03",
+ "topic": "Six fact-checked facts on tech, joined from Shorts: 006-cleopatra-closer-to-moon-landing; 013-first-computer-bug-moth; 019-oxford-older-than-aztecs; 020-tomato-pills-medicine; 021-first-webcam-coffee-pot; 025-chocolate-beans-were-money",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   60,
+   40,
+   14
+  ],
+  "bg_bottom": [
+   14,
+   8,
+   2
+  ],
+  "accent": [
+   255,
+   200,
+   90
+  ],
+  "accent2": [
+   120,
+   190,
+   255
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "WorldAtlas: Did Cleopatra live closer in time to the first lunar landing than the Great Pyramids?",
+   "url": "https://www.worldatlas.com/articles/so-cleopatra-lived-closer-in-time-to-the-first-lunar-landing-than-the-great-pyramids.html"
+  },
+  {
+   "name": "Smithsonian National Museum of American History: Log book with computer bug",
+   "url": "https://www.si.edu/object/log-book-computer-bug:nmah_334663"
+  },
+  {
+   "name": "Smithsonian Magazine: Oxford University is older than the Aztecs",
+   "url": "https://www.smithsonianmag.com/smart-news/oxford-university-is-older-than-the-aztecs-1529607/"
+  },
+  {
+   "name": "Popular Science: Ketchup was once a diarrhea cure (history of tomato pills)",
+   "url": "https://www.popsci.com/science/ketchup-history-medicine/"
+  },
+  {
+   "name": "University of Cambridge Computer Laboratory: The story of the Trojan Room coffee pot",
+   "url": "https://www.cl.cam.ac.uk/coffee/qsf/timeline.html"
+  },
+  {
+   "name": "Smithsonian Magazine: A Brief History of Chocolate",
+   "url": "https://www.smithsonianmag.com/history/a-brief-history-of-chocolate-21860917/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज हम, टाइम मशीन में बैठकर, उन चीज़ों की कहानी सुनेंगे, जिन्हें हम, रोज़ बिना सोचे, इस्तेमाल करते हैं!",
+   "cap": [
+    "Hello friends! Hop into our TIME MACHINE",
+    "for the stories behind things",
+    "we use every day without thinking!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "pyramids giza",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "INVENTIONS",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "pyramids giza",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "मिस्र की रानी क्लियोपैट्रा के लिए भी, गीज़ा का बड़ा पिरामिड बहुत पुराना था!",
+   "cap": [
+    "Even for Queen CLEOPATRA,",
+    "the Great Pyramid was ANCIENT!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "pyramids giza",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ANCIENT EVEN THEN!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "गीज़ा का बड़ा पिरामिड, लगभग ईसा पूर्व पच्चीस सौ साठ में बना था।",
+   "cap": [
+    "The Great Pyramid of Giza was built",
+    "around 2560 BC."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2560 BC",
+    "top": "GREAT PYRAMID BUILT",
+    "label": "AROUND",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "egypt pyramid desert"
+   }
+  },
+  {
+   "hi": "क्लियोपैट्रा का निधन, ईसा पूर्व तीस में हुआ।",
+   "cap": [
+    "Cleopatra died",
+    "in 30 BC."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "30 BC",
+    "top": "CLEOPATRA DIED",
+    "label": "",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "ancient egypt temple"
+   }
+  },
+  {
+   "hi": "और इंसान ने चाँद पर क़दम रखा, उन्नीस सौ उनहत्तर में।",
+   "cap": [
+    "And humans landed on the Moon",
+    "in 1969."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1969,
+    "top": "MOON LANDING",
+    "label": "",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "moon surface"
+   }
+  },
+  {
+   "hi": "यानी पिरामिड से क्लियोपैट्रा तक, ढाई हज़ार साल से ज़्यादा। और क्लियोपैट्रा से चाँद तक, करीब दो हज़ार साल!",
+   "cap": [
+    "Pyramid to Cleopatra: over 2,500 YEARS.",
+    "Cleopatra to the Moon: about 2,000 YEARS!"
+   ],
+   "scene": {
+    "type": "compare",
+    "y": 820,
+    "title": "THE GAP",
+    "clip_query": "desert sand dunes",
+    "blur": 10,
+    "clip_dim": 0.4,
+    "sides": [
+     {
+      "label": "PYRAMID TO HER",
+      "icon": "star",
+      "color": "accent",
+      "value": "2,500+",
+      "note": "years"
+     },
+     {
+      "label": "HER TO MOON",
+      "icon": "circle",
+      "color": "blue",
+      "value": "~2,000",
+      "note": "years"
+     }
+    ]
+   }
+  },
+  {
+   "hi": "मतलब, क्लियोपैट्रा, पिरामिड से ज़्यादा, चाँद पर पहुँचने वाले दिन के करीब थीं!",
+   "cap": [
+    "So Cleopatra lived closer",
+    "to the MOON LANDING than to the pyramid!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "full moon night",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CLOSER TO THE MOON!",
+    "title_at": 0.4
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "moth insect",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "कंप्यूटर में मिला पहला असली बग, सच में एक कीड़ा था!",
+   "cap": [
+    "One of the first computer BUGS",
+    "was a real INSECT!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moth insect",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A REAL BUG!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "उन्नीस सौ सैंतालीस में, अमेरिका की हार्वर्ड यूनिवर्सिटी में, मार्क टू नाम का एक बड़ा कंप्यूटर था।",
+   "cap": [
+    "In 1947, at Harvard University,",
+    "there was a huge computer called the MARK II."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1947,
+    "top": "HARVARD MARK II",
+    "label": "THE YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "old computer vintage"
+   }
+  },
+  {
+   "hi": "इंजीनियरों को उसके अंदर एक पतंगा फँसा हुआ मिला।",
+   "cap": [
+    "Engineers found a MOTH",
+    "stuck inside it."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moth close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MOTH INSIDE!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "उन्होंने उसे लॉग बुक में चिपका दिया, और लिखा, बग मिलने का पहला असली मामला!",
+   "cap": [
+    "They taped it into the log book and wrote:",
+    "'First actual case of BUG being found.'"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "“FIRST ACTUAL CASE",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "OF BUG BEING FOUND”",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.4,
+      "dy": 140
+     }
+    ],
+    "clip_query": "notebook writing"
+   }
+  },
+  {
+   "hi": "और मज़े की बात, मशीन की गड़बड़ी को बग कहना, इससे भी पहले से चलता आ रहा था।",
+   "cap": [
+    "Fun twist: calling machine faults 'bugs'",
+    "was already OLDER than this!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "vintage machine gears",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE WORD WAS OLDER",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार कंप्यूटर हैंग हो, तो अंदर झाँककर देख लेना, कहीं कोई पतंगा तो नहीं!",
+   "cap": [
+    "Next time your computer hangs,",
+    "check for a MOTH inside!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "COMPUTER HANG?",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "CHECK FOR MOTHS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.5,
+      "dy": 160
+     }
+    ],
+    "clip_query": "laptop frustrated"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "oxford university",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "इंग्लैंड की ऑक्सफ़र्ड यूनिवर्सिटी, एज़्टेक साम्राज्य से भी पुरानी है!",
+   "cap": [
+    "OXFORD UNIVERSITY is older",
+    "than the AZTEC EMPIRE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "oxford university",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "OLDER THAN AZTECS?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ऑक्सफ़र्ड में पढ़ाई, सन ग्यारह सौ छियानवे तक शुरू हो चुकी थी।",
+   "cap": [
+    "Teaching at Oxford had started",
+    "by the year 1096."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1096,
+    "top": "TEACHING AT OXFORD BY",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "old university library"
+   }
+  },
+  {
+   "hi": "और एज़्टेक साम्राज्य की राजधानी, तेनोच्तितलान, बसी सन तेरह सौ पच्चीस में।",
+   "cap": [
+    "And the Aztec capital, TENOCHTITLAN,",
+    "was founded in 1325."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1325,
+    "top": "AZTEC CAPITAL FOUNDED",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "mexico ancient pyramid",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "यानी जब एज़्टेक अपनी राजधानी बसा रहे थे, ऑक्सफ़र्ड में दो सौ साल से पढ़ाई चल रही थी!",
+   "cap": [
+    "So when the Aztecs founded their capital,",
+    "Oxford had been teaching for over 200 YEARS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "229",
+    "top": "THE GAP",
+    "label": "YEARS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "ancient ruins mexico"
+   }
+  },
+  {
+   "hi": "आज वो जगह मेक्सिको सिटी है।",
+   "cap": [
+    "Today, that place is",
+    "MEXICO CITY."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "mexico city aerial",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MEXICO CITY TODAY",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब इतिहास में कौन पुराना है, ये अंदाज़े से मत बताइए, तारीख़ देखिए!",
+   "cap": [
+    "So in history, don't guess who's older.",
+    "CHECK THE DATES!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "DON'T GUESS,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "CHECK DATES!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "old books history"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "tomatoes",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "एक ज़माने में टमाटर को दवाई बताकर गोलियों में बेचा जाता था!",
+   "cap": [
+    "TOMATOES were once sold",
+    "as MEDICINE pills!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "tomatoes",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TOMATO MEDICINE?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "सन अठारह सौ पैंतीस के आस पास, अमेरिका में टमाटर की गोलियाँ बिकने लगीं।",
+   "cap": [
+    "Around 1835 in America,",
+    "TOMATO PILLS went on sale."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1835,
+    "top": "TOMATO PILLS ON SALE",
+    "label": "AROUND",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "old pharmacy bottles"
+   }
+  },
+  {
+   "hi": "बेचने वाले दावा करते थे, कि ये लगभग हर बीमारी ठीक कर देती हैं!",
+   "cap": [
+    "Sellers claimed they could cure",
+    "almost ANY illness!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "pills medicine",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CURES EVERYTHING?!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन बाद में जाँच हुई, तो पता चला, कि उन गोलियों में टमाटर था ही नहीं!",
+   "cap": [
+    "But later checks found",
+    "the pills had NO TOMATO at all!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TOMATO PILLS",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NO TOMATO!",
+      "size": "big",
+      "color": "red",
+      "at": 0.5,
+      "dy": 170
+     }
+    ],
+    "clip_query": "tomato cut"
+   }
+  },
+  {
+   "hi": "तो सबक साफ़ है: जो चीज़ हर बीमारी का इलाज बताए, उस पर शक करो।",
+   "cap": [
+    "The lesson: be suspicious of anything",
+    "that claims to cure EVERYTHING."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "doctor",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ASK A DOCTOR",
+    "title_at": 0.4
+   }
+  },
+  {
+   "hi": "टमाटर खाइए, सलाद में, चटनी में, पर दवा की जगह नहीं!",
+   "cap": [
+    "Eat tomatoes in salad and chutney,",
+    "but NOT as a replacement for medicine!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SALAD: YES",
+      "size": "big",
+      "color": "green",
+      "at": 0.1
+     },
+     {
+      "text": "MEDICINE: NO",
+      "size": "big",
+      "color": "red",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "tomato salad"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "coffee pot",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "दुनिया का पहला वेबकैम, एक कॉफ़ी पॉट देखने के लिए बना था!",
+   "cap": [
+    "The first WEBCAM was made",
+    "to watch a COFFEE POT!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "coffee pot",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FIRST WEBCAM?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "उन्नीस सौ इक्यानवे में, इंग्लैंड की कैम्ब्रिज यूनिवर्सिटी में, कुछ प्यासे रिसर्चर्स ने एक कॉफ़ी पॉट पर कैमरा लगा दिया।",
+   "cap": [
+    "In 1991, at Cambridge University,",
+    "thirsty researchers pointed a camera at a coffee pot."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1991,
+    "top": "CAMBRIDGE UNIVERSITY",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "coffee brewing"
+   }
+  },
+  {
+   "hi": "उसकी तस्वीर, उनकी कंप्यूटर स्क्रीन पर दिखती थी।",
+   "cap": [
+    "Its picture showed up",
+    "on their COMPUTER SCREENS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "vintage computer screen",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "COFFEE ON SCREEN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "फिर उन्नीस सौ तिरानवे में, इसे इंटरनेट पर डाल दिया गया, और ये बन गया पहला वेबकैम!",
+   "cap": [
+    "Then in 1993 it was put on the web,",
+    "and became the FIRST WEBCAM!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1993,
+    "top": "ON THE WEB",
+    "label": "THE FIRST WEBCAM",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "internet laptop typing"
+   }
+  },
+  {
+   "hi": "ये कैमरा दो हज़ार एक में बंद हुआ, और वो कॉफ़ी पॉट ऑनलाइन नीलाम हुआ!",
+   "cap": [
+    "The camera was switched off in 2001,",
+    "and the coffee pot was AUCTIONED online!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "coffee cup",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SOLD ONLINE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मतलब आज की हर वीडियो कॉल, एक कॉफ़ी की तलब से शुरू हुई!",
+   "cap": [
+    "So every video call today",
+    "started with a COFFEE CRAVING!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "VIDEO CALLS?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "THANK COFFEE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "video call laptop"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "cacao beans",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "एक ज़माने में, चॉकलेट के बीज पैसे की तरह चलते थे!",
+   "cap": [
+    "CHOCOLATE BEANS were once",
+    "used as MONEY!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cacao beans",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CHOCOLATE MONEY?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "पुराने लैटिन अमेरिका में, कोको के बीज इतने कीमती थे, कि उनसे चीज़ें ख़रीदी जाती थीं।",
+   "cap": [
+    "In old Latin America, cacao beans were so valuable",
+    "people BOUGHT THINGS with them."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cacao pod",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BEANS = CASH",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "सोलहवीं सदी के एक एज़्टेक दस्तावेज़ के मुताबिक़, एक बीज में एक तमाले मिलता था।",
+   "cap": [
+    "A 16th-century Aztec record says",
+    "ONE bean bought a tamale."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1,
+    "top": "BEAN BUYS",
+    "label": "TAMALE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "corn food mexico"
+   }
+  },
+  {
+   "hi": "और सौ बीज देकर, एक अच्छी टर्की मुर्गी ख़रीदी जा सकती थी!",
+   "cap": [
+    "And 100 beans bought",
+    "a good TURKEY HEN!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 100,
+    "top": "BEANS BUY",
+    "label": "TURKEY HEN",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "turkey bird",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "सोचिए, जेब में पैसे नहीं, चॉकलेट के बीज!",
+   "cap": [
+    "Imagine: no coins in your pocket,",
+    "just CHOCOLATE BEANS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "chocolate",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "POCKET FULL OF COCOA",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार चॉकलेट खाओ, तो सोचना, आप पैसा खा रहे हो!",
+   "cap": [
+    "Next time you eat chocolate,",
+    "remember: you're eating MONEY!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "EATING CHOCOLATE?",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "EATING MONEY!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "chocolate bar"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "cacao beans",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "pyramids giza"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "INVENTIONS",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Inventions aur history ke 6 gazab facts! 💡",
+  "description": "Aaj ke 6 gazab facts:\n1. Cleopatra chaand ke zyada kareeb thi! 🌙\n2. Computer ka pehla bug ek asli keeda tha! 🐛💻\n3. Oxford University Aztec samrajya se purani! 🏛️\n4. Tamatar ko dawai bana kar becha gaya! 🍅💊\n5. Pehla webcam coffee pot ke liye bana! ☕📷\n6. Chocolate ke beej paisa the! 🍫💰\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#History",
+   "#Egypt",
+   "#Cleopatra",
+   "#Technology",
+   "#Computer",
+   "#Oxford",
+   "#Aztec",
+   "#Tomato",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "006-cleopatra-closer-to-moon-landing",
+  "013-first-computer-bug-moth",
+  "019-oxford-older-than-aztecs",
+  "020-tomato-pills-medicine",
+  "021-first-webcam-coffee-pot",
+  "025-chocolate-beans-were-money"
+ ]
+}

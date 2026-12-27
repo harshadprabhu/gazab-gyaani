@@ -1,0 +1,1072 @@
+{
+ "slug": "long-mixed-02",
+ "topic": "Six fact-checked facts on mixed, joined from Shorts: 005-lightning-hotter-than-sun; 031-eiffel-tower-moves-with-sun; 042-everest-new-height; 046-rainbows-are-circles; 052-pencils-have-no-lead; 054-oceans-hold-most-water",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   20,
+   20,
+   48
+  ],
+  "bg_bottom": [
+   4,
+   4,
+   14
+  ],
+  "accent": [
+   255,
+   220,
+   80
+  ],
+  "accent2": [
+   120,
+   170,
+   255
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [
+  {
+   "id": 13422097,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/lightning-bolts-on-a-dark-sky-night-13422097/"
+  },
+  {
+   "id": 39831591,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/dramatic-lightning-bolt-at-night-39831591/"
+  },
+  {
+   "id": 31983370,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/dramatic-lightning-storm-over-urban-skyline-31983370/"
+  },
+  {
+   "id": 38321123,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/dramatic-lightning-storm-over-forest-38321123/"
+  },
+  {
+   "id": 5387436,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/lightning-bolts-in-night-sky-5387436/"
+  },
+  {
+   "id": 31945743,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/dramatic-lightning-storm-nightscape-31945743/"
+  }
+ ],
+ "sources": [
+  {
+   "name": "US National Weather Service: How hot is lightning?",
+   "url": "https://weather.gov/safety/lightning-temperature"
+  },
+  {
+   "name": "La Tour Eiffel (official site): Why does the Eiffel Tower change size?",
+   "url": "https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size"
+  },
+  {
+   "name": "Al Jazeera: Mt Everest, Nepal and China announce revised height",
+   "url": "https://www.aljazeera.com/news/2020/12/8/mt-everest-nepal-china-announce-revised-height-at-8848-metres"
+  },
+  {
+   "name": "Met Office: Full circle rainbow",
+   "url": "https://www.metoffice.gov.uk/learning/rainbows/full-circle-rainbow"
+  },
+  {
+   "name": "McGill Office for Science and Society: Pencils never contained lead",
+   "url": "https://www.mcgill.ca/oss/article/did-you-know/pencils-never-contained-lead"
+  },
+  {
+   "name": "U.S. Geological Survey, Water Science School: How much water is there on Earth?",
+   "url": "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज का मेन्यू है, मिक्स वेज! हर फ़ैक्ट, अलग स्वाद का, पर सब, एक से बढ़कर एक!",
+   "cap": [
+    "Hello friends! Today's menu: MIXED VEG!",
+    "Every fact a different flavour,",
+    "each one better than the last!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "sun surface",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "MIXED",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "sun surface",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "बिजली, सूरज से भी ज़्यादा गर्म होती है!",
+   "cap": [
+    "LIGHTNING is hotter",
+    "than the SUN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip": 13422097,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HOTTER THAN THE SUN?",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "आसमान में चमकने वाली बिजली, अपने आस पास की हवा को बहुत ज़्यादा गर्म कर देती है।",
+   "cap": [
+    "A lightning bolt heats up",
+    "the air around it, a LOT."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip": 39831591,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUPER HOT AIR",
+    "title_at": 0.4
+   }
+  },
+  {
+   "hi": "करीब पचास हज़ार डिग्री फ़ारेनहाइट तक!",
+   "cap": [
+    "Up to about",
+    "50,000 degrees FAHRENHEIT!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 50000,
+    "top": "THE AIR CAN REACH",
+    "label": "DEGREES FAHRENHEIT",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip": 31983370
+   }
+  },
+  {
+   "hi": "ये सूरज की सतह से करीब पाँच गुना ज़्यादा गर्म है!",
+   "cap": [
+    "That's about FIVE times hotter",
+    "than the surface of the Sun!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "5x",
+    "top": "LIGHTNING VS SUN'S SURFACE",
+    "label": "HOTTER",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "sun surface",
+    "color": "accent"
+   }
+  },
+  {
+   "hi": "इसीलिए जब बादल गरजें, तो घर के अंदर रहना ही सबसे समझदारी है।",
+   "cap": [
+    "That's why, when thunder roars,",
+    "the smart move is to stay INDOORS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip": 38321123,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "GO INDOORS!",
+    "title_at": 0.4
+   }
+  },
+  {
+   "hi": "तो अगली बार कोई बोले, आज तो बहुत गर्मी है, तो कहना, बिजली से तो कम ही है!",
+   "cap": [
+    "Next time someone says 'it's so hot today',",
+    "say: still cooler than LIGHTNING!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SO HOT TODAY?",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NOT AS HOT AS",
+      "size": "mid",
+      "color": "white",
+      "at": 0.55,
+      "dy": 160
+     },
+     {
+      "text": "LIGHTNING!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.7,
+      "dy": 310
+     }
+    ],
+    "clip": 5387436
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "eiffel tower",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "पेरिस का एफ़िल टावर, धूप के साथ हिलता है!",
+   "cap": [
+    "The EIFFEL TOWER moves",
+    "with the SUN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "eiffel tower",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IT MOVES?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये टावर लोहे का बना है, और गर्मी में लोहा थोड़ा फैलता है, ठंड में सिकुड़ता है।",
+   "cap": [
+    "It's made of IRON, which expands in heat",
+    "and shrinks in cold."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "iron metal structure",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IRON EXPANDS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसलिए गर्मी में टावर, कुछ मिलीमीटर बढ़ जाता है।",
+   "cap": [
+    "So in summer the tower grows",
+    "by a FEW MILLIMETRES."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TALLER BY",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "A FEW MM!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "paris summer"
+   }
+  },
+  {
+   "hi": "और धूप एक तरफ़ पड़ती है, तो टावर सूरज से थोड़ा दूर झुक जाता है।",
+   "cap": [
+    "Sun heats one side,",
+    "so the tower LEANS AWAY from the sun."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "eiffel tower sunny",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LEANING AWAY",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "धूप वाले दिन, इसकी चोटी, करीब पंद्रह सेंटीमीटर के गोले में घूम सकती है!",
+   "cap": [
+    "On a sunny day its top can trace",
+    "a circle about 15 CM across!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 15,
+    "top": "TOP MOVES IN A CIRCLE",
+    "label": "CENTIMETRES ACROSS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "eiffel tower top"
+   }
+  },
+  {
+   "hi": "मतलब, एफ़िल टावर भी धूप में थोड़ा नाचता है!",
+   "cap": [
+    "So even the Eiffel Tower",
+    "DANCES a little in the sun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "EIFFEL TOWER",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "DANCES!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "eiffel tower night"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "mount everest",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "माउंट एवरेस्ट की ऊँचाई, फिर से नापी गई!",
+   "cap": [
+    "MOUNT EVEREST was",
+    "MEASURED AGAIN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "mount everest",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HOW TALL?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "पहले नेपाल, इसकी ऊँचाई आठ हज़ार आठ सौ अड़तालीस मीटर मानता था।",
+   "cap": [
+    "Nepal used to count it as",
+    "8,848 METRES."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 8848,
+    "top": "OLD HEIGHT",
+    "label": "METRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "himalaya mountains"
+   }
+  },
+  {
+   "hi": "फिर नेपाल और चीन ने, जीपीएस और गणित से, इसे नए सिरे से नापा।",
+   "cap": [
+    "Then NEPAL and CHINA measured it again,",
+    "using GPS and maths."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "mountain climbers snow",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TEAMS AT THE TOP",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और आठ दिसंबर, दो हज़ार बीस को, नई ऊँचाई बताई: आठ हज़ार आठ सौ अड़तालीस दशमलव आठ छह मीटर!",
+   "cap": [
+    "On 8 December 2020 they announced:",
+    "8,848.86 METRES!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "8848.86",
+    "top": "NEW OFFICIAL HEIGHT",
+    "label": "METRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "everest summit",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "यानी पुराने आँकड़े से, करीब छियासी सेंटीमीटर ज़्यादा!",
+   "cap": [
+    "That's about 86 CM more",
+    "than the old number!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 86,
+    "top": "EXTRA HEIGHT",
+    "label": "CENTIMETRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "snow peak"
+   }
+  },
+  {
+   "hi": "मतलब, एवरेस्ट ने भी, हमारी तरह, नाप के वक़्त थोड़ा सीधा खड़ा होना सीख लिया!",
+   "cap": [
+    "So Everest learned to stand",
+    "a little STRAIGHTER when measured!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "STAND STRAIGHT,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "EVEREST!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "mountain sunrise"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "rainbow",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "इंद्रधनुष असल में, पूरा गोल होता है!",
+   "cap": [
+    "A RAINBOW is actually",
+    "a FULL CIRCLE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "rainbow",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A FULL CIRCLE?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इंद्रधनुष का बीच का हिस्सा, हमेशा सूरज के ठीक उल्टी तरफ़ होता है।",
+   "cap": [
+    "A rainbow's centre is always",
+    "directly OPPOSITE the sun."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "rainbow field",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "OPPOSITE THE SUN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ज़मीन पर खड़े होकर, नीचे का हिस्सा ज़मीन छिपा लेती है।",
+   "cap": [
+    "From the ground,",
+    "the land HIDES the bottom part."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "rainbow landscape",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "GROUND BLOCKS IT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसलिए हमें आम तौर पर, आधे से भी कम गोला दिखता है।",
+   "cap": [
+    "So we usually see",
+    "LESS THAN HALF the circle."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WE SEE",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "< HALF!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "rainbow sky clouds"
+   }
+  },
+  {
+   "hi": "लेकिन ऊँची इमारत से, या हवाई जहाज़ की खिड़की से, पूरा गोल इंद्रधनुष दिख सकता है!",
+   "cap": [
+    "But from a TALL BUILDING or a PLANE window,",
+    "you can see the WHOLE RING!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "airplane window clouds",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FROM A PLANE!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली फ़्लाइट में, खिड़की वाली सीट लेना मत भूलना!",
+   "cap": [
+    "So on your next flight,",
+    "grab the WINDOW SEAT!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WINDOW SEAT",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "= FULL RAINBOW!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "airplane flying"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "pencils",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "पेंसिल में, लेड यानी सीसा, होता ही नहीं!",
+   "cap": [
+    "PENCILS have",
+    "NO LEAD in them!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "pencils",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO LEAD?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "हम इसे पेंसिल लेड बोलते हैं, लेकिन पेंसिल में कभी सीसा था ही नहीं।",
+   "cap": [
+    "We call it pencil lead,",
+    "but pencils NEVER had lead."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "pencil writing",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NEVER HAD LEAD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "असल में ये है, ग्रेफ़ाइट और मिट्टी का मिश्रण।",
+   "cap": [
+    "It's actually a mix of",
+    "GRAPHITE and CLAY."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "GRAPHITE",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "+ CLAY",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "pencil sharpening"
+   }
+  },
+  {
+   "hi": "जितना ज़्यादा ग्रेफ़ाइट, उतनी गहरी और मुलायम लिखावट।",
+   "cap": [
+    "More graphite means",
+    "a SOFTER, DARKER mark."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "pencil drawing sketch",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MORE GRAPHITE = DARKER",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "नाम शायद पुराने रोमन लोगों से आया, जो असली सीसे से लकीरें खींचते थे।",
+   "cap": [
+    "The name probably comes from ancient ROMANS,",
+    "who drew lines with real lead."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ancient rome ruins",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BLAME THE ROMANS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो पेंसिल चबाने की आदत हो, तो भी सीसे का डर नहीं, पर फिर भी मत चबाओ!",
+   "cap": [
+    "So chewing a pencil won't give you lead,",
+    "but still, DON'T chew it!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO LEAD,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "STILL DON'T CHEW!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "student studying"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "ocean waves",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "धरती का लगभग सारा पानी, पीने लायक नहीं है!",
+   "cap": [
+    "Almost ALL of Earth's water",
+    "is NOT drinkable!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ocean waves",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SO MUCH WATER...",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "धरती के कुल पानी का, करीब साढ़े छियानवे प्रतिशत, समुद्रों में है, यानी खारा।",
+   "cap": [
+    "About 96.5% of all Earth's water",
+    "is in the OCEANS, salty."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "96.5%",
+    "top": "IN THE OCEANS",
+    "label": "SALTY WATER",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "sea aerial"
+   }
+  },
+  {
+   "hi": "और जो मीठा पानी है, उसका भी, अड़सठ प्रतिशत से ज़्यादा, बर्फ़ और ग्लेशियर में जमा है।",
+   "cap": [
+    "And of the FRESH water, over 68%",
+    "is frozen in ICE and GLACIERS."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "68%",
+    "top": "FRESH WATER FROZEN",
+    "label": "ICE & GLACIERS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "glacier ice",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "करीब तीस प्रतिशत, ज़मीन के नीचे है।",
+   "cap": [
+    "About 30%",
+    "is UNDERGROUND."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "30%",
+    "top": "FRESH WATER",
+    "label": "UNDERGROUND",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "water well"
+   }
+  },
+  {
+   "hi": "झीलों और नदियों में, बस बहुत थोड़ा सा हिस्सा बचता है!",
+   "cap": [
+    "Lakes and rivers hold",
+    "just a TINY bit!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "river",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "JUST A TINY BIT",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसलिए, नल खुला मत छोड़ो, हर बूँद क़ीमती है!",
+   "cap": [
+    "So don't leave the tap running,",
+    "EVERY DROP counts!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "CLOSE THE TAP!",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "SAVE WATER",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "water tap drop"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "ocean waves",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "sun surface"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "MIXED",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "6 gazab facts jo sach mein sach hain! 🤯",
+  "description": "Aaj ke 6 gazab facts:\n1. Bijli suraj se bhi garam! ⚡\n2. Eiffel Tower dhoop ke saath hilta hai! 🗼☀️\n3. Everest ki nayi oonchai: 8848.86 m! 🏔️\n4. Indradhanush poora gol hota hai! 🌈\n5. Pencil mein lead hota hi nahi! ✏️\n6. Dharti ka zyada tar paani peene layak nahi! 🌊\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Lightning",
+   "#Weather",
+   "#EiffelTower",
+   "#Paris",
+   "#Physics",
+   "#Everest",
+   "#Mountains",
+   "#Nepal",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "005-lightning-hotter-than-sun",
+  "031-eiffel-tower-moves-with-sun",
+  "042-everest-new-height",
+  "046-rainbows-are-circles",
+  "052-pencils-have-no-lead",
+  "054-oceans-hold-most-water"
+ ]
+}

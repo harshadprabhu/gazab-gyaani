@@ -1,0 +1,1063 @@
+{
+ "slug": "long-space-06",
+ "topic": "Six fact-checked facts on space, joined from Shorts: 011-moon-footprints-last; 015-more-trees-than-stars; 017-sunlight-8-minutes-old; 023-saturn-would-float; 024-great-wall-not-visible-from-space; 030-venus-day-longer-than-year",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   20,
+   22,
+   34
+  ],
+  "bg_bottom": [
+   4,
+   4,
+   8
+  ],
+  "accent": [
+   210,
+   220,
+   255
+  ],
+  "accent2": [
+   255,
+   200,
+   90
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Space.com: How long do footprints last on the Moon?",
+   "url": "https://www.space.com/14740-footprints-moon.html"
+  },
+  {
+   "name": "NPR: Tree counter is astonished by how many trees there are (Nature study, 2015)",
+   "url": "https://www.npr.org/sections/goatsandsoda/2015/09/02/436919052/tree-counter-is-astonished-by-how-many-trees-there-are"
+  },
+  {
+   "name": "NASA Goddard Blueshift: How many stars in the Milky Way?",
+   "url": "https://asd.gsfc.nasa.gov/blueshift/?p=7791"
+  },
+  {
+   "name": "Smithsonian National Air and Space Museum: How long does it take light from the Sun to get to Earth?",
+   "url": "https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth"
+  },
+  {
+   "name": "Caltech IPAC Cool Cosmos: Can Saturn really float on water?",
+   "url": "https://coolcosmos.ipac.caltech.edu/ask/113-Can-Saturn-really-float-on-water-"
+  },
+  {
+   "name": "NASA: China's Wall Less Great in View from Space",
+   "url": "https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf"
+  },
+  {
+   "name": "NASA Space Place: All About Venus",
+   "url": "https://spaceplace.nasa.gov/all-about-venus/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज हम चलेंगे, अंतरिक्ष की सैर पर। सीट बेल्ट बाँध लो, क्योंकि ये छह फ़ैक्ट्स, आपका दिमाग़, ग्रहों की तरह घुमा देंगे!",
+   "cap": [
+    "Hello friends! Today we're off to SPACE.",
+    "Seat belts on! These 6 facts",
+    "will spin your brain like a planet!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "moon surface",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "SPACE",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "moon surface",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "चाँद पर बने अंतरिक्ष यात्रियों के पैरों के निशान, बहुत लंबे समय तक वैसे ही रह सकते हैं!",
+   "cap": [
+    "Astronaut FOOTPRINTS on the Moon",
+    "can stay for a very long time!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moon surface",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FOOTPRINTS FOREVER?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "धरती पर हवा और पानी, निशानों को जल्दी मिटा देते हैं।",
+   "cap": [
+    "On Earth, WIND and WATER",
+    "wipe footprints away fast."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "footprints sand beach waves",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "EARTH: GONE FAST",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन चाँद पर न हवा है, न पानी, क्योंकि वहाँ वायुमंडल ही नहीं है।",
+   "cap": [
+    "But the Moon has no wind and no water,",
+    "because it has NO ATMOSPHERE."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO WIND",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NO WATER",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "moon night sky"
+   }
+  },
+  {
+   "hi": "तो निशान बस वहीं के वहीं पड़े रहते हैं।",
+   "cap": [
+    "So the footprints just",
+    "stay right where they are."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moon crater close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "STILL THERE!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इन्हें मिटा सकता है बस कोई छोटा उल्का पिंड, या सूरज से आने वाली हवा, जो बहुत बहुत धीरे असर करती है।",
+   "cap": [
+    "Only a small METEORITE could wipe one out,",
+    "or the solar wind, which works very, very slowly."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "meteor shower",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ONLY SPACE ROCKS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब चाँद पर एक बार क़दम रखा, तो समझो ऑटोग्राफ़ दे दिया!",
+   "cap": [
+    "So one step on the Moon",
+    "is basically an AUTOGRAPH!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ONE STEP =",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "AUTOGRAPH!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "full moon"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "forest aerial",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "धरती पर पेड़, हमारी आकाशगंगा के तारों से भी ज़्यादा हैं!",
+   "cap": [
+    "Earth has more TREES",
+    "than the Milky Way has STARS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "forest aerial",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TREES VS STARS",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "वैज्ञानिकों के अनुमान से, धरती पर तीन लाख करोड़ से भी ज़्यादा पेड़ हैं।",
+   "cap": [
+    "Scientists estimate Earth has",
+    "more than 3 TRILLION trees."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "3 TRILLION",
+    "top": "TREES ON EARTH",
+    "label": "AND MORE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "forest trees"
+   }
+  },
+  {
+   "hi": "और हमारी आकाशगंगा, मिल्की वे में, करीब सौ से चार सौ अरब तारे हैं।",
+   "cap": [
+    "And our galaxy, the Milky Way,",
+    "has about 100 to 400 BILLION stars."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "100-400 BN",
+    "top": "STARS IN THE MILKY WAY",
+    "label": "ESTIMATED",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "milky way night sky",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "यानी पेड़ों की गिनती, तारों से कई गुना ज़्यादा है!",
+   "cap": [
+    "So trees outnumber the stars",
+    "many times over!"
+   ],
+   "scene": {
+    "type": "compare",
+    "y": 820,
+    "title": "WHO WINS?",
+    "clip_query": "starry sky forest",
+    "blur": 8,
+    "clip_dim": 0.4,
+    "sides": [
+     {
+      "label": "TREES",
+      "icon": "circle",
+      "color": "green",
+      "value": "3 TN",
+      "note": "on Earth"
+     },
+     {
+      "label": "STARS",
+      "icon": "star",
+      "color": "accent",
+      "value": "0.4 TN",
+      "note": "at most"
+     }
+    ]
+   }
+  },
+  {
+   "hi": "लेकिन इंसान हर साल करीब पंद्रह अरब पेड़ काट देते हैं।",
+   "cap": [
+    "But humans cut down about",
+    "15 BILLION trees every year."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "15 BILLION",
+    "top": "TREES CUT EVERY YEAR",
+    "label": "BY HUMANS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "deforestation logging",
+    "color": "red"
+   }
+  },
+  {
+   "hi": "तो चलिए, तारे तो गिन नहीं सकते, पर एक पेड़ ज़रूर लगा सकते हैं!",
+   "cap": [
+    "We can't count the stars,",
+    "but we CAN plant a tree!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "PLANT",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "A TREE!",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.4,
+      "dy": 190
+     }
+    ],
+    "clip_query": "planting tree"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "sun sky",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "आप जो सूरज देख रहे हैं, वो आठ मिनट पुराना है!",
+   "cap": [
+    "The Sun you see",
+    "is 8 MINUTES OLD!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sun sky",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "8 MINUTES OLD?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "सूरज हमसे औसतन पंद्रह करोड़ किलोमीटर दूर है।",
+   "cap": [
+    "The Sun is, on average,",
+    "150 MILLION km away."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "150 MILLION",
+    "top": "SUN TO EARTH",
+    "label": "KILOMETRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "sunrise horizon"
+   }
+  },
+  {
+   "hi": "रोशनी बहुत तेज़ चलती है, लेकिन इतनी दूरी तय करने में उसे भी करीब आठ मिनट बीस सेकंड लगते हैं।",
+   "cap": [
+    "Light is super fast,",
+    "but even it takes about 8 MIN 20 SEC to get here."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "8:20",
+    "top": "LIGHT'S TRAVEL TIME",
+    "label": "MINUTES : SECONDS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "sun rays clouds"
+   }
+  },
+  {
+   "hi": "यानी आप सूरज को हमेशा वैसा देखते हैं, जैसा वो आठ मिनट पहले था।",
+   "cap": [
+    "So you always see the Sun",
+    "as it was 8 MINUTES AGO."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sunset",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A LIVE REPLAY",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "सीधा सूरज की तरफ़ कभी मत देखिए, इससे आँखों को नुकसान हो सकता है।",
+   "cap": [
+    "Never look straight at the Sun,",
+    "it can HURT your eyes."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NEVER STARE",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "AT THE SUN!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "sunglasses sun"
+   }
+  },
+  {
+   "hi": "तो अगली बार कोई लेट आए, तो बोलना, कोई बात नहीं, धूप भी आठ मिनट लेट आती है!",
+   "cap": [
+    "Next time someone is late, say:",
+    "no problem, SUNLIGHT is 8 minutes late too!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "RUNNING LATE?",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "SO IS SUNLIGHT!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.5,
+      "dy": 160
+     }
+    ],
+    "clip_query": "morning sunlight window"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "saturn planet",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "शनि ग्रह, पानी पर तैर सकता है!",
+   "cap": [
+    "SATURN could",
+    "FLOAT ON WATER!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "saturn planet",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SATURN FLOATS?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "शनि बहुत बड़ा है, धरती से कई गुना बड़ा।",
+   "cap": [
+    "Saturn is huge,",
+    "MANY TIMES bigger than Earth."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "planet space",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A GIANT PLANET",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन ये ज़्यादातर गैस से बना है, इसलिए ये पानी से भी हल्का है, यानी इसका घनत्व पानी से कम है।",
+   "cap": [
+    "But it's made mostly of GAS,",
+    "so it's LESS DENSE than water."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "LIGHTER",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "THAN WATER!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "gas clouds space"
+   }
+  },
+  {
+   "hi": "सौर मंडल में, शनि सबसे कम घनत्व वाला ग्रह है।",
+   "cap": [
+    "In our solar system, Saturn is",
+    "the LEAST DENSE planet."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "LEAST DENSE",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "PLANET OF ALL",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "solar system"
+   }
+  },
+  {
+   "hi": "तो अगर कोई इतना बड़ा बाथटब मिल जाए, तो शनि उसमें डूबेगा नहीं, तैरेगा!",
+   "cap": [
+    "So if you found a big enough bathtub,",
+    "Saturn would FLOAT, not sink!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bathtub water",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "GIANT BATHTUB!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "बस बाथटब ढूँढना थोड़ा मुश्किल है!",
+   "cap": [
+    "Finding that bathtub",
+    "is the HARD part!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "FIRST,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FIND THE TUB!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "rubber duck water"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "great wall of china",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "आपने सुना होगा, कि चीन की दीवार अंतरिक्ष से दिखती है। लेकिन ये सच नहीं है!",
+   "cap": [
+    "You've heard the Great Wall of China",
+    "is visible from space. It's a MYTH!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "great wall of china",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MYTH BUSTED!",
+    "title_at": 0.4
+   }
+  },
+  {
+   "hi": "नासा के मुताबिक़, धरती के पास वाली कक्षा से भी, ये दीवार आम तौर पर नंगी आँखों से नहीं दिखती।",
+   "cap": [
+    "NASA says even from low Earth orbit,",
+    "it generally ISN'T visible to the naked eye."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "earth from space",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NOT VISIBLE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "चीन के अपने अंतरिक्ष यात्री, यांग लिवेई ने भी कहा, कि उन्हें दीवार नहीं दिखी।",
+   "cap": [
+    "Even China's own astronaut, YANG LIWEI,",
+    "said he couldn't see it."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "astronaut space station",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HE COULDN'T SEE IT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "वजह? दीवार का रंग और बनावट, आस पास की ज़मीन जैसी ही है, इसलिए ये उसमें घुल मिल जाती है।",
+   "cap": [
+    "Why? Its colour and texture match the land around it,",
+    "so it BLENDS IN."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "mountains landscape",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IT BLENDS IN",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "दीवार है बहुत लंबी, बहुत शानदार, बस अंतरिक्ष से नहीं दिखती।",
+   "cap": [
+    "The wall is long and amazing,",
+    "it's just NOT visible from space."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "great wall china mountains",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "STILL AMAZING",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार कोई ये बोले, तो बोलना, नासा से पूछ लो!",
+   "cap": [
+    "Next time someone says it,",
+    "tell them: ASK NASA!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "HEARD IT?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ASK NASA!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "earth night from space"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "planet venus",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "शुक्र ग्रह पर, एक दिन, एक साल से भी लंबा है!",
+   "cap": [
+    "On VENUS, a day is longer",
+    "than a YEAR!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "planet venus",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DAY > YEAR?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "शुक्र को अपनी धुरी पर एक चक्कर लगाने में, धरती के करीब दो सौ तैंतालीस दिन लगते हैं।",
+   "cap": [
+    "Venus takes about 243 Earth days",
+    "to SPIN ONCE."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 243,
+    "top": "ONE VENUS DAY",
+    "label": "EARTH DAYS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "planet rotating"
+   }
+  },
+  {
+   "hi": "लेकिन सूरज का पूरा चक्कर, सिर्फ़ दो सौ पच्चीस दिन में पूरा कर लेता है।",
+   "cap": [
+    "But it goes around the Sun",
+    "in just 225 Earth days."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 225,
+    "top": "ONE VENUS YEAR",
+    "label": "EARTH DAYS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "sun space",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और ये उल्टा घूमता है, इसलिए वहाँ सूरज पश्चिम में उगता है!",
+   "cap": [
+    "And it spins BACKWARDS,",
+    "so the Sun rises in the WEST!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sunrise",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUNRISE IN THE WEST",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये सबसे गर्म ग्रह भी है, क्योंकि इसका मोटा वायुमंडल गर्मी को रोक लेता है।",
+   "cap": [
+    "It's also the HOTTEST planet,",
+    "its thick air traps the heat."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "volcano lava",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HOTTEST PLANET",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो शुक्र पर, बर्थडे जल्दी आता है, पर सुबह बहुत देर से!",
+   "cap": [
+    "On Venus, birthdays come fast,",
+    "but mornings take FOREVER!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BIRTHDAY: SOON",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "MORNING: NEVER!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "birthday cake candles"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "planet venus",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "moon surface"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "SPACE",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Space ke 6 gazab facts jo dimaag ghuma denge! 🪐",
+  "description": "Aaj ke 6 gazab facts:\n1. Chaand par pairon ke nishaan mit-te nahi! 🌕👣\n2. Dharti par taaron se zyada ped hain! 🌳✨\n3. Aap 8 minute purana suraj dekhte ho! ☀️\n4. Shani grah paani par tair sakta hai! 🪐\n5. Chin ki deewar space se nahi dikhti! 🧱🚀\n6. Shukra grah par din, saal se lamba! 🪐\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Moon",
+   "#Space",
+   "#Apollo",
+   "#Trees",
+   "#Nature",
+   "#Sun",
+   "#Light",
+   "#Saturn",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "011-moon-footprints-last",
+  "015-more-trees-than-stars",
+  "017-sunlight-8-minutes-old",
+  "023-saturn-would-float",
+  "024-great-wall-not-visible-from-space",
+  "030-venus-day-longer-than-year"
+ ]
+}

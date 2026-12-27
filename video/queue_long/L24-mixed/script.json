@@ -1,0 +1,1061 @@
+{
+ "slug": "long-mixed-24",
+ "topic": "Six fact-checked facts on mixed, joined from Shorts: 119-kaziranga-rhinos; 124-diamond-and-pencil-same-stuff; 171-first-photo-on-web; 177-qwerty-keyboard-story; 183-first-emoji-1999; 163-carrots-were-purple",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   26,
+   40,
+   20
+  ],
+  "bg_bottom": [
+   5,
+   9,
+   4
+  ],
+  "accent": [
+   190,
+   240,
+   150
+  ],
+  "accent2": [
+   255,
+   200,
+   120
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "UNESCO World Heritage Centre: Kaziranga National Park",
+   "url": "https://whc.unesco.org/en/list/00337/"
+  },
+  {
+   "name": "Scientific American: How can graphite and diamond be so different if they are both composed of pure carbon?",
+   "url": "https://www.scientificamerican.com/article/how-can-graphite-and-diam/"
+  },
+  {
+   "name": "Guinness World Records: First photo posted to the World Wide Web",
+   "url": "https://www.guinnessworldrecords.com/world-records/450779-first-photo-posted-to-the-world-wide-web"
+  },
+  {
+   "name": "Smithsonian Magazine: Fact or fiction, the legend of the QWERTY keyboard",
+   "url": "https://www.smithsonianmag.com/innovation/fact-of-fiction-the-legend-of-the-qwerty-keyboard-49863249/"
+  },
+  {
+   "name": "MoMA: Shigetaka Kurita, Emoji (1999)",
+   "url": "https://moma.org/collection/works/196070"
+  },
+  {
+   "name": "Washington State University, Ask Dr. Universe: Why are carrots orange?",
+   "url": "https://askdruniverse.wsu.edu/2020/04/17/why-are-carrots-orange/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज का मेन्यू है, मिक्स वेज! हर फ़ैक्ट, अलग स्वाद का, पर सब, एक से बढ़कर एक!",
+   "cap": [
+    "Hello friends! Today's menu: MIXED VEG!",
+    "Every fact a different flavour,",
+    "each one better than the last!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "rhinoceros",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "MIXED",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "rhinoceros",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "दुनिया में एक सींग वाले गैंडों की, सबसे बड़ी आबादी, असम में है!",
+   "cap": [
+    "The world's biggest group of ONE-HORNED RHINOS",
+    "lives in ASSAM!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "rhinoceros",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "RHINO HOME!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये है, काज़ीरंगा नेशनल पार्क, ब्रह्मपुत्र नदी की घाटी में।",
+   "cap": [
+    "It's KAZIRANGA NATIONAL PARK,",
+    "in the BRAHMAPUTRA valley."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "grassland wetland india",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "KAZIRANGA",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "यहाँ, दो हज़ार से ज़्यादा, एक सींग वाले गैंडे रहते हैं!",
+   "cap": [
+    "It's home to over",
+    "2,000 one-horned rhinos!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2,000+",
+    "top": "ONE-HORNED RHINOS",
+    "label": "IN KAZIRANGA",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "rhino grass"
+   }
+  },
+  {
+   "hi": "और साथ में, बाघ, हाथी, और जंगली भैंसे भी!",
+   "cap": [
+    "Plus TIGERS, ELEPHANTS",
+    "and WILD WATER BUFFALO!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "wild buffalo",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "AND MORE!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "उन्नीस सौ पचासी से, ये यूनेस्को की विश्व धरोहर है।",
+   "cap": [
+    "It's been a UNESCO World Heritage Site",
+    "since 1985."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1985,
+    "top": "WORLD HERITAGE SINCE",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "elephant forest",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो गैंडे से मिलना हो, तो सीधा असम चलो, पर दूर से ही नमस्ते करना!",
+   "cap": [
+    "Want to meet a rhino? Head to ASSAM,",
+    "but say namaste from FAR AWAY!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MEET A RHINO?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FROM FAR AWAY!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "jeep safari"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "diamond",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "हीरा और पेंसिल की नोक, एक ही चीज़ से बने हैं!",
+   "cap": [
+    "A DIAMOND and pencil 'lead'",
+    "are made of the SAME stuff!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "diamond",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SAME STUFF?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "दोनों हैं, शुद्ध कार्बन।",
+   "cap": [
+    "Both are",
+    "PURE CARBON."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "DIAMOND = C",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "GRAPHITE = C",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "pencil lead"
+   }
+  },
+  {
+   "hi": "फ़र्क है, कार्बन के परमाणु कैसे जुड़े हैं।",
+   "cap": [
+    "The difference is how the",
+    "carbon ATOMS are arranged."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "molecule model",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IT'S THE ARRANGEMENT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "हीरे में, हर परमाणु, चार दूसरों से मज़बूती से जुड़ा है, इसलिए ये बहुत सख़्त है।",
+   "cap": [
+    "In diamond, each atom locks to FOUR others,",
+    "so it's SUPER HARD."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "diamond sparkle",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LOCKED TIGHT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और ग्रेफ़ाइट में, परमाणु चपटी परतों में हैं, जो आसानी से फिसल जाती हैं, इसलिए पेंसिल से लिखा जाता है।",
+   "cap": [
+    "In graphite, atoms sit in FLAT SHEETS that slide apart,",
+    "so it leaves marks on paper."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "pencil sketch drawing",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SLIDING SHEETS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार पेंसिल छीलो, तो बोलना: मेरे पास भी हीरे का भाई है!",
+   "cap": [
+    "Next time you sharpen a pencil, say:",
+    "I own a DIAMOND'S BROTHER!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "PENCIL =",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "DIAMOND'S BHAI!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "pencil sharpener"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "vintage computer",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "वेब पर, सबसे पहली फ़ोटो, एक कॉमेडी बैंड की थी!",
+   "cap": [
+    "The first photo on the WEB",
+    "was of a COMEDY BAND!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "vintage computer",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FIRST WEB PHOTO!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "बैंड का नाम था, ले ओरिबल सर्नेट्स, जिसे सर्न के लोगों ने बनाया था।",
+   "cap": [
+    "The band was 'Les Horribles Cernettes',",
+    "formed by CERN staff."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "band singing stage",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A CERN BAND!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "फ़ोटो, अठारह जुलाई, उन्नीस सौ बानवे को, खींची गई।",
+   "cap": [
+    "The photo was taken on",
+    "18 JULY 1992."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1992,
+    "top": "PHOTO TAKEN",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "old camera",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और कुछ हफ़्तों बाद, वेब बनाने वाले, टिम बर्नर्स ली ने, इसे अपलोड किया।",
+   "cap": [
+    "Weeks later, web inventor",
+    "TIM BERNERS-LEE uploaded it."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "computer upload",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "UPLOADED!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "क्यों? वेब के, नए फ़ीचर्स, टेस्ट करने के लिए!",
+   "cap": [
+    "Why? To TEST",
+    "new web features!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "JUST A",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "TEST!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "old monitor"
+   }
+  },
+  {
+   "hi": "आज, रोज़ करोड़ों फ़ोटो अपलोड होती हैं, और शुरुआत, एक मज़ेदार बैंड से हुई!",
+   "cap": [
+    "Today crores of photos go up daily,",
+    "and it started with a FUNNY BAND!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "IT ALL STARTED",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "WITH A BAND!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "smartphone photos"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "keyboard typing",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "आपके कीबोर्ड पर, अक्षर ए बी सी डी में क्यों नहीं हैं?",
+   "cap": [
+    "Why isn't your keyboard",
+    "in ABC ORDER?"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "keyboard typing",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WHY QWERTY?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इस लेआउट को, क्वर्टी कहते हैं, ऊपर की लाइन के, पहले छह अक्षरों से।",
+   "cap": [
+    "It's called QWERTY,",
+    "after the first 6 letters on top."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "Q W E",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "R T Y",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "keyboard close up"
+   }
+  },
+  {
+   "hi": "ये, अठारह सौ सत्तर के दशक में, क्रिस्टोफ़र शोल्स के, टाइपराइटर से आया।",
+   "cap": [
+    "It came from Christopher Sholes's",
+    "TYPEWRITER in the 1870s."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "vintage typewriter",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "1870s TYPEWRITER",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "अठारह सौ चौहत्तर से, रेमिंग्टन कंपनी ने, इसे बेचना शुरू किया।",
+   "cap": [
+    "REMINGTON started selling it",
+    "in 1874."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1874,
+    "top": "ON SALE",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "old office",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "मशहूर कहानी है, कि ये, मशीन को अटकने से बचाने के लिए बना। पर ये बात, पक्की नहीं है।",
+   "cap": [
+    "The famous story: it stopped jams.",
+    "But that story is CONTESTED."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "FAMOUS STORY?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NOT SO SURE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "question mark"
+   }
+  },
+  {
+   "hi": "जापान के रिसर्चर्स कहते हैं, इसमें, टेलीग्राफ़ ऑपरेटरों का हाथ था! डेढ़ सौ साल बाद भी, हम वही टाइप कर रहे हैं!",
+   "cap": [
+    "Kyoto researchers link it to TELEGRAPH operators.",
+    "150 years on, we still type QWERTY!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "150 YEARS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "STILL QWERTY!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "laptop typing"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "smartphone chat",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "पहले इमोजी, सिर्फ़ बारह बाय बारह पिक्सल के थे!",
+   "cap": [
+    "The first EMOJI were just",
+    "12 x 12 PIXELS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "smartphone chat",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FIRST EMOJI!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "उन्नीस सौ निन्यानवे में, जापान के, शिगेताका कुरिता ने, इन्हें बनाया।",
+   "cap": [
+    "In 1999, Shigetaka Kurita",
+    "in JAPAN designed them."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1999,
+    "top": "FIRST EMOJI SET",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "tokyo city",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "ये, एक मोबाइल कंपनी, एन टी टी डोकोमो के लिए बने थे।",
+   "cap": [
+    "They were made for phone company",
+    "NTT DOCOMO."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "old mobile phone",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FOR A PHONE COMPANY",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "पहले सेट में, कुल एक सौ छिहत्तर इमोजी थे।",
+   "cap": [
+    "The first set had",
+    "176 EMOJI."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 176,
+    "top": "ORIGINAL EMOJI",
+    "label": "EMOJI",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "pixel art"
+   }
+  },
+  {
+   "hi": "और आज, ये पूरा सेट, न्यूयॉर्क के, मशहूर म्यूज़ियम ऑफ़ मॉडर्न आर्ट में है!",
+   "cap": [
+    "Today the whole set is in New York's",
+    "MUSEUM OF MODERN ART!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "art museum",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IN A MUSEUM!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, आपका स्माइली, अब, आर्ट है! अगली बार भेजो, तो थोड़ा, इज़्ज़त से भेजना!",
+   "cap": [
+    "So your smiley is now ART!",
+    "Send it with RESPECT!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SMILEY =",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "MUSEUM ART!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "friends phone laughing"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "purple carrots",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "पहले, गाजर, बैंगनी होती थी!",
+   "cap": [
+    "CARROTS used to be",
+    "PURPLE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "purple carrots",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "PURPLE CARROTS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "जंगली गाजर, असल में, सफ़ेद होती थी।",
+   "cap": [
+    "WILD carrots were actually",
+    "WHITE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "wild carrot flower",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WILD = WHITE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और जब इंसानों ने, गाजर उगाना शुरू किया, तो शुरुआती गाजरें, बैंगनी और पीली थीं।",
+   "cap": [
+    "The first farmed carrots were",
+    "PURPLE and YELLOW."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "colorful carrots",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "PURPLE & YELLOW",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "नारंगी गाजर, बाद में आई, और लोगों को, इतनी पसंद आई, कि वही चल पड़ी!",
+   "cap": [
+    "ORANGE carrots came later,",
+    "and people loved them!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "orange carrots",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ORANGE WINS!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "नारंगी रंग, बीटा कैरोटीन से आता है, जिसे शरीर, विटामिन ए में बदलता है।",
+   "cap": [
+    "The orange comes from BETA-CAROTENE,",
+    "which your body turns into VITAMIN A."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BETA-CAROTENE",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "= VITAMIN A",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "carrot juice"
+   }
+  },
+  {
+   "hi": "तो अगली बार, गाजर का हलवा खाओ, तो याद रखना, ये कभी, बैंगनी भी हो सकता था!",
+   "cap": [
+    "Next time you eat gajar ka halwa,",
+    "remember: it could have been PURPLE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "PURPLE",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "HALWA?!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "indian sweets"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "purple carrots",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "rhinoceros"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "MIXED",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "6 gazab facts jo sach mein sach hain! 🤯",
+  "description": "Aaj ke 6 gazab facts:\n1. Ek seeng wale gaindon ka sabse bada ghar Assam! 🦏\n2. Heera aur pencil ek hi cheez se bane hain! 💎✏️\n3. Web par pehli photo ek comedy band ki thi! 📸\n4. Keyboard ABCD order mein kyun nahi? ⌨️\n5. Pehle emoji sirf 12x12 pixel ke the! 😀\n6. Pehle gajar baingani hoti thi! 🥕\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Kaziranga",
+   "#Assam",
+   "#Rhino",
+   "#Diamond",
+   "#Chemistry",
+   "#Science",
+   "#Internet",
+   "#Technology",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "119-kaziranga-rhinos",
+  "124-diamond-and-pencil-same-stuff",
+  "171-first-photo-on-web",
+  "177-qwerty-keyboard-story",
+  "183-first-emoji-1999",
+  "163-carrots-were-purple"
+ ]
+}

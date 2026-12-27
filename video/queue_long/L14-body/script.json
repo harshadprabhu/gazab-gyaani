@@ -1,0 +1,1025 @@
+{
+ "slug": "long-body-14",
+ "topic": "Six fact-checked facts on body, joined from Shorts: 067-brain-freeze-explained; 081-stomach-doesnt-digest-itself; 097-red-blood-cells-120-days; 104-you-blink-15000-times; 115-more-than-five-senses; 129-taller-in-the-morning",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   20,
+   34,
+   54
+  ],
+  "bg_bottom": [
+   4,
+   7,
+   12
+  ],
+  "accent": [
+   180,
+   230,
+   255
+  ],
+  "accent2": [
+   255,
+   160,
+   200
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Cleveland Clinic: Brain freeze",
+   "url": "https://my.clevelandclinic.org/health/symptoms/21478-brain-freeze"
+  },
+  {
+   "name": "Scientific American: Why don't our digestive acids eat away our stomachs?",
+   "url": "https://www.scientificamerican.com/article/why-dont-our-digestive-ac/"
+  },
+  {
+   "name": "Stanford Blood Center: How long do red blood cells live?",
+   "url": "https://stanfordbloodcenter.org/how_long_do_red/"
+  },
+  {
+   "name": "Cleveland Clinic: Blinking",
+   "url": "https://my.clevelandclinic.org/health/body/blinking"
+  },
+  {
+   "name": "Johns Hopkins University Press: How many senses do we have?",
+   "url": "https://press.jhu.edu/newsroom/how-many-senses-do-we-have"
+  },
+  {
+   "name": "Indiana Public Media, A Moment of Science: Taller in the morning",
+   "url": "https://www.ipm.org/show/amomentofscience/2019-09-18/tall"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज की कहानी, आपके अपने शरीर की है। जो चीज़ रोज़ साथ रहती है, उसी के बारे में, इतना कुछ पता नहीं था!",
+   "cap": [
+    "Hello friends! Today's story is about",
+    "YOUR OWN BODY.",
+    "It's with you daily, yet so full of surprises!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "ice cream",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "YOUR BODY",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "ice cream",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "आइसक्रीम खाते वक़्त, सिर में झनझनाहट क्यों होती है?",
+   "cap": [
+    "Why does ICE CREAM",
+    "give you a sudden HEADACHE?"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ice cream",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BRAIN FREEZE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसे कहते हैं, ब्रेन फ़्रीज़।",
+   "cap": [
+    "It's called",
+    "BRAIN FREEZE."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BRAIN",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FREEZE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.4,
+      "dy": 180
+     }
+    ],
+    "clip_query": "slushy drink"
+   }
+  },
+  {
+   "hi": "जब मुँह या गले को, अचानक बहुत ठंड लगती है, तो सिर की नसें, गर्मी लाने के लिए फैल जाती हैं।",
+   "cap": [
+    "When your mouth or throat suddenly gets very cold,",
+    "blood vessels in your head EXPAND to bring warmth."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cold drink ice",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "VESSELS EXPAND",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये अचानक बदलाव ही, दर्द की वजह है।",
+   "cap": [
+    "That sudden change",
+    "causes the PAIN."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "person holding head",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "OUCH!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "अच्छी बात: ये कुछ सेकंड से दो मिनट में, अपने आप ठीक हो जाता है।",
+   "cap": [
+    "Good news: it goes away on its own",
+    "in SECONDS to 2 MINUTES."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 2,
+    "top": "GONE IN UNDER",
+    "label": "MINUTES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "clock seconds"
+   }
+  },
+  {
+   "hi": "जल्दी ठीक करना है? जीभ को, मुँह के ऊपर वाले हिस्से पर दबाओ!",
+   "cap": [
+    "Want it gone faster? Press your TONGUE",
+    "against the ROOF of your mouth!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TONGUE UP,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FREEZE GONE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "ice cream cone"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "food digestion",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "पेट का तेज़ाब, पेट को ही क्यों नहीं गलाता?",
+   "cap": [
+    "Why doesn't stomach ACID",
+    "eat your STOMACH?"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "food digestion",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ACID INSIDE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "हमारे पेट में, खाना पचाने के लिए, बहुत तेज़ तेज़ाब बनता है।",
+   "cap": [
+    "Your stomach makes strong ACID",
+    "to digest food."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "lemon acid",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "STRONG ACID",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन पेट की दीवार पर, एक चिपचिपी परत होती है, जिसे म्यूकस कहते हैं।",
+   "cap": [
+    "But the stomach wall has a slimy",
+    "protective layer: MUCUS."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MUCUS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "SHIELD!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "slime gel"
+   }
+  },
+  {
+   "hi": "और इस परत में, बाइकार्बोनेट होता है, जो तेज़ाब को बेअसर कर देता है।",
+   "cap": [
+    "Inside it, BICARBONATE",
+    "neutralises acid that gets through."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "baking soda",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ACID NEUTRALISED",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "यानी, पेट ने ख़ुद के लिए, एक सुरक्षा कवच बना रखा है!",
+   "cap": [
+    "So your stomach has its own",
+    "BUILT-IN ARMOUR!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "shield",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BUILT-IN ARMOUR",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार, गोलगप्पे का खट्टा पानी पियो, तो पेट को थैंक्यू बोलना!",
+   "cap": [
+    "Next time you enjoy tangy golgappa water,",
+    "say THANK YOU to your stomach!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "GOLGAPPA TIME,",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "THANK YOU, PET!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "street food india"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "red blood cells",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "आपका शरीर हर सेकंड, लाखों नई लाल कोशिकाएँ बनाता है!",
+   "cap": [
+    "Your body makes MILLIONS of",
+    "new RED BLOOD CELLS every second!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "red blood cells",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BLOOD FACTORY!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ख़ून की लाल कोशिकाएँ, शरीर में ऑक्सीजन पहुँचाती हैं।",
+   "cap": [
+    "Red blood cells carry",
+    "OXYGEN around your body."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "blood flow animation",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "OXYGEN CARRIERS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "एक लाल कोशिका, करीब एक सौ बीस दिन जीती है।",
+   "cap": [
+    "Each red blood cell lives about",
+    "120 DAYS."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 120,
+    "top": "RED BLOOD CELL LIFE",
+    "label": "DAYS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "microscope cells"
+   }
+  },
+  {
+   "hi": "और हड्डियों के अंदर, बोन मैरो में, हर सेकंड, करीब बीस लाख नई बनती हैं!",
+   "cap": [
+    "And your BONE MARROW makes about",
+    "2 MILLION new ones every SECOND!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2 M",
+    "top": "NEW RED CELLS",
+    "label": "PER SECOND",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "bones x ray",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "पुरानी कोशिकाएँ, तिल्ली, लिवर और बोन मैरो में हटा दी जाती हैं।",
+   "cap": [
+    "Old cells get cleared out in the",
+    "SPLEEN, LIVER and BONE MARROW."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "human body anatomy",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "OUT WITH THE OLD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, आप अभी बैठे बैठे भी, एक पूरी फ़ैक्ट्री चला रहे हो!",
+   "cap": [
+    "So even sitting still,",
+    "you're running a whole FACTORY!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "YOU = A",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BLOOD FACTORY!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "person relaxing"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "eye close up",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "आप दिन में, पंद्रह हज़ार बार तक पलकें झपकाते हो!",
+   "cap": [
+    "You blink up to about",
+    "16,000 TIMES a day!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "eye close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BLINK BLINK!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ज़्यादातर लोग, एक मिनट में, चौदह से सत्रह बार पलक झपकाते हैं।",
+   "cap": [
+    "Most adults blink",
+    "14 to 17 times a MINUTE."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 17,
+    "top": "BLINKS PER MINUTE, UP TO",
+    "label": "BLINKS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "woman eyes"
+   }
+  },
+  {
+   "hi": "जागते हुए, ये बन जाता है, करीब तेरह से सोलह हज़ार बार रोज़!",
+   "cap": [
+    "Awake all day, that's about",
+    "13,000 to 16,000 BLINKS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "16,000",
+    "top": "BLINKS A DAY, UP TO",
+    "label": "WHILE AWAKE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "busy street people"
+   }
+  },
+  {
+   "hi": "पलक झपकाना, आँखों को धूल से बचाता है, और उन्हें गीला रखता है।",
+   "cap": [
+    "Blinking guards your eyes from DUST",
+    "and keeps them MOIST."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "tears eye",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "EYE WIPERS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन स्क्रीन देखते वक़्त, हम सिर्फ़ करीब पाँच बार, प्रति मिनट झपकाते हैं!",
+   "cap": [
+    "But staring at a SCREEN,",
+    "we blink only about 5 times a minute!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 5,
+    "top": "BLINKS AT A SCREEN",
+    "label": "PER MINUTE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "laptop screen night",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो ये वीडियो देखते हुए भी, एक बार पलक झपका लो!",
+   "cap": [
+    "So while watching this,",
+    "go ahead and BLINK!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WATCHING THIS?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BLINK NOW!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "phone screen"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "human senses",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "हमारे पास, पाँच से ज़्यादा इंद्रियाँ हैं!",
+   "cap": [
+    "We have MORE than",
+    "FIVE SENSES!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "human senses",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MORE THAN 5!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "देखना, सुनना, सूँघना, चखना, छूना, ये तो सब जानते हैं।",
+   "cap": [
+    "Sight, hearing, smell, taste, touch:",
+    "everyone knows those."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 5,
+    "top": "THE CLASSIC LIST",
+    "label": "SENSES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "eyes ears nose"
+   }
+  },
+  {
+   "hi": "लेकिन, आँख बंद करके भी, आपको पता होता है, आपका हाथ कहाँ है। इसे कहते हैं, प्रोप्रियोसेप्शन!",
+   "cap": [
+    "But eyes closed, you still know where your hand is.",
+    "That's PROPRIOCEPTION!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "yoga balance",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BODY SENSE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और संतुलन, तापमान, और दर्द को भी, अलग इंद्रियाँ माना जाता है।",
+   "cap": [
+    "BALANCE, TEMPERATURE and PAIN",
+    "count as senses too."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "balance walking",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BALANCE, HEAT, PAIN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "आम अंदाज़ों के मुताबिक़, इंसानों के पास, सात से बारह तक इंद्रियाँ हैं!",
+   "cap": [
+    "Common estimates say we have",
+    "SEVEN to TWELVE senses!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 12,
+    "top": "SENSES, UP TO",
+    "label": "BY SOME COUNTS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "human brain",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो अगली बार कोई छठी इंद्रिय की बात करे, तो बोलना, भाई, मेरे पास तो बारह तक हैं!",
+   "cap": [
+    "Next time someone mentions a sixth sense,",
+    "say: I might have TWELVE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SIXTH SENSE?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "TRY TWELVE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "surprised person"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "morning stretch",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "आप सुबह, शाम से ज़्यादा लंबे होते हो!",
+   "cap": [
+    "You're TALLER in the morning",
+    "than at night!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "morning stretch",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TALLER AT DAWN!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "दिन भर में, आप करीब ढाई सेंटीमीटर तक छोटे हो सकते हो!",
+   "cap": [
+    "Over a day, you can lose up to",
+    "about 2.5 CM of height!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2.5",
+    "top": "HEIGHT LOST BY NIGHT",
+    "label": "CM, UP TO",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "measuring height"
+   }
+  },
+  {
+   "hi": "वजह है, रीढ़ की हड्डियों के बीच की गद्दियाँ, जिन्हें डिस्क कहते हैं, और जिनमें ज़्यादातर पानी होता है।",
+   "cap": [
+    "The reason: DISCS between your spine bones,",
+    "which are mostly WATER."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "spine anatomy",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SPINE DISCS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "दिन भर खड़े रहने से, इन पर दबाव पड़ता है, और पानी थोड़ा बाहर निकल जाता है।",
+   "cap": [
+    "Standing all day squeezes them,",
+    "and some water seeps OUT."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "people walking city",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SQUEEZED!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और रात को लेटने पर, पानी वापस आ जाता है, और आप फिर लंबे!",
+   "cap": [
+    "Lying down at night lets water seep back,",
+    "and you're TALL again!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sleeping bed",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "RECHARGE AT NIGHT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो हाइट नपवानी हो, तो सुबह सुबह जाना!",
+   "cap": [
+    "Getting your height measured?",
+    "Go in the MORNING!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MEASURE HEIGHT?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "GO EARLY!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "morning coffee"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "morning stretch",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "ice cream"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "YOUR BODY",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Aapke body ke 6 gazab facts! 🧠",
+  "description": "Aaj ke 6 gazab facts:\n1. Ice cream se sir mein jhanjhanahat kyun? 🍦🧠\n2. Pet ka tezaab pet ko kyun nahi galata? 🧪\n3. Sharir har second 20 lakh nayi blood cells banata hai! 🩸\n4. Aap din mein 16,000 baar palak jhapkaate ho! 👁️\n5. Hamare paas 5 se zyada indriyan hain! 🧠\n6. Aap subah zyada lambe hote ho! 📏\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#BrainFreeze",
+   "#IceCream",
+   "#HumanBody",
+   "#Science",
+   "#Blood",
+   "#Eyes",
+   "#Senses",
+   "#Brain",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "067-brain-freeze-explained",
+  "081-stomach-doesnt-digest-itself",
+  "097-red-blood-cells-120-days",
+  "104-you-blink-15000-times",
+  "115-more-than-five-senses",
+  "129-taller-in-the-morning"
+ ]
+}

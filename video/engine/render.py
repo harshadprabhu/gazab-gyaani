@@ -1,4 +1,4 @@
-# Generic Gazab Gyaani short renderer (1080x1920, 30 fps).
+# Generic Gazab Gyaani renderer: Shorts at 1080x1920, or long widescreen videos at 1920x1080 (30 fps).
 # usage: render.py script.json images_dir fonts_dir bounds.json out.mp4 [preview_times|cover.jpg]
 # env: TOTAL (seconds), VOICE_DELAY, F0/F1 (frame range for parallel parts)
 import json, math, os, subprocess, sys, random
@@ -7,10 +7,14 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import characters as CH
 
-W, H, FPS = 1080, 1920, 30
 SCRIPT, IMGDIR, FONTS, BOUNDS, OUT = sys.argv[1:6]
 EXTRA = sys.argv[6] if len(sys.argv) > 6 else None
 S = json.load(open(SCRIPT))
+# Widescreen ("landscape") videos keep the same layout numbers (made for a 1920-tall frame):
+# they are drawn on a wide 3412x1920 canvas and scaled down to 1920x1080 when encoded.
+LANDSCAPE = S.get("format") == "landscape"
+W, H, FPS = (3412, 1920, 30) if LANDSCAPE else (1080, 1920, 30)
+OUT_W, OUT_H = (1920, 1080) if LANDSCAPE else (W, H)
 LINES = S["lines"]
 DELAY = float(os.environ.get("VOICE_DELAY", "0.3"))
 VB = [[a + DELAY, b + DELAY] for a, b in json.load(open(BOUNDS))]
@@ -28,7 +32,7 @@ def col(c, d=WHITE):
     return tuple(c) if isinstance(c, list) else COL.get(c, d)
 
 def F(name, sz): return ImageFont.truetype(f"{FONTS}/{name}", sz)
-F_CAP = F("Poppins-ExtraBold.ttf", 62)
+F_CAP = F("Poppins-ExtraBold.ttf", 92 if LANDSCAPE else 62)
 F_NUM = F("Anton.ttf", 330)
 F_TITLE = F("Anton.ttf", 150)
 F_BIG = F("Anton.ttf", 120)
@@ -368,7 +372,7 @@ def caption(c, gt):
     st, en, s = ev[-1]; q = (gt - st) / 0.18; d = ImageDraw.Draw(c)
     words = s.split(); lines, cur = [], []
     for w_ in words:
-        if F_CAP.getlength(" ".join(cur + [w_])) > 900 and cur: lines.append(cur); cur = [w_]
+        if F_CAP.getlength(" ".join(cur + [w_])) > (2300 if LANDSCAPE else 900) and cur: lines.append(cur); cur = [w_]
         else: cur.append(w_)
     lines.append(cur)
     n_on = int(len(words) * min(1, (gt - st) / max(0.3, (en - st) * 0.7))) + 1
@@ -392,7 +396,7 @@ def caption(c, gt):
 CREDIT = S.get("credit_line", "")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from watermark import strip as _wm_strip
-WATERMARK = _wm_strip(f"{FONTS}/Poppins-SemiBold.ttf")
+WATERMARK = _wm_strip(f"{FONTS}/Poppins-SemiBold.ttf", 44, 54, 18, 56) if LANDSCAPE else _wm_strip(f"{FONTS}/Poppins-SemiBold.ttf")
 WM_XY = ((W - WATERMARK.width) // 2, 110 - WATERMARK.height // 2)
 _wm = np.asarray(WATERMARK).astype(np.float32)
 WM_RGB, WM_A = _wm[..., :3], _wm[..., 3:] / 255.0
@@ -443,13 +447,13 @@ if EXTRA and EXTRA.endswith(".jpg"):  # cover image
     for i, ln in enumerate(cv.get("lines", [])):
         f = F("Anton.ttf", ln.get("size", 170)); f = fit(ln["text"], f, W - 80)
         d = ImageDraw.Draw(c); text(d, (W / 2, cv.get("y", 1250) + i * (ln.get("size", 170) + 20)), ln["text"], f, col(ln.get("color")))
-    Image.fromarray(finish(c, 0)).save(EXTRA, quality=92); sys.exit()
+    Image.fromarray(finish(c, 0)).resize((OUT_W, OUT_H), Image.LANCZOS).save(EXTRA, quality=92); sys.exit()
 if EXTRA:
     for i, ts in enumerate(EXTRA.split(",")):
-        Image.fromarray(frame(float(ts))).resize((360, 640)).save(f"{os.path.dirname(OUT)}/p_{i}.png")
+        Image.fromarray(frame(float(ts))).resize((OUT_W // 3, OUT_H // 3)).save(f"{os.path.dirname(OUT)}/p_{i}.png")
     sys.exit()
 ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-                       "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", OUT], stdin=subprocess.PIPE)
+                       "-i", "-"] + (["-vf", f"scale={OUT_W}:{OUT_H}:flags=lanczos"] if LANDSCAPE else []) + ["-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", OUT], stdin=subprocess.PIPE)
 nf = int(TOTAL * FPS); f0, f1 = int(os.environ.get("F0", 0)), int(os.environ.get("F1", nf))
 for f in range(f0, min(f1, nf)):
     ff.stdin.write(frame(f / FPS).tobytes())

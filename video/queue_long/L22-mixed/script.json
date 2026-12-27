@@ -1,0 +1,1048 @@
+{
+ "slug": "long-mixed-22",
+ "topic": "Six fact-checked facts on mixed, joined from Shorts: 165-twenty-quadrillion-ants; 170-kangaroo-rat-no-water; 176-cows-no-top-teeth; 182-koala-fingerprints; 110-earth-core-6000-degrees; 112-ice-floats-9-percent",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   40,
+   26,
+   16
+  ],
+  "bg_bottom": [
+   9,
+   6,
+   3
+  ],
+  "accent": [
+   240,
+   200,
+   150
+  ],
+  "accent2": [
+   170,
+   230,
+   160
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "University of Hong Kong (2022): Global ant census, at least 20 quadrillion ants",
+   "url": "https://lead.hku.hk/en/article/2022/09/hku-initiates-global-ant-censusat-least-twenty-quadrillion-ants-dominate-the-global-ecosystems"
+  },
+  {
+   "name": "National Park Service, White Sands: Kangaroo Rats",
+   "url": "https://www.nps.gov/whsa/learn/nature/kangaroo-rats.htm"
+  },
+  {
+   "name": "US FDA Animal Health Literacy: How cows eat grass",
+   "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/how-cows-eat-grass"
+  },
+  {
+   "name": "PBS NOVA: Koalas have fingerprints almost identical to ours",
+   "url": "https://www.pbs.org/wgbh/nova/article/koala-fingerprints"
+  },
+  {
+   "name": "European Synchrotron Radiation Facility (2013): Earth's centre is 1000 degrees hotter than previously thought",
+   "url": "https://www.esrf.fr/news/general/Earth-Center-Hotter"
+  },
+  {
+   "name": "U.S. Geological Survey, Water Science School: Water density",
+   "url": "https://www.usgs.gov/water-science-school/science/water-density"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज का मेन्यू है, मिक्स वेज! हर फ़ैक्ट, अलग स्वाद का, पर सब, एक से बढ़कर एक!",
+   "cap": [
+    "Hello friends! Today's menu: MIXED VEG!",
+    "Every fact a different flavour,",
+    "each one better than the last!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "ants macro",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "MIXED",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "ants macro",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "धरती पर, करीब बीस क्वाड्रिलियन चींटियाँ हैं!",
+   "cap": [
+    "Earth has about",
+    "20 QUADRILLION ANTS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ants macro",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SO MANY ANTS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "बीस क्वाड्रिलियन, यानी, बीस के आगे, पंद्रह ज़ीरो!",
+   "cap": [
+    "20 quadrillion means",
+    "20 followed by 15 ZEROS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "20,000,000,",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "000,000,000",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "ant colony"
+   }
+  },
+  {
+   "hi": "ये गिनती, दो हज़ार बाईस की एक बड़ी रिसर्च में की गई।",
+   "cap": [
+    "This count came from",
+    "a big 2022 study."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 2022,
+    "top": "ANT CENSUS",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "forest floor",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "वैज्ञानिकों ने, करीब पाँच सौ अलग अलग स्टडीज़ का, डेटा जोड़ा।",
+   "cap": [
+    "Scientists combined data from",
+    "nearly 500 studies."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 500,
+    "top": "STUDIES COMBINED",
+    "label": "STUDIES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "scientist notebook"
+   }
+  },
+  {
+   "hi": "और सोचो, सारी चींटियों का वज़न, सारे जंगली पक्षियों और जानवरों से, ज़्यादा है!",
+   "cap": [
+    "All ants together weigh MORE than",
+    "all wild birds and mammals combined!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ANTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "OUTWEIGH THEM ALL!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "ants carrying leaf"
+   }
+  },
+  {
+   "hi": "तो अगली बार, चीनी पर चींटी दिखे, तो समझना, असली मालिक, वही हैं!",
+   "cap": [
+    "Next time ants find your sugar,",
+    "remember who REALLY runs Earth!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "THE REAL",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BOSSES!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "ants sugar"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "desert rodent",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "एक चूहा, शायद ही कभी, पानी पीता है!",
+   "cap": [
+    "One little rodent",
+    "RARELY EVER DRINKS WATER!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "desert rodent",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO WATER?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम है, कंगारू रैट, और ये रेगिस्तान में रहता है।",
+   "cap": [
+    "It's the KANGAROO RAT,",
+    "a desert animal."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "desert sand dunes",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "KANGAROO RAT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये, सूखे बीज खाता है, और पानी, उन्हीं से निकाल लेता है।",
+   "cap": [
+    "It eats DRY SEEDS,",
+    "and gets its water from them."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "seeds close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WATER FROM SEEDS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और पानी बचाने के लिए, इसका पेशाब भी, बहुत गाढ़ा होता है!",
+   "cap": [
+    "To save water, its urine is",
+    "SUPER CONCENTRATED!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SAVE",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "EVERY DROP!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "water drop"
+   }
+  },
+  {
+   "hi": "ये, कंगारू की तरह, दो पिछले पैरों पर, कूदता है। कुछ तो, एक छलांग में, आठ फ़ुट तक!",
+   "cap": [
+    "It hops on 2 back legs like a kangaroo.",
+    "Some jump EIGHT FEET in one bound!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 8,
+    "top": "ONE JUMP",
+    "label": "FEET",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "kangaroo jumping",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "मतलब, ना पानी की बोतल, ना कोई टेंशन, बस छलांग!",
+   "cap": [
+    "No water bottle, no worries,",
+    "just JUMPS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO BOTTLE,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "JUST JUMPS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "desert night"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "cow face close up",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "गाय के, ऊपर के आगे वाले दाँत, होते ही नहीं!",
+   "cap": [
+    "COWS have no",
+    "TOP FRONT TEETH!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cow face close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO TOP TEETH!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "उनकी जगह, एक सख़्त, चमड़े जैसा, पैड होता है।",
+   "cap": [
+    "Instead, there's a hard,",
+    "leathery DENTAL PAD."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cow mouth",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DENTAL PAD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "आगे के दाँत, सिर्फ़ नीचे के जबड़े में होते हैं।",
+   "cap": [
+    "The front teeth are only",
+    "on the BOTTOM jaw."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TOP: PAD",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BOTTOM: TEETH",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "cow grazing"
+   }
+  },
+  {
+   "hi": "गाय, जीभ से घास पकड़ती है, और फिर, काट लेती है।",
+   "cap": [
+    "A cow grabs grass with its TONGUE,",
+    "then bites it off."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cow eating grass",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TONGUE GRAB!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "बाद में, बैठकर, खाना वापस मुँह में लाकर, फिर से चबाती है, इसे जुगाली कहते हैं।",
+   "cap": [
+    "Later it brings food back up and chews again.",
+    "That's CHEWING THE CUD!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cow lying field",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CHEWING CUD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, गाय का खाना, दो राउंड में होता है! पहले पेट भरो, फिर आराम से, दोबारा चबाओ!",
+   "cap": [
+    "So a cow eats in TWO ROUNDS!",
+    "Eat first, chew again later!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ROUND 1: EAT",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ROUND 2: RE-CHEW!",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "cows pasture"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "koala tree",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "कोआला के फ़िंगरप्रिंट, इंसानों जैसे होते हैं!",
+   "cap": [
+    "KOALAS have fingerprints",
+    "almost like OURS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "koala tree",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "KOALA PRINTS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "बंदर जैसे प्राइमेट्स को छोड़कर, सिर्फ़ कोआला के ही, फ़िंगरप्रिंट होते हैं।",
+   "cap": [
+    "Besides primates, koalas are the ONLY animals",
+    "with fingerprints."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "koala hand",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ONLY NON-PRIMATE!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "नब्बे के दशक में, एक वैज्ञानिक ने पाया, कि माइक्रोस्कोप में भी, ये, इंसानों जैसे लगते हैं!",
+   "cap": [
+    "In the 1990s, a scientist found they look like ours",
+    "even under a MICROSCOPE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "fingerprint",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SAME UNDER A MICROSCOPE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "कमाल ये, कि इंसान और कोआला के, आख़िरी पूर्वज, दस करोड़ साल से भी, पहले थे।",
+   "cap": [
+    "Yet koalas and humans last shared an ancestor",
+    "over 100 MILLION years ago."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 100,
+    "top": "LAST SHARED ANCESTOR",
+    "label": "MILLION YEARS AGO",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "eucalyptus forest",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "यानी, ये फ़िंगरप्रिंट, दोनों में, अलग अलग बने! शायद, यूकेलिप्टस की, पतली टहनियाँ पकड़ने के लिए।",
+   "cap": [
+    "So the prints evolved SEPARATELY!",
+    "Maybe to grip thin eucalyptus branches."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "koala eating leaves",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BUILT TO GRIP",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगर, किसी चोरी की जगह पर, कोआला के निशान मिलें, तो डिटेक्टिव भी, चक्कर में पड़ जाए!",
+   "cap": [
+    "Koala prints at a crime scene?",
+    "Even DETECTIVES would be confused!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SUSPECT:",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "A KOALA?!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "detective magnifying glass"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "lava",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "धरती का केंद्र, लगभग सूरज की सतह जितना गर्म है!",
+   "cap": [
+    "Earth's CORE is about as hot",
+    "as the SUN'S SURFACE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "lava",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUPER HOT CORE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "धरती के अंदर, सबसे बीच में, लोहे का एक ठोस गोला है, जिसे इनर कोर कहते हैं।",
+   "cap": [
+    "Deep inside Earth is a solid ball,",
+    "the INNER CORE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "earth layers",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE INNER CORE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "दो हज़ार तेरह की एक रिसर्च के मुताबिक़, वहाँ का तापमान, करीब छह हज़ार डिग्री सेल्सियस है!",
+   "cap": [
+    "A 2013 study puts it at about",
+    "6000°C!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "6000°C",
+    "top": "INNER CORE BOUNDARY",
+    "label": "ABOUT",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "molten metal"
+   }
+  },
+  {
+   "hi": "वैज्ञानिकों ने, लोहे को हीरे के बीच दबाकर, और लेज़र से गर्म करके, ये पता लगाया।",
+   "cap": [
+    "Scientists squeezed iron between DIAMONDS",
+    "and heated it with LASERS to find out."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "laser beam",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DIAMONDS + LASERS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और सूरज की सतह? वो भी करीब, साढ़े पाँच से छह हज़ार डिग्री के आस पास है।",
+   "cap": [
+    "The Sun's surface is",
+    "about the same!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sun surface",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LIKE THE SUN!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, हम सब, एक छोटे से सूरज के ऊपर रह रहे हैं!",
+   "cap": [
+    "So we're all living on top of",
+    "a little SUN!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WE LIVE ON",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "A HIDDEN SUN!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "volcano eruption"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "ice cubes water",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "बर्फ़, पानी पर क्यों तैरती है?",
+   "cap": [
+    "Why does ICE",
+    "FLOAT on water?"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ice cubes water",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ICE FLOATS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ज़्यादातर चीज़ें, जमने पर भारी, यानी ज़्यादा घनी हो जाती हैं।",
+   "cap": [
+    "Most things get DENSER",
+    "when they freeze."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "frozen",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MOST THINGS SINK",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन पानी उल्टा है: जमने पर, बर्फ़ करीब नौ प्रतिशत कम घनी हो जाती है!",
+   "cap": [
+    "But water is the opposite: frozen, it becomes",
+    "about 9% LESS DENSE!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "9%",
+    "top": "ICE IS LESS DENSE BY",
+    "label": "ABOUT",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "iceberg"
+   }
+  },
+  {
+   "hi": "इसलिए बर्फ़, पानी के ऊपर तैरती है।",
+   "cap": [
+    "That's why ice",
+    "FLOATS on top."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ice floating lake",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FLOATS ON TOP",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और इसीलिए, झीलें ऊपर से जमती हैं, नीचे से नहीं, और नीचे पानी बचा रहता है।",
+   "cap": [
+    "And that's why lakes freeze from the TOP,",
+    "not the bottom, leaving water below."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "frozen lake winter",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TOP FREEZES FIRST",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "अगर बर्फ़ डूबती, तो झीलें नीचे से जम जातीं! शुक्र है, पानी थोड़ा अजीब है!",
+   "cap": [
+    "If ice sank, lakes would freeze from the bottom!",
+    "Thank goodness water is WEIRD!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WEIRD WATER",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "SAVES LAKES!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "lake mountains"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "ice cubes water",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "ants macro"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "MIXED",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "6 gazab facts jo sach mein sach hain! 🤯",
+  "description": "Aaj ke 6 gazab facts:\n1. Dharti par 20 quadrillion cheetiyan! 🐜\n2. Ye chooha shayad hi kabhi paani peeta hai! 🐭🏜️\n3. Gaay ke upar ke aage wale daant nahi hote! 🐄\n4. Koala ke fingerprints insaanon jaise! 🐨\n5. Dharti ka core sooraj jitna garam! 🌍🔥\n6. Barf paani par kyun tairti hai? 🧊\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Ants",
+   "#Insects",
+   "#Nature",
+   "#KangarooRat",
+   "#Desert",
+   "#Animals",
+   "#Cow",
+   "#Farm",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "165-twenty-quadrillion-ants",
+  "170-kangaroo-rat-no-water",
+  "176-cows-no-top-teeth",
+  "182-koala-fingerprints",
+  "110-earth-core-6000-degrees",
+  "112-ice-floats-9-percent"
+ ]
+}

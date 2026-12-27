@@ -1,0 +1,1059 @@
+{
+ "slug": "long-food-15",
+ "topic": "Six fact-checked facts on food, joined from Shorts: 071-coffee-beans-are-seeds; 111-chocolate-dangerous-for-dogs; 125-sunflowers-face-east; 145-why-onions-make-you-cry; 152-why-popcorn-pops; 160-strawberry-not-berry",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   40,
+   22,
+   12
+  ],
+  "bg_bottom": [
+   9,
+   5,
+   3
+  ],
+  "accent": [
+   230,
+   160,
+   110
+  ],
+  "accent2": [
+   255,
+   90,
+   90
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "National Coffee Association (About Coffee): What is coffee?",
+   "url": "https://www.aboutcoffee.org/origins/what-is-coffee/"
+  },
+  {
+   "name": "Cornell University College of Veterinary Medicine: Chocolate toxicity",
+   "url": "https://vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/chocolate-toxicity-what-should-i-do-if-my-dog-eats-chocolate"
+  },
+  {
+   "name": "UC Davis: Why sunflowers face east",
+   "url": "https://www.ucdavis.edu/curiosity/news/why-sunflowers-face-east"
+  },
+  {
+   "name": "Library of Congress, Everyday Mysteries: Why does chopping an onion make you cry?",
+   "url": "https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/"
+  },
+  {
+   "name": "USDA National Agricultural Library: How does popcorn pop?",
+   "url": "https://www.nal.usda.gov/exhibits/speccoll/exhibits/show/popcorn/how-does-popcorn-pop-"
+  },
+  {
+   "name": "Michigan State University Extension: Plant science at the dinner table, Strawberries",
+   "url": "https://www.canr.msu.edu/news/strawberries_and_the_science_behind_them"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज की प्लेट में, खाना भी है, और कुदरत भी। तो भूख लगे, तो हमें दोष मत देना!",
+   "cap": [
+    "Hello friends! Today's plate has",
+    "FOOD and NATURE.",
+    "If you get hungry, don't blame us!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "coffee beans",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "FOOD & NATURE",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "coffee beans",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "कॉफ़ी बीन असल में बीन नहीं, एक फल का बीज है!",
+   "cap": [
+    "COFFEE BEANS aren't beans,",
+    "they're SEEDS of a FRUIT!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "coffee beans",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NOT A BEAN?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "कॉफ़ी के पेड़ पर, छोटे फल लगते हैं, जिन्हें कॉफ़ी चेरी कहते हैं।",
+   "cap": [
+    "Coffee trees grow small fruits",
+    "called COFFEE CHERRIES."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "coffee cherries tree",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "COFFEE CHERRIES",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इन चेरी के अंदर, जो बीज होते हैं, वही हैं कॉफ़ी बीन।",
+   "cap": [
+    "The SEEDS inside these cherries",
+    "are the coffee beans."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "coffee harvest hands",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SEEDS INSIDE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ज़्यादातर चेरी में, दो बीज होते हैं।",
+   "cap": [
+    "Most cherries hold",
+    "TWO seeds."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 2,
+    "top": "SEEDS IN MOST",
+    "label": "COFFEE CHERRIES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "green coffee beans"
+   }
+  },
+  {
+   "hi": "और करीब पाँच प्रतिशत में, सिर्फ़ एक गोल बीज होता है, जिसे पीबेरी कहते हैं।",
+   "cap": [
+    "About 5% have just ONE round seed,",
+    "called a PEABERRY."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "5%",
+    "top": "SINGLE-SEED CHERRIES",
+    "label": "PEABERRIES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "roasted coffee",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो अगली बार कॉफ़ी पियो, तो बोलना: मैं फल का बीज पी रहा हूँ!",
+   "cap": [
+    "Next time you sip coffee, say:",
+    "I'm drinking FRUIT SEEDS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "COFFEE?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FRUIT SEED!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "coffee cup"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "dog",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "चॉकलेट, कुत्तों के लिए ज़हरीली होती है!",
+   "cap": [
+    "CHOCOLATE is toxic",
+    "to DOGS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "dog",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO CHOCOLATE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "चॉकलेट में, थियोब्रोमीन और कैफ़ीन होते हैं।",
+   "cap": [
+    "Chocolate has THEOBROMINE",
+    "and CAFFEINE."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "THEOBROMINE",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "+ CAFFEINE",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "chocolate pieces"
+   }
+  },
+  {
+   "hi": "हम इन्हें आसानी से पचा लेते हैं, लेकिन कुत्तों के शरीर में, ये बहुत देर तक रहते हैं।",
+   "cap": [
+    "We handle them fine, but in dogs",
+    "they STAY in the body much longer."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "dog sad",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DOGS CAN'T HANDLE IT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "जितनी डार्क चॉकलेट, उतना ज़्यादा ख़तरा, और कोको पाउडर सबसे ख़तरनाक।",
+   "cap": [
+    "The DARKER the chocolate, the bigger the danger.",
+    "COCOA POWDER is the worst."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cocoa powder",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DARK = DANGER",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "अगर कुत्ता गलती से चॉकलेट खा ले, तो तुरंत डॉक्टर, यानी वेट को फ़ोन करो, चाहे थोड़ी सी ही हो।",
+   "cap": [
+    "If your dog eats any, call a VET",
+    "RIGHT AWAY, even for a little."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "DOG ATE CHOCOLATE?",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "CALL A VET!",
+      "size": "big",
+      "color": "red",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "veterinarian dog"
+   }
+  },
+  {
+   "hi": "तो प्यार से, चॉकलेट नहीं, उसका अपना ट्रीट खिलाओ!",
+   "cap": [
+    "Show love with a DOG TREAT,",
+    "not chocolate!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "LOVE YOUR DOG?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NO CHOCOLATE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "happy dog treat"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "sunflower",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "बड़ा सूरजमुखी, हमेशा पूर्व की तरफ़ देखता है!",
+   "cap": [
+    "Grown-up SUNFLOWERS",
+    "always face EAST!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sunflower",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FACING EAST!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "छोटे सूरजमुखी, दिन भर, सूरज के साथ अपना सिर घुमाते हैं।",
+   "cap": [
+    "Young sunflowers turn their heads",
+    "to FOLLOW THE SUN all day."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sunflower field sun",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FOLLOWING THE SUN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन बड़े होने पर, ये घूमना बंद कर देते हैं, और सुबह के सूरज की तरफ़ टिक जाते हैं।",
+   "cap": [
+    "But when they mature, they STOP turning",
+    "and settle facing the MORNING SUN."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sunrise field",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FACING SUNRISE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "वजह? सुबह की धूप से फूल जल्दी गर्म होता है, और मधुमक्खियाँ ज़्यादा आती हैं!",
+   "cap": [
+    "Why? Morning sun WARMS the flower,",
+    "and draws MORE BEES!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bee on sunflower",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MORE BEES!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और पूर्व की तरफ़ वाले पौधों के, बीज भी बड़े और भारी निकले!",
+   "cap": [
+    "And east-facing plants made",
+    "BIGGER, HEAVIER seeds!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sunflower seeds",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BIGGER SEEDS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, सूरजमुखी भी जानता है, सुबह जल्दी उठने का फ़ायदा!",
+   "cap": [
+    "So even sunflowers know",
+    "the perks of RISING EARLY!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "EARLY RISER",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "= WINNER!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "morning sunshine"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "cutting onion",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "प्याज़ काटते वक़्त, आँसू क्यों आते हैं?",
+   "cap": [
+    "Why does cutting ONIONS",
+    "make you CRY?"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cutting onion",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ONION TEARS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "प्याज़ काटते ही, उसके अंदर से, एक एंज़ाइम निकलता है।",
+   "cap": [
+    "The moment you cut an onion,",
+    "it releases an ENZYME."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "onion slices",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "AN ENZYME",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इससे, कई केमिकल रिएक्शन होते हैं, और एक गैस बनती है।",
+   "cap": [
+    "That sets off chemical reactions",
+    "that make a GAS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "kitchen steam",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A GAS FORMS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इस गैस का नाम है, सिन प्रोपेनथियल एस ऑक्साइड! नाम ही रुला देगा!",
+   "cap": [
+    "It's called SYN-PROPANETHIAL-S-OXIDE!",
+    "The name alone could make you cry!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SYN-PROPANETHIAL",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "-S-OXIDE",
+      "size": "big",
+      "color": "white",
+      "at": 0.4,
+      "dy": 170
+     }
+    ],
+    "clip_query": "chemistry lab"
+   }
+  },
+  {
+   "hi": "ये गैस, आँखों तक पहुँचकर, आँसू की ग्रंथियों को परेशान करती है, और आँसू निकल आते हैं।",
+   "cap": [
+    "It reaches your eyes and irritates",
+    "the TEAR GLANDS, so you cry."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "eye tears",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TEARS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "तो अगली बार किचन में रोओ, तो बोलना, मैं इमोशनल नहीं, केमिकल हूँ!",
+   "cap": [
+    "Next time you cry in the kitchen, say:",
+    "it's not EMOTIONAL, it's CHEMICAL!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NOT EMOTIONAL,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "CHEMICAL!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "indian kitchen cooking"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "popcorn popping",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "पॉपकॉर्न, अंदर के पानी की वजह से फटता है!",
+   "cap": [
+    "POPCORN pops because of",
+    "WATER inside!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "popcorn popping",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "POP!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "हर मक्के के दाने में, नरम स्टार्च के अंदर, थोड़ा सा पानी छिपा होता है।",
+   "cap": [
+    "Every kernel hides a little WATER",
+    "inside soft starch."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "corn kernels",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HIDDEN WATER",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और बाहर, एक सख़्त खोल होता है।",
+   "cap": [
+    "And outside, there's a",
+    "HARD SHELL."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "corn close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HARD SHELL",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "गर्म करने पर, पानी भाप बनता है, फैलता है, और अंदर दबाव बढ़ता है।",
+   "cap": [
+    "When heated, the water turns to STEAM,",
+    "expands, and PRESSURE builds."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "STEAM +",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "PRESSURE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "steam pot"
+   }
+  },
+  {
+   "hi": "आख़िर में, खोल फट जाता है, और स्टार्च, बाहर फूल जाता है! पॉप!",
+   "cap": [
+    "Finally the shell BURSTS,",
+    "and the starch PUFFS out! POP!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "popcorn bowl",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BOOM, POPCORN!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, हर पॉपकॉर्न, एक छोटा सा, भाप वाला धमाका है!",
+   "cap": [
+    "So every popcorn is a tiny",
+    "STEAM EXPLOSION!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TINY",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "STEAM BOMB!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "cinema popcorn"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "strawberry close up",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "स्ट्रॉबेरी, असल में, बेरी नहीं है!",
+   "cap": [
+    "A STRAWBERRY",
+    "is NOT a berry!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "strawberry close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NOT A BERRY!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "बेरी कहलाने के लिए, बीज, फल के अंदर होने चाहिए।",
+   "cap": [
+    "To be a true berry,",
+    "seeds must be INSIDE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "blueberries grapes",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SEEDS INSIDE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "पर स्ट्रॉबेरी के बीज, बाहर की तरफ़ होते हैं!",
+   "cap": [
+    "But a strawberry's seeds",
+    "are on the OUTSIDE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "strawberry macro",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SEEDS OUTSIDE!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और कमाल, वैज्ञानिक, हर छोटे बीज को, एक अलग फल मानते हैं, जिसके अंदर, अपना बीज होता है!",
+   "cap": [
+    "Botanists count each tiny 'seed' as a",
+    "SEPARATE FRUIT with its own seed!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "EACH DOT =",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ONE FRUIT!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "strawberries pile"
+   }
+  },
+  {
+   "hi": "एक स्ट्रॉबेरी पर, औसतन, करीब दो सौ बीज होते हैं।",
+   "cap": [
+    "An average strawberry has",
+    "about 200 seeds."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 200,
+    "top": "SEEDS PER STRAWBERRY",
+    "label": "SEEDS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "strawberry field",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और ये, गुलाब के परिवार की है! यानी, एक स्ट्रॉबेरी खाई, तो दो सौ फल खा लिए!",
+   "cap": [
+    "And it's in the ROSE family!",
+    "Eat one strawberry, eat 200 fruits!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "1 STRAWBERRY,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "200 FRUITS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "rose flower"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "strawberry close up",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "coffee beans"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "FOOD & NATURE",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Khaane aur nature ke 6 gazab facts! 🍌",
+  "description": "Aaj ke 6 gazab facts:\n1. Coffee bean asal mein phal ka beej hai! ☕🍒\n2. Chocolate kutton ke liye zehreeli hai! 🐶🍫\n3. Bada surajmukhi hamesha poorab ki taraf! 🌻\n4. Pyaaz kaatne par aansoo kyun aate hain? 🧅😢\n5. Popcorn kyun phat-ta hai? 🍿\n6. Strawberry asal mein berry nahi hai! 🍓\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Coffee",
+   "#Food",
+   "#Plants",
+   "#Dogs",
+   "#PetCare",
+   "#Chocolate",
+   "#Sunflower",
+   "#Nature",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "071-coffee-beans-are-seeds",
+  "111-chocolate-dangerous-for-dogs",
+  "125-sunflowers-face-east",
+  "145-why-onions-make-you-cry",
+  "152-why-popcorn-pops",
+  "160-strawberry-not-berry"
+ ]
+}

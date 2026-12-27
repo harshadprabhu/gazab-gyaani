@@ -7,13 +7,18 @@ name: Daily video
 # (9,600) is the most that fits. The runs sit between quota resets (midnight Pacific).
 on:
   schedule:
-    - cron: "30 1,5,9,13,17,21 * * *"   # 07:00, 11:00, 15:00, 19:00, 23:00, 03:00 IST
+    - cron: "30 1,5,9,17,21 * * *"   # Shorts at 07:00, 11:00, 15:00, 23:00, 03:00 IST
+    - cron: "30 13 * * *"            # the long widescreen video (3.5 to 4 min) at 19:00 IST, from video/queue_long/
   workflow_dispatch:
     inputs:
       dry_run:
         description: "Only make the video (no upload, queue unchanged)"
         type: boolean
         default: true
+      long:
+        description: "Make the next long widescreen video (video/queue_long) instead of a Short"
+        type: boolean
+        default: false
       folder:
         description: "Dry run only: queue folder name to make instead of the next one"
         required: false
@@ -29,17 +34,19 @@ concurrency:
 jobs:
   make:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
       - name: Pick the next video
         id: pick
         run: |
-          NEXT=$(find video/queue -mindepth 1 -maxdepth 1 -type d | sort | head -1)
-          if [ "${{ inputs.dry_run }}" = "true" ] && [ -n "${{ inputs.folder }}" ] && [ -d "video/queue/${{ inputs.folder }}" ]; then NEXT="video/queue/${{ inputs.folder }}"; fi
-          if [ -z "$NEXT" ]; then echo "::warning::The video queue is empty. Add scripts to video/queue/."; echo "next=" >> "$GITHUB_OUTPUT"; exit 0; fi
-          echo "next=$NEXT" >> "$GITHUB_OUTPUT"; echo "Next: $NEXT"
-          echo "left=$(find video/queue -mindepth 1 -maxdepth 1 -type d | wc -l)" >> "$GITHUB_OUTPUT"
+          QD=video/queue; DONE=video/done
+          if [ "${{ github.event.schedule }}" = "30 13 * * *" ] || [ "${{ inputs.long }}" = "true" ]; then QD=video/queue_long; DONE=video/done_long; fi
+          NEXT=$(find $QD -mindepth 1 -maxdepth 1 -type d 2>/dev/null | sort | head -1)
+          if [ "${{ inputs.dry_run }}" = "true" ] && [ -n "${{ inputs.folder }}" ] && [ -d "$QD/${{ inputs.folder }}" ]; then NEXT="$QD/${{ inputs.folder }}"; fi
+          if [ -z "$NEXT" ]; then echo "::warning::The queue $QD is empty. Add scripts there."; echo "next=" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "next=$NEXT" >> "$GITHUB_OUTPUT"; echo "done=$DONE" >> "$GITHUB_OUTPUT"; echo "Next: $NEXT"
+          echo "left=$(find $QD -mindepth 1 -maxdepth 1 -type d | wc -l)" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
         if: steps.pick.outputs.next != ''
         with:
@@ -79,6 +86,8 @@ jobs:
       - name: Save the dry-run video to the dry-run branch
         if: steps.pick.outputs.next != '' && inputs.dry_run == true
         run: |
+          # GitHub refuses files over 100 MB, so a long video stays in the run's artifact only
+          if [ "$(stat -c %s out/video.mp4)" -gt 95000000 ]; then echo "Video is over 95 MB: get it from this run's dry-run-video artifact"; exit 0; fi
           cd out && git init -q && git checkout -q -b dry-run && git add -A
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Dry-run video"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" dry-run
@@ -93,15 +102,15 @@ jobs:
         if: steps.pick.outputs.next != '' && inputs.dry_run != true
         run: |
           NAME=$(basename "${{ steps.pick.outputs.next }}")
-          mkdir -p video/done
-          git mv "${{ steps.pick.outputs.next }}" "video/done/$NAME"
-          python3 - "video/done/$NAME" <<'PY'
+          DONE="${{ steps.pick.outputs.done }}"; mkdir -p "$DONE"
+          git mv "${{ steps.pick.outputs.next }}" "$DONE/$NAME"
+          python3 - "$DONE/$NAME" <<'PY'
           import json, sys, datetime
           r = json.load(open("out/upload.json")); r["uploaded_at_utc"] = datetime.datetime.utcnow().isoformat(timespec="minutes")
           json.dump(r, open(sys.argv[1] + "/uploaded.json", "w"), indent=1)
           PY
           python3 -c "import json;print('\n'.join(str(c['id']) for c in json.load(open('out/script.resolved.json')).get('clips',[])))" >> video/used_clips.txt
-          git add video/done video/used_clips.txt
+          git add "$DONE" video/used_clips.txt
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Daily video: $NAME uploaded as private"
           git push
           echo "Videos left in the queue: $(( ${{ steps.pick.outputs.left }} - 1 ))"

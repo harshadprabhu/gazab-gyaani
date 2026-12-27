@@ -1,0 +1,1023 @@
+{
+ "slug": "long-animals-17",
+ "topic": "Six fact-checked facts on animals, joined from Shorts: 074-elephant-in-the-mirror; 079-cow-one-stomach-four-parts; 083-owls-turn-heads-270; 084-polar-bears-black-skin; 087-sound-faster-in-water; 091-ganges-dolphin-is-blind",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   34,
+   30,
+   26
+  ],
+  "bg_bottom": [
+   7,
+   6,
+   5
+  ],
+  "accent": [
+   230,
+   220,
+   200
+  ],
+  "accent2": [
+   140,
+   220,
+   255
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NPR (2006): Elephants have a concept of self, study suggests",
+   "url": "https://www.npr.org/2006/10/31/6412620/elephants-have-a-concept-of-self-study-suggests"
+  },
+  {
+   "name": "Washington State University, Animal Sciences: Myth, cattle have four stomachs",
+   "url": "https://ansci.wsu.edu/2022/08/02/myth-cattle-have-four-stomachs/"
+  },
+  {
+   "name": "ScienceDaily (Johns Hopkins, 2013): Owls' head-turning ability explained",
+   "url": "https://www.sciencedaily.com/releases/2013/01/130131144102.htm"
+  },
+  {
+   "name": "Polar Bears International: Why do polar bears have black skin?",
+   "url": "https://polarbearsinternational.org/news-media/articles/why-polar-bears-have-black-skin"
+  },
+  {
+   "name": "NOAA National Ocean Service: How far does sound travel in the ocean?",
+   "url": "https://oceanservice.noaa.gov/facts/sound.html"
+  },
+  {
+   "name": "World Wildlife Fund: Ganges river dolphin",
+   "url": "https://www.worldwildlife.org/species/ganges-river-dolphin"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज जानवरों की दुनिया में, चलते हैं। ये जानवर इतने कमाल हैं, कि इनके सामने, सुपरहीरो भी, शर्मा जाएँ!",
+   "cap": [
+    "Hello friends! Into the ANIMAL world today.",
+    "These animals are so amazing,",
+    "even superheroes would feel shy!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "elephant",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "ANIMALS",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "elephant",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "हाथी, आईने में ख़ुद को पहचान सकते हैं!",
+   "cap": [
+    "ELEPHANTS can recognise themselves",
+    "in a MIRROR!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "elephant",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MIRROR TEST!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "दो हज़ार छह में, न्यूयॉर्क के एक चिड़ियाघर में, तीन हाथियों के सामने, बड़ा आईना रखा गया।",
+   "cap": [
+    "In 2006, a New York zoo put",
+    "a giant MIRROR in front of 3 elephants."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 2006,
+    "top": "ELEPHANT MIRROR TEST",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "asian elephant"
+   }
+  },
+  {
+   "hi": "एक हथिनी, हैप्पी, के सिर पर, सफ़ेद पेंट से निशान बनाया गया।",
+   "cap": [
+    "An elephant named HAPPY got",
+    "a white paint mark on her head."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "elephant head close",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A WHITE MARK",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "आईना देखकर, हैप्पी ने बार बार, सूँड से उसी निशान को छुआ!",
+   "cap": [
+    "Looking in the mirror, Happy touched that mark",
+    "again and again with her TRUNK!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 12,
+    "top": "TOUCHED THE MARK",
+    "label": "TIMES OR MORE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "elephant trunk"
+   }
+  },
+  {
+   "hi": "ये बताता है, कि वो जानती थी, आईने में वो ख़ुद है। ऐसा इंसान, चिम्पांज़ी और डॉल्फ़िन भी करते हैं।",
+   "cap": [
+    "It suggests she knew the mirror showed HERSELF.",
+    "Humans, chimps and dolphins do this too."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "chimpanzee",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SELF AWARE!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, हाथी भी सेल्फ़ी में ख़ुद को पहचान लेगा!",
+   "cap": [
+    "So an elephant would recognise",
+    "itself in a SELFIE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ELEPHANT",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "SELFIE TIME!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "elephant family"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "cow",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "आपने सुना होगा, कि गाय के चार पेट होते हैं। असल में, ऐसा नहीं है!",
+   "cap": [
+    "You've heard cows have four stomachs.",
+    "Not quite!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cow",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "4 STOMACHS?",
+    "title_at": 0.4
+   }
+  },
+  {
+   "hi": "गाय का एक ही पेट होता है, लेकिन उसके चार हिस्से होते हैं।",
+   "cap": [
+    "A cow has ONE stomach,",
+    "with FOUR compartments."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "1 STOMACH",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "4 PARTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "cows field"
+   }
+  },
+  {
+   "hi": "इनके नाम हैं: रूमेन, रेटिकुलम, ओमेसम, और एबोमेसम।",
+   "cap": [
+    "They are: RUMEN, RETICULUM,",
+    "OMASUM and ABOMASUM."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 4,
+    "top": "ONE STOMACH",
+    "label": "COMPARTMENTS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "cow grazing"
+   }
+  },
+  {
+   "hi": "इनमें सबसे बड़ा है रूमेन, जहाँ खाया हुआ चारा, जमा होता है।",
+   "cap": [
+    "The biggest is the RUMEN,",
+    "where eaten food is STORED."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "hay cattle",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE RUMEN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और गाय जुगाली करती है, यानी खाना दोबारा मुँह में लाकर, फिर से चबाती है।",
+   "cap": [
+    "And cows CHEW THE CUD,",
+    "bringing food back up to chew again."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cow chewing",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CHEWING THE CUD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, गाय एक ही खाना, दो बार एन्जॉय करती है!",
+   "cap": [
+    "So a cow enjoys the same meal",
+    "TWICE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ONE MEAL,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "TWO CHEWS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "cow close up"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "owl",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "उल्लू अपना सिर, दो सौ सत्तर डिग्री तक घुमा सकता है!",
+   "cap": [
+    "OWLS can turn their heads",
+    "270 DEGREES!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "owl",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "270°?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "यानी, लगभग पीछे देखकर, फिर भी आगे तक!",
+   "cap": [
+    "That's almost all the way",
+    "AROUND!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 270,
+    "top": "HEAD TURN",
+    "label": "DEGREES EACH WAY",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "owl turning head"
+   }
+  },
+  {
+   "hi": "हम ऐसा करें, तो गर्दन की नसें ख़तरे में पड़ जाएँ।",
+   "cap": [
+    "If WE tried that,",
+    "our neck blood vessels could get hurt."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "person neck stretch",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DON'T TRY THIS!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन उल्लू के जबड़े के नीचे, ख़ून जमा करने वाली ख़ास थैलियाँ होती हैं।",
+   "cap": [
+    "But owls have special BLOOD RESERVOIRS",
+    "under the jaw."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "owl close up eyes",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BLOOD RESERVOIRS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और गर्दन की हड्डियों में, नसों के लिए, बड़े बड़े छेद होते हैं, ताकि वो आराम से मुड़ सकें।",
+   "cap": [
+    "And the neck bones have BIG HOLES",
+    "so the arteries can move freely."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "owl flying night",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ROOMY NECK BONES",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो उल्लू से मत पूछो, पीछे कौन है, वो ख़ुद देख लेगा!",
+   "cap": [
+    "Don't tell an owl who's behind it,",
+    "it'll LOOK for itself!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WHO'S BEHIND?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "OWL KNOWS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "snowy owl"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "polar bear",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ध्रुवीय भालू की त्वचा, काली होती है!",
+   "cap": [
+    "POLAR BEARS have",
+    "BLACK SKIN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "polar bear",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BLACK SKIN?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "सफ़ेद फ़र के नीचे, उसकी त्वचा काली होती है।",
+   "cap": [
+    "Under that white fur,",
+    "the skin is BLACK."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WHITE FUR,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BLACK SKIN!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "polar bear snow"
+   }
+  },
+  {
+   "hi": "मज़ेदार बात, बच्चे गुलाबी त्वचा के साथ पैदा होते हैं, जो तीन चार महीने में काली हो जाती है।",
+   "cap": [
+    "Fun part: cubs are born with PINK skin",
+    "that turns black at 3 to 4 months."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 4,
+    "top": "SKIN TURNS BLACK BY",
+    "label": "MONTHS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "polar bear cub"
+   }
+  },
+  {
+   "hi": "काली त्वचा शायद, धूप की गर्मी सोखने में मदद करती है।",
+   "cap": [
+    "Dark skin may help",
+    "ABSORB the sun's heat."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "arctic sun ice",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SOAKS UP HEAT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और बर्फ़ से टकराकर आने वाली, तेज़ यूवी धूप से भी बचाती है।",
+   "cap": [
+    "And protect against strong UV light",
+    "bouncing off SNOW and ICE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ice sea arctic",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "UV SHIELD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, भालू ने ऊपर सफ़ेद जैकेट, और अंदर काली बनियान पहन रखी है!",
+   "cap": [
+    "So the bear wears a WHITE JACKET",
+    "over a BLACK VEST!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WHITE JACKET,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BLACK VEST!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "polar bear walking"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "underwater ocean",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "आवाज़, पानी में, हवा से चार गुना से भी तेज़ चलती है!",
+   "cap": [
+    "SOUND travels over 4 TIMES faster",
+    "in WATER than in air!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "underwater ocean",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FASTER UNDERWATER!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "हवा में आवाज़, करीब तीन सौ चालीस मीटर प्रति सेकंड चलती है।",
+   "cap": [
+    "In air, sound moves about",
+    "340 METRES per second."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 340,
+    "top": "SOUND IN AIR",
+    "label": "METRES / SECOND",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "sky clouds"
+   }
+  },
+  {
+   "hi": "लेकिन पानी में, करीब पंद्रह सौ मीटर प्रति सेकंड!",
+   "cap": [
+    "But in water, about",
+    "1,500 METRES per second!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "1,500",
+    "top": "SOUND IN WATER",
+    "label": "METRES / SECOND",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "deep sea",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "यानी, करीब चार दशमलव चार गुना तेज़!",
+   "cap": [
+    "That's roughly",
+    "4.4 TIMES FASTER!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "4.4x",
+    "top": "FASTER IN WATER",
+    "label": "THAN AIR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "waves splash"
+   }
+  },
+  {
+   "hi": "और समुद्र में, आवाज़ बहुत दूर दूर तक पहुँच सकती है।",
+   "cap": [
+    "And in the ocean,",
+    "sound can travel VERY FAR."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "whale",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IT TRAVELS FAR",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो स्विमिंग पूल में, कोई चिल्लाए, तो पानी के अंदर जल्दी सुनाई देगा!",
+   "cap": [
+    "So in a pool, a shout reaches you",
+    "FASTER underwater!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "POOL SHOUT?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "HEARD FAST!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "swimming pool"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "river dolphin",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "गंगा की डॉल्फ़िन, लगभग देख नहीं सकती!",
+   "cap": [
+    "The GANGES RIVER DOLPHIN",
+    "is essentially BLIND!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "river dolphin",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A BLIND DOLPHIN?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये भारत का राष्ट्रीय जलीय जीव है, दो हज़ार नौ से।",
+   "cap": [
+    "It's India's NATIONAL AQUATIC ANIMAL,",
+    "since 2009."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 2009,
+    "top": "NATIONAL AQUATIC ANIMAL",
+    "label": "SINCE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "ganges river"
+   }
+  },
+  {
+   "hi": "ये देखकर नहीं, आवाज़ से शिकार करती है।",
+   "cap": [
+    "It hunts not by sight,",
+    "but by SOUND."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "murky river water",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HUNTS BY SOUND",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये ऐसी आवाज़ें निकालती है, जो हम नहीं सुन सकते, और उनकी गूँज से मछली ढूँढती है।",
+   "cap": [
+    "It sends out ULTRASONIC sounds and uses the ECHOES",
+    "to find fish."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "fish underwater river",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ECHO HUNTER",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन ये ख़तरे में है, अब सिर्फ़ करीब साढ़े तीन से पाँच हज़ार बची हैं।",
+   "cap": [
+    "But it's ENDANGERED, with only about",
+    "3,500 to 5,000 left."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "5,000",
+    "top": "ONLY ABOUT",
+    "label": "LEFT (OR FEWER)",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "river sunset india"
+   }
+  },
+  {
+   "hi": "तो गंगा को साफ़ रखो, ये हमारी डॉल्फ़िन का घर है!",
+   "cap": [
+    "So keep the Ganga CLEAN,",
+    "it's our dolphin's HOME!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "CLEAN GANGA,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "HAPPY DOLPHIN!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "river boat india"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "river dolphin",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "elephant"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "ANIMALS",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Janwaron ke 6 gazab facts! 🐾",
+  "description": "Aaj ke 6 gazab facts:\n1. Haathi aaine mein khud ko pehchanta hai! 🐘🪞\n2. Gaay ke 4 pet nahi hote! 🐄\n3. Ullu sir 270 degree ghuma sakta hai! 🦉\n4. Polar bear ki skin kaali hoti hai! 🐻‍❄️\n5. Awaaz paani mein 4 guna tez chalti hai! 🌊🔊\n6. Ganga ki dolphin lagbhag andhi hai! 🐬\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Elephant",
+   "#Animals",
+   "#Science",
+   "#Cow",
+   "#Myth",
+   "#Owl",
+   "#Birds",
+   "#PolarBear",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "074-elephant-in-the-mirror",
+  "079-cow-one-stomach-four-parts",
+  "083-owls-turn-heads-270",
+  "084-polar-bears-black-skin",
+  "087-sound-faster-in-water",
+  "091-ganges-dolphin-is-blind"
+ ]
+}

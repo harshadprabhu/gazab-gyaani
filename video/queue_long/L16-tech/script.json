@@ -1,0 +1,1038 @@
+{
+ "slug": "long-tech-16",
+ "topic": "Six fact-checked facts on tech, joined from Shorts: 073-email-and-the-at-sign; 078-statue-of-liberty-was-brown; 082-first-photo-took-days; 086-bubble-wrap-was-wallpaper; 089-great-pyramid-tallest-4000-years; 094-first-youtube-video-zoo",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   16,
+   26,
+   44
+  ],
+  "bg_bottom": [
+   3,
+   5,
+   10
+  ],
+  "accent": [
+   140,
+   200,
+   255
+  ],
+  "accent2": [
+   255,
+   200,
+   110
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NPR: In memoriam, Ray Tomlinson, who put the @ sign in your email",
+   "url": "https://www.npr.org/sections/alltechconsidered/2016/03/07/469492182/in-memoriam-ray-tomlinson-who-put-the-sign-in-your-email"
+  },
+  {
+   "name": "History.com: Why is the Statue of Liberty green?",
+   "url": "https://www.history.com/news/statue-of-liberty-green-color-change"
+  },
+  {
+   "name": "Harry Ransom Center, University of Texas at Austin: The Niépce Heliograph",
+   "url": "https://www.hrc.utexas.edu/niepce-heliograph/"
+  },
+  {
+   "name": "Smithsonian Magazine: The accidental invention of Bubble Wrap",
+   "url": "https://www.smithsonianmag.com/innovation/accidental-invention-bubble-wrap-180971325/"
+  },
+  {
+   "name": "Smithsonian Magazine: Race to the sky, the world's tallest buildings",
+   "url": "https://www.smithsonianmag.com/innovation/race-to-the-sky-the-worlds-tallest-buildings-180983131/"
+  },
+  {
+   "name": "NBC News: 20 years ago, an 18-second video recorded at the San Diego Zoo launched YouTube",
+   "url": "https://www.nbcwashington.com/news/national-international/20-years-ago-an-18-second-video-recorded-at-the-san-diego-zoo-launched-youtube/3898015/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज हम, टाइम मशीन में बैठकर, उन चीज़ों की कहानी सुनेंगे, जिन्हें हम, रोज़ बिना सोचे, इस्तेमाल करते हैं!",
+   "cap": [
+    "Hello friends! Hop into our TIME MACHINE",
+    "for the stories behind things",
+    "we use every day without thinking!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "email laptop",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "INVENTIONS",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "email laptop",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ईमेल में ऐट का निशान, कहाँ से आया?",
+   "cap": [
+    "Where did the @ in",
+    "EMAIL come from?"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "email laptop",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WHY @?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "उन्नीस सौ इकहत्तर में, इंजीनियर रे टॉमलिंसन ने, पहला नेटवर्क ईमेल भेजा।",
+   "cap": [
+    "In 1971, engineer RAY TOMLINSON",
+    "sent the first network email."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1971,
+    "top": "FIRST NETWORK EMAIL",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "vintage computer"
+   }
+  },
+  {
+   "hi": "मज़े की बात, दोनों कंप्यूटर, उसी कमरे में थे, बस करीब दस फ़ुट दूर!",
+   "cap": [
+    "Funny part: both computers were in the SAME ROOM,",
+    "about 10 feet apart!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "old office computers",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SAME ROOM!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "उन्हें यूज़र का नाम, और कंप्यूटर का नाम, अलग करने के लिए, एक निशान चाहिए था।",
+   "cap": [
+    "He needed a symbol to separate",
+    "the USER from the MACHINE."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "USER",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "@ MACHINE",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "keyboard typing"
+   }
+  },
+  {
+   "hi": "उन्होंने चुना ऐट, क्योंकि ये कीबोर्ड पर, अकेला प्रीपोज़िशन था!",
+   "cap": [
+    "He picked @, calling it the ONLY PREPOSITION",
+    "on the keyboard!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "@",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "= 'AT'",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "keyboard close up"
+   }
+  },
+  {
+   "hi": "और पहला ईमेल क्या था? उन्हें ख़ुद याद नहीं, बोले, बिल्कुल भूलने लायक था!",
+   "cap": [
+    "What did the first email say? He didn't remember.",
+    "He said it was COMPLETELY FORGETTABLE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "FIRST EMAIL?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FORGOTTEN!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "inbox notification"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "statue of liberty",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "स्टैच्यू ऑफ़ लिबर्टी, पहले हरी नहीं थी!",
+   "cap": [
+    "The STATUE OF LIBERTY",
+    "wasn't always GREEN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "statue of liberty",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NOT GREEN?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "अठारह सौ छियासी में, जब इसका उद्घाटन हुआ, ये ताँबे के रंग की चमकदार भूरी थी।",
+   "cap": [
+    "When it was unveiled in 1886, its copper skin",
+    "was a shiny reddish BROWN."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1886,
+    "top": "UNVEILED",
+    "label": "SHINY BROWN COPPER",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "copper metal"
+   }
+  },
+  {
+   "hi": "फिर हवा, समुद्र के खारे पानी और प्रदूषण से, ताँबे पर हरी परत जमने लगी।",
+   "cap": [
+    "Then AIR, SALT WATER and POLLUTION",
+    "formed a GREEN coating on the copper."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ocean harbor new york",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "AIR + SALT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और करीब उन्नीस सौ बीस तक, पूरी मूर्ति हरी हो गई!",
+   "cap": [
+    "By around 1920,",
+    "the whole statue was GREEN!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1920,
+    "top": "FULLY GREEN BY ABOUT",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "green statue",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "ये हरी परत, असल में, अंदर के धातु को बचाती है।",
+   "cap": [
+    "This green layer actually",
+    "PROTECTS the metal underneath."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "statue of liberty close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A PROTECTIVE COAT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार पुराना ताँबे का बर्तन हरा दिखे, तो बोलना: लिबर्टी लुक!",
+   "cap": [
+    "Next time an old copper pot turns green,",
+    "call it the LIBERTY LOOK!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "GREEN COPPER?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "LIBERTY LOOK!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "copper pot"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "vintage camera",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "सबसे पुरानी बची हुई फ़ोटो खींचने में, कई दिन लगे थे!",
+   "cap": [
+    "The oldest surviving camera PHOTO",
+    "took SEVERAL DAYS to make!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "vintage camera",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DAYS FOR ONE PHOTO?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये फ़ोटो, फ़्रांस के निसेफ़ोर नीप्स ने, अठारह सौ सत्ताईस में खींची।",
+   "cap": [
+    "It was made by France's NICÉPHORE NIÉPCE",
+    "in 1827."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1827,
+    "top": "OLDEST SURVIVING PHOTO",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "old house window"
+   }
+  },
+  {
+   "hi": "इसमें दिखता है, उनकी खिड़की से बाहर का नज़ारा: आँगन, इमारतें और पेड़।",
+   "cap": [
+    "It shows the view from his window:",
+    "a courtyard, buildings and trees."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "countryside rooftops",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "VIEW FROM A WINDOW",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसके लिए, एक धातु की प्लेट को, कई दिन तक धूप में रखना पड़ा!",
+   "cap": [
+    "A coated metal plate had to sit in",
+    "SUNLIGHT for SEVERAL DAYS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sunlight window",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DAYS IN THE SUN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "आज ये फ़ोटो, अमेरिका की टेक्सस यूनिवर्सिटी के, एक म्यूज़ियम में रखी है।",
+   "cap": [
+    "Today it's kept at a museum",
+    "at the University of Texas."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "museum gallery",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IN A MUSEUM",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और हम? एक सेल्फ़ी में ज़रा सा देर हो, तो फ़ोन बदलने की सोचते हैं!",
+   "cap": [
+    "And us? A selfie takes ONE second too long",
+    "and we want a new phone!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "1827: DAYS",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "TODAY: 1 CLICK!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "smartphone selfie"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "bubble wrap",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "बबल रैप, असल में, दीवार का वॉलपेपर बनने वाला था!",
+   "cap": [
+    "BUBBLE WRAP was meant to be",
+    "WALLPAPER!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bubble wrap",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WALLPAPER?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "उन्नीस सौ सत्तावन में, दो इंजीनियर, उभरे हुए डिज़ाइन वाला वॉलपेपर बना रहे थे।",
+   "cap": [
+    "In 1957, two engineers were trying",
+    "to make TEXTURED WALLPAPER."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1957,
+    "top": "THE ACCIDENT",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "wallpaper texture"
+   }
+  },
+  {
+   "hi": "लेकिन प्लास्टिक की दो परतों के बीच, हवा के बुलबुले फँस गए!",
+   "cap": [
+    "Instead, AIR BUBBLES got trapped",
+    "between two plastic sheets!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "plastic sheet",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "OOPS, BUBBLES!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "फिर उन्होंने इसे, ग्रीनहाउस की गर्मी रोकने के लिए आज़माया, पर वो भी नहीं चला।",
+   "cap": [
+    "They tried it as GREENHOUSE insulation,",
+    "that didn't work either."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "greenhouse",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FAIL #2",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "आख़िर में, कंप्यूटर कंपनी आईबीएम ने, अपने कंप्यूटर भेजने के लिए, इसे इस्तेमाल किया!",
+   "cap": [
+    "Finally, IBM used it to ship",
+    "its COMPUTERS safely!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "computer shipping box",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IBM SAVES IT!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और आज, पैकिंग के बाद, हम सबका फ़ेवरेट काम: पॉप पॉप पॉप!",
+   "cap": [
+    "And today, everyone's favourite job:",
+    "POP POP POP!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "POP!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "POP! POP!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "popping bubble wrap"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "pyramids giza",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "मिस्र का महान पिरामिड, लगभग चार हज़ार साल तक, दुनिया की सबसे ऊँची इमारत रहा!",
+   "cap": [
+    "The GREAT PYRAMID was the world's tallest building",
+    "for almost 4,000 YEARS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "pyramids giza",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "4,000 YEARS ON TOP!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये बना था, ईसा पूर्व करीब पच्चीस सौ पचास में।",
+   "cap": [
+    "It was built around",
+    "2550 BC."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2550 BC",
+    "top": "BUILT AROUND",
+    "label": "THE GREAT PYRAMID",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "desert pyramid"
+   }
+  },
+  {
+   "hi": "शुरू में इसकी ऊँचाई, करीब चार सौ इक्यासी फ़ुट थी।",
+   "cap": [
+    "Its original height was about",
+    "481 FEET."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 481,
+    "top": "ORIGINAL HEIGHT",
+    "label": "FEET",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "pyramid stone blocks"
+   }
+  },
+  {
+   "hi": "और ये रिकॉर्ड टूटा, तेरह सौ ग्यारह में, जब इंग्लैंड का लिंकन कैथेड्रल, इससे ऊँचा बना।",
+   "cap": [
+    "The record fell in 1311, when England's",
+    "LINCOLN CATHEDRAL rose higher."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1311,
+    "top": "RECORD BROKEN",
+    "label": "LINCOLN CATHEDRAL",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "gothic cathedral",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "सोचिए, लगभग चार हज़ार साल तक, कोई इसे हरा नहीं पाया!",
+   "cap": [
+    "Imagine: almost 4,000 years",
+    "with NO ONE beating it!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sphinx egypt",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "UNBEATEN!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "आज की इमारतें, सौ साल भी, नंबर वन नहीं रह पातीं!",
+   "cap": [
+    "Today's skyscrapers can't stay number one",
+    "even for 100 YEARS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "PYRAMID:",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "STILL A LEGEND!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "skyscrapers city"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "elephants zoo",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "यूट्यूब का पहला वीडियो, सिर्फ़ अठारह सेकंड का था!",
+   "cap": [
+    "The FIRST YouTube video was",
+    "just 18 SECONDS long!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "elephants zoo",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FIRST VIDEO EVER",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम था, मी एट द ज़ू, यानी मैं चिड़ियाघर में।",
+   "cap": [
+    "It was called",
+    "'ME AT THE ZOO'."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "'ME AT",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "THE ZOO'",
+      "size": "big",
+      "color": "accent",
+      "at": 0.4,
+      "dy": 180
+     }
+    ],
+    "clip_query": "zoo entrance"
+   }
+  },
+  {
+   "hi": "इसे, यूट्यूब के को फ़ाउंडर, जावेद करीम ने, तेईस अप्रैल, दो हज़ार पाँच को अपलोड किया।",
+   "cap": [
+    "Co-founder JAWED KARIM uploaded it",
+    "on 23 APRIL 2005."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 2005,
+    "top": "FIRST UPLOAD",
+    "label": "23 APRIL",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "laptop upload"
+   }
+  },
+  {
+   "hi": "वीडियो में बस हाथी थे, और उनकी लंबी सूँड की बात!",
+   "cap": [
+    "The video just showed ELEPHANTS,",
+    "and talked about their long TRUNKS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "elephant trunk",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LONG TRUNKS!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और आज, हर दिन, अनगिनत वीडियो अपलोड होते हैं।",
+   "cap": [
+    "And today, countless videos",
+    "go up EVERY DAY."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 18,
+    "top": "THE FIRST VIDEO",
+    "label": "SECONDS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "video editing",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो अपना पहला वीडियो छोटा लगे, तो याद रखना, यूट्यूब भी अठारह सेकंड से शुरू हुआ!",
+   "cap": [
+    "If your first video feels small,",
+    "remember YouTube began with 18 SECONDS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "START SMALL,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "DREAM BIG!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "camera recording"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "elephants zoo",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "email laptop"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "INVENTIONS",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Inventions aur history ke 6 gazab facts! 💡",
+  "description": "Aaj ke 6 gazab facts:\n1. Email mein @ kahan se aaya? 📧\n2. Statue of Liberty pehle bhoori thi! 🗽\n3. Sabse purani photo mein kai din lage! 📷\n4. Bubble wrap pehle wallpaper tha! 🫧\n5. Pyramid 4000 saal tak sabse ooncha raha! 🏜️\n6. YouTube ka pehla video sirf 18 second ka! ▶️\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Email",
+   "#Technology",
+   "#Internet",
+   "#StatueOfLiberty",
+   "#Chemistry",
+   "#History",
+   "#Photography",
+   "#Camera",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "073-email-and-the-at-sign",
+  "078-statue-of-liberty-was-brown",
+  "082-first-photo-took-days",
+  "086-bubble-wrap-was-wallpaper",
+  "089-great-pyramid-tallest-4000-years",
+  "094-first-youtube-video-zoo"
+ ]
+}

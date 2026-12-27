@@ -1,0 +1,1035 @@
+{
+ "slug": "long-space-10",
+ "topic": "Six fact-checked facts on space, joined from Shorts: 035-water-bears-survive-space; 037-neptune-found-by-math; 045-day-was-18-hours; 048-no-sound-in-space; 057-pluto-half-width-of-us; 060-mars-blue-sunset",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   14,
+   30,
+   40
+  ],
+  "bg_bottom": [
+   3,
+   6,
+   9
+  ],
+  "accent": [
+   140,
+   230,
+   200
+  ],
+  "accent2": [
+   255,
+   200,
+   120
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "European Space Agency: Tiny animals survive exposure to space",
+   "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space"
+  },
+  {
+   "name": "NASA: 175 years ago, astronomers discover Neptune, the eighth planet",
+   "url": "https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet"
+  },
+  {
+   "name": "University of Wisconsin-Madison: Thank the moon for Earth's lengthening day",
+   "url": "https://news.wisc.edu/thank-the-moon-for-earths-lengthening-day"
+  },
+  {
+   "name": "Smithsonian National Air and Space Museum: How does sound travel in space?",
+   "url": "https://howthingsfly.si.edu/ask-an-explainer/how-does-sound-travel-space"
+  },
+  {
+   "name": "NASA Science: Pluto facts",
+   "url": "https://science.nasa.gov/dwarf-planets/pluto/facts"
+  },
+  {
+   "name": "NASA JPL: NASA's Curiosity rover views serene sundown on Mars",
+   "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-rover-views-serene-sundown-on-mars/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज हम चलेंगे, अंतरिक्ष की सैर पर। सीट बेल्ट बाँध लो, क्योंकि ये छह फ़ैक्ट्स, आपका दिमाग़, ग्रहों की तरह घुमा देंगे!",
+   "cap": [
+    "Hello friends! Today we're off to SPACE.",
+    "Seat belts on! These 6 facts",
+    "will spin your brain like a planet!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "microscope",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "SPACE",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "microscope",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "एक छोटा सा जीव, अंतरिक्ष में भी ज़िंदा बच गया!",
+   "cap": [
+    "A tiny animal SURVIVED",
+    "in OPEN SPACE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "microscope",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SPACE SURVIVOR!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम है टार्डिग्रेड, जिसे वॉटर बेयर, यानी पानी का भालू भी कहते हैं।",
+   "cap": [
+    "It's called a TARDIGRADE,",
+    "nicknamed the WATER BEAR."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TARDIGRADE",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "= WATER BEAR",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "moss water drops"
+   }
+  },
+  {
+   "hi": "सबसे बड़ा टार्डिग्रेड भी, बस एक मिलीमीटर से थोड़ा ज़्यादा लंबा होता है।",
+   "cap": [
+    "Even the biggest one is",
+    "just over 1 MILLIMETRE long."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1,
+    "top": "BIGGEST ONE: JUST OVER",
+    "label": "MILLIMETRE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "moss macro"
+   }
+  },
+  {
+   "hi": "दो हज़ार सात में, यूरोप की स्पेस एजेंसी ने, करीब तीन हज़ार टार्डिग्रेड, बारह दिन के लिए अंतरिक्ष में भेजे।",
+   "cap": [
+    "In 2007, Europe's space agency sent",
+    "about 3,000 of them to space for 12 DAYS."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 12,
+    "top": "DAYS IN SPACE",
+    "label": "ABOUT 3,000 WATER BEARS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "rocket launch"
+   }
+  },
+  {
+   "hi": "और ये, अंतरिक्ष के ख़ाली वैक्यूम और रेडिएशन को झेल गए!",
+   "cap": [
+    "And they handled the VACUUM",
+    "and the RADIATION of space!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "earth from orbit",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO PROBLEM!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मतलब, ये छोटू, सुपरहीरो से कम नहीं!",
+   "cap": [
+    "So this tiny guy",
+    "is a real SUPERHERO!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TINY BODY,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "SUPERHERO!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "moss forest"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "neptune planet",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नेपच्यून ग्रह, दूरबीन से पहले गणित से मिला था!",
+   "cap": [
+    "NEPTUNE was found with",
+    "MATHS before a telescope!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "neptune planet",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FOUND BY MATHS?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "वैज्ञानिकों ने देखा, कि यूरेनस ग्रह अपने रास्ते पर, थोड़ा अजीब तरीके से चल रहा था।",
+   "cap": [
+    "Scientists noticed URANUS",
+    "wasn't moving quite as expected."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "planet orbit",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SOMETHING'S OFF",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "उन्होंने सोचा, कोई और ग्रह, उसे अपनी तरफ़ खींच रहा है।",
+   "cap": [
+    "They guessed another planet",
+    "was PULLING on it."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "gravity space",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A HIDDEN PLANET?",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "फ्रांस के ले वेरिए ने, गणित से हिसाब लगाया, कि वो ग्रह कहाँ होना चाहिए।",
+   "cap": [
+    "France's LE VERRIER used maths",
+    "to work out WHERE it should be."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "PEN + PAPER",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "= NEW PLANET",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "math equations"
+   }
+  },
+  {
+   "hi": "फिर तेईस सितंबर, अठारह सौ छियालीस को, जर्मनी के गाले ने दूरबीन घुमाई, और ग्रह, अंदाज़े से बस एक डिग्री दूर मिला!",
+   "cap": [
+    "On 23 September 1846, Germany's GALLE looked,",
+    "and found it just 1 DEGREE from the prediction!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1846,
+    "top": "NEPTUNE SPOTTED",
+    "label": "23 SEPTEMBER",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "telescope night"
+   }
+  },
+  {
+   "hi": "तो जो बोलते हैं गणित किस काम का, उन्हें नेपच्यून दिखा दो!",
+   "cap": [
+    "To anyone asking what maths is good for,",
+    "show them NEPTUNE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MATHS IS USELESS?",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ASK NEPTUNE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "starry sky"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "earth rotating space",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "एक ज़माने में, धरती का एक दिन सिर्फ़ अठारह घंटे का था!",
+   "cap": [
+    "An Earth day was once just",
+    "18 HOURS long!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "earth rotating space",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "18-HOUR DAYS?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये बात है करीब एक सौ चालीस करोड़ साल पहले की।",
+   "cap": [
+    "That was about",
+    "1.4 BILLION years ago."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "1.4",
+    "top": "BILLION YEARS AGO",
+    "label": "THE 18-HOUR DAY",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "ancient earth volcano"
+   }
+  },
+  {
+   "hi": "तब चाँद, धरती के ज़्यादा पास था, इसलिए धरती तेज़ी से घूमती थी।",
+   "cap": [
+    "The MOON was closer then,",
+    "so Earth SPUN FASTER."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "full moon",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MOON WAS CLOSER",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "अब चाँद धीरे धीरे दूर जा रहा है, और धरती का घूमना धीमा हो रहा है।",
+   "cap": [
+    "Now the Moon is slowly drifting away,",
+    "and Earth's spin is SLOWING."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moon night sky",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DRIFTING AWAY",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "जैसे स्केटिंग करने वाला, हाथ फैलाए, तो धीमा घूमने लगता है।",
+   "cap": [
+    "Like a figure skater who spins slower",
+    "when they STRETCH OUT their arms."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "figure skating spin",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LIKE A SKATER",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "तो जिसे भी दिन छोटा लगता है, उसे बताओ, पहले तो और छोटा था!",
+   "cap": [
+    "If your day feels too short,",
+    "it used to be EVEN SHORTER!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "DAY TOO SHORT?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "IT WAS 18 HRS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "clock time"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "space stars",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "अंतरिक्ष में, कोई आवाज़ नहीं होती!",
+   "cap": [
+    "In SPACE, there is",
+    "NO SOUND!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "space stars",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TOTAL SILENCE",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "आवाज़ को चलने के लिए, हवा या पानी जैसी कोई चीज़ चाहिए।",
+   "cap": [
+    "Sound needs something to travel through,",
+    "like AIR or WATER."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sound waves speaker",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SOUND NEEDS AIR",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "आवाज़, असल में, कणों का कंपन है, जो एक से दूसरे तक जाता है।",
+   "cap": [
+    "Sound is really molecules VIBRATING",
+    "and passing it along."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "guitar string vibrating",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "VIBRATIONS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन अंतरिक्ष लगभग ख़ाली है, वहाँ ये कण होते ही नहीं।",
+   "cap": [
+    "But space is almost EMPTY,",
+    "there are hardly any molecules."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SPACE =",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "VACUUM",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "dark space nebula"
+   }
+  },
+  {
+   "hi": "इसलिए, बड़े से बड़ा धमाका भी, वहाँ सुनाई नहीं देगा!",
+   "cap": [
+    "So even a HUGE explosion",
+    "would make NO sound there!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "explosion",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BOOM? NOPE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "तो फ़िल्मों में जो अंतरिक्ष के धमाके सुनते हो, वो सब फ़िल्मी है!",
+   "cap": [
+    "Those space explosions in movies?",
+    "Pure FILMY sound effects!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MOVIE BOOMS?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ALL FAKE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "cinema audience"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "pluto planet",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "प्लूटो, अमेरिका की आधी चौड़ाई जितना ही है!",
+   "cap": [
+    "PLUTO is only about half",
+    "as wide as the USA!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "pluto planet",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TINY PLUTO",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "प्लूटो का व्यास, करीब तेईस सौ सतहत्तर किलोमीटर है।",
+   "cap": [
+    "Pluto is about",
+    "2,377 KM across."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2,377",
+    "top": "PLUTO'S WIDTH",
+    "label": "KILOMETRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "dwarf planet space"
+   }
+  },
+  {
+   "hi": "उन्नीस सौ तीस में मिला, और सालों तक, नौवाँ ग्रह कहलाया।",
+   "cap": [
+    "Found in 1930, it was called",
+    "the NINTH PLANET for years."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1930,
+    "top": "PLUTO DISCOVERED",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "telescope observatory"
+   }
+  },
+  {
+   "hi": "फिर दो हज़ार छह में, इसे बौना ग्रह यानी ड्वार्फ़ प्लैनेट बना दिया गया।",
+   "cap": [
+    "Then in 2006 it was renamed",
+    "a DWARF PLANET."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 2006,
+    "top": "BECAME A DWARF PLANET",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "solar system",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और सूरज का एक चक्कर लगाने में, इसे करीब दो सौ अड़तालीस साल लगते हैं!",
+   "cap": [
+    "And one trip around the Sun takes about",
+    "248 EARTH YEARS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 248,
+    "top": "ONE PLUTO YEAR",
+    "label": "EARTH YEARS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "sun from space"
+   }
+  },
+  {
+   "hi": "मतलब, प्लूटो पर, किसी का पहला बर्थडे भी नहीं आता!",
+   "cap": [
+    "So on Pluto, nobody would live",
+    "to their FIRST BIRTHDAY!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "FIRST BIRTHDAY?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "IN 248 YEARS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "birthday party"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "mars planet",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "लाल ग्रह मंगल पर, सूर्यास्त नीला होता है!",
+   "cap": [
+    "On the RED planet,",
+    "SUNSETS are BLUE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "mars planet",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BLUE SUNSET?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "धरती पर सूर्यास्त, लाल और नारंगी दिखता है।",
+   "cap": [
+    "On Earth, sunsets look",
+    "RED and ORANGE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "orange sunset",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "EARTH: ORANGE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन मंगल पर, सूरज के आस पास, नीली रोशनी दिखती है!",
+   "cap": [
+    "But on Mars, the light around the Sun",
+    "glows BLUE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "blue sky dusk",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MARS: BLUE!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "वजह है, वहाँ की बहुत बारीक धूल, जो नीली रोशनी को, सूरज की दिशा के पास ही रखती है।",
+   "cap": [
+    "The reason: very fine DUST keeps blue light",
+    "close to the Sun's direction."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "desert dust storm",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FINE DUST",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "नासा के क्यूरियोसिटी रोवर ने, पंद्रह अप्रैल, दो हज़ार पंद्रह को, ऐसा सूर्यास्त रिकॉर्ड किया।",
+   "cap": [
+    "NASA's CURIOSITY rover recorded one",
+    "on 15 APRIL 2015."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 2015,
+    "top": "CURIOSITY FILMED IT",
+    "label": "15 APRIL",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "rover desert"
+   }
+  },
+  {
+   "hi": "मतलब, मंगल पर शाम की चाय, नीले माहौल में!",
+   "cap": [
+    "So evening chai on Mars",
+    "comes with a BLUE view!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "EVENING CHAI",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BLUE SKY!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "tea cup sunset"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "mars planet",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "microscope"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "SPACE",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Space ke 6 gazab facts jo dimaag ghuma denge! 🪐",
+  "description": "Aaj ke 6 gazab facts:\n1. Ye chhota jeev space mein bhi bach gaya! 🐻🚀\n2. Neptune grah ganit se mila tha! 🔭🧮\n3. Pehle din sirf 18 ghante ka tha! 🌍🌙\n4. Space mein koi awaaz nahi hoti! 🔇🚀\n5. Pluto America ki aadhi chaudai jitna! 🪐\n6. Mangal par sooryast neela hota hai! 🔴🔵\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Tardigrade",
+   "#Space",
+   "#Science",
+   "#Neptune",
+   "#Maths",
+   "#Earth",
+   "#Moon",
+   "#Sound",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "035-water-bears-survive-space",
+  "037-neptune-found-by-math",
+  "045-day-was-18-hours",
+  "048-no-sound-in-space",
+  "057-pluto-half-width-of-us",
+  "060-mars-blue-sunset"
+ ]
+}

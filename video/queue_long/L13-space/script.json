@@ -1,0 +1,1056 @@
+{
+ "slug": "long-space-13",
+ "topic": "Six fact-checked facts on space, joined from Shorts: 063-jupiter-storm-bigger-than-earth; 077-moonquakes; 085-sun-holds-most-mass; 090-chandrayaan-3-south-pole; 099-moon-same-face; 101-olympus-mons-giant-volcano",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   54,
+   26,
+   14
+  ],
+  "bg_bottom": [
+   12,
+   5,
+   3
+  ],
+  "accent": [
+   255,
+   150,
+   100
+  ],
+  "accent2": [
+   255,
+   220,
+   170
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NASA Science (Hubble): The Great Red Spot, an ancient storm in Jupiter's atmosphere",
+   "url": "https://science.nasa.gov/asset/hubble/the-great-red-spot-an-ancient-storm-in-jupiters-atmosphere/"
+  },
+  {
+   "name": "NASA Science: Moonquakes",
+   "url": "https://science.nasa.gov/moon/moonquakes"
+  },
+  {
+   "name": "Space.com: What is the mass of the Sun?",
+   "url": "https://www.space.com/42649-solar-mass.html"
+  },
+  {
+   "name": "Space.com: India on the moon! Chandrayaan-3 becomes 1st probe to land near lunar south pole",
+   "url": "https://www.space.com/india-chandrayaan-3-moon-landing-success"
+  },
+  {
+   "name": "NASA Science: Tidal locking",
+   "url": "https://science.nasa.gov/moon/tidal-locking/"
+  },
+  {
+   "name": "Space.com: Olympus Mons, the largest volcano in the solar system",
+   "url": "https://www.space.com/20133-olympus-mons-giant-mountain-of-mars.html"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज हम चलेंगे, अंतरिक्ष की सैर पर। सीट बेल्ट बाँध लो, क्योंकि ये छह फ़ैक्ट्स, आपका दिमाग़, ग्रहों की तरह घुमा देंगे!",
+   "cap": [
+    "Hello friends! Today we're off to SPACE.",
+    "Seat belts on! These 6 facts",
+    "will spin your brain like a planet!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "jupiter planet",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "SPACE",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "jupiter planet",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "बृहस्पति ग्रह पर, एक तूफ़ान, पूरी धरती से भी बड़ा है!",
+   "cap": [
+    "A storm on JUPITER is",
+    "BIGGER than EARTH!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "jupiter planet",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MONSTER STORM!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसे कहते हैं, ग्रेट रेड स्पॉट, यानी बड़ा लाल धब्बा।",
+   "cap": [
+    "It's called the",
+    "GREAT RED SPOT."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "GREAT",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "RED SPOT",
+      "size": "big",
+      "color": "accent",
+      "at": 0.4,
+      "dy": 180
+     }
+    ],
+    "clip_query": "storm clouds swirl"
+   }
+  },
+  {
+   "hi": "ये एक घूमता हुआ, विशाल तूफ़ान है।",
+   "cap": [
+    "It's a giant,",
+    "SPINNING STORM."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "hurricane from space",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SPINNING STORM",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इतना बड़ा, कि हमारी पूरी धरती, इसमें समा जाए!",
+   "cap": [
+    "So big that our WHOLE EARTH",
+    "could fit inside!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "earth planet",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "EARTH FITS INSIDE!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और सत्रहवीं सदी से, यानी तीन सौ साल से भी ज़्यादा से, ये दिख रहा है!",
+   "cap": [
+    "And astronomers have seen it since the 1600s,",
+    "for MORE THAN 300 YEARS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "300+",
+    "top": "STORM SEEN FOR",
+    "label": "YEARS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "telescope stars"
+   }
+  },
+  {
+   "hi": "सोचो, तीन सौ साल का तूफ़ान, यहाँ तो दो दिन की बारिश में, शहर रुक जाता है!",
+   "cap": [
+    "A 300-year storm!",
+    "Here, two days of rain STOP the city!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "300-YEAR STORM",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NO HOLIDAY!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "mumbai rain"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "moon surface",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "चाँद पर भी भूकंप आते हैं!",
+   "cap": [
+    "The MOON has",
+    "EARTHQUAKES too!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moon surface",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MOONQUAKES!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इन्हें कहते हैं, मूनक्वेक।",
+   "cap": [
+    "They're called",
+    "MOONQUAKES."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MOON",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "QUAKES!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.4,
+      "dy": 180
+     }
+    ],
+    "clip_query": "full moon night"
+   }
+  },
+  {
+   "hi": "अपोलो मिशन के अंतरिक्ष यात्री, चाँद पर भूकंप नापने वाली मशीनें छोड़ आए थे।",
+   "cap": [
+    "APOLLO astronauts left instruments on the Moon",
+    "that measure quakes."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "astronaut moon",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "APOLLO SENSORS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और उन्होंने, सच में, चाँद को हिलते हुए पकड़ा!",
+   "cap": [
+    "And they really caught",
+    "the Moon SHAKING!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "seismograph",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CAUGHT SHAKING!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "चाँद धीरे धीरे सिकुड़ रहा है, और इससे आने वाले कुछ भूकंप, दस मिनट से भी ज़्यादा चलते हैं!",
+   "cap": [
+    "The Moon is slowly SHRINKING, and some quakes from that",
+    "last MORE THAN 10 MINUTES!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 10,
+    "top": "SOME MOONQUAKES LAST OVER",
+    "label": "MINUTES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "moon craters"
+   }
+  },
+  {
+   "hi": "तो चाँद पर घर बनाना हो, तो भूकंप वाली मज़बूत नींव, ज़रूर डालना!",
+   "cap": [
+    "Building a house on the Moon?",
+    "Make it QUAKE-PROOF!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MOON HOUSE?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "QUAKE-PROOF!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "moon base"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "sun",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "सौर मंडल का लगभग सारा वज़न, अकेले सूरज में है!",
+   "cap": [
+    "Almost ALL the solar system's mass",
+    "is in the SUN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sun",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE BIG BOSS",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "सूरज में, सौर मंडल के कुल द्रव्यमान का, करीब निन्यानवे दशमलव आठ प्रतिशत है।",
+   "cap": [
+    "The Sun holds about 99.8%",
+    "of the solar system's mass."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "99.8%",
+    "top": "SUN'S SHARE",
+    "label": "OF ALL THE MASS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "solar flare"
+   }
+  },
+  {
+   "hi": "बाक़ी सब, ग्रह, चाँद, धूमकेतु, सब मिलाकर, बस दशमलव दो प्रतिशत!",
+   "cap": [
+    "Everything else, planets, moons, comets,",
+    "adds up to just 0.2%!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "0.2%",
+    "top": "EVERYTHING ELSE",
+    "label": "PLANETS, MOONS, COMETS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "planets solar system",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "सूरज का वज़न, करीब तीन लाख तैंतीस हज़ार धरतियों जितना है!",
+   "cap": [
+    "The Sun weighs about as much as",
+    "333,000 EARTHS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "333,000",
+    "top": "SUN'S MASS =",
+    "label": "EARTHS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "earth planet"
+   }
+  },
+  {
+   "hi": "और जुपिटर, सबसे बड़ा ग्रह होकर भी, उसके आगे छोटा है।",
+   "cap": [
+    "Even JUPITER, the biggest planet,",
+    "is tiny next to it."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "jupiter",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "JUPITER: TINY!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मतलब, सौर मंडल में, सूरज ही असली बड़ा भाई है!",
+   "cap": [
+    "In our solar system,",
+    "the Sun is the real BADA BHAI!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SOLAR SYSTEM'S",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BADA BHAI!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "sunrise"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "moon",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "चाँद के दक्षिणी ध्रुव के पास, सबसे पहले भारत उतरा!",
+   "cap": [
+    "INDIA was the FIRST to land",
+    "near the Moon's SOUTH POLE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moon",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "INDIA ON THE MOON!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "तेईस अगस्त, दो हज़ार तेईस को, चंद्रयान तीन, चाँद पर उतरा।",
+   "cap": [
+    "On 23 AUGUST 2023,",
+    "CHANDRAYAAN-3 touched down."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 2023,
+    "top": "CHANDRAYAAN-3 LANDS",
+    "label": "23 AUGUST",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "rocket launch"
+   }
+  },
+  {
+   "hi": "लैंडर का नाम था विक्रम, और रोवर का नाम प्रज्ञान।",
+   "cap": [
+    "The lander was VIKRAM,",
+    "and the rover PRAGYAN."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "VIKRAM",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "+ PRAGYAN",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "moon surface"
+   }
+  },
+  {
+   "hi": "ये दक्षिणी ध्रुव के पास उतरने वाला, दुनिया का पहला यान बना।",
+   "cap": [
+    "It was the world's FIRST probe",
+    "to land near the lunar SOUTH POLE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moon craters close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WORLD FIRST!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और भारत, चाँद पर उतरने वाला, चौथा देश बन गया।",
+   "cap": [
+    "And India became the 4TH COUNTRY",
+    "to land on the Moon."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 4,
+    "top": "INDIA BECAME COUNTRY NO.",
+    "label": "TO LAND ON THE MOON",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "indian flag",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो अब बच्चों को चंदा मामा की कहानी सुनाओ, तो बोलना, हम मामा के घर हो आए!",
+   "cap": [
+    "Next time you tell kids about Chanda Mama,",
+    "say: WE VISITED Mama's house!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "CHANDA MAMA?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "WE VISITED!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "night sky moon"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "full moon",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "हम हमेशा, चाँद का एक ही चेहरा देखते हैं!",
+   "cap": [
+    "We always see",
+    "the SAME SIDE of the Moon!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "full moon",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SAME FACE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "चाँद अपनी धुरी पर घूमता है, और धरती के चक्कर भी लगाता है।",
+   "cap": [
+    "The Moon spins on its axis,",
+    "AND circles the Earth."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moon orbit earth",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SPIN + ORBIT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मज़े की बात, दोनों में, बिल्कुल एक जितना वक़्त लगता है!",
+   "cap": [
+    "The funny part: both take",
+    "EXACTLY THE SAME TIME!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "1 SPIN",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "= 1 ORBIT",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "moon phases"
+   }
+  },
+  {
+   "hi": "इसे कहते हैं, टाइडल लॉकिंग, जो धरती के गुरुत्वाकर्षण की वजह से हुआ।",
+   "cap": [
+    "It's called TIDAL LOCKING,",
+    "caused by Earth's GRAVITY."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "earth from space",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TIDAL LOCKING",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "चाँद का पिछला हिस्सा, धरती से कभी नहीं दिखता, बस अंतरिक्ष यानों ने उसकी फ़ोटो ली है।",
+   "cap": [
+    "The far side is never seen from Earth,",
+    "only SPACECRAFT have photographed it."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moon surface craters",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE HIDDEN SIDE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, चाँद हमेशा, अपना फ़ोटोजेनिक साइड ही दिखाता है!",
+   "cap": [
+    "So the Moon always shows us",
+    "its PHOTOGENIC side!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MOON'S",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BEST ANGLE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "moon night clouds"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "mars planet",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "सौर मंडल का सबसे बड़ा ज्वालामुखी, मंगल पर है!",
+   "cap": [
+    "The BIGGEST VOLCANO in the solar system",
+    "is on MARS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "mars planet",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MEGA VOLCANO!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम है, ओलंपस मॉन्स।",
+   "cap": [
+    "It's called",
+    "OLYMPUS MONS."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "OLYMPUS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "MONS",
+      "size": "big",
+      "color": "white",
+      "at": 0.4,
+      "dy": 180
+     }
+    ],
+    "clip_query": "volcano crater"
+   }
+  },
+  {
+   "hi": "ये करीब पच्चीस किलोमीटर ऊँचा है!",
+   "cap": [
+    "It rises about",
+    "25 KM high!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 25,
+    "top": "OLYMPUS MONS HEIGHT",
+    "label": "KILOMETRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "volcano mountain"
+   }
+  },
+  {
+   "hi": "यानी माउंट एवरेस्ट से, करीब तीन गुना ऊँचा!",
+   "cap": [
+    "That's roughly",
+    "3 TIMES MOUNT EVEREST!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "3x",
+    "top": "TALLER THAN",
+    "label": "MOUNT EVEREST",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "mount everest",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और ये करीब छह सौ चौबीस किलोमीटर चौड़ा है, लगभग अमेरिका के एरिज़ोना राज्य जितना!",
+   "cap": [
+    "And it's about 624 KM wide,",
+    "roughly the size of ARIZONA!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 624,
+    "top": "WIDTH",
+    "label": "KILOMETRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "desert aerial"
+   }
+  },
+  {
+   "hi": "तो मंगल पर ट्रेकिंग करनी हो, तो बहुत लंबी छुट्टी लेकर जाना!",
+   "cap": [
+    "Want to trek it?",
+    "Take a VERY long holiday!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MARS TREK?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "LONG HOLIDAY!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "hiking mountain"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "mars planet",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "jupiter planet"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "SPACE",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Space ke 6 gazab facts jo dimaag ghuma denge! 🪐",
+  "description": "Aaj ke 6 gazab facts:\n1. Jupiter par dharti se bada toofan! 🌪️🪐\n2. Chaand par bhi bhookamp aate hain! 🌙\n3. Saur mandal ka 99.8% vazan sirf Sooraj mein! ☀️\n4. Chaand ke south pole par sabse pehle Bharat! 🇮🇳🌙\n5. Hum chaand ka ek hi chehra dekhte hain! 🌕\n6. Mangal par Everest se 3 guna ooncha jwalamukhi! 🌋\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Jupiter",
+   "#Space",
+   "#Planets",
+   "#Moon",
+   "#NASA",
+   "#Sun",
+   "#SolarSystem",
+   "#Chandrayaan3",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "063-jupiter-storm-bigger-than-earth",
+  "077-moonquakes",
+  "085-sun-holds-most-mass",
+  "090-chandrayaan-3-south-pole",
+  "099-moon-same-face",
+  "101-olympus-mons-giant-volcano"
+ ]
+}

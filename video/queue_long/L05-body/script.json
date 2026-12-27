@@ -1,0 +1,1015 @@
+{
+ "slug": "long-body-05",
+ "topic": "Six fact-checked facts on body, joined from Shorts: 010-heart-beats-100000-a-day; 012-babies-have-more-bones; 018-why-you-cant-tickle-yourself; 028-goosebumps-muscle; 058-fingernails-grow-faster; 061-brain-hungry-for-energy",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   60,
+   10,
+   20
+  ],
+  "bg_bottom": [
+   14,
+   2,
+   5
+  ],
+  "accent": [
+   255,
+   90,
+   110
+  ],
+  "accent2": [
+   255,
+   200,
+   90
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Cleveland Clinic: Facts about the heart",
+   "url": "https://health.clevelandclinic.org/facts-about-the-heart"
+  },
+  {
+   "name": "Cleveland Clinic: How many bones does a baby have?",
+   "url": "https://health.clevelandclinic.org/how-many-bones-does-a-baby-have"
+  },
+  {
+   "name": "University College London: Why can't I tickle myself? (Prof Sarah-Jayne Blakemore)",
+   "url": "https://www.ucl.ac.uk/news/headlines/2016/sep/why-cant-i-tickle-myself"
+  },
+  {
+   "name": "Harvard Stem Cell and Regenerative Biology: The real reason behind goosebumps",
+   "url": "https://hscrb.harvard.edu/news/the-real-reason-behind-goosebumps"
+  },
+  {
+   "name": "Cleveland Clinic: Nails (fingernails, toenails)",
+   "url": "https://my.clevelandclinic.org/health/body/nail-anatomy"
+  },
+  {
+   "name": "Smithsonian National Museum of Natural History, Human Origins: Our big hungry brain",
+   "url": "https://humanorigins.si.edu/education/fun-facts/our-big-hungry-brain"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज की कहानी, आपके अपने शरीर की है। जो चीज़ रोज़ साथ रहती है, उसी के बारे में, इतना कुछ पता नहीं था!",
+   "cap": [
+    "Hello friends! Today's story is about",
+    "YOUR OWN BODY.",
+    "It's with you daily, yet so full of surprises!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "heartbeat monitor",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "YOUR BODY",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "heartbeat monitor",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "आपका दिल एक दिन में करीब एक लाख बार धड़कता है!",
+   "cap": [
+    "Your heart beats about",
+    "100,000 TIMES a day!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 100000,
+    "top": "YOUR HEART BEATS",
+    "label": "TIMES A DAY",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "heartbeat monitor"
+   }
+  },
+  {
+   "hi": "और ये बिना रुके, बिना छुट्टी लिए, हर रोज़ काम करता है।",
+   "cap": [
+    "And it works every single day,",
+    "with NO holiday!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "people walking city",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO HOLIDAYS!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "हर मिनट, आपका दिल करीब पौने छह लीटर खून पंप करता है।",
+   "cap": [
+    "Every minute, your heart pumps",
+    "about 5.7 LITRES of blood."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "5.7 L",
+    "top": "BLOOD PUMPED",
+    "label": "EVERY MINUTE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "running jogging"
+   }
+  },
+  {
+   "hi": "पूरी ज़िंदगी में, ये दो सौ साठ करोड़ से भी ज़्यादा बार धड़कता है।",
+   "cap": [
+    "In a lifetime, it beats",
+    "more than 2.6 BILLION times!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2.6 BILLION",
+    "top": "IN A LIFETIME",
+    "label": "HEARTBEATS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "old couple walking"
+   }
+  },
+  {
+   "hi": "और बड़ों का दिल, दोनों हाथ जोड़ने जितना बड़ा होता है।",
+   "cap": [
+    "And an adult heart is about the size",
+    "of two hands clasped together."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "hands clasped",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TWO HANDS BIG",
+    "title_at": 0.4
+   }
+  },
+  {
+   "hi": "तो आज अपने दिल को थैंक यू बोलिए, बेचारा कितना काम करता है!",
+   "cap": [
+    "So say thank you to your heart today.",
+    "It works SO hard!"
+   ],
+   "scene": {
+    "type": "icons",
+    "icon": "heart",
+    "count": 1,
+    "r": 200,
+    "y": 820,
+    "highlight": [
+     0
+    ],
+    "highlight_at": 0.05,
+    "labels": [
+     "THANK YOU!"
+    ],
+    "clip_query": "smiling people",
+    "clip_dim": 0.35
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "newborn baby",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "एक नए जन्मे बच्चे की हड्डियाँ, बड़ों से ज़्यादा होती हैं!",
+   "cap": [
+    "A newborn baby has MORE bones",
+    "than an adult!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "newborn baby",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MORE BONES?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "नवजात बच्चे में करीब दो सौ पचहत्तर से तीन सौ हड्डियाँ होती हैं।",
+   "cap": [
+    "A newborn has about",
+    "275 to 300 BONES."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "275-300",
+    "top": "A NEWBORN HAS",
+    "label": "BONES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "baby sleeping"
+   }
+  },
+  {
+   "hi": "और ज़्यादातर बड़ों में, सिर्फ़ दो सौ छह।",
+   "cap": [
+    "And most adults have",
+    "only 206."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 206,
+    "top": "MOST ADULTS HAVE",
+    "label": "BONES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "adult man walking"
+   }
+  },
+  {
+   "hi": "ऐसा इसलिए, क्योंकि बड़े होते होते, कई छोटी हड्डियाँ आपस में जुड़कर बड़ी हड्डी बन जाती हैं।",
+   "cap": [
+    "As we grow, many small bones",
+    "JOIN TOGETHER into bigger ones."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "child growing up playing",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BONES JOIN UP",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "बच्चे के सिर में भी नरम जगहें होती हैं, जो साल दो साल में धीरे धीरे बंद हो जाती हैं।",
+   "cap": [
+    "A baby's skull even has SOFT SPOTS,",
+    "which close up in a year or two."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "baby head mother",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SOFT SPOTS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, बड़े होकर हम हड्डियाँ खोते नहीं, बस उन्हें जोड़ लेते हैं!",
+   "cap": [
+    "So we don't LOSE bones as we grow,",
+    "we just JOIN them!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NOT LOST,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "JUST JOINED!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "family baby"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "laughing friends tickling",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "आप ख़ुद को गुदगुदी नहीं कर सकते!",
+   "cap": [
+    "You CAN'T tickle",
+    "YOURSELF!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "laughing friends tickling",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TRY IT!",
+    "title_at": 0.4
+   }
+  },
+  {
+   "hi": "कोई और गुदगुदी करे, तो हँसी रुकती नहीं। लेकिन ख़ुद करो, तो कुछ ख़ास महसूस ही नहीं होता।",
+   "cap": [
+    "When someone else tickles you, you can't stop laughing.",
+    "When you do it, you barely feel it."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "child laughing",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WHY?",
+    "title_at": 0.5
+   }
+  },
+  {
+   "hi": "इसका राज़ है हमारा दिमाग़।",
+   "cap": [
+    "The secret is",
+    "your BRAIN."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "THE SECRET:",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "YOUR BRAIN",
+      "size": "big",
+      "color": "accent",
+      "at": 0.4,
+      "dy": 170
+     }
+    ],
+    "clip_query": "brain neurons animation"
+   }
+  },
+  {
+   "hi": "जब आप ख़ुद को छूते हैं, तो दिमाग़ का एक हिस्सा, सेरिबेलम, पहले से अंदाज़ा लगा लेता है।",
+   "cap": [
+    "When you touch yourself, a part of your brain,",
+    "the CEREBELLUM, predicts it in advance."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "brain scan",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CEREBELLUM",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और उस एहसास को पहले ही धीमा कर देता है, इसलिए गुदगुदी नहीं होती।",
+   "cap": [
+    "And it turns the feeling DOWN beforehand,",
+    "so it doesn't tickle."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "thinking person",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FEELING TURNED DOWN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब आपका दिमाग़ कहता है, भाई, मुझे सरप्राइज़ मत दे, मुझे सब पता है!",
+   "cap": [
+    "Your brain basically says:",
+    "don't surprise me, I KNOW what's coming!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO SURPRISES",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FOR THE BRAIN!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "person smiling surprised"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "goosebumps skin",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "रोंगटे खड़े होने के पीछे, एक छोटी सी माँसपेशी है!",
+   "cap": [
+    "GOOSEBUMPS are caused by",
+    "a TINY MUSCLE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "goosebumps skin",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "GOOSEBUMPS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "हमारी त्वचा के नीचे, हर बाल के पास, एक छोटी सी माँसपेशी होती है।",
+   "cap": [
+    "Under the skin, near each hair,",
+    "there's a TINY MUSCLE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "skin close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A TINY MUSCLE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ठंड लगने पर ये सिकुड़ती है, और बाल खड़े हो जाते हैं। यही हैं रोंगटे!",
+   "cap": [
+    "When you feel cold, it CONTRACTS",
+    "and the hair stands up. That's goosebumps!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cold winter person",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HAIR STANDS UP",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मोटे फ़र वाले जानवरों में, ये शायद ठंड से बचाने में मदद करता है।",
+   "cap": [
+    "In animals with thick fur,",
+    "it may help PROTECT FROM COLD."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cat fur",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FUR POWER",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "लेकिन हम इंसानों को, इससे कुछ ख़ास फ़ायदा होता नहीं दिखता!",
+   "cap": [
+    "But for us humans,",
+    "it doesn't seem to help MUCH!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "FOR HUMANS?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NOT MUCH USE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "man shivering cold"
+   }
+  },
+  {
+   "hi": "फिर भी, एक बढ़िया गाना सुनकर, रोंगटे तो खड़े हो ही जाते हैं!",
+   "cap": [
+    "But a great song still",
+    "gives us GOOSEBUMPS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "GREAT SONG?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "GOOSEBUMPS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "person headphones music"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "hands nails",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "हाथ के नाख़ून, पैर के नाख़ूनों से दुगने तेज़ बढ़ते हैं!",
+   "cap": [
+    "FINGERNAILS grow about TWICE",
+    "as fast as TOENAILS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "hands nails",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NAIL RACE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "हाथ के नाख़ून, महीने में करीब तीन मिलीमीटर बढ़ते हैं।",
+   "cap": [
+    "Fingernails grow about",
+    "3 MM a month."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 3,
+    "top": "FINGERNAILS PER MONTH",
+    "label": "MILLIMETRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "manicure"
+   }
+  },
+  {
+   "hi": "और पैर के नाख़ून, सिर्फ़ डेढ़ मिलीमीटर।",
+   "cap": [
+    "Toenails? Just about",
+    "1.5 MM a month."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "1.5",
+    "top": "TOENAILS PER MONTH",
+    "label": "MILLIMETRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "bare feet",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "अगर हाथ का नाख़ून निकल जाए, तो पूरा वापस आने में, कम से कम छह महीने लगते हैं।",
+   "cap": [
+    "If a fingernail comes off, it takes",
+    "at least 6 MONTHS to grow back."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 6,
+    "top": "FINGERNAIL REGROWTH",
+    "label": "MONTHS OR MORE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "hand close up"
+   }
+  },
+  {
+   "hi": "और पैर के नाख़ून को, बारह से अठारह महीने!",
+   "cap": [
+    "A toenail takes",
+    "12 to 18 MONTHS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 18,
+    "top": "TOENAIL REGROWTH, UP TO",
+    "label": "MONTHS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "feet sand"
+   }
+  },
+  {
+   "hi": "तो नाख़ून काटने की बारी, हाथों की ज़्यादा आती है, पैरों को आराम!",
+   "cap": [
+    "So your hands need more nail-cutting,",
+    "your feet get to RELAX!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "HANDS: BUSY",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FEET: CHILL!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "nail clipper"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "brain",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "हमारा दिमाग़, शरीर की बहुत ज़्यादा ऊर्जा खाता है!",
+   "cap": [
+    "Your BRAIN is",
+    "an ENERGY HOG!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "brain",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HUNGRY BRAIN",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "दिमाग़ का वज़न, शरीर के वज़न का सिर्फ़ दो प्रतिशत है।",
+   "cap": [
+    "Your brain is just about",
+    "2% of your body weight."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2%",
+    "top": "BRAIN'S SHARE OF",
+    "label": "BODY WEIGHT",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "human body"
+   }
+  },
+  {
+   "hi": "लेकिन ये शरीर की करीब बीस से पच्चीस प्रतिशत ऊर्जा इस्तेमाल करता है!",
+   "cap": [
+    "But it uses about a FIFTH to a QUARTER",
+    "of your body's energy!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "20-25%",
+    "top": "BRAIN'S SHARE OF",
+    "label": "ENERGY",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "energy light",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और ये, आराम करते वक़्त भी!",
+   "cap": [
+    "And that's even",
+    "while you're RESTING!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "person sleeping",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "EVEN AT REST",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसीलिए दिमाग़ को, अच्छा खाना और अच्छी नींद चाहिए।",
+   "cap": [
+    "That's why your brain needs",
+    "good FOOD and good SLEEP."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "healthy breakfast",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FEED YOUR BRAIN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो पढ़ाई के बाद भूख लगे, तो समझ जाना, दिमाग़ ने खाना माँगा है!",
+   "cap": [
+    "Hungry after studying?",
+    "Your BRAIN ordered food!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "HUNGRY?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BRAIN'S ORDER!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "student books"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "brain",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "heartbeat monitor"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "YOUR BODY",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Aapke body ke 6 gazab facts! 🧠",
+  "description": "Aaj ke 6 gazab facts:\n1. Aapka dil roz 1 lakh baar dhadakta hai! ❤️\n2. Bachche ki haddiyan humse zyada! 👶🦴\n3. Aap khud ko gudgudi nahi kar sakte! 😂\n4. Rongte khade kyun hote hain? 😱\n5. Haath ke naakhun pairon se tez badhte hain! 💅\n6. Dimaag sharir ki 20% energy khata hai! 🧠⚡\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Heart",
+   "#HumanBody",
+   "#Bones",
+   "#Baby",
+   "#Brain",
+   "#Goosebumps",
+   "#Nails",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "010-heart-beats-100000-a-day",
+  "012-babies-have-more-bones",
+  "018-why-you-cant-tickle-yourself",
+  "028-goosebumps-muscle",
+  "058-fingernails-grow-faster",
+  "061-brain-hungry-for-energy"
+ ]
+}

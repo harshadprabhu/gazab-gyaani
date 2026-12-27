@@ -1,0 +1,1072 @@
+{
+ "slug": "long-space-28",
+ "topic": "Six fact-checked facts on space, joined from Shorts: 142-aryabhata-first-satellite; 144-phobos-doomed-moon; 149-uranus-spins-sideways; 155-mercury-day-two-years; 161-moon-sky-is-black; 164-titan-methane-lakes",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   20,
+   26,
+   50
+  ],
+  "bg_bottom": [
+   4,
+   5,
+   11
+  ],
+  "accent": [
+   255,
+   180,
+   100
+  ],
+  "accent2": [
+   140,
+   230,
+   160
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "ISRO: Aryabhata",
+   "url": "https://www.isro.gov.in/ISRO_EN/aryabhata_1.html"
+  },
+  {
+   "name": "NASA Science: Mars moons",
+   "url": "https://science.nasa.gov/mars/moons"
+  },
+  {
+   "name": "NASA Science: Uranus facts",
+   "url": "https://science.nasa.gov/uranus/facts"
+  },
+  {
+   "name": "Caltech IPAC Cool Cosmos: How long is a day on Mercury?",
+   "url": "https://coolcosmos.ipac.caltech.edu/ask/23-How-long-is-a-day-on-Mercury-"
+  },
+  {
+   "name": "Astronomy magazine: Why the sky looks black in space and on the Moon even in sunlight",
+   "url": "https://www.astronomy.com/observing/how-is-it-that-in-space-despite-the-suns-presence-the-surroundings-look-black-apollo-photos-show-a-black-sky-even-with-strong-sunlight-on-the-surface/"
+  },
+  {
+   "name": "NASA Science: Titan facts",
+   "url": "https://science.nasa.gov/saturn/moons/titan/facts/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज हम चलेंगे, अंतरिक्ष की सैर पर। सीट बेल्ट बाँध लो, क्योंकि ये छह फ़ैक्ट्स, आपका दिमाग़, ग्रहों की तरह घुमा देंगे!",
+   "cap": [
+    "Hello friends! Today we're off to SPACE.",
+    "Seat belts on! These 6 facts",
+    "will spin your brain like a planet!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "satellite space",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "SPACE",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "satellite space",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "भारत का पहला सैटेलाइट, दूसरे देश से लॉन्च हुआ था!",
+   "cap": [
+    "India's FIRST SATELLITE was launched",
+    "from ANOTHER country!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "satellite space",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "INDIA'S FIRST!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम था, आर्यभट, महान भारतीय खगोलशास्त्री के नाम पर।",
+   "cap": [
+    "It was named ARYABHATA,",
+    "after the great Indian astronomer."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ARYABHATA",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "आर्यभट",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "stars night sky india"
+   }
+  },
+  {
+   "hi": "उन्नीस अप्रैल, उन्नीस सौ पचहत्तर को, इसे सोवियत रॉकेट से, अंतरिक्ष में भेजा गया।",
+   "cap": [
+    "On 19 APRIL 1975, a SOVIET rocket",
+    "carried it into space."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1975,
+    "top": "ARYABHATA LAUNCHED",
+    "label": "19 APRIL",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "rocket launch"
+   }
+  },
+  {
+   "hi": "इसका वज़न था, तीन सौ साठ किलो।",
+   "cap": [
+    "It weighed",
+    "360 KG."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 360,
+    "top": "SATELLITE WEIGHT",
+    "label": "KG",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "space technology",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और आज, भारत ख़ुद, चाँद और मंगल तक, यान भेजता है!",
+   "cap": [
+    "And today, India sends its own missions",
+    "to the MOON and MARS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moon mars planets",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MOON AND MARS!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "एक सैटेलाइट से शुरू हुआ सफ़र, अब कहाँ से कहाँ पहुँच गया!",
+   "cap": [
+    "From ONE satellite",
+    "to the MOON and beyond!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "1975: ONE STEP",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "TODAY: THE MOON!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "earth from orbit"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "mars moon",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "मंगल का एक चाँद, धीरे धीरे, मंगल पर गिर रहा है!",
+   "cap": [
+    "One of MARS' moons is slowly",
+    "FALLING toward Mars!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "mars moon",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DOOMED MOON!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मंगल के दो चाँद हैं: फ़ोबोस और डाइमोस।",
+   "cap": [
+    "Mars has TWO moons:",
+    "PHOBOS and DEIMOS."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 2,
+    "top": "MARS MOONS",
+    "label": "PHOBOS & DEIMOS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "mars planet"
+   }
+  },
+  {
+   "hi": "इन्हें, अठारह सौ सतहत्तर में, एसाफ़ हॉल ने खोजा।",
+   "cap": [
+    "ASAPH HALL discovered them",
+    "in 1877."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1877,
+    "top": "MOONS DISCOVERED",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "telescope old observatory"
+   }
+  },
+  {
+   "hi": "फ़ोबोस, हर सौ साल में, करीब एक दशमलव आठ मीटर, मंगल के पास आ रहा है।",
+   "cap": [
+    "Phobos creeps about 1.8 METRES closer",
+    "every CENTURY."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "1.8",
+    "top": "CLOSER EVERY CENTURY",
+    "label": "METRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "rocky asteroid space",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "करीब पाँच करोड़ साल में, ये या तो मंगल से टकरा जाएगा, या टूटकर एक छल्ला बन जाएगा!",
+   "cap": [
+    "In about 50 MILLION YEARS, it will crash into Mars",
+    "or break into a RING!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "planet rings",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CRASH OR RING!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो मंगल को, भविष्य में, शनि जैसा छल्ला मिल सकता है!",
+   "cap": [
+    "So one day, Mars might get",
+    "a ring like SATURN!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "FUTURE MARS:",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "WITH A RING?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "saturn rings"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "uranus planet",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "यूरेनस ग्रह, करवट लेकर घूमता है!",
+   "cap": [
+    "URANUS spins",
+    "on its SIDE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "uranus planet",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LYING DOWN!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये ग्रह, करीब अट्ठानवे डिग्री झुका हुआ है।",
+   "cap": [
+    "It's tilted about",
+    "98 DEGREES."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 98,
+    "top": "URANUS TILT",
+    "label": "DEGREES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "planet rotation"
+   }
+  },
+  {
+   "hi": "यानी, बाक़ी ग्रह लट्टू की तरह घूमते हैं, और यूरेनस, लुढ़कती गेंद की तरह!",
+   "cap": [
+    "Other planets spin like TOPS,",
+    "Uranus rolls like a BALL!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ball rolling",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ROLLING PLANET",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसका एक साल, धरती के करीब चौरासी साल का है।",
+   "cap": [
+    "One Uranus year lasts about",
+    "84 EARTH YEARS."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 84,
+    "top": "ONE URANUS YEAR",
+    "label": "EARTH YEARS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "solar system",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और इसके आधे हिस्से में, इक्कीस साल लंबी, अंधेरी सर्दी होती है!",
+   "cap": [
+    "And half the planet gets",
+    "a 21-YEAR dark winter!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 21,
+    "top": "DARK WINTER",
+    "label": "YEARS LONG",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "dark winter night"
+   }
+  },
+  {
+   "hi": "वैज्ञानिक सोचते हैं, शायद बहुत पहले, किसी बड़ी चीज़ से टक्कर, इसे टेढ़ा कर गई। मतलब, यूरेनस अभी तक लेटा हुआ है!",
+   "cap": [
+    "Maybe an ancient COLLISION knocked it over.",
+    "And Uranus is STILL lying down!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "KNOCKED OVER,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "STILL RESTING!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "person lying sofa"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "mercury planet",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "बुध ग्रह पर, एक दिन, दो साल जितना लंबा है!",
+   "cap": [
+    "On MERCURY, one day",
+    "lasts TWO YEARS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "mercury planet",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "1 DAY = 2 YEARS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "बुध, सूरज का एक चक्कर, सिर्फ़ अट्ठासी दिन में लगा लेता है। यानी, इसका एक साल, अट्ठासी दिन का।",
+   "cap": [
+    "Mercury circles the Sun in just 88 days.",
+    "That's one Mercury YEAR."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 88,
+    "top": "ONE MERCURY YEAR",
+    "label": "EARTH DAYS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "sun space",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "लेकिन ये, अपनी धुरी पर, बहुत धीरे घूमता है।",
+   "cap": [
+    "But it SPINS",
+    "very SLOWLY."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "planet rotating",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SLOW SPIN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसलिए, एक सूर्योदय से, अगले सूर्योदय तक, करीब एक सौ छिहत्तर दिन लगते हैं!",
+   "cap": [
+    "So from one sunrise to the next",
+    "takes about 176 EARTH DAYS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 176,
+    "top": "SUNRISE TO SUNRISE",
+    "label": "EARTH DAYS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "sunrise"
+   }
+  },
+  {
+   "hi": "यानी, एक दिन ख़त्म होने तक, वहाँ दो साल बीत जाते हैं!",
+   "cap": [
+    "By the time one day ends,",
+    "TWO YEARS have passed!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "1 DAY",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "= 2 YEARS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "clock time lapse"
+   }
+  },
+  {
+   "hi": "मतलब, वहाँ, सुबह से शाम तक, बर्थडे दो बार आ जाए!",
+   "cap": [
+    "So there, you could have TWO BIRTHDAYS",
+    "between breakfast and dinner!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TWO BIRTHDAYS,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ONE DAY!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "birthday cake candles"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "moon surface",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "चाँद पर, दिन में भी, आसमान काला दिखता है!",
+   "cap": [
+    "On the MOON, the sky is BLACK",
+    "even in DAYTIME!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moon surface",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BLACK SKY!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "वहाँ सूरज चमक रहा होता है, फिर भी आसमान, एकदम काला!",
+   "cap": [
+    "The Sun is shining,",
+    "yet the sky is pitch BLACK!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moon astronaut",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUN + BLACK SKY",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "क्योंकि चाँद पर, हवा, यानी वायुमंडल ही नहीं है।",
+   "cap": [
+    "Because the Moon has",
+    "NO ATMOSPHERE."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO AIR,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NO BLUE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "space stars"
+   }
+  },
+  {
+   "hi": "धरती पर, हवा, सूरज की रोशनी को, चारों तरफ़ बिखेर देती है।",
+   "cap": [
+    "On Earth, air SCATTERS sunlight",
+    "all around."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "blue sky clouds",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "AIR SCATTERS LIGHT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और नीली रोशनी, सबसे ज़्यादा बिखरती है, इसलिए हमारा आसमान, नीला दिखता है!",
+   "cap": [
+    "And BLUE light scatters the most,",
+    "so our sky looks BLUE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BLUE LIGHT",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "SCATTERS MOST!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "sky sunrise"
+   }
+  },
+  {
+   "hi": "मतलब, हमारा नीला आसमान, हवा का गिफ़्ट है! चाँद को, ये गिफ़्ट मिला ही नहीं।",
+   "cap": [
+    "So our blue sky is a GIFT from the air.",
+    "The Moon never got one!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BLUE SKY =",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "AIR'S GIFT!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "earth from space"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "saturn planet",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "शनि के एक चाँद पर, नदियाँ और झीलें हैं!",
+   "cap": [
+    "A moon of SATURN has",
+    "RIVERS and LAKES!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "saturn planet",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TITAN!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इस चाँद का नाम है, टाइटन। ये, बुध ग्रह से भी बड़ा है!",
+   "cap": [
+    "This moon is TITAN.",
+    "It's bigger than planet MERCURY!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TITAN >",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "MERCURY!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "moon space"
+   }
+  },
+  {
+   "hi": "धरती के अलावा, सिर्फ़ टाइटन पर ही, सतह पर तरल मिला है।",
+   "cap": [
+    "Besides Earth, it's the ONLY known place",
+    "with liquid on its surface."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "lake aerial",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ONLY ONE BESIDES EARTH",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन ये पानी नहीं, बल्कि मीथेन और ईथेन है!",
+   "cap": [
+    "But it's not water.",
+    "It's METHANE and ETHANE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NOT WATER,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "METHANE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "gas flame"
+   }
+  },
+  {
+   "hi": "और वहाँ, मीथेन की, बारिश भी होती है!",
+   "cap": [
+    "And it even RAINS",
+    "METHANE there!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "rain storm",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "METHANE RAIN!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, वहाँ छाता ले जाओ, पर माचिस, बिल्कुल मत जलाना!",
+   "cap": [
+    "So carry an umbrella there,",
+    "but DON'T light a match!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "UMBRELLA: YES",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "MATCHSTICK: NO!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "umbrella rain"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "saturn planet",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "satellite space"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "SPACE",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Space ke 6 gazab facts jo dimaag ghuma denge! 🪐",
+  "description": "Aaj ke 6 gazab facts:\n1. Bharat ka pehla satellite Aryabhata! 🛰️🇮🇳\n2. Mangal ka chaand Mangal par gir raha hai! 🌑🔴\n3. Uranus karwat le kar ghoomta hai! 🪐\n4. Budh grah par ek din = do saal! ☀️\n5. Chaand par din mein bhi kaala aasmaan! 🌑\n6. Is chaand par methane ki baarish hoti hai! 🌧️🪐\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Aryabhata",
+   "#ISRO",
+   "#India",
+   "#Mars",
+   "#Phobos",
+   "#Space",
+   "#Uranus",
+   "#NASA",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "142-aryabhata-first-satellite",
+  "144-phobos-doomed-moon",
+  "149-uranus-spins-sideways",
+  "155-mercury-day-two-years",
+  "161-moon-sky-is-black",
+  "164-titan-methane-lakes"
+ ]
+}

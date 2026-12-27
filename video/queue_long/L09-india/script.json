@@ -1,0 +1,1053 @@
+{
+ "slug": "long-india-09",
+ "topic": "Six fact-checked facts on india, joined from Shorts: 034-chess-born-in-india; 043-zero-rules-brahmagupta; 068-lonar-crater-maharashtra; 076-floating-national-park-manipur; 080-vivek-express-longest-train; 098-mawsynram-wettest-place",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   34,
+   26,
+   14
+  ],
+  "bg_bottom": [
+   7,
+   5,
+   3
+  ],
+  "accent": [
+   255,
+   210,
+   120
+  ],
+  "accent2": [
+   140,
+   220,
+   160
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "World History Encyclopedia: The History of Chess",
+   "url": "https://www.worldhistory.org/article/2793/"
+  },
+  {
+   "name": "MacTutor History of Mathematics (University of St Andrews): A history of Zero",
+   "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/"
+  },
+  {
+   "name": "NASA Earth Observatory: Lonar Crater, India",
+   "url": "https://science.nasa.gov/earth/earth-observatory/lonar-crater-india-8654/"
+  },
+  {
+   "name": "Incredible India (Ministry of Tourism): Keibul Lamjao National Park",
+   "url": "https://www.incredibleindia.gov.in/en/manipur/imphal/keibul-lamjao-national-park"
+  },
+  {
+   "name": "Business Today (Dec 2026): Three days on one train, India's longest routes",
+   "url": "https://www.businesstoday.in/latest/trends/photo/three-days-on-one-train-indias-longest-routes-distances-hours-and-average-speeds-573210-2026-12-15"
+  },
+  {
+   "name": "BBC Science Focus: Where is the rainiest place on Earth?",
+   "url": "https://www.sciencefocus.com/planet-earth/where-is-the-rainiest-place-on-earth"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज बात, अपने भारत की। सुनकर, सीना चौड़ा हो जाएगा, और शायद, थोड़ा सा मुँह भी खुला रह जाएगा!",
+   "cap": [
+    "Hello friends! Today it's all about INDIA.",
+    "Your chest will swell with pride,",
+    "and your jaw may drop a little!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "chess board",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "INDIA",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "chess board",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "शतरंज का जन्म भारत में हुआ था!",
+   "cap": [
+    "CHESS was born",
+    "in INDIA!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "chess board",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MADE IN INDIA",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इतिहासकार मानते हैं, कि ये खेल उत्तर भारत में, करीब पाँचवीं सदी या उससे थोड़ा पहले शुरू हुआ।",
+   "cap": [
+    "Historians agree it began in NORTHERN INDIA,",
+    "in or just before the 5th century."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ancient india temple",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "5TH CENTURY",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तब इसका नाम था, चतुरंग।",
+   "cap": [
+    "Back then it was called",
+    "CHATURANGA."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "CHATURANGA",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "चतुरंग",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "chess pieces"
+   }
+  },
+  {
+   "hi": "यानी सेना के चार अंग: पैदल सैनिक, हाथी, घुड़सवार और रथ।",
+   "cap": [
+    "Meaning the army's 4 parts:",
+    "INFANTRY, ELEPHANTS, CAVALRY, CHARIOTS."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 4,
+    "top": "PARTS OF THE ARMY",
+    "label": "DIVISIONS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "elephant"
+   }
+  },
+  {
+   "hi": "फिर ये खेल भारत से फ़ारस पहुँचा, और वहाँ इसे शतरंग कहा जाने लगा।",
+   "cap": [
+    "Then it travelled to PERSIA,",
+    "where it became CHATRANG."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "chess game hands",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TO PERSIA",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार चेकमेट करो, तो याद रखना, ये हमारा खेल है!",
+   "cap": [
+    "Next time you say checkmate,",
+    "remember: it's OUR game!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "CHECKMATE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "MADE IN INDIA",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "chess king"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "numbers chalkboard",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "शून्य को एक नंबर की तरह इस्तेमाल करने के नियम, भारत में लिखे गए!",
+   "cap": [
+    "The RULES for ZERO as a number",
+    "were written in INDIA!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "numbers chalkboard",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE POWER OF 0",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "सातवीं सदी में, गणितज्ञ ब्रह्मगुप्त ने, शून्य को एक पूरा नंबर माना।",
+   "cap": [
+    "In the 7th century, mathematician BRAHMAGUPTA",
+    "treated zero as a real number."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BRAHMAGUPTA",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "7TH CENTURY",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "ancient manuscript"
+   }
+  },
+  {
+   "hi": "उन्होंने बताया, किसी नंबर में से वही नंबर घटाओ, तो शून्य बचता है।",
+   "cap": [
+    "He wrote: a number MINUS ITSELF",
+    "gives ZERO."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "5 − 5 = 0",
+      "size": "big",
+      "color": "white",
+      "at": 0.15
+     }
+    ],
+    "clip_query": "math notebook"
+   }
+  },
+  {
+   "hi": "और किसी भी नंबर को, शून्य से गुणा करो, तो जवाब शून्य ही होगा।",
+   "cap": [
+    "And any number TIMES ZERO",
+    "is ZERO."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "100 × 0 = 0",
+      "size": "big",
+      "color": "accent",
+      "at": 0.15
+     }
+    ],
+    "clip_query": "calculator"
+   }
+  },
+  {
+   "hi": "आज कंप्यूटर से लेकर बैंक तक, सब कुछ शून्य पर चलता है।",
+   "cap": [
+    "Today everything from COMPUTERS to BANKS",
+    "runs on zero."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "binary code computer",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "0 RUNS THE WORLD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो जो कहते हैं, ज़ीरो की कोई वैल्यू नहीं, उन्हें ब्रह्मगुप्त से मिलवाओ!",
+   "cap": [
+    "To anyone who says zero has no value,",
+    "introduce them to BRAHMAGUPTA!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ZERO VALUE?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "HERO VALUE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "india temple"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "crater lake",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "महाराष्ट्र में, एक झील उल्कापिंड के गिरने से बनी!",
+   "cap": [
+    "A lake in MAHARASHTRA was made",
+    "by a METEORITE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "crater lake",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "METEORITE LAKE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम है, लोणार क्रेटर।",
+   "cap": [
+    "It's called",
+    "LONAR CRATER."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "LONAR",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "CRATER",
+      "size": "big",
+      "color": "white",
+      "at": 0.4,
+      "dy": 180
+     }
+    ],
+    "clip_query": "lake aerial"
+   }
+  },
+  {
+   "hi": "माना जाता है, कि पैंतीस से पचास हज़ार साल पहले, एक उल्कापिंड यहाँ की ज़मीन से टकराया।",
+   "cap": [
+    "About 35,000 to 50,000 years ago,",
+    "a METEORITE likely slammed into the ground here."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "50,000",
+    "top": "UP TO",
+    "label": "YEARS AGO",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "meteor shooting star"
+   }
+  },
+  {
+   "hi": "क्रेटर करीब एक दशमलव आठ किलोमीटर चौड़ा, और एक सौ पचास मीटर गहरा है।",
+   "cap": [
+    "The crater is about 1.8 KM wide",
+    "and 150 METRES deep."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 150,
+    "top": "CRATER DEPTH",
+    "label": "METRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "canyon"
+   }
+  },
+  {
+   "hi": "और इसके अंदर, एक झील है, जिसके चारों तरफ़ हरियाली है।",
+   "cap": [
+    "And inside it sits a LAKE,",
+    "ringed with greenery."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "green lake forest",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A LAKE INSIDE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली ट्रिप, गोवा नहीं, लोणार! अंतरिक्ष से आया तोहफ़ा देखने!",
+   "cap": [
+    "Next trip: skip Goa,",
+    "see LONAR, a gift from SPACE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NEXT TRIP:",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "LONAR!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "road trip india"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "floating islands lake",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "भारत में, एक तैरता हुआ नेशनल पार्क है!",
+   "cap": [
+    "India has a",
+    "FLOATING NATIONAL PARK!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "floating islands lake",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IT FLOATS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मणिपुर में, लोकटक झील पर है, कैबुल लामजाओ नेशनल पार्क।",
+   "cap": [
+    "In MANIPUR, on LOKTAK LAKE,",
+    "sits KEIBUL LAMJAO National Park."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "lake mountains india",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LOKTAK LAKE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये पार्क, फुमदी नाम के, तैरते हुए घास, पौधों और मिट्टी के ढेरों पर बना है।",
+   "cap": [
+    "It's built on PHUMDIS:",
+    "floating mats of plants and soil."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "PHUMDIS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "FLOATING GRASS",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "green grass water"
+   }
+  },
+  {
+   "hi": "ये इतने मज़बूत होते हैं, कि उन पर हिरण, और इंसान भी चल सकते हैं!",
+   "cap": [
+    "They're strong enough for DEER,",
+    "and even PEOPLE, to walk on!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "deer wetland",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WALK ON WATER!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "यहाँ रहता है, संगाई हिरण, जो सिर्फ़ इसी इलाके में पाया जाता है।",
+   "cap": [
+    "It's home to the SANGAI DEER,",
+    "found only in this region."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "deer antlers",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SANGAI DEER",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो पानी पे चलना हो, तो मणिपुर चलो!",
+   "cap": [
+    "Want to WALK ON WATER?",
+    "Come to MANIPUR!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WALK ON WATER?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "VISIT MANIPUR!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "boat lake sunrise"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "indian train",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "भारत की सबसे लंबी ट्रेन यात्रा, तीन दिन से भी ज़्यादा की है!",
+   "cap": [
+    "India's LONGEST train journey",
+    "takes MORE THAN 3 DAYS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "indian train",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "3+ DAYS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये है विवेक एक्सप्रेस, असम के डिब्रूगढ़ से, कन्याकुमारी तक।",
+   "cap": [
+    "It's the VIVEK EXPRESS,",
+    "from DIBRUGARH in Assam to KANNIYAKUMARI."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "railway tracks",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "VIVEK EXPRESS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये ट्रेन, करीब चार हज़ार एक सौ चौवन किलोमीटर चलती है।",
+   "cap": [
+    "It travels about",
+    "4,154 KM."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "4,154",
+    "top": "DISTANCE",
+    "label": "KILOMETRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "train countryside"
+   }
+  },
+  {
+   "hi": "और पूरा सफ़र, करीब साढ़े पचहत्तर घंटे का है!",
+   "cap": [
+    "And the full trip takes about",
+    "75.5 HOURS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "75.5",
+    "top": "JOURNEY TIME",
+    "label": "HOURS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "train window view",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "नॉर्थ ईस्ट से, देश के दक्षिणी छोर तक, एक ही ट्रेन में!",
+   "cap": [
+    "From the NORTH-EAST to the SOUTHERN TIP,",
+    "on ONE train!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "kanyakumari sea",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NORTH-EAST TO SOUTH",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो इस ट्रेन में चढ़ो, तो चाय वाले से दोस्ती पक्की!",
+   "cap": [
+    "Board this train,",
+    "and you'll be BEST FRIENDS with the chai wala!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "3 DAYS OF",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "TRAIN CHAI!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "tea train"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "heavy rain",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "दुनिया की सबसे गीली जगह, भारत में है!",
+   "cap": [
+    "The WETTEST place on Earth",
+    "is in INDIA!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "heavy rain",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WETTEST PLACE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये है, मेघालय का गाँव, मॉसिनराम।",
+   "cap": [
+    "It's MAWSYNRAM,",
+    "a village in MEGHALAYA."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "meghalaya hills clouds",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MAWSYNRAM",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "गिनीज़ वर्ल्ड रिकॉर्ड्स के मुताबिक़, यहाँ, दुनिया में सबसे ज़्यादा औसत सालाना बारिश होती है।",
+   "cap": [
+    "Guinness World Records says it gets",
+    "the HIGHEST average yearly rainfall."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "rain clouds mountains",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WORLD RECORD!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "साल में, करीब बारह हज़ार मिलीमीटर बारिश!",
+   "cap": [
+    "Nearly 12,000 MM",
+    "of rain a year!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "12,000",
+    "top": "RAIN PER YEAR",
+    "label": "MILLIMETRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "waterfall"
+   }
+  },
+  {
+   "hi": "यानी करीब बारह मीटर, एक तीन मंज़िला इमारत जितना ऊँचा पानी!",
+   "cap": [
+    "That's about 12 METRES of water,",
+    "as tall as a 3-STOREY building!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 12,
+    "top": "THAT'S ABOUT",
+    "label": "METRES OF RAIN",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "flooded river",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो मॉसिनराम जाओ, तो छाता नहीं, रेनकोट और गमबूट साथ ले जाना!",
+   "cap": [
+    "Visiting Mawsynram? Skip the umbrella,",
+    "bring a RAINCOAT and GUMBOOTS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "UMBRELLA?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NOT ENOUGH!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "umbrella rain"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "heavy rain",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "chess board"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "INDIA",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Bharat ke 6 gazab facts! 🇮🇳",
+  "description": "Aaj ke 6 gazab facts:\n1. Shatranj ka janam Bharat mein hua! ♟️🇮🇳\n2. Zero ke niyam Bharat mein likhe gaye! 0️⃣🇮🇳\n3. Maharashtra ki jheel jo ulkapind se bani! ☄️\n4. Bharat ka tairta hua national park! 🌿🛶\n5. Bharat ki sabse lambi train yatra! 🚂\n6. Duniya ki sabse geeli jagah Bharat mein! 🌧️\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Chess",
+   "#India",
+   "#History",
+   "#Zero",
+   "#Maths",
+   "#Lonar",
+   "#Maharashtra",
+   "#Manipur",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "034-chess-born-in-india",
+  "043-zero-rules-brahmagupta",
+  "068-lonar-crater-maharashtra",
+  "076-floating-national-park-manipur",
+  "080-vivek-express-longest-train",
+  "098-mawsynram-wettest-place"
+ ]
+}

@@ -1,0 +1,1032 @@
+{
+ "slug": "long-animals-18",
+ "topic": "Six fact-checked facts on animals, joined from Shorts: 092-bats-only-flying-mammals; 093-jellyfish-no-brain; 095-tiger-stripes-like-fingerprints; 100-bee-makes-tiny-honey; 102-starfish-not-fish; 106-joey-size-of-jellybean",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   20,
+   14,
+   34
+  ],
+  "bg_bottom": [
+   4,
+   3,
+   8
+  ],
+  "accent": [
+   200,
+   170,
+   255
+  ],
+  "accent2": [
+   255,
+   210,
+   120
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "U.S. Department of the Interior: 13 awesome facts about bats",
+   "url": "https://doi.gov/blog/13-facts-about-bats"
+  },
+  {
+   "name": "NOAA National Ocean Service: What is a jellyfish?",
+   "url": "https://oceanservice.noaa.gov/facts/jellyfish.html"
+  },
+  {
+   "name": "WWF: Top 10 facts about tigers",
+   "url": "https://tigers.panda.org/news_and_stories/stories/wwfs_top_10_facts_about_tigers"
+  },
+  {
+   "name": "NASA HoneyBeeNet: Honey bee basics",
+   "url": "https://honeybeenet.gsfc.nasa.gov/Honeybees/Basics.htm"
+  },
+  {
+   "name": "NOAA National Ocean Service: Is a starfish a fish?",
+   "url": "https://oceanservice.noaa.gov/facts/starfish.html"
+  },
+  {
+   "name": "Smithsonian's National Zoo: Jumping for joy, meet the zoo's new baby wallaby",
+   "url": "https://www.nationalzoo.si.edu/node/17301"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज जानवरों की दुनिया में, चलते हैं। ये जानवर इतने कमाल हैं, कि इनके सामने, सुपरहीरो भी, शर्मा जाएँ!",
+   "cap": [
+    "Hello friends! Into the ANIMAL world today.",
+    "These animals are so amazing,",
+    "even superheroes would feel shy!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "bat flying",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "ANIMALS",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "bat flying",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "चमगादड़, अकेला ऐसा स्तनधारी है, जो सच में उड़ता है!",
+   "cap": [
+    "BATS are the ONLY mammals",
+    "that truly FLY!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bat flying",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ONLY FLYING MAMMAL",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "उड़ने वाली गिलहरी? वो बस थोड़ी दूर, हवा में सरकती है, उड़ती नहीं।",
+   "cap": [
+    "Flying squirrels? They only GLIDE",
+    "short distances."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "squirrel tree",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "GLIDING ≠ FLYING",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "दुनिया में चमगादड़ की, चौदह सौ से ज़्यादा प्रजातियाँ हैं।",
+   "cap": [
+    "There are over",
+    "1,400 SPECIES of bats."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "1,400+",
+    "top": "BAT SPECIES",
+    "label": "WORLDWIDE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "bats cave"
+   }
+  },
+  {
+   "hi": "और एक चमगादड़, एक रात में, अपने वज़न जितने कीड़े खा सकता है!",
+   "cap": [
+    "And a bat can eat its OWN BODY WEIGHT",
+    "in insects in one night!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "insects night light",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BUG BUFFET!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "अमेरिका की एक गुफ़ा में, डेढ़ करोड़ से ज़्यादा चमगादड़ रहते हैं!",
+   "cap": [
+    "One cave in Texas holds over",
+    "15 MILLION bats!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "15 M+",
+    "top": "BATS IN ONE CAVE",
+    "label": "BRACKEN CAVE, TEXAS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "bats swarm sunset"
+   }
+  },
+  {
+   "hi": "तो मच्छर कम हों, तो थैंक्यू बोलो, अपने पड़ोसी चमगादड़ को!",
+   "cap": [
+    "Fewer mosquitoes?",
+    "Thank your neighbourhood BAT!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "FEWER BUGS?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "THANK A BAT!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "night sky"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "jellyfish",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "जेलीफ़िश का, दिमाग़ ही नहीं होता!",
+   "cap": [
+    "JELLYFISH have",
+    "NO BRAIN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "jellyfish",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO BRAIN?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ना दिमाग़, ना दिल, और ना ही ख़ून!",
+   "cap": [
+    "No brain, no heart,",
+    "and NO BLOOD!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO BRAIN",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NO HEART, NO BLOOD",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.4,
+      "dy": 140
+     }
+    ],
+    "clip_query": "jellyfish glowing"
+   }
+  },
+  {
+   "hi": "फिर भी, एक आसान सा नसों का जाल, इन्हें रोशनी और गंध महसूस करने देता है।",
+   "cap": [
+    "But a simple NERVE NET",
+    "lets them sense light and smells."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "jellyfish tentacles",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NERVE NET",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और इनका शरीर, करीब पंचानवे प्रतिशत पानी है!",
+   "cap": [
+    "And their body is about",
+    "95% WATER!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "95%",
+    "top": "JELLYFISH BODY",
+    "label": "WATER",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "jellyfish ocean blue"
+   }
+  },
+  {
+   "hi": "मतलब, ये समुद्र में तैरता हुआ, पानी का गुब्बारा है!",
+   "cap": [
+    "So it's basically a floating",
+    "WATER BALLOON!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "jellyfish swarm",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WATER BALLOON!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "और फिर भी, ये समुद्र में मज़े से तैरती हैं! दिमाग़ हो, ये ज़रूरी नहीं!",
+   "cap": [
+    "And still they float along just fine!",
+    "Who needs a BRAIN anyway?"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WHO NEEDS",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "A BRAIN?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "jellyfish aquarium"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "tiger",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "हर बाघ की धारियाँ, अलग होती हैं!",
+   "cap": [
+    "Every TIGER has",
+    "UNIQUE STRIPES!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "tiger",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ONE OF A KIND",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "जैसे हर इंसान का फ़िंगरप्रिंट अलग होता है।",
+   "cap": [
+    "Just like every human",
+    "has a unique FINGERPRINT."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "fingerprint",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LIKE FINGERPRINTS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "वैसे ही, किन्हीं दो बाघों की धारियाँ, एक जैसी नहीं होतीं।",
+   "cap": [
+    "No two tigers",
+    "have the SAME stripes."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "tiger close up face",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO TWO ALIKE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "जंगल में, कैमरा ट्रैप की फ़ोटो से, वैज्ञानिक बाघों को उनकी धारियों से पहचानते हैं।",
+   "cap": [
+    "In the wild, scientists use CAMERA TRAP photos",
+    "to identify tigers by their stripes."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "forest camera trap",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CAMERA TRAPS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और इसी से, बाघों की गिनती में मदद मिलती है।",
+   "cap": [
+    "That helps them",
+    "COUNT the tigers."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "tiger walking forest india",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TIGER CENSUS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, बाघ का आधार कार्ड, उसकी धारियाँ हैं!",
+   "cap": [
+    "So a tiger's stripes are",
+    "its AADHAAR CARD!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TIGER ID:",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ITS STRIPES!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "tiger cub"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "honey bee flower",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "एक मधुमक्खी, पूरी ज़िंदगी में, बस चुटकी भर शहद बनाती है!",
+   "cap": [
+    "One bee makes just a TINY bit",
+    "of honey in its WHOLE LIFE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "honey bee flower",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A TINY BIT!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "एक मज़दूर मधुमक्खी, अपनी पूरी ज़िंदगी में, एक चम्मच का बस बारहवाँ हिस्सा शहद बनाती है।",
+   "cap": [
+    "A worker bee makes about",
+    "1/12 of a TEASPOON in her life."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "1/12",
+    "top": "TEASPOON PER BEE",
+    "label": "IN A LIFETIME",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "honey spoon"
+   }
+  },
+  {
+   "hi": "और आधा किलो से थोड़ा कम, यानी एक पाउंड शहद के लिए, करीब बीस लाख फूलों से रस इकट्ठा करना पड़ता है!",
+   "cap": [
+    "For ONE POUND of honey, bees visit about",
+    "2 MILLION flowers!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2 M",
+    "top": "FLOWERS FOR",
+    "label": "ONE POUND OF HONEY",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "flower field",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "इसलिए, एक बोतल शहद, हज़ारों मधुमक्खियों की मेहनत है।",
+   "cap": [
+    "So one jar of honey is the work",
+    "of THOUSANDS of bees."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "beehive",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TEAM WORK!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये टीमवर्क की सबसे मीठी मिसाल है!",
+   "cap": [
+    "It's the SWEETEST example",
+    "of teamwork!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "honeycomb",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SWEET TEAMWORK",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "तो शहद की एक बूँद भी, बर्बाद मत करना!",
+   "cap": [
+    "So don't waste",
+    "even ONE DROP of honey!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "EVERY DROP",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "COUNTS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "honey dripping"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "starfish",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "स्टारफ़िश, मछली है ही नहीं!",
+   "cap": [
+    "A STARFISH",
+    "is NOT a fish!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "starfish",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NOT A FISH!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसके ना गलफड़े होते हैं, ना शल्क, ना पंख।",
+   "cap": [
+    "It has no GILLS,",
+    "no SCALES and no FINS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "starfish beach",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO GILLS, NO FINS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसलिए वैज्ञानिक इसे, सी स्टार कहते हैं।",
+   "cap": [
+    "That's why scientists",
+    "call it a SEA STAR."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SEA STAR",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "NOT STARFISH",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "sea star underwater"
+   }
+  },
+  {
+   "hi": "और इसके शरीर में ख़ून नहीं, बल्कि समुद्र का पानी, पोषण पहुँचाता है!",
+   "cap": [
+    "And instead of blood,",
+    "SEAWATER carries nutrients through its body!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "tide pool",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SEAWATER, NOT BLOOD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "अगर इसकी एक भुजा टूट जाए, तो ये नई उगा सकता है!",
+   "cap": [
+    "If it loses an arm,",
+    "it can GROW A NEW ONE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "starfish arms",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "REGROWS ARMS!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, नाम में फ़िश, पर काम में फ़िश नहीं!",
+   "cap": [
+    "So it's 'fish' in name only,",
+    "NOT a fish at all!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NAME: FISH",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "REALITY: NO!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "colorful starfish"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "wallaby",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "वॉलबी का बच्चा, पैदा होते वक़्त, एक जेली बीन जितना छोटा होता है!",
+   "cap": [
+    "A baby WALLABY is born",
+    "the size of a JELLYBEAN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "wallaby",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "JELLYBEAN BABY!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "वॉलबी, कंगारू का छोटा रिश्तेदार है, और इसके बच्चे को जोई कहते हैं।",
+   "cap": [
+    "Wallabies are small cousins of KANGAROOS,",
+    "and their babies are called JOEYS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "kangaroo",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MEET THE JOEY",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "पैदा होते ही, ये छोटा सा जोई, रेंगकर माँ की थैली में चला जाता है।",
+   "cap": [
+    "Right after birth, the tiny joey",
+    "CRAWLS into mum's pouch."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "kangaroo pouch",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "INTO THE POUCH",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और अगले कई महीने, वहीं बढ़ता है।",
+   "cap": [
+    "And it grows there for",
+    "SEVERAL MONTHS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "joey pouch head",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "POUCH LIFE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "बाहर आने के बाद भी, ये नाश्ते और नींद के लिए, वापस थैली में घुस जाता है!",
+   "cap": [
+    "Even after coming out, it pops back in",
+    "for SNACKS and NAPS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SNACK TIME?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BACK IN POUCH!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "baby animal sleeping"
+   }
+  },
+  {
+   "hi": "मतलब, माँ की गोद का मज़ा, इन्हें पॉकेट में मिलता है!",
+   "cap": [
+    "So for joeys, mum's lap",
+    "is a POCKET!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MUM'S LAP",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "= A POCKET!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "wallaby mother"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "wallaby",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "bat flying"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "ANIMALS",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Janwaron ke 6 gazab facts! 🐾",
+  "description": "Aaj ke 6 gazab facts:\n1. Chamgadad akela udne wala mammal! 🦇\n2. Jellyfish ka dimaag hi nahi hota! 🪼\n3. Har baagh ki dhaariyan alag hoti hain! 🐯\n4. Ek madhumakkhi zindagi mein chutki bhar shahad banati hai! 🍯\n5. Starfish machhli hai hi nahi! ⭐🐟\n6. Wallaby ka bachcha jellybean jitna! 🦘\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Bats",
+   "#Animals",
+   "#Nature",
+   "#Jellyfish",
+   "#Ocean",
+   "#Tiger",
+   "#Wildlife",
+   "#India",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "092-bats-only-flying-mammals",
+  "093-jellyfish-no-brain",
+  "095-tiger-stripes-like-fingerprints",
+  "100-bee-makes-tiny-honey",
+  "102-starfish-not-fish",
+  "106-joey-size-of-jellybean"
+ ]
+}

@@ -1,0 +1,1037 @@
+{
+ "slug": "long-india-20",
+ "topic": "Six fact-checked facts on india, joined from Shorts: 107-delhi-iron-pillar-no-rust; 118-taj-mahal-17-years; 126-ramanujan-1729; 132-ajanta-caves-tiger-hunt; 138-living-root-bridges; 146-konark-sun-clock-wheels",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   40,
+   30,
+   20
+  ],
+  "bg_bottom": [
+   9,
+   6,
+   4
+  ],
+  "accent": [
+   230,
+   180,
+   130
+  ],
+  "accent2": [
+   140,
+   210,
+   255
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Down To Earth: Iron mask (IIT Kanpur study of Delhi's iron pillar)",
+   "url": "https://www.downtoearth.org.in/environment/iron-mask-15049"
+  },
+  {
+   "name": "UNESCO World Heritage Centre: Taj Mahal",
+   "url": "https://whc.unesco.org/en/list/252/"
+  },
+  {
+   "name": "Plus Magazine (University of Cambridge): Ramanujan",
+   "url": "https://plus.maths.org/ramanujan"
+  },
+  {
+   "name": "National Geographic: Buddhist treasures lay hidden inside these caves for centuries",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/buddhist-treasures-lay-hidden-inside-these-caves-for-centuries"
+  },
+  {
+   "name": "UNESCO Tentative List: Jingkieng Jri, Living Root Bridge Cultural Landscapes",
+   "url": "https://whc.unesco.org/en/tentativelists/6606/"
+  },
+  {
+   "name": "Incredible India (Ministry of Tourism): Konark Temple",
+   "url": "https://www.incredibleindia.gov.in/en/odisha/puri/konark-temple"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज बात, अपने भारत की। सुनकर, सीना चौड़ा हो जाएगा, और शायद, थोड़ा सा मुँह भी खुला रह जाएगा!",
+   "cap": [
+    "Hello friends! Today it's all about INDIA.",
+    "Your chest will swell with pride,",
+    "and your jaw may drop a little!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "iron pillar ancient",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "INDIA",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "iron pillar ancient",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "दिल्ली के लोहे के खंभे पर, सोलह सौ साल में भी ज़ंग नहीं लगा!",
+   "cap": [
+    "Delhi's IRON PILLAR hasn't rusted",
+    "in about 1,600 YEARS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "iron pillar ancient",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO RUST?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये खंभा, क़ुतुब मीनार के पास खड़ा है।",
+   "cap": [
+    "It stands near",
+    "the QUTAB MINAR."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "qutub minar delhi",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NEAR QUTAB MINAR",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "आई आई टी कानपुर के वैज्ञानिकों ने, इसका राज़ खोला।",
+   "cap": [
+    "Scientists at IIT KANPUR",
+    "cracked the secret."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "laboratory india",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IIT KANPUR",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इस पर, मिसावाइट नाम की, एक बहुत पतली परत बनी है, जो लोहे को बचाती है।",
+   "cap": [
+    "A very thin layer called MISAWITE",
+    "protects the iron."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MISAWITE",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "SHIELD!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "metal texture"
+   }
+  },
+  {
+   "hi": "और ये परत बनी, क्योंकि इस लोहे में, फ़ॉस्फ़ोरस बहुत ज़्यादा है, करीब एक प्रतिशत!",
+   "cap": [
+    "It formed because this iron has lots of",
+    "PHOSPHORUS, about 1%!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "1%",
+    "top": "PHOSPHORUS IN THE PILLAR",
+    "label": "TODAY'S IRON: UNDER 0.05%",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "blacksmith forge"
+   }
+  },
+  {
+   "hi": "मतलब, हमारे पुराने लोहारों का, जुगाड़ नहीं, पूरा विज्ञान था!",
+   "cap": [
+    "So our ancient smiths had",
+    "real SCIENCE, not just luck!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ANCIENT SMITHS:",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "GENIUS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "india monument"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "taj mahal",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ताजमहल बनने में, सत्रह साल लगे!",
+   "cap": [
+    "The TAJ MAHAL took about",
+    "17 YEARS to build!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "taj mahal",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "17 YEARS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसे बनवाया, मुग़ल बादशाह शाहजहाँ ने, अपनी पत्नी मुमताज़ महल की याद में।",
+   "cap": [
+    "Mughal emperor SHAH JAHAN built it",
+    "in memory of his wife MUMTAZ MAHAL."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "taj mahal garden",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A MONUMENT OF LOVE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "काम चला, सोलह सौ इकतीस से, सोलह सौ अड़तालीस तक।",
+   "cap": [
+    "Construction ran from",
+    "1631 to 1648."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1648,
+    "top": "TOMB COMPLETED",
+    "label": "STARTED 1631",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "agra india"
+   }
+  },
+  {
+   "hi": "और मस्जिद, मेहमानख़ाना और दरवाज़ा, सोलह सौ तिरपन तक बने।",
+   "cap": [
+    "The mosque, guest house and gateway",
+    "were done by 1653."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1653,
+    "top": "WHOLE COMPLEX BY",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "red sandstone gate",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "सफ़ेद संगमरमर पर, कीमती पत्थरों की नक्काशी, और कारीगर, दूर दूर के देशों से आए थे।",
+   "cap": [
+    "White MARBLE inlaid with precious stones,",
+    "by artisans from far and wide."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "marble inlay",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MARBLE + GEMS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "उन्नीस सौ तिरासी से, ये यूनेस्को की विश्व धरोहर है। तो आगरा जाओ, तो फ़ुरसत से देखना!",
+   "cap": [
+    "A UNESCO World Heritage Site since 1983.",
+    "Visit Agra and take your TIME!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WORLD HERITAGE",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "SINCE 1983!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "taj mahal sunrise"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "taxi",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "सत्रह सौ उनतीस, एक बहुत ख़ास नंबर है!",
+   "cap": [
+    "The number 1729",
+    "is VERY special!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "taxi",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "1729?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "गणितज्ञ हार्डी, बीमार रामानुजन से मिलने, टैक्सी नंबर सत्रह सौ उनतीस में आए।",
+   "cap": [
+    "Mathematician HARDY visited a sick RAMANUJAN",
+    "in TAXI NUMBER 1729."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1729,
+    "top": "THE TAXI NUMBER",
+    "label": "",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "old taxi city"
+   }
+  },
+  {
+   "hi": "हार्डी बोले, ये तो बड़ा बोरिंग नंबर है।",
+   "cap": [
+    "Hardy said it seemed",
+    "a rather DULL number."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "man thinking",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BORING?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "रामानुजन ने तुरंत कहा, नहीं! ये सबसे छोटा नंबर है, जो दो अलग तरीकों से, दो घनों का जोड़ बनता है!",
+   "cap": [
+    "Ramanujan replied: No! It's the SMALLEST number that is",
+    "the sum of two cubes in TWO different ways!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "1³ + 12³",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "= 9³ + 10³",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "chalkboard maths"
+   }
+  },
+  {
+   "hi": "एक का घन और बारह का घन जोड़ो, या नौ का घन और दस का घन, दोनों का जवाब, सत्रह सौ उनतीस!",
+   "cap": [
+    "1 + 1728 and 729 + 1000,",
+    "BOTH make 1729!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1729,
+    "top": "1+1728 = 729+1000 =",
+    "label": "",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "numbers",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो जो कहते हैं, गणित बोरिंग है, उन्हें रामानुजन की ये कहानी सुनाओ!",
+   "cap": [
+    "To anyone who says maths is boring,",
+    "tell them RAMANUJAN'S story!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BORING NUMBER?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NOT FOR RAMANUJAN!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 140
+     }
+    ],
+    "clip_query": "india maths"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "ajanta caves",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "अजंता की गुफ़ाएँ, एक बाघ के शिकार के दौरान मिलीं!",
+   "cap": [
+    "The AJANTA CAVES were found",
+    "during a TIGER HUNT!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ajanta caves",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FOUND BY CHANCE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "महाराष्ट्र में, वाघोरा नदी के ऊपर, एक घोड़े की नाल जैसी चट्टान में, करीब तीस गुफ़ाएँ काटी गई हैं।",
+   "cap": [
+    "About 30 caves are cut into a HORSESHOE-SHAPED cliff",
+    "above the WAGHORA river."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 30,
+    "top": "CAVES CARVED",
+    "label": "ABOUT",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "rock cliff river india"
+   }
+  },
+  {
+   "hi": "कुछ गुफ़ाएँ, ईसा पूर्व दूसरी सदी की हैं, और ज़्यादातर, पाँचवीं सदी के बीच में बनीं।",
+   "cap": [
+    "Some date to the 2nd century BC,",
+    "most to the mid-5th century AD."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ancient stone carving",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "OVER 2,000 YEARS OLD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "अंदर दीवारों पर, बुद्ध के पिछले जन्मों की कहानियाँ, यानी जातक कथाएँ, रंगों से बनी हैं।",
+   "cap": [
+    "Inside, murals show the Buddha's past lives,",
+    "the JATAKA TALES."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ancient mural painting",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "JATAKA MURALS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "फिर सदियों तक भूली रहीं, और अठारह सौ उन्नीस में, बाघ का शिकार करने आए ब्रिटिश सैनिकों को दिखीं!",
+   "cap": [
+    "Forgotten for centuries, they were found in 1819",
+    "by British soldiers hunting a TIGER!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1819,
+    "top": "REDISCOVERED",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "forest jungle india",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "बाघ तो मिला या नहीं, पता नहीं, पर दुनिया को एक ख़ज़ाना ज़रूर मिल गया!",
+   "cap": [
+    "Did they get the tiger? Who knows!",
+    "But the world got a TREASURE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO TIGER?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BIG TREASURE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "cave entrance"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "living root bridge",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "मेघालय में, पेड़ों की जड़ों से, ज़िंदा पुल बनते हैं!",
+   "cap": [
+    "In MEGHALAYA, bridges are grown",
+    "from LIVING TREE ROOTS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "living root bridge",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LIVING BRIDGES!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इन्हें कहते हैं, जिंगकिएंग जरी, यानी जीवित जड़ पुल।",
+   "cap": [
+    "They're called JINGKIENG JRI,",
+    "living root bridges."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "JINGKIENG",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "JRI",
+      "size": "big",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ],
+    "clip_query": "forest stream"
+   }
+  },
+  {
+   "hi": "ख़ासी समुदाय के लोग, अंजीर परिवार के पेड़ों की जड़ों को, पीढ़ियों तक, धीरे धीरे मोड़कर पुल बनाते हैं।",
+   "cap": [
+    "KHASI communities slowly guide FICUS tree roots",
+    "over GENERATIONS into bridges."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "tree roots jungle",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "GROWN, NOT BUILT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये पुल, सदियों से चल रहे हैं, और पचहत्तर से ज़्यादा दूर के गाँवों को जोड़ते हैं।",
+   "cap": [
+    "They've lasted for CENTURIES and serve",
+    "more than 75 remote villages."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "75+",
+    "top": "VILLAGES SERVED",
+    "label": "REMOTE VILLAGES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "meghalaya village"
+   }
+  },
+  {
+   "hi": "और अब ये, यूनेस्को की, विश्व धरोहर वाली संभावित सूची में हैं।",
+   "cap": [
+    "And they're now on UNESCO's",
+    "TENTATIVE World Heritage list."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "waterfall meghalaya",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "UNESCO TENTATIVE LIST",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, यहाँ के इंजीनियर, सीमेंट नहीं, पेड़ इस्तेमाल करते हैं!",
+   "cap": [
+    "Here, the engineers use",
+    "TREES, not cement!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO CEMENT,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "JUST TREES!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "green forest bridge"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "konark sun temple",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "कोणार्क मंदिर के पहिए, घड़ी का काम करते हैं!",
+   "cap": [
+    "The wheels of KONARK TEMPLE",
+    "work like CLOCKS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "konark sun temple",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "STONE CLOCKS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ओडिशा का कोणार्क सूर्य मंदिर, आठ सौ साल से भी ज़्यादा पुराना है।",
+   "cap": [
+    "Odisha's KONARK SUN TEMPLE is",
+    "over 800 YEARS old."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 800,
+    "top": "TEMPLE AGE, OVER",
+    "label": "YEARS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "odisha temple"
+   }
+  },
+  {
+   "hi": "इसे, सूर्य देव के रथ के रूप में बनाया गया है।",
+   "cap": [
+    "It's built as the CHARIOT",
+    "of the Sun god, SURYA."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ancient chariot carving",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SURYA'S CHARIOT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इस रथ में, पत्थर के चौबीस पहिए हैं, हर एक करीब दस फ़ुट चौड़ा, और सात घोड़े!",
+   "cap": [
+    "It has 24 STONE WHEELS, each nearly 10 feet wide,",
+    "and SEVEN horses!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 24,
+    "top": "CARVED STONE WHEELS",
+    "label": "PLUS 7 HORSES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "stone wheel carving"
+   }
+  },
+  {
+   "hi": "और इन पहियों की तीलियों पर पड़ने वाली परछाई से, समय पता चलता है!",
+   "cap": [
+    "Shadows falling on the wheel SPOKES",
+    "tell the TIME!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sundial shadow",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUNDIAL WHEELS!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, घड़ी भूल गए? कोणार्क चलो, पहिया देखो, टाइम बताओ!",
+   "cap": [
+    "Forgot your watch? Go to KONARK,",
+    "check a wheel, tell the time!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO WATCH?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ASK KONARK!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "temple sunset india"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "konark sun temple",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "iron pillar ancient"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "INDIA",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Bharat ke 6 gazab facts! 🇮🇳",
+  "description": "Aaj ke 6 gazab facts:\n1. Delhi ka loha khamba 1600 saal se bina zang! 🏛️\n2. Taj Mahal banne mein 17 saal lage! 🕌\n3. 1729: Ramanujan ka jaadui number! 🔢\n4. Ajanta ki gufaayein baagh ke shikaar mein mili! 🐅🏛️\n5. Meghalaya ke zinda jadon wale pul! 🌳🌉\n6. Konark mandir ke pahiye ghadi hain! ⏰🛕\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#IronPillar",
+   "#Delhi",
+   "#India",
+   "#TajMahal",
+   "#Agra",
+   "#Ramanujan",
+   "#Maths",
+   "#Ajanta",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "107-delhi-iron-pillar-no-rust",
+  "118-taj-mahal-17-years",
+  "126-ramanujan-1729",
+  "132-ajanta-caves-tiger-hunt",
+  "138-living-root-bridges",
+  "146-konark-sun-clock-wheels"
+ ]
+}

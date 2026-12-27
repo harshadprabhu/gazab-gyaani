@@ -1,0 +1,1089 @@
+{
+ "slug": "long-mixed-12",
+ "topic": "Six fact-checked facts on mixed, joined from Shorts: 056-glass-is-not-liquid; 062-antarctica-biggest-desert; 066-why-leap-years; 072-earth-not-perfect-sphere; 075-lightning-strikes-twice; 088-shampoo-is-a-hindi-word",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   20,
+   34,
+   44
+  ],
+  "bg_bottom": [
+   4,
+   7,
+   10
+  ],
+  "accent": [
+   180,
+   230,
+   255
+  ],
+  "accent2": [
+   255,
+   200,
+   120
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Scientific American: Fact or fiction, glass is a (supercooled) liquid",
+   "url": "https://www.scientificamerican.com/article/fact-fiction-glass-liquid/"
+  },
+  {
+   "name": "Live Science: What is the largest desert on Earth?",
+   "url": "https://www.livescience.com/largest-desert-on-earth"
+  },
+  {
+   "name": "Royal Museums Greenwich: Which years are leap years?",
+   "url": "https://www.rmg.co.uk/stories/time/which-years-are-leap-years-can-you-have-leap-seconds"
+  },
+  {
+   "name": "NOAA National Ocean Service: Is the Earth round?",
+   "url": "https://oceanservice.noaa.gov/facts/earth-round.html"
+  },
+  {
+   "name": "US National Weather Service: Lightning myths",
+   "url": "https://www.weather.gov/safety/lightning-myths"
+  },
+  {
+   "name": "Merriam-Webster: shampoo (etymology)",
+   "url": "https://www.merriam-webster.com/dictionary/shampoo"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज का मेन्यू है, मिक्स वेज! हर फ़ैक्ट, अलग स्वाद का, पर सब, एक से बढ़कर एक!",
+   "cap": [
+    "Hello friends! Today's menu: MIXED VEG!",
+    "Every fact a different flavour,",
+    "each one better than the last!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "glass window",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "MIXED",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "glass window",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "आपने सुना होगा, कि काँच असल में, धीरे धीरे बहने वाला तरल है। ये ग़लत है!",
+   "cap": [
+    "You may have heard glass is a slow liquid.",
+    "That's a MYTH!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "glass window",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MYTH BUSTED!",
+    "title_at": 0.4
+   }
+  },
+  {
+   "hi": "कहते हैं, पुराने चर्च की खिड़कियों का काँच, नीचे से मोटा है, क्योंकि वो बहकर नीचे आ गया।",
+   "cap": [
+    "People say old church windows are thicker at the bottom",
+    "because the glass FLOWED down."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "stained glass church window",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "OLD WINDOWS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "असल वजह: पुराने ज़माने में काँच एक जैसा मोटा नहीं बनता था, और लोग मोटी तरफ़ नीचे लगाते थे।",
+   "cap": [
+    "Truth: old panes were UNEVEN,",
+    "and builders put the THICK side down."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "glass making",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THICK SIDE DOWN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "काँच एक ख़ास तरह का ठोस है, जिसे अमॉर्फ़स सॉलिड कहते हैं।",
+   "cap": [
+    "Glass is a special kind of solid:",
+    "an AMORPHOUS SOLID."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "AMORPHOUS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "SOLID",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "glass texture"
+   }
+  },
+  {
+   "hi": "एक हिसाब के मुताबिक़, खिड़की का काँच बहने में, ब्रह्मांड की उम्र से भी ज़्यादा वक़्त लेगा!",
+   "cap": [
+    "One model says window glass would need longer",
+    "than the AGE OF THE UNIVERSE to flow!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "galaxy universe",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LONGER THAN THE UNIVERSE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो काँच के गिलास से पानी पियो, वो बहकर भागेगा नहीं!",
+   "cap": [
+    "So drink from your glass in peace,",
+    "it's NOT going anywhere!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "YOUR GLASS",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "WON'T MELT!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "drinking glass water"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "antarctica",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "दुनिया का सबसे बड़ा रेगिस्तान, बर्फ़ से भरा है!",
+   "cap": [
+    "The world's BIGGEST DESERT",
+    "is full of ICE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "antarctica",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ICE DESERT?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "रेगिस्तान का मतलब रेत नहीं, बल्कि कम बारिश या बर्फ़बारी।",
+   "cap": [
+    "A desert isn't about sand.",
+    "It's about very little RAIN or SNOW."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sand desert",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NOT ABOUT SAND",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "जहाँ साल में, पच्चीस सेंटीमीटर से कम बारिश हो, वो रेगिस्तान है।",
+   "cap": [
+    "Less than about 25 CM of rain or snow a year",
+    "means DESERT."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 25,
+    "top": "UNDER",
+    "label": "CM OF RAIN OR SNOW A YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "dry cracked earth"
+   }
+  },
+  {
+   "hi": "इस हिसाब से, अंटार्कटिका, करीब एक करोड़ बयालीस लाख वर्ग किलोमीटर का, सबसे बड़ा रेगिस्तान है!",
+   "cap": [
+    "By that rule, ANTARCTICA, about 14.2 million sq km,",
+    "is the BIGGEST desert!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "14.2 M",
+    "top": "ANTARCTICA'S AREA",
+    "label": "SQUARE KM",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "antarctic ice"
+   }
+  },
+  {
+   "hi": "वहाँ की कुछ घाटियों में, माना जाता है, करोड़ों साल से बारिश ही नहीं हुई!",
+   "cap": [
+    "Some valleys there may have had",
+    "NO rain or snow for millions of years!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "antarctica mountains",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MILLIONS OF DRY YEARS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार रेगिस्तान सोचो, तो ऊँट के साथ, पेंगुइन भी सोचना!",
+   "cap": [
+    "Next time you think of a desert,",
+    "think of PENGUINS too!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "DESERT?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "PENGUINS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "penguins"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "calendar",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "उन्नीस सौ, लीप ईयर नहीं था!",
+   "cap": [
+    "The year 1900 was",
+    "NOT a leap year!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "calendar",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NOT A LEAP YEAR?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "धरती को सूरज का चक्कर लगाने में, तीन सौ पैंसठ दिन नहीं, बल्कि करीब तीन सौ पैंसठ दशमलव दो चार दिन लगते हैं।",
+   "cap": [
+    "Earth takes not 365 days, but about",
+    "365.24 DAYS to go round the Sun."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "365.24",
+    "top": "ONE SOLAR YEAR",
+    "label": "DAYS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "earth orbit sun"
+   }
+  },
+  {
+   "hi": "इसलिए, हर चार साल में, फ़रवरी में एक दिन जोड़ा जाता है।",
+   "cap": [
+    "So every 4 years,",
+    "we add a day to FEBRUARY."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 29,
+    "top": "FEBRUARY",
+    "label": "THE EXTRA DAY",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "calendar february"
+   }
+  },
+  {
+   "hi": "लेकिन ये थोड़ा ज़्यादा हो जाता है, इसलिए सौ वाले साल, सिर्फ़ तभी लीप ईयर होते हैं, जब वो चार सौ से कटें।",
+   "cap": [
+    "But that's a bit too much, so century years are leap years",
+    "ONLY if divisible by 400."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "÷ 400 = LEAP",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "OTHERWISE: NO",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "math notebook"
+   }
+  },
+  {
+   "hi": "इसलिए दो हज़ार लीप ईयर था, लेकिन उन्नीस सौ नहीं।",
+   "cap": [
+    "That's why 2000 WAS a leap year,",
+    "but 1900 was NOT."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "2000: YES",
+      "size": "big",
+      "color": "green",
+      "at": 0.1
+     },
+     {
+      "text": "1900: NO",
+      "size": "big",
+      "color": "red",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "old clock"
+   }
+  },
+  {
+   "hi": "और उनतीस फ़रवरी को जन्मे लोग? उनका असली बर्थडे, चार साल में एक बार!",
+   "cap": [
+    "Born on 29 February?",
+    "Your real birthday comes once in 4 YEARS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BIRTHDAY",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "EVERY 4 YEARS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "birthday balloons"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "earth from space",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "धरती पूरी तरह गोल नहीं है!",
+   "cap": [
+    "EARTH is not",
+    "PERFECTLY ROUND!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "earth from space",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NOT A BALL?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "धरती लगातार घूमती रहती है।",
+   "cap": [
+    "Earth is always",
+    "SPINNING."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "earth rotating",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ALWAYS SPINNING",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इस घुमाव की वजह से, बीच का हिस्सा, यानी भूमध्य रेखा, थोड़ा बाहर की तरफ़ उभर जाता है।",
+   "cap": [
+    "That spin makes the middle,",
+    "the EQUATOR, BULGE outwards."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "EQUATOR",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "BULGES OUT!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "globe spinning"
+   }
+  },
+  {
+   "hi": "इसलिए धरती, थोड़ी चपटी गेंद जैसी है।",
+   "cap": [
+    "So Earth is shaped more like",
+    "a slightly SQUASHED ball."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ball squash",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A SQUASHED BALL",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "वैज्ञानिक इसे कहते हैं, अनियमित दीर्घवृत्ताभ, यानी इररेगुलर एलिप्सॉइड!",
+   "cap": [
+    "Scientists call it an",
+    "IRREGULAR ELLIPSOID!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "IRREGULAR",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ELLIPSOID",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "planet earth night"
+   }
+  },
+  {
+   "hi": "तो धरती भी, हमारी तरह, बीच से थोड़ी मोटी है!",
+   "cap": [
+    "So Earth, like many of us,",
+    "is a bit wider in the MIDDLE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "A LITTLE WIDE",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "IN THE MIDDLE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "earth sunrise"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "lightning storm",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "कहते हैं, बिजली एक जगह, दो बार नहीं गिरती। ये ग़लत है!",
+   "cap": [
+    "They say lightning never strikes twice.",
+    "That's a MYTH!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "lightning storm",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MYTH BUSTED!",
+    "title_at": 0.4
+   }
+  },
+  {
+   "hi": "असल में, बिजली अक्सर, एक ही जगह पर बार बार गिरती है।",
+   "cap": [
+    "Lightning often hits",
+    "the SAME PLACE again and again."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "lightning city",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "AGAIN AND AGAIN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ख़ास कर, ऊँची, नुकीली और अकेली खड़ी चीज़ों पर।",
+   "cap": [
+    "Especially TALL, POINTY,",
+    "isolated things."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "tall tower",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TALL + POINTY",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "अमेरिका की एम्पायर स्टेट बिल्डिंग पर, साल में औसतन करीब तेईस बार बिजली गिरती है!",
+   "cap": [
+    "The Empire State Building gets hit",
+    "about 23 TIMES A YEAR!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 23,
+    "top": "EMPIRE STATE STRIKES",
+    "label": "PER YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "new york skyscraper"
+   }
+  },
+  {
+   "hi": "इसलिए तूफ़ान में, अकेले पेड़ के नीचे मत खड़े होना!",
+   "cap": [
+    "So in a storm,",
+    "don't stand under a LONE TREE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "STORM?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "GO INDOORS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "tree storm"
+   }
+  },
+  {
+   "hi": "बिजली को दोबारा आने से, कोई परहेज़ नहीं!",
+   "cap": [
+    "Lightning has no problem",
+    "COMING BACK!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "LIGHTNING:",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "I'LL BE BACK!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "thunderstorm night"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "shampoo bottle",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "शैम्पू, असल में, एक हिंदी शब्द से आया है!",
+   "cap": [
+    "The word SHAMPOO comes",
+    "from HINDI!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "shampoo bottle",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SHAMPOO = HINDI?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "हिंदी में चाँपना का मतलब है, दबाना, यानी मालिश करना।",
+   "cap": [
+    "In Hindi, CHAMPNA means",
+    "to press or MASSAGE."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "चाँपना",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "= TO MASSAGE",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "head massage"
+   }
+  },
+  {
+   "hi": "और चाँपो, यानी, मालिश करो!",
+   "cap": [
+    "And CHAMPO means:",
+    "MASSAGE IT!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "चाँपो!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "MASSAGE IT!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "hair wash"
+   }
+  },
+  {
+   "hi": "यही शब्द अंग्रेज़ी में गया, और बन गया, शैम्पू!",
+   "cap": [
+    "That word went into English",
+    "and became SHAMPOO!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "washing hair",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CHAMPO → SHAMPOO",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "अंग्रेज़ी में इसका पहला इस्तेमाल, सत्रह सौ बासठ में मिलता है।",
+   "cap": [
+    "Its first known English use",
+    "is from 1762."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1762,
+    "top": "FIRST USE IN ENGLISH",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "old english book"
+   }
+  },
+  {
+   "hi": "तो अगली बार बाल धोओ, तो बोलना, मैं हिंदी में नहा रहा हूँ!",
+   "cap": [
+    "Next time you wash your hair,",
+    "you're doing it in HINDI!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SHAMPOO TIME?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "HINDI TIME!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "bubbles foam"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "shampoo bottle",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "glass window"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "MIXED",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "6 gazab facts jo sach mein sach hain! 🤯",
+  "description": "Aaj ke 6 gazab facts:\n1. Kaanch behta nahi hai! Myth busted 🪟\n2. Sabse bada registan barf wala hai! 🧊🐧\n3. 1900 leap year kyun nahi tha? 📅\n4. Dharti poori gol nahi hai! 🌍\n5. Bijli ek jagah do baar girti hai! ⚡\n6. Shampoo ek Hindi shabd hai! 🧴🇮🇳\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Glass",
+   "#Myth",
+   "#Science",
+   "#Antarctica",
+   "#Desert",
+   "#Earth",
+   "#LeapYear",
+   "#Calendar",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "056-glass-is-not-liquid",
+  "062-antarctica-biggest-desert",
+  "066-why-leap-years",
+  "072-earth-not-perfect-sphere",
+  "075-lightning-strikes-twice",
+  "088-shampoo-is-a-hindi-word"
+ ]
+}

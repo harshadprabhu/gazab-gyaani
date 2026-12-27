@@ -1,0 +1,1036 @@
+{
+ "slug": "long-animals-08",
+ "topic": "Six fact-checked facts on animals, joined from Shorts: 027-dolphins-sleep-half-brain; 032-butterflies-taste-with-feet; 040-ostrich-biggest-eyes; 044-chilli-heat-not-for-birds; 047-hippo-red-sunscreen; 049-mantis-shrimp-punch",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   10,
+   34,
+   54
+  ],
+  "bg_bottom": [
+   2,
+   7,
+   12
+  ],
+  "accent": [
+   120,
+   220,
+   255
+  ],
+  "accent2": [
+   255,
+   220,
+   120
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Scientific American: Meet the animals that literally sleep with one eye open",
+   "url": "https://www.scientificamerican.com/article/meet-the-animals-that-literally-sleep-with-one-eye-open/"
+  },
+  {
+   "name": "Washington State University, Ask Dr. Universe: How butterflies taste with their feet",
+   "url": "https://news.wsu.edu/news/2026/07/23/dr-universe-explains-how-butterflies-taste-with-their-feet/"
+  },
+  {
+   "name": "PBS Nature: Ostrich fact sheet",
+   "url": "https://www.pbs.org/wnet/nature/blog/ostrich-fact-sheet"
+  },
+  {
+   "name": "Scientific American: Chili's heat deters poor seed spreaders",
+   "url": "https://www.scientificamerican.com/article/chilis-heat-deters-poor-s/"
+  },
+  {
+   "name": "Nature News (2004): Hippo sweat is natural sunscreen",
+   "url": "https://www.nature.com/news/2004/040524/full/news040524-7.html"
+  },
+  {
+   "name": "UC Berkeley News (2004): Mantis shrimp's fast punch",
+   "url": "https://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज जानवरों की दुनिया में, चलते हैं। ये जानवर इतने कमाल हैं, कि इनके सामने, सुपरहीरो भी, शर्मा जाएँ!",
+   "cap": [
+    "Hello friends! Into the ANIMAL world today.",
+    "These animals are so amazing,",
+    "even superheroes would feel shy!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "dolphin",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "ANIMALS",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "dolphin",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "डॉल्फ़िन आधा दिमाग़ सुलाकर सोती है!",
+   "cap": [
+    "DOLPHINS sleep with",
+    "HALF their brain!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "dolphin",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HALF ASLEEP?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "सोते वक़्त, उनके दिमाग़ का एक हिस्सा आराम करता है, और दूसरा हिस्सा जागता रहता है।",
+   "cap": [
+    "While sleeping, one half of the brain rests,",
+    "and the other half STAYS AWAKE."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ONE HALF: SLEEP",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "ONE HALF: AWAKE",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "dolphins underwater"
+   }
+  },
+  {
+   "hi": "और इस दौरान, उनकी एक आँख खुली रहती है!",
+   "cap": [
+    "And during this,",
+    "ONE EYE stays open!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "dolphin close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ONE EYE OPEN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "जागता हुआ हिस्सा, तैरते रहने और साँस लेने के लिए ऊपर आने का काम संभालता है।",
+   "cap": [
+    "The awake half keeps it swimming",
+    "and coming up to BREATHE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "dolphin surface ocean",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TIME TO BREATHE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और खुली आँख से, वो ख़तरे पर भी नज़र रखती है।",
+   "cap": [
+    "And the open eye",
+    "WATCHES FOR DANGER."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "shark ocean",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ON GUARD",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मतलब, एक आँख खोल के सोना, डॉल्फ़िन के लिए मुहावरा नहीं, सच है!",
+   "cap": [
+    "For dolphins, sleeping with one eye open",
+    "isn't a saying. It's REAL!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ONE EYE OPEN:",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FOR REAL!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "dolphins jumping"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "butterfly",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "तितलियाँ अपने पैरों से स्वाद लेती हैं!",
+   "cap": [
+    "BUTTERFLIES taste",
+    "with their FEET!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "butterfly",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TASTY FEET?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "उनके पैरों में स्वाद पहचानने वाले रिसेप्टर होते हैं।",
+   "cap": [
+    "Their feet have",
+    "TASTE RECEPTORS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "butterfly on flower",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TASTE SENSORS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "जिस चीज़ पर बैठती हैं, उसका स्वाद, तुरंत पता चल जाता है।",
+   "cap": [
+    "Whatever they land on,",
+    "they can TASTE it right away."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "butterfly landing leaf",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LAND = TASTE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मादा तितली, इससे सही पौधा ढूँढती है, जहाँ वो अंडे दे सके।",
+   "cap": [
+    "Females use it to find the RIGHT PLANT",
+    "for laying their eggs."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "butterfly eggs leaf",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE RIGHT PLANT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "क्योंकि कई इल्लियाँ, सिर्फ़ कुछ ख़ास पौधे ही खाती हैं।",
+   "cap": [
+    "Because many caterpillars eat",
+    "only CERTAIN PLANTS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "caterpillar eating leaf",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "PICKY EATERS",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "सोचिए, अगर हम पैरों से चखते, तो रसगुल्ले पर बैठ जाते!",
+   "cap": [
+    "Imagine if we tasted with our feet,",
+    "we'd SIT on our rasgullas!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TASTE WITH FEET?",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NO THANKS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "bare feet grass"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "ostrich",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ज़मीन पर रहने वाले जानवरों में, सबसे बड़ी आँख शुतुरमुर्ग की है!",
+   "cap": [
+    "The OSTRICH has the biggest eye",
+    "of any LAND ANIMAL!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ostrich",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BIGGEST EYES!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसकी आँख, लगभग पाँच सेंटीमीटर चौड़ी होती है।",
+   "cap": [
+    "Its eye is nearly",
+    "5 CM across."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 5,
+    "top": "OSTRICH EYE",
+    "label": "CENTIMETRES ACROSS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "ostrich head close up"
+   }
+  },
+  {
+   "hi": "यानी, लगभग एक गोल्फ़ बॉल जितनी!",
+   "cap": [
+    "That's about the size",
+    "of a GOLF BALL!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "golf ball",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "GOLF BALL SIZE",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "और ये पक्षी उड़ नहीं सकता, लेकिन दौड़ता बहुत तेज़ है।",
+   "cap": [
+    "This bird can't fly,",
+    "but it RUNS super fast."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ostrich running",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CAN'T FLY, CAN RUN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "शुतुरमुर्ग, करीब सत्तर किलोमीटर प्रति घंटा तक दौड़ सकता है!",
+   "cap": [
+    "An ostrich can run up to",
+    "about 70 KM/H!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 70,
+    "top": "TOP SPEED",
+    "label": "KM PER HOUR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "ostrich savanna"
+   }
+  },
+  {
+   "hi": "मतलब, बड़ी आँखों से रास्ता भी दिखता है, और भागने में कोई पकड़ भी नहीं सकता!",
+   "cap": [
+    "Big eyes to spot danger,",
+    "fast legs to ESCAPE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BIG EYES +",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FAST LEGS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "ostrich group"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "red chili peppers",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "मिर्च का तीखापन, पक्षियों पर असर नहीं करता!",
+   "cap": [
+    "Chilli heat doesn't",
+    "affect BIRDS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "red chili peppers",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO BURN?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मिर्च में एक केमिकल होता है, कैप्साइसिन, जो हमें तीखा लगता है।",
+   "cap": [
+    "Chillies have a chemical, CAPSAICIN,",
+    "that makes them HOT for us."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "CAPSAICIN",
+      "size": "big",
+      "color": "red",
+      "at": 0.1
+     },
+     {
+      "text": "= THE HEAT",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "chili cut"
+   }
+  },
+  {
+   "hi": "ये स्तनधारी जानवरों पर असर करता है, लेकिन पक्षियों पर नहीं।",
+   "cap": [
+    "It affects MAMMALS,",
+    "but NOT birds."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bird eating berries",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BIRDS: NO PROBLEM",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "एक रिसर्च में पाया गया, कि पक्षी मिर्च के बीज साबुत निकालते हैं, और उन्हें दूर दूर तक फैला देते हैं।",
+   "cap": [
+    "Research found birds pass the seeds WHOLE",
+    "and spread them far."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bird flying",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SEED DELIVERY!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन जो बीज चूहों ने खाए, वो उगे ही नहीं!",
+   "cap": [
+    "But seeds eaten by RODENTS",
+    "didn't sprout at all!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "mouse",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "RODENTS: FAIL",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मतलब मिर्च कहती है: चूहे दूर रहो, पक्षी स्वागत है!",
+   "cap": [
+    "So the chilli says:",
+    "rodents STAY AWAY, birds WELCOME!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "RODENTS: NO!",
+      "size": "big",
+      "color": "red",
+      "at": 0.1
+     },
+     {
+      "text": "BIRDS: YES!",
+      "size": "big",
+      "color": "green",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "green chili plant"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "hippo",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "दरियाई घोड़े का पसीना, लाल रंग का होता है!",
+   "cap": [
+    "HIPPOS ooze",
+    "RED 'SWEAT'!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "hippo",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "RED SWEAT?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "देखने में ये ख़ून जैसा लगता है, लेकिन ये ना ख़ून है, ना असली पसीना।",
+   "cap": [
+    "It looks like blood,",
+    "but it's NOT blood, and not really sweat."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "hippo water",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NOT BLOOD!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये है लाल और नारंगी रंग का, एक ख़ास मिश्रण।",
+   "cap": [
+    "It's a special mix of",
+    "RED and ORANGE pigments."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "RED + ORANGE",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "PIGMENTS",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "hippo close up"
+   }
+  },
+  {
+   "hi": "और ये, धूप से बचाने वाली सनस्क्रीन का काम करता है!",
+   "cap": [
+    "And it works as",
+    "a natural SUNSCREEN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "hot sun africa",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUNSCREEN!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "साथ ही, ये कुछ बीमारी वाले बैक्टीरिया को भी रोकता है।",
+   "cap": [
+    "It also holds back",
+    "some harmful BACTERIA."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "hippo mud",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "+ GERM GUARD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, दरियाई घोड़ा, अपनी सनस्क्रीन ख़ुद बनाता है, कोई दुकान नहीं जाता!",
+   "cap": [
+    "So the hippo makes its OWN sunscreen,",
+    "no shopping needed!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "DIY SUNSCREEN",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BY HIPPO!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "hippo yawning"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "mantis shrimp",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "एक छोटा सा झींगा, सबसे तेज़ मुक्का मारता है!",
+   "cap": [
+    "A small SHRIMP throws one of",
+    "the FASTEST PUNCHES!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "mantis shrimp",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SHRIMP BOXER!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम है मैंटिस श्रिम्प, और ये बहुत रंग बिरंगा होता है।",
+   "cap": [
+    "It's called the MANTIS SHRIMP,",
+    "and it's super colourful."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "colorful sea creature reef",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MANTIS SHRIMP",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसका मुक्का, करीब तेईस मीटर प्रति सेकंड की रफ़्तार तक पहुँचता है!",
+   "cap": [
+    "Its punch reaches up to about",
+    "23 METRES PER SECOND!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 23,
+    "top": "PUNCH SPEED",
+    "label": "METRES / SECOND",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "coral reef underwater"
+   }
+  },
+  {
+   "hi": "इतना तेज़, कि पानी में छोटे छोटे बुलबुले बनकर फूटते हैं।",
+   "cap": [
+    "So fast that tiny BUBBLES",
+    "form and burst in the water."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "underwater bubbles",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BUBBLE BLAST",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये घोंघे के कवच तोड़ देता है, और कभी कभी एक्वेरियम का काँच भी!",
+   "cap": [
+    "It smashes SNAIL SHELLS,",
+    "and has even cracked AQUARIUM GLASS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "aquarium glass",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "GLASS BREAKER!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "तो इसे पालने का सोच रहे हो, तो मोटा काँच ले आना!",
+   "cap": [
+    "Planning to keep one?",
+    "Get THICK glass!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "PET SHRIMP?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "THICK GLASS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "fish tank"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "mantis shrimp",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "dolphin"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "ANIMALS",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Janwaron ke 6 gazab facts! 🐾",
+  "description": "Aaj ke 6 gazab facts:\n1. Dolphin aadha dimaag sula kar soti hai! 🐬\n2. Titli pairon se swaad leti hai! 🦋\n3. Shuturmurg ki aankh sabse badi! 👁️\n4. Mirchi ka teekhapan pakshiyon par kaam nahi karta! 🌶️🐦\n5. Hippo ka laal 'paseena' sunscreen hai! 🦛☀️\n6. Ye jheenga kaanch tod deta hai! 🦐👊\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Dolphins",
+   "#Animals",
+   "#Ocean",
+   "#Butterfly",
+   "#Insects",
+   "#Nature",
+   "#Ostrich",
+   "#Birds",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "027-dolphins-sleep-half-brain",
+  "032-butterflies-taste-with-feet",
+  "040-ostrich-biggest-eyes",
+  "044-chilli-heat-not-for-birds",
+  "047-hippo-red-sunscreen",
+  "049-mantis-shrimp-punch"
+ ]
+}

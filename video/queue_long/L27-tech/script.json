@@ -1,0 +1,1029 @@
+{
+ "slug": "long-tech-27",
+ "topic": "Six fact-checked facts on tech, joined from Shorts: 135-first-website-cern; 136-first-olympics-one-race; 139-bhimbetka-rock-paintings; 147-first-spam-email-1978; 154-bluetooth-named-after-king; 159-first-barcode-gum",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   16,
+   22,
+   40
+  ],
+  "bg_bottom": [
+   3,
+   4,
+   9
+  ],
+  "accent": [
+   150,
+   200,
+   255
+  ],
+  "accent2": [
+   255,
+   210,
+   120
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "CERN: A short history of the Web",
+   "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+  },
+  {
+   "name": "World History Encyclopedia: Ancient Olympic Games",
+   "url": "https://www.worldhistory.org/Olympic_Games/"
+  },
+  {
+   "name": "UNESCO World Heritage Centre: Rock Shelters of Bhimbetka",
+   "url": "https://whc.unesco.org/en/list/0925/"
+  },
+  {
+   "name": "Smithsonian Magazine: People have been email-spamming since the dawn of (internet) time",
+   "url": "https://www.smithsonianmag.com/smithsonianmag/people-have-been-email-spamming-dawn-internet-time-180963070/"
+  },
+  {
+   "name": "Bluetooth SIG: The story behind how Bluetooth technology got its name",
+   "url": "https://bluetooth.com/about-us/bluetooth-origin/"
+  },
+  {
+   "name": "GS1: Marsh holds place of honor in history of GS1 barcode",
+   "url": "https://www.gs1.org/articles/marsh-holds-place-honor-history-gs1-barcode"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज हम, टाइम मशीन में बैठकर, उन चीज़ों की कहानी सुनेंगे, जिन्हें हम, रोज़ बिना सोचे, इस्तेमाल करते हैं!",
+   "cap": [
+    "Hello friends! Hop into our TIME MACHINE",
+    "for the stories behind things",
+    "we use every day without thinking!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "laboratory physics",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "INVENTIONS",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "laboratory physics",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "दुनिया की पहली वेबसाइट, एक वैज्ञानिक लैब में बनी थी!",
+   "cap": [
+    "The world's FIRST WEBSITE was made",
+    "at a SCIENCE LAB!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "laboratory physics",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FIRST WEBSITE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये बनी, यूरोप की लैब सर्न में, टिम बर्नर्स ली ने बनाई।",
+   "cap": [
+    "It was made at Europe's lab CERN,",
+    "by TIM BERNERS-LEE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "computer scientist",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CERN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "उन्नीस सौ नब्बे के आख़िर तक, पहला वेब सर्वर और ब्राउज़र, चल पड़ा था।",
+   "cap": [
+    "By the end of 1990, the first web server",
+    "and browser were RUNNING."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1990,
+    "top": "FIRST WEB SERVER BY",
+    "label": "END OF",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "vintage computer screen"
+   }
+  },
+  {
+   "hi": "और पहली वेबसाइट का पता था: इन्फ़ो डॉट सर्न डॉट सीएच!",
+   "cap": [
+    "And the first website's address:",
+    "INFO.CERN.CH!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "INFO.",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "CERN.CH",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "internet browser"
+   }
+  },
+  {
+   "hi": "फिर तीस अप्रैल, उन्नीस सौ तिरानवे को, सर्न ने वेब का सॉफ़्टवेयर, सबके लिए मुफ़्त कर दिया।",
+   "cap": [
+    "Then on 30 APRIL 1993, CERN made the web software",
+    "FREE for everyone."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1993,
+    "top": "WEB MADE FREE",
+    "label": "30 APRIL",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "world map lights",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "अगर वो मुफ़्त ना होता, तो शायद, आप ये वीडियो भी ना देख पाते!",
+   "cap": [
+    "If it hadn't been free,",
+    "you might not be watching THIS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "FREE WEB",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "= THIS VIDEO!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "phone scrolling"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "running track",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "पहले ओलंपिक में, बस एक दौड़ थी!",
+   "cap": [
+    "The first OLYMPICS had",
+    "just ONE RACE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "running track",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ONE RACE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "पहले ओलंपिक खेल, ईसा पूर्व सात सौ छिहत्तर में, यूनान के ओलंपिया में हुए।",
+   "cap": [
+    "The first recorded Olympics were held in 776 BC",
+    "at OLYMPIA in Greece."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "776 BC",
+    "top": "FIRST OLYMPICS",
+    "label": "OLYMPIA, GREECE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "greek ruins"
+   }
+  },
+  {
+   "hi": "ये खेल, देवता ज़्यूस के सम्मान में होते थे।",
+   "cap": [
+    "They were held in honour of",
+    "the god ZEUS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ancient greek temple",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FOR ZEUS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "पहला इवेंट था, स्टेडियन, यानी एक स्टेडियम लंबी दौड़, और जीते कोरोइबोस।",
+   "cap": [
+    "The first event was the STADION, a one-stadium sprint,",
+    "won by KOROIBOS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sprinter running",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE STADION",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये खेल, हर चार साल में होते रहे, तीन सौ तिरानवे ईस्वी तक।",
+   "cap": [
+    "The Games ran EVERY 4 YEARS",
+    "until 393 AD."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 393,
+    "top": "LAST ANCIENT OLYMPICS",
+    "label": "AD",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "stadium crowd",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और आज? ओलंपिक में, सैकड़ों इवेंट होते हैं! एक दौड़ से, कहाँ तक पहुँच गए!",
+   "cap": [
+    "And today, hundreds of events!",
+    "From ONE race to ALL THIS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "1 RACE",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "→ HUNDREDS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "olympic rings fireworks"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "cave painting",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "मध्य प्रदेश में, पत्थर युग की पेंटिंग्स आज भी मौजूद हैं!",
+   "cap": [
+    "STONE AGE paintings survive",
+    "in MADHYA PRADESH!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cave painting",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "STONE AGE ART!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये हैं, भीमबेटका की चट्टानी गुफ़ाएँ, विंध्य पहाड़ों के पास।",
+   "cap": [
+    "These are the BHIMBETKA rock shelters,",
+    "near the VINDHYA hills."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "rock shelter cliff",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BHIMBETKA",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "यहाँ की चट्टानों पर बनी पेंटिंग्स, मध्य पाषाण काल से शुरू होकर, ऐतिहासिक काल तक की लगती हैं।",
+   "cap": [
+    "The paintings seem to date from the MESOLITHIC",
+    "right through to historical times."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ancient rock art",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MESOLITHIC ART",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "यानी, हज़ारों साल पहले के इंसानों ने, यहाँ अपनी कहानियाँ बनाईं।",
+   "cap": [
+    "Humans painted their stories here",
+    "THOUSANDS of years ago."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "red ochre painting",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "STORIES ON STONE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "दो हज़ार तीन से, ये यूनेस्को की विश्व धरोहर है।",
+   "cap": [
+    "It's been a UNESCO World Heritage Site",
+    "since 2003."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 2003,
+    "top": "WORLD HERITAGE SINCE",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "india landscape hills",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो दीवार पर ड्रॉइंग करने का शौक, बहुत पुराना है, पर घर की दीवार पर मत करना!",
+   "cap": [
+    "So drawing on walls is an ANCIENT hobby,",
+    "just not on YOUR walls at home!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WALL ART?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ANCIENT HOBBY!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "child drawing"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "email inbox",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "पहला स्पैम ईमेल, उन्नीस सौ अठहत्तर में भेजा गया था!",
+   "cap": [
+    "The first SPAM EMAIL was sent",
+    "back in 1978!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "email inbox",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FIRST SPAM!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "तीन मई, उन्नीस सौ अठहत्तर को, एक कंप्यूटर कंपनी के, मार्केटिंग मैनेजर ने, ये ईमेल भेजा।",
+   "cap": [
+    "On 3 MAY 1978, a computer company's",
+    "marketing manager sent it."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1978,
+    "top": "FIRST SPAM EMAIL",
+    "label": "3 MAY",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "vintage office computer"
+   }
+  },
+  {
+   "hi": "उस वक़्त, इंटरनेट से पहले के नेटवर्क, अरपानेट पर, कुल करीब छब्बीस सौ लोग थे।",
+   "cap": [
+    "Back then, ARPANET, the network before the internet,",
+    "had about 2,600 users."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2,600",
+    "top": "ARPANET USERS",
+    "label": "ABOUT",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "old network cables"
+   }
+  },
+  {
+   "hi": "और ये मेल, करीब चार सौ लोगों को, एक साथ चला गया!",
+   "cap": [
+    "And this mail went to about",
+    "400 of them at once!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 400,
+    "top": "PEOPLE SPAMMED",
+    "label": "ABOUT",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "many messages notifications",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "इसमें, नए कंप्यूटर दिखाने वाले, एक इवेंट का न्योता था।",
+   "cap": [
+    "It invited them to OPEN HOUSES",
+    "showing new computers."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "computer exhibition",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "AN INVITE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और आज? हर दिन, हमारा इनबॉक्स, इसी परंपरा को निभा रहा है!",
+   "cap": [
+    "And today? Our inboxes keep",
+    "that 'tradition' alive EVERY DAY!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "1978: 400 PEOPLE",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "TODAY: EVERYONE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "phone notifications"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "wireless earbuds",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ब्लूटूथ का नाम, एक राजा के नाम पर है!",
+   "cap": [
+    "BLUETOOTH is named",
+    "after a KING!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "wireless earbuds",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A KING?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "दसवीं सदी के, डेनमार्क के राजा, हैराल्ड, जिनका निकनेम था, ब्लूटूथ।",
+   "cap": [
+    "10th-century Danish king HARALD,",
+    "nicknamed 'BLUETOOTH'."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "viking ship",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "KING HARALD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "उनका एक दाँत, ख़राब होकर, नीला सा दिखता था!",
+   "cap": [
+    "One of his teeth was dead",
+    "and looked BLUE-GREY!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "A BLUE",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "TOOTH!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "tooth smile"
+   }
+  },
+  {
+   "hi": "उन्होंने, डेनमार्क और नॉर्वे को, एक किया था।",
+   "cap": [
+    "He UNITED",
+    "Denmark and Norway."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "scandinavia landscape",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE UNITER",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसलिए उन्नीस सौ छियानवे में, इंटेल के एक इंजीनियर ने, ये नाम सुझाया, क्योंकि ये तकनीक, कंप्यूटर और फ़ोन को जोड़ने वाली थी।",
+   "cap": [
+    "In 1996 an Intel engineer suggested the name,",
+    "since the tech would UNITE computers and phones."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1996,
+    "top": "NAME SUGGESTED",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "laptop phone",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो अगली बार ईयरबड्स जोड़ो, तो राजा जी को सलाम करना!",
+   "cap": [
+    "Next time you pair your earbuds,",
+    "SALUTE the king!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "PAIRING DONE?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "THANK THE KING!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "headphones phone"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "barcode scanner supermarket",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "दुनिया में सबसे पहले, बारकोड से, एक च्युइंग गम बिका था!",
+   "cap": [
+    "The first thing ever BARCODE-scanned",
+    "was CHEWING GUM!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "barcode scanner supermarket",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BEEP!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "तारीख़ थी, छब्बीस जून, उन्नीस सौ चौहत्तर।",
+   "cap": [
+    "The date:",
+    "June 26, 1974."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1974,
+    "top": "FIRST BARCODE SCAN",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "old supermarket",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "जगह, अमेरिका के ओहायो में, एक सुपरमार्केट।",
+   "cap": [
+    "The place: a supermarket",
+    "in Ohio, USA."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "supermarket checkout",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "OHIO, USA",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और सामान था, च्युइंग गम का, दस वाला पैक।",
+   "cap": [
+    "The item: a 10-PACK",
+    "of chewing gum."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "chewing gum",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "10-PACK OF GUM",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "क़ीमत, सिर्फ़ सड़सठ सेंट!",
+   "cap": [
+    "Price: just",
+    "67 CENTS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 67,
+    "top": "PRICE",
+    "label": "CENTS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "coins"
+   }
+  },
+  {
+   "hi": "आज, हर दुकान में बीप बीप होता है, और शुरुआत, एक च्युइंग गम से हुई थी!",
+   "cap": [
+    "Today every shop goes BEEP BEEP,",
+    "and it all started with GUM!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BEEP BEEP!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "THANKS, GUM!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "grocery shopping"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "barcode scanner supermarket",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "laboratory physics"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "INVENTIONS",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Inventions aur history ke 6 gazab facts! 💡",
+  "description": "Aaj ke 6 gazab facts:\n1. Duniya ki pehli website kahan bani? 🌐\n2. Pehle Olympics mein bas ek daud thi! 🏃\n3. Bhimbetka: pathar yug ki painting! 🎨\n4. Pehla spam email 1978 mein! 📧🙄\n5. Bluetooth ek raja ke naam par hai! 👑🦷\n6. Pehla barcode scan: chewing gum! 🛒\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Internet",
+   "#Website",
+   "#Technology",
+   "#Olympics",
+   "#History",
+   "#Sports",
+   "#Bhimbetka",
+   "#MadhyaPradesh",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "135-first-website-cern",
+  "136-first-olympics-one-race",
+  "139-bhimbetka-rock-paintings",
+  "147-first-spam-email-1978",
+  "154-bluetooth-named-after-king",
+  "159-first-barcode-gum"
+ ]
+}

@@ -16,6 +16,7 @@ for x in s.get("images", []):
     for k in ["credit", "license", "url"]:
         if not x.get(k): err.append(f"image {x.get('file')} needs '{k}'")
 n = sum(len(l.get("hi", "")) for l in s.get("lines", []))
-if n > 900: err.append(f"script is {n} characters; keep it under about 900 (about 60 seconds)")
+lim = 4200 if s.get("format") == "landscape" else 900  # long video: up to about 5 minutes; Short: about 60 seconds
+if n > lim: err.append(f"script is {n} characters; keep it under about {lim}")
 if err: print("SCRIPT PROBLEMS:\n- " + "\n- ".join(err)); sys.exit(3)
 print("script ok,", len(s["lines"]), "lines,", n, "characters")

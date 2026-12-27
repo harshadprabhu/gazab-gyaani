@@ -1,0 +1,1028 @@
+{
+ "slug": "long-food-04",
+ "topic": "Six fact-checked facts on food, joined from Shorts: 007-honey-never-spoils; 008-banana-radioactive; 016-peanuts-are-not-nuts; 036-bamboo-grows-91-cm-a-day; 051-humongous-fungus; 069-banana-is-a-berry",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   60,
+   38,
+   6
+  ],
+  "bg_bottom": [
+   16,
+   9,
+   2
+  ],
+  "accent": [
+   255,
+   190,
+   40
+  ],
+  "accent2": [
+   255,
+   120,
+   60
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Smithsonian Magazine: The science behind honey's eternal shelf life",
+   "url": "https://www.smithsonianmag.com/science-nature/the-science-behind-honey-s-eternal-shelf-life-1218690/"
+  },
+  {
+   "name": "McGill University Office for Science and Society: Is it true that a banana is radioactive?",
+   "url": "https://www.mcgill.ca/oss/article/you-asked/it-true-banana-radioactive"
+  },
+  {
+   "name": "Live Science: How do peanuts grow?",
+   "url": "https://www.livescience.com/44500-how-do-peanuts-grow.html"
+  },
+  {
+   "name": "Cornell University World Crops: Peanut (groundnut)",
+   "url": "https://blogs.cornell.edu/worldcrops/crops/crops-alphabetical/peanut-groundnut"
+  },
+  {
+   "name": "BBC Wildlife (Discover Wildlife): What's the fastest growing plant?",
+   "url": "https://www.discoverwildlife.com/plant-facts/fastest-growing-plant"
+  },
+  {
+   "name": "U.S. Department of Agriculture: Oregon's humongous fungus",
+   "url": "https://www.usda.gov/about-usda/news/blog/fungus-among-us-author-names-oregons-humongous-fungus-one-grossest-places-earth"
+  },
+  {
+   "name": "Live Science: Why are bananas berries but strawberries aren't?",
+   "url": "https://www.livescience.com/57477-why-are-bananas-considered-berries.html"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज की प्लेट में, खाना भी है, और कुदरत भी। तो भूख लगे, तो हमें दोष मत देना!",
+   "cap": [
+    "Hello friends! Today's plate has",
+    "FOOD and NATURE.",
+    "If you get hungry, don't blame us!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "honey dripping",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "FOOD & NATURE",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "honey dripping",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "शहद को ठीक से बंद रखा जाए, तो वो लगभग कभी ख़राब नहीं होता!",
+   "cap": [
+    "HONEY, kept sealed,",
+    "almost never goes bad!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "honey dripping",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NEVER SPOILS?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "पहला राज़: शहद में पानी बहुत कम होता है, इसलिए कीटाणु उसमें ज़िंदा नहीं रह पाते।",
+   "cap": [
+    "Secret one: honey has very little WATER,",
+    "so germs can't survive in it."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "honey jar",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SECRET 1: LOW WATER",
+    "title_at": 0.1
+   }
+  },
+  {
+   "hi": "दूसरा राज़: शहद एसिडिक होता है, यानी थोड़ा खट्टा।",
+   "cap": [
+    "Secret two: honey is ACIDIC."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "honeycomb close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SECRET 2: ACIDIC",
+    "title_at": 0.1
+   }
+  },
+  {
+   "hi": "तीसरा राज़: मधुमक्खियों का एक एंज़ाइम, शहद में हाइड्रोजन पेरॉक्साइड बनाने में मदद करता है, जो कीटाणुओं से लड़ता है।",
+   "cap": [
+    "Secret three: an enzyme from the bees",
+    "helps make HYDROGEN PEROXIDE,",
+    "which fights germs."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bees honeycomb",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SECRET 3: BEE POWER",
+    "title_at": 0.1
+   }
+  },
+  {
+   "hi": "लेकिन ध्यान रहे, अगर शहद में पानी या नमी चली जाए, तो वो ख़राब हो सकता है।",
+   "cap": [
+    "But careful: if water or moisture gets in,",
+    "honey CAN spoil."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "pouring honey spoon",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "KEEP IT DRY!",
+    "title_at": 0.4
+   }
+  },
+  {
+   "hi": "तो शहद का डिब्बा हमेशा अच्छे से बंद रखिए!",
+   "cap": [
+    "So always keep the honey jar",
+    "tightly CLOSED!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "CLOSE",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "THE JAR!",
+      "size": "big",
+      "color": "white",
+      "at": 0.4,
+      "dy": 220
+     }
+    ],
+    "clip_query": "honey jar lid"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "bananas",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "केला थोड़ा सा रेडियोएक्टिव होता है!",
+   "cap": [
+    "BANANAS are a tiny bit",
+    "RADIOACTIVE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bananas",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "RADIOACTIVE?!",
+    "title_at": 0.4
+   }
+  },
+  {
+   "hi": "केले में पोटैशियम होता है, और उसका एक बहुत छोटा सा हिस्सा रेडियोएक्टिव होता है।",
+   "cap": [
+    "Bananas have POTASSIUM,",
+    "and a very tiny part of it is radioactive."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "banana peel",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "POTASSIUM",
+    "title_at": 0.2
+   }
+  },
+  {
+   "hi": "लेकिन घबराइए मत! ये मात्रा इतनी कम है, कि इससे कोई ख़तरा नहीं।",
+   "cap": [
+    "But don't worry!",
+    "The amount is so small, it's NOT a risk."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "DON'T",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "PANIC!",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.3,
+      "dy": 170
+     }
+    ],
+    "clip_query": "eating banana"
+   }
+  },
+  {
+   "hi": "हमारा शरीर पोटैशियम को एक जैसे स्तर पर रखता है, इसलिए ये शरीर में जमा नहीं होता।",
+   "cap": [
+    "Our body keeps potassium at a steady level,",
+    "so it doesn't BUILD UP."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "healthy breakfast fruit",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO BUILD-UP",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "एक साथ हज़ार केले खाओ, तब जाकर एक छाती के एक्स रे जितना असर होगा!",
+   "cap": [
+    "You'd need to eat 1,000 BANANAS at once",
+    "to match one chest X-ray!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1000,
+    "top": "TO EQUAL ONE CHEST X-RAY",
+    "label": "BANANAS AT ONCE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "banana bunch"
+   }
+  },
+  {
+   "hi": "तो केला खाइए और बेफ़िक्र रहिए! बस हज़ार एक साथ मत खाना।",
+   "cap": [
+    "So enjoy your banana!",
+    "Just don't eat a THOUSAND at once."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ENJOY IT!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "JUST NOT 1,000",
+      "size": "mid",
+      "color": "white",
+      "at": 0.55,
+      "dy": 170
+     }
+    ],
+    "clip_query": "banana smoothie"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "peanuts",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "मूँगफली असल में नट है ही नहीं!",
+   "cap": [
+    "A PEANUT",
+    "is not really a nut!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "peanuts",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NOT A NUT?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मूँगफली, दालों और मटर के परिवार की है, जिसे लेग्यूम कहते हैं।",
+   "cap": [
+    "Peanuts belong to the family of beans and peas,",
+    "called LEGUMES."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "beans peas lentils",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BEAN FAMILY",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "अखरोट और बादाम जैसे नट पेड़ों पर उगते हैं।",
+   "cap": [
+    "Nuts like walnuts and almonds",
+    "grow on TREES."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "walnuts almonds",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TREE NUTS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन मूँगफली के फूल ज़मीन के ऊपर खिलते हैं, और मूँगफली ज़मीन के अंदर बनती है!",
+   "cap": [
+    "But peanut flowers bloom ABOVE the ground,",
+    "and the peanuts grow UNDERGROUND!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "peanut plant field",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "GROWS UNDERGROUND",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसीलिए अंग्रेज़ी में मूँगफली को ग्राउंडनट भी कहते हैं, यानी ज़मीन वाला नट!",
+   "cap": [
+    "That's why peanuts are also called",
+    "GROUNDNUTS in English!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "PEANUT",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "= GROUNDNUT",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "roasted peanuts"
+   }
+  },
+  {
+   "hi": "तो अगली बार मूँगफली खाओ, तो बोलना, मैं दाल का परिवार खा रहा हूँ!",
+   "cap": [
+    "So next time you eat peanuts, say:",
+    "I'm eating the BEAN family!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TIMEPASS?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BEAN FAMILY!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "eating peanuts"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "bamboo forest",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "बाँस एक दिन में, लगभग तीन फ़ुट बढ़ सकता है!",
+   "cap": [
+    "BAMBOO can grow about",
+    "3 FEET in a day!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bamboo forest",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUPER FAST!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "सही हालात में, बाँस की कुछ किस्में, एक दिन में करीब इक्यानवे सेंटीमीटर बढ़ सकती हैं।",
+   "cap": [
+    "In the right conditions, some bamboo can grow",
+    "about 91 CM in ONE DAY."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 91,
+    "top": "GROWTH IN ONE DAY",
+    "label": "CENTIMETRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "bamboo shoots"
+   }
+  },
+  {
+   "hi": "मतलब, सुबह और शाम में, फ़र्क साफ़ दिख सकता है!",
+   "cap": [
+    "So you could SEE the difference",
+    "between morning and evening!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bamboo sunlight",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MORNING VS EVENING",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और सबसे ऊँचा बाँस, करीब तीस मीटर तक जा सकता है, यानी दस मंज़िल जितना!",
+   "cap": [
+    "And the tallest bamboo can reach about 30 METRES,",
+    "like a 10-storey building!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 30,
+    "top": "TALLEST BAMBOO",
+    "label": "METRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "tall bamboo"
+   }
+  },
+  {
+   "hi": "बाँस से घर, फ़र्नीचर, और बहुत सी चीज़ें बनती हैं।",
+   "cap": [
+    "Bamboo is used for houses,",
+    "furniture and much more."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bamboo furniture",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUPER USEFUL",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "तो अगली बार कोई कहे, जल्दी बड़े हो जाओ, तो बोलना, मैं बाँस नहीं हूँ!",
+   "cap": [
+    "Next time someone says grow up fast,",
+    "say: I'M NOT BAMBOO!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "GROW UP FAST?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "I'M NOT BAMBOO!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "bamboo leaves"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "mushrooms forest",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "दुनिया के सबसे बड़े जीवों में से एक, एक फफूँद है!",
+   "cap": [
+    "One of the BIGGEST living things",
+    "is a FUNGUS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "mushrooms forest",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "GIANT FUNGUS?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "अमेरिका के ओरेगन के जंगल में, एक ही फफूँद, करीब नौ वर्ग किलोमीटर में फैली है।",
+   "cap": [
+    "In an Oregon forest, ONE fungus",
+    "spreads over about 9 SQUARE KM."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 9,
+    "top": "ONE FUNGUS COVERS ABOUT",
+    "label": "SQUARE KM",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "pine forest"
+   }
+  },
+  {
+   "hi": "और इसका ज़्यादातर हिस्सा, ज़मीन के नीचे, जड़ जैसे धागों में छिपा है।",
+   "cap": [
+    "Most of it hides UNDERGROUND",
+    "in root-like strings."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "forest floor roots",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HIDDEN UNDERGROUND",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ऊपर हमें बस, छोटे छोटे मशरूम दिखते हैं।",
+   "cap": [
+    "Above ground, we only see",
+    "small MUSHROOMS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "small mushrooms",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "JUST THE TIP",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "वैज्ञानिकों का अंदाज़ा है, कि ये उन्नीस सौ से साढ़े आठ हज़ार साल पुरानी हो सकती है!",
+   "cap": [
+    "Scientists estimate it's between",
+    "1,900 and 8,650 YEARS old!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "8,650",
+    "top": "UP TO",
+    "label": "YEARS OLD",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "old forest"
+   }
+  },
+  {
+   "hi": "मतलब, जंगल में घूमो, तो याद रखना, नीचे एक दैत्य सो रहा है!",
+   "cap": [
+    "So when you walk in the forest,",
+    "a GIANT might be under your feet!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WATCH YOUR STEP,",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "GIANT BELOW!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "hiking forest trail"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "bananas",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "केला एक बेरी है, लेकिन स्ट्रॉबेरी नहीं!",
+   "cap": [
+    "A BANANA is a berry,",
+    "but a STRAWBERRY isn't!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bananas",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BANANA = BERRY?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "वनस्पति विज्ञान में, बेरी वो है, जो एक फूल के एक अंडाशय से बने, और जिसमें बीज अंदर हों।",
+   "cap": [
+    "In botany, a berry grows from ONE flower with ONE ovary,",
+    "with seeds INSIDE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "flower close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE BERRY RULE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "केला इस नियम में फ़िट बैठता है, बस इसका छिलका थोड़ा सख़्त है।",
+   "cap": [
+    "The banana fits the rule,",
+    "it just has a tougher PEEL."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "banana peel",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BANANA: YES!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन स्ट्रॉबेरी, कई अंडाशय से बनती है, और उसके बीज, बाहर होते हैं!",
+   "cap": [
+    "But a strawberry comes from MANY ovaries,",
+    "and its seeds are OUTSIDE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "strawberry",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "STRAWBERRY: NO!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और मज़ेदार बात, टमाटर, अंगूर और तरबूज़ भी बेरी हैं!",
+   "cap": [
+    "Fun part: TOMATOES, GRAPES",
+    "and WATERMELONS are berries too!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "watermelon",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WATERMELON = BERRY!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार कोई बोले, बेरी खाओ, तो केला पकड़ा देना!",
+   "cap": [
+    "Next time someone says eat berries,",
+    "hand them a BANANA!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "EAT BERRIES?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "HAVE A BANANA!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "fruit basket"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "bananas",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "honey dripping"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "FOOD & NATURE",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Khaane aur nature ke 6 gazab facts! 🍌",
+  "description": "Aaj ke 6 gazab facts:\n1. Shahad kabhi kharab nahi hota! 🍯\n2. Kela radioactive hota hai! 🍌☢️\n3. Moongphali nut hai hi nahi! 🥜\n4. Baans ek din mein 91 cm badh sakta hai! 🎋\n5. Ek fafoond jo 9 sq km mein faili hai! 🍄\n6. Kela berry hai, strawberry nahi! 🍌🍓\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Honey",
+   "#Food",
+   "#Banana",
+   "#Science",
+   "#Peanut",
+   "#Bamboo",
+   "#Plants",
+   "#Nature",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "007-honey-never-spoils",
+  "008-banana-radioactive",
+  "016-peanuts-are-not-nuts",
+  "036-bamboo-grows-91-cm-a-day",
+  "051-humongous-fungus",
+  "069-banana-is-a-berry"
+ ]
+}

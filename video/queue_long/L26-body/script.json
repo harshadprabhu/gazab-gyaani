@@ -1,0 +1,1062 @@
+{
+ "slug": "long-body-26",
+ "topic": "Six fact-checked facts on body, joined from Shorts: 133-smallest-bone-stapes; 148-liver-grows-back; 151-goat-rectangle-pupils; 156-nose-trillion-smells; 168-eyes-ten-million-colors; 174-skin-new-every-month",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   40,
+   24,
+   30
+  ],
+  "bg_bottom": [
+   9,
+   5,
+   7
+  ],
+  "accent": [
+   255,
+   190,
+   210
+  ],
+  "accent2": [
+   140,
+   220,
+   255
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Cleveland Clinic: Ossicles",
+   "url": "https://my.clevelandclinic.org/health/body/ossicles"
+  },
+  {
+   "name": "Cleveland Clinic: Living donor liver transplant",
+   "url": "https://my.clevelandclinic.org/health/procedures/21083-living-donor-liver-transplant"
+  },
+  {
+   "name": "Live Science (UC Berkeley study, 2015): Why cats have vertical pupils",
+   "url": "https://www.livescience.com/51787-why-cats-have-vertical-pupils.html"
+  },
+  {
+   "name": "Rockefeller University (2014): Sniff study suggests humans can distinguish more than 1 trillion scents",
+   "url": "https://www.rockefeller.edu/news/7948-sniff-study-suggests-humans-can-distinguish-more-than-1-trillion-scents/"
+  },
+  {
+   "name": "American Academy of Ophthalmology: How humans see in color",
+   "url": "https://aao.org/eye-health/diseases/how-humans-see-in-color"
+  },
+  {
+   "name": "Cleveland Clinic: Skin, layers, structure and function",
+   "url": "https://my.clevelandclinic.org/health/body/10978-skin"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज की कहानी, आपके अपने शरीर की है। जो चीज़ रोज़ साथ रहती है, उसी के बारे में, इतना कुछ पता नहीं था!",
+   "cap": [
+    "Hello friends! Today's story is about",
+    "YOUR OWN BODY.",
+    "It's with you daily, yet so full of surprises!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "ear close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "YOUR BODY",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "ear close up",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "शरीर की सबसे छोटी हड्डी, आपके कान में है!",
+   "cap": [
+    "Your body's SMALLEST BONE",
+    "is in your EAR!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ear close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TINY BONE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "कान के अंदर, तीन बहुत छोटी हड्डियाँ होती हैं।",
+   "cap": [
+    "Inside your ear are",
+    "THREE tiny bones."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 3,
+    "top": "EAR BONES",
+    "label": "",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "human ear"
+   }
+  },
+  {
+   "hi": "इनके नाम हैं: हथौड़ा, निहाई, और रकाब, यानी मैलियस, इनकस और स्टेपीज़।",
+   "cap": [
+    "HAMMER, ANVIL and STIRRUP:",
+    "malleus, incus and stapes."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "HAMMER",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ANVIL, STIRRUP",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.4,
+      "dy": 150
+     }
+    ],
+    "clip_query": "hammer anvil"
+   }
+  },
+  {
+   "hi": "इनमें स्टेपीज़, शरीर की सबसे छोटी हड्डी है, बस कुछ मिलीमीटर की!",
+   "cap": [
+    "The STAPES is the smallest bone in your body,",
+    "just a few MILLIMETRES!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "tiny object fingertip",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A FEW MILLIMETRES",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये तीनों मिलकर, आवाज़ की कंपन को, आगे अंदरूनी कान तक पहुँचाती हैं।",
+   "cap": [
+    "Together they pass sound VIBRATIONS",
+    "deeper into the inner ear."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sound waves music",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SOUND RELAY",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, आप जो भी गाना सुनते हो, वो पहले इस छोटू हड्डी से होकर गुज़रता है!",
+   "cap": [
+    "So every song you hear",
+    "passes through this TINY bone first!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "EVERY SONG",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "VIA A TINY BONE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "headphones music"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "human body anatomy",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "लिवर, ख़ुद को दोबारा उगा सकता है!",
+   "cap": [
+    "Your LIVER can",
+    "GROW BACK!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "human body anatomy",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "REGROWING ORGAN!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "लिवर, शरीर का अकेला अंग है, जो एक छोटे टुकड़े से, फिर से पूरे आकार का बन सकता है।",
+   "cap": [
+    "The liver is the ONLY organ that can grow",
+    "from a small piece back to FULL SIZE."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "THE ONLY",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "REGROWING ORGAN!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "medical illustration"
+   }
+  },
+  {
+   "hi": "इसीलिए, एक ज़िंदा इंसान भी, अपने लिवर का एक हिस्सा, किसी और को दान कर सकता है।",
+   "cap": [
+    "That's why a LIVING person can donate",
+    "part of their liver."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "hospital doctors",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LIVING DONORS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और फिर, दोनों के लिवर, कुछ ही महीनों में, फिर से पूरे बड़े हो जाते हैं!",
+   "cap": [
+    "Then BOTH pieces grow back to full size",
+    "within a FEW MONTHS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 3,
+    "top": "REGROWS IN ABOUT",
+    "label": "MONTHS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "healthy lifestyle",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "यानी, एक लिवर से, दो लोगों की ज़िंदगी चल सकती है!",
+   "cap": [
+    "So one liver can keep",
+    "TWO people going!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 2,
+    "top": "ONE LIVER HELPS",
+    "label": "PEOPLE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "family together"
+   }
+  },
+  {
+   "hi": "तो अपने लिवर का ध्यान रखो, ये चुपचाप, बहुत बड़ा काम करता है!",
+   "cap": [
+    "So take care of your liver,",
+    "it quietly does BIG work!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "LOVE YOUR",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "LIVER!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "healthy food"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "goat eye close up",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "बकरी की आँख की पुतली, आयताकार होती है!",
+   "cap": [
+    "GOATS have",
+    "RECTANGLE PUPILS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "goat eye close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "RECTANGLE EYES!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "बकरी, भेड़ और घोड़े की पुतलियाँ, लेटी हुई पट्टी जैसी होती हैं।",
+   "cap": [
+    "Goats, sheep and horses have",
+    "HORIZONTAL pupils."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sheep",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HORIZONTAL PUPILS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इससे इन्हें, चारों तरफ़ का, बहुत चौड़ा नज़ारा मिलता है, ताकि शिकारी जल्दी दिखे।",
+   "cap": [
+    "That gives a wide PANORAMIC view",
+    "to spot predators early."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "goats mountain",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WIDE VIEW",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और सबसे कमाल: घास चरते वक़्त, ये आँखें घुमाकर, पुतली को सीधा रखते हैं!",
+   "cap": [
+    "And when grazing head-down, they ROTATE their eyes",
+    "to keep the pupils LEVEL!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "goat grazing",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "EYES STAY LEVEL!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "वहीं बिल्ली जैसे, घात लगाकर शिकार करने वालों की, पुतलियाँ खड़ी होती हैं।",
+   "cap": [
+    "Meanwhile, ambush hunters like CATS",
+    "often have VERTICAL slits."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cat eyes",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CATS: VERTICAL",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, आँख देखकर बता सकते हो, कौन शिकार है, और कौन शिकारी!",
+   "cap": [
+    "So the EYES tell you who's the hunter",
+    "and who's the hunted!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "HUNTER OR",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "HUNTED?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "goat portrait"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "person smelling flower",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "आपकी नाक, एक लाख करोड़ से ज़्यादा, गंध पहचान सकती है!",
+   "cap": [
+    "Your NOSE can tell apart",
+    "over 1 TRILLION smells!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "person smelling flower",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUPER NOSE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "पहले माना जाता था, कि इंसान, सिर्फ़ दस हज़ार गंध पहचानता है।",
+   "cap": [
+    "People used to think we could tell apart",
+    "only about 10,000 smells."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 10000,
+    "top": "OLD ESTIMATE",
+    "label": "SMELLS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "perfume bottles",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "फिर दो हज़ार चौदह में, रॉकफ़ेलर यूनिवर्सिटी ने, एक टेस्ट किया।",
+   "cap": [
+    "Then in 2014, Rockefeller University",
+    "ran a sniff test."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "laboratory scientist",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SNIFF TEST",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लोगों को, तीन शीशियाँ सुंघाई गईं, दो एक जैसी, और एक अलग। बताना था, कौन सी अलग है।",
+   "cap": [
+    "Volunteers sniffed 3 vials: two the same, one different.",
+    "Spot the odd one out!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "3 VIALS,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FIND THE ODD ONE!",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "glass vials"
+   }
+  },
+  {
+   "hi": "नतीजा: हम, एक लाख करोड़ से भी ज़्यादा, गंध के मिश्रण, अलग पहचान सकते हैं!",
+   "cap": [
+    "Result: we can tell apart MORE THAN",
+    "1 TRILLION scent mixtures!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "1 TRILLION+",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "SMELLS!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "spices market"
+   }
+  },
+  {
+   "hi": "तो अगली बार, माँ के खाने की ख़ुशबू आए, तो अपनी नाक को, थैंक यू बोलना!",
+   "cap": [
+    "Next time you smell mom's cooking,",
+    "say THANK YOU to your nose!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "THANK YOU,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NOSE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "indian cooking"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "colorful paint",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "आपकी आँखें, करीब एक करोड़ रंग, पहचान सकती हैं!",
+   "cap": [
+    "Your eyes can tell apart",
+    "up to 10 MILLION colors!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "colorful paint",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "10 MILLION COLORS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये कमाल करती हैं, आँख की, कोन कोशिकाएँ।",
+   "cap": [
+    "The magic comes from",
+    "CONE CELLS in your eyes."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "eye close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CONE CELLS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ज़्यादातर लोगों में, तीन तरह के कोन होते हैं: लाल, हरा, और नीला।",
+   "cap": [
+    "Most people have 3 types:",
+    "RED, GREEN and BLUE."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "RED · GREEN",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "· BLUE",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "rgb lights"
+   }
+  },
+  {
+   "hi": "और इनकी गिनती? करीब साठ लाख कोन!",
+   "cap": [
+    "How many? About",
+    "6 MILLION cones!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 6000000,
+    "top": "CONE CELLS",
+    "label": "CONES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "eye macro",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "साथ में, करीब ग्यारह करोड़ रॉड्स, जो कम रोशनी में देखने में मदद करती हैं।",
+   "cap": [
+    "Plus about 110 MILLION rods,",
+    "for seeing in dim light."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "night city lights",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "110 MILLION RODS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार, होली के रंग देखो, तो अपनी आँखों को, शाबाशी देना!",
+   "cap": [
+    "Next time you see HOLI colors,",
+    "give your eyes a pat on the back!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WELL DONE,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "EYES!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "holi colors"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "hand skin close up",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "हर महीने, आपकी त्वचा, नई हो जाती है!",
+   "cap": [
+    "You get NEW SKIN",
+    "about every month!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "hand skin close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NEW SKIN!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "त्वचा, शरीर का, सबसे बड़ा अंग है।",
+   "cap": [
+    "Skin is your body's",
+    "LARGEST ORGAN."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "person stretching",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BIGGEST ORGAN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "हम रोज़, करीब चालीस हज़ार, पुरानी त्वचा की कोशिकाएँ, गिरा देते हैं!",
+   "cap": [
+    "Every day, you shed about",
+    "40,000 old skin cells!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 40000,
+    "top": "SKIN CELLS SHED",
+    "label": "PER DAY",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "dust in light",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और ऊपर की परत, लगातार नई कोशिकाएँ बनाकर, उनकी जगह भरती रहती है।",
+   "cap": [
+    "The top layer keeps making NEW cells",
+    "to replace them."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "skin care",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ALWAYS RENEWING",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसी तरह, करीब हर तीस दिन में, आपकी त्वचा, नई हो जाती है!",
+   "cap": [
+    "That way, you have new skin",
+    "about every 30 DAYS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 30,
+    "top": "NEW SKIN EVERY",
+    "label": "DAYS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "calendar"
+   }
+  },
+  {
+   "hi": "त्वचा की, तीन परतें होती हैं। मतलब, आप हर महीने, नया अपडेट डाउनलोड करते हो!",
+   "cap": [
+    "Skin has THREE layers.",
+    "You get a new UPDATE every month!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SKIN UPDATE",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "DOWNLOADED!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "phone update"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "hand skin close up",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "ear close up"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "YOUR BODY",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Aapke body ke 6 gazab facts! 🧠",
+  "description": "Aaj ke 6 gazab facts:\n1. Sharir ki sabse chhoti haddi kaan mein! 👂\n2. Liver khud ko dobara uga sakta hai! 🫀\n3. Bakri ki putli aayatakar hoti hai! 🐐\n4. Aapki naak 1 trillion smells pehchaan sakti hai! 👃\n5. Aapki aankhein 1 crore rang dekh sakti hain! 👁️🌈\n6. Har mahine nayi skin! 🧴\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#HumanBody",
+   "#Ear",
+   "#Science",
+   "#Liver",
+   "#Health",
+   "#Goat",
+   "#Animals",
+   "#Eyes",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "133-smallest-bone-stapes",
+  "148-liver-grows-back",
+  "151-goat-rectangle-pupils",
+  "156-nose-trillion-smells",
+  "168-eyes-ten-million-colors",
+  "174-skin-new-every-month"
+ ]
+}

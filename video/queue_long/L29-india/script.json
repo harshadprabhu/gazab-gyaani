@@ -1,0 +1,1094 @@
+{
+ "slug": "long-india-29",
+ "topic": "Six fact-checked facts on india, joined from Shorts: 153-sundarbans-mangroves; 157-nalanda-ancient-university; 162-snakes-ladders-india; 166-pin-code-1972; 169-qutub-minar; 175-gol-gumbaz-echo",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   16,
+   36,
+   24
+  ],
+  "bg_bottom": [
+   3,
+   8,
+   5
+  ],
+  "accent": [
+   160,
+   230,
+   170
+  ],
+  "accent2": [
+   255,
+   190,
+   100
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "UNESCO World Heritage Centre: Sundarbans National Park",
+   "url": "https://whc.unesco.org/en/list/452/"
+  },
+  {
+   "name": "UNESCO World Heritage Centre: Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar",
+   "url": "https://whc.unesco.org/en/list/1502"
+  },
+  {
+   "name": "Country Life: Where did the Snakes and Ladders board game come from?",
+   "url": "https://www.countrylife.co.uk/luxury/art-and-antiques/curious-questions-where-did-the-snakes-and-ladders-board-game-come-from"
+  },
+  {
+   "name": "The Better India: The story behind India's 6-digit PIN codes",
+   "url": "https://thebetterindia.com/governance/india-pin-code-six-digits-meaning-12758184"
+  },
+  {
+   "name": "UNESCO World Heritage Centre: Qutb Minar and its Monuments, Delhi",
+   "url": "https://whc.unesco.org/en/list/233/"
+  },
+  {
+   "name": "Atlas Obscura: Gol Gumbaz",
+   "url": "https://www.atlasobscura.com/places/gol-gumbaz"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज बात, अपने भारत की। सुनकर, सीना चौड़ा हो जाएगा, और शायद, थोड़ा सा मुँह भी खुला रह जाएगा!",
+   "cap": [
+    "Hello friends! Today it's all about INDIA.",
+    "Your chest will swell with pride,",
+    "and your jaw may drop a little!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "mangrove forest",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "INDIA",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "mangrove forest",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "दुनिया का सबसे बड़ा मैंग्रोव जंगल, भारत और बांग्लादेश में है!",
+   "cap": [
+    "The world's biggest MANGROVE FOREST",
+    "is in INDIA and BANGLADESH!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "mangrove forest",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUNDARBANS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम है, सुंदरबन।",
+   "cap": [
+    "It's called the",
+    "SUNDARBANS."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SUNDARBANS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "सुंदरबन",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "river forest delta"
+   }
+  },
+  {
+   "hi": "ये, गंगा और ब्रह्मपुत्र के, डेल्टा में है, जहाँ नदियाँ समुद्र से मिलती हैं।",
+   "cap": [
+    "It sits in the GANGES-BRAHMAPUTRA delta,",
+    "where rivers meet the sea."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "river delta aerial",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WHERE RIVERS MEET SEA",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "यहाँ, दुनिया में मैंग्रोव जंगलों का, सबसे बड़ा इलाक़ा है।",
+   "cap": [
+    "It has the world's LARGEST area",
+    "of mangrove forests."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "mangrove roots water",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BIGGEST MANGROVES",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और यहाँ रहते हैं, बंगाल टाइगर, यहाँ बाघों की, सबसे बड़ी एक आबादी है।",
+   "cap": [
+    "And it's home to BENGAL TIGERS,",
+    "one of their biggest populations."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bengal tiger",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TIGER LAND",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "उन्नीस सौ सत्तासी से, भारत का सुंदरबन नेशनल पार्क, यूनेस्को धरोहर है! जंगल भी, पानी भी, और बाघ भी!",
+   "cap": [
+    "India's Sundarbans National Park: UNESCO Heritage since 1987.",
+    "Forest, water AND tigers!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SINCE 1987:",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "WORLD HERITAGE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "boat mangroves"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "ancient ruins brick",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "भारत के बिहार में, दुनिया की, बहुत पुरानी यूनिवर्सिटीज़ में से एक थी!",
+   "cap": [
+    "One of the world's OLDEST universities",
+    "was in BIHAR, India!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ancient ruins brick",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NALANDA!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम है, नालंदा महाविहार।",
+   "cap": [
+    "It's called",
+    "NALANDA MAHAVIHARA."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NALANDA",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "नालंदा",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "ancient temple ruins"
+   }
+  },
+  {
+   "hi": "यूनेस्को इसे, भारतीय उपमहाद्वीप की, सबसे प्राचीन यूनिवर्सिटी कहता है।",
+   "cap": [
+    "UNESCO calls it the most ancient university",
+    "of the Indian subcontinent."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "old library books",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "OLDEST IN THE REGION",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "यहाँ, आठ सौ साल तक, लगातार पढ़ाई और ज्ञान का काम चला!",
+   "cap": [
+    "For 800 YEARS, knowledge was passed on here",
+    "without a break!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 800,
+    "top": "YEARS OF LEARNING",
+    "label": "YEARS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "monks walking",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "इसके अवशेष, ईसा पूर्व तीसरी सदी से, तेरहवीं सदी तक के हैं।",
+   "cap": [
+    "Its remains date from about the 3rd century BCE",
+    "to the 13th century CE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "archaeological site",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "2,000+ YEARS OLD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "दो हज़ार सोलह में, ये यूनेस्को धरोहर बना। मतलब, पढ़ाई में, बिहार बहुत पहले से टॉपर है!",
+   "cap": [
+    "UNESCO World Heritage since 2016.",
+    "Bihar was a TOPPER long ago!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SINCE 2016:",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "WORLD HERITAGE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "students studying"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "board game dice",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "साँप सीढ़ी का खेल, भारत से आया है!",
+   "cap": [
+    "SNAKES AND LADDERS",
+    "came from INDIA!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "board game dice",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MADE IN INDIA!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका पुराना नाम था, मोक्ष पटम।",
+   "cap": [
+    "Its old name was",
+    "MOKSHA PATAM."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MOKSHA",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "PATAM",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "old paper texture"
+   }
+  },
+  {
+   "hi": "ये खेल, बच्चों को, कर्म के बारे में सिखाने के लिए बना था।",
+   "cap": [
+    "It was made to teach children",
+    "about KARMA."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "children playing board game",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A LESSON IN KARMA",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "सीढ़ियाँ, ऊपर स्वर्ग की तरफ़ ले जाती थीं, और साँप, नीचे गिरा देते थे।",
+   "cap": [
+    "LADDERS climbed toward the heavens,",
+    "SNAKES sent you down."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ladder sky",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "UP AND DOWN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और जो सबसे ऊपर पहुँचे, उसे मिलता था, मोक्ष!",
+   "cap": [
+    "And whoever reached the top",
+    "won MOKSHA!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TOP SQUARE =",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "MOKSHA!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "temple sunrise"
+   }
+  },
+  {
+   "hi": "उन्नीसवीं सदी में, अंग्रेज़ अफ़सर, इसे ब्रिटेन ले गए। तो अगली बार, साँप काटे, तो समझो, कर्म का हिसाब हो गया!",
+   "cap": [
+    "British officers took it to Britain in the 1800s.",
+    "Bitten by a snake? That's KARMA!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SNAKE BITE?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "KARMA!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "snake"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "letters mail",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "आपके पिन कोड का, हर अंक, कुछ बताता है!",
+   "cap": [
+    "Every digit of your PIN CODE",
+    "MEANS something!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "letters mail",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "PIN CODE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "भारत में पिन कोड, पंद्रह अगस्त, उन्नीस सौ बहत्तर को, शुरू हुआ।",
+   "cap": [
+    "India's PIN code started on",
+    "15 AUGUST 1972."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1972,
+    "top": "PIN CODE STARTED",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "post office",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "पहला अंक बताता है, ज़ोन। एक से आठ तक, इलाके, और नौ, आर्मी पोस्टल सर्विस के लिए!",
+   "cap": [
+    "1st digit: the ZONE.",
+    "1-8 are regions, 9 is the ARMY POSTAL SERVICE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "1ST DIGIT",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "= ZONE",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "india map"
+   }
+  },
+  {
+   "hi": "दूसरा अंक, सब रीजन, और तीसरा, सॉर्टिंग डिस्ट्रिक्ट।",
+   "cap": [
+    "2nd digit: SUB-REGION.",
+    "3rd digit: SORTING DISTRICT."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sorting mail",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUB-REGION + DISTRICT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और आख़िरी तीन अंक, आपका, डिलीवरी पोस्ट ऑफ़िस बताते हैं।",
+   "cap": [
+    "Last 3 digits: your",
+    "DELIVERY POST OFFICE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "postman delivery",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "YOUR POST OFFICE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो छह अंकों में, पूरा पता छिपा है! अगली बार, ऑनलाइन ऑर्डर करो, तो पिन कोड को, थैंक यू बोलना!",
+   "cap": [
+    "Your whole address hides in 6 digits!",
+    "Thank your PIN code for every delivery!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "6 DIGITS,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "WHOLE ADDRESS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "delivery package"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "qutub minar",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "दिल्ली की कुतुब मीनार, करीब साढ़े बहत्तर मीटर ऊँची है!",
+   "cap": [
+    "Delhi's QUTB MINAR is",
+    "72.5 METRES tall!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "qutub minar",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "QUTB MINAR!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये, लाल बलुआ पत्थर से बनी है।",
+   "cap": [
+    "It's made of",
+    "RED SANDSTONE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "red sandstone carving",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "RED SANDSTONE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसका काम, तेरहवीं सदी की शुरुआत में, शुरू हुआ था।",
+   "cap": [
+    "Work on it began in the",
+    "early 13th CENTURY."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ancient tower delhi",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "800+ YEARS OLD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "नीचे से ये, करीब चौदह मीटर चौड़ी है, और ऊपर, सिर्फ़ पौने तीन मीटर!",
+   "cap": [
+    "About 14 m wide at the base,",
+    "just 2.75 m at the top!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "14.32 m",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "→ 2.75 m",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "tower looking up"
+   }
+  },
+  {
+   "hi": "और इसी परिसर में, वो लोहे का खंभा भी है, जिसकी बात हमने पहले की थी!",
+   "cap": [
+    "And the same complex has the",
+    "famous IRON PILLAR!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "iron pillar delhi",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IRON PILLAR TOO!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "उन्नीस सौ तिरानवे से, ये यूनेस्को धरोहर है। अगली बार दिल्ली जाओ, तो गर्दन ऊपर करके देखना!",
+   "cap": [
+    "UNESCO World Heritage since 1993.",
+    "In Delhi? Look UP!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SINCE 1993:",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "WORLD HERITAGE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "delhi monument"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "dome monument",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "कर्नाटक में एक गुंबद है, जहाँ आवाज़, कई बार गूँजती है!",
+   "cap": [
+    "A dome in KARNATAKA",
+    "echoes again and again!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "dome monument",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ECHO DOME!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम है, गोल गुंबज़, बीजापुर में, यानी विजयपुरा में।",
+   "cap": [
+    "It's GOL GUMBAZ,",
+    "in Vijayapura (Bijapur)."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "GOL",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "GUMBAZ",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "historic monument india"
+   }
+  },
+  {
+   "hi": "ये, सुल्तान मोहम्मद आदिल शाह का, मक़बरा है।",
+   "cap": [
+    "It's the tomb of",
+    "Sultan Mohammed Adil Shah."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "tomb architecture",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A ROYAL TOMB",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसका गुंबद, करीब चवालीस मीटर चौड़ा है!",
+   "cap": [
+    "Its dome is about",
+    "44 METRES across!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 44,
+    "top": "DOME WIDTH",
+    "label": "METRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "dome interior",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और ऊपर, तैंतीस मीटर पर, एक गैलरी है, जहाँ हल्की सी आवाज़ भी, फैलकर, कई बार लौटकर आती है!",
+   "cap": [
+    "Its gallery, 33 m up, carries even soft sounds",
+    "and ECHOES them back many times!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "HELLO...",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "HELLO... HELLO...",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "dome ceiling"
+   }
+  },
+  {
+   "hi": "तो वहाँ, किसी की बुराई, धीरे से भी मत करना, पूरा गुंबद सुन लेगा!",
+   "cap": [
+    "So never gossip there,",
+    "even softly. The WHOLE DOME hears!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO GOSSIP!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "DOME IS LISTENING!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "people whispering"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "dome monument",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "mangrove forest"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "INDIA",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Bharat ke 6 gazab facts! 🇮🇳",
+  "description": "Aaj ke 6 gazab facts:\n1. Duniya ka sabse bada mangrove jungle! 🌳🐅\n2. Nalanda: Bharat ki prachin university! 📚🏛️\n3. Saanp seedhi ka khel India se aaya! 🐍🪜\n4. Aapke PIN code ka har number kuch kehta hai! 📮\n5. Qutub Minar 72.5 metre oonchi hai! 🏛️\n6. Gol Gumbaz: jahan awaaz baar baar goonjti hai! 🕌\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Sundarbans",
+   "#WestBengal",
+   "#India",
+   "#Nalanda",
+   "#Bihar",
+   "#IndianHistory",
+   "#SnakesAndLadders",
+   "#Games",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "153-sundarbans-mangroves",
+  "157-nalanda-ancient-university",
+  "162-snakes-ladders-india",
+  "166-pin-code-1972",
+  "169-qutub-minar",
+  "175-gol-gumbaz-echo"
+ ]
+}

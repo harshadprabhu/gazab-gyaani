@@ -1,0 +1,1037 @@
+{
+ "slug": "long-animals-25",
+ "topic": "Six fact-checked facts on animals, joined from Shorts: 130-cheetah-zero-to-45; 134-axolotl-regrows-legs; 140-seahorse-dads-give-birth; 143-hummingbird-heart-1200; 150-sea-turtles-come-home; 158-elephants-cant-jump",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   54,
+   40,
+   14
+  ],
+  "bg_bottom": [
+   12,
+   9,
+   3
+  ],
+  "accent": [
+   255,
+   200,
+   90
+  ],
+  "accent2": [
+   160,
+   230,
+   140
+  ]
+ },
+ "credit_line": "Videos: free stock clips (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Smithsonian's National Zoo: Why do cheetahs have spots? And other cheetah facts",
+   "url": "https://nationalzoo.si.edu/node/10504"
+  },
+  {
+   "name": "National Geographic: Axolotls can regrow limbs. Could they one day help us do the same?",
+   "url": "https://www.nationalgeographic.com/health/article/axolotl-regrow-limbs-retinoic-acid-human-medicine"
+  },
+  {
+   "name": "NOAA National Ocean Service: Are seahorses fish?",
+   "url": "https://oceanservice.noaa.gov/facts/seahorse.html"
+  },
+  {
+   "name": "Audubon: Hummingbird hearts beat 10 times faster than yours",
+   "url": "https://www.audubon.org/news/hummingbird-hearts-beat-10-times-faster-yours"
+  },
+  {
+   "name": "National Geographic (2015): Loggerhead sea turtles use Earth's magnetic field to find home",
+   "url": "https://www.nationalgeographic.com/animals/article/150115-loggerheads-sea-turtles-navigation-magnetic-field-science"
+  },
+  {
+   "name": "Smithsonian Magazine: Ask Smithsonian, Can elephants jump?",
+   "url": "https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-can-elephants-jump-180957921/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज जानवरों की दुनिया में, चलते हैं। ये जानवर इतने कमाल हैं, कि इनके सामने, सुपरहीरो भी, शर्मा जाएँ!",
+   "cap": [
+    "Hello friends! Into the ANIMAL world today.",
+    "These animals are so amazing,",
+    "even superheroes would feel shy!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "cheetah running",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "ANIMALS",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "cheetah running",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "चीता, ढाई सेकंड में, बहत्तर किलोमीटर प्रति घंटा पकड़ लेता है!",
+   "cap": [
+    "A CHEETAH hits about 72 KM/H",
+    "in just 2.5 SECONDS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cheetah running",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ZOOM!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "चीता, ज़मीन पर सबसे तेज़ दौड़ने वाला स्तनधारी है।",
+   "cap": [
+    "The cheetah is the",
+    "FASTEST land mammal."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cheetah",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FASTEST ON LAND",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये, करीब सौ से एक सौ दस किलोमीटर प्रति घंटा तक भाग सकता है!",
+   "cap": [
+    "It can bolt at about",
+    "100 to 110 KM/H!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 110,
+    "top": "TOP SPEED, UP TO",
+    "label": "KM PER HOUR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "cheetah sprint"
+   }
+  },
+  {
+   "hi": "और शून्य से बहत्तर तक, बस ढाई सेकंड में!",
+   "cap": [
+    "And from ZERO to about 72 KM/H",
+    "in just 2.5 SECONDS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2.5",
+    "top": "0 TO 72 KM/H IN",
+    "label": "SECONDS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "sports car",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और हर चीते के धब्बे, फ़िंगरप्रिंट की तरह, अलग होते हैं।",
+   "cap": [
+    "And every cheetah's SPOTS are unique,",
+    "like fingerprints."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cheetah spots close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "UNIQUE SPOTS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, चीते से रेस लगानी हो, तो बाइक पर भी, हार पक्की!",
+   "cap": [
+    "Racing a cheetah?",
+    "Even on a BIKE, you'd LOSE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "RACE A CHEETAH?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "YOU LOSE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "motorbike road"
+   }
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "axolotl",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "एक्सोलोटल, अपना कटा हुआ पैर, दोबारा उगा लेता है!",
+   "cap": [
+    "The AXOLOTL can REGROW",
+    "a lost LEG!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "axolotl",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "REGROWS LEGS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये एक तरह का सैलामैंडर है, जो मेक्सिको का रहने वाला है।",
+   "cap": [
+    "It's a kind of SALAMANDER",
+    "native to MEXICO."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "salamander",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FROM MEXICO",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "चोट लगे, तो ये पूरा पैर, या बस एक छोटी उँगली, फिर से उगा सकता है!",
+   "cap": [
+    "Hurt, it can regrow a WHOLE LEG,",
+    "or just a tiny TOE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "axolotl underwater",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LEG OR TOE!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और कुछ अंग भी, दोबारा बना लेता है!",
+   "cap": [
+    "It can even regrow",
+    "some ORGANS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "REGROWS",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ORGANS TOO!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "aquarium pink"
+   }
+  },
+  {
+   "hi": "लेकिन जंगल में, ये बहुत ख़तरे में है, लगभग लुप्त होने की कगार पर।",
+   "cap": [
+    "But in the wild,",
+    "it's CRITICALLY ENDANGERED."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "lake mexico",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CRITICALLY ENDANGERED",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, असली सुपरहीरो, पानी में रहता है, और हँसता हुआ दिखता है!",
+   "cap": [
+    "So a real SUPERHERO lives in water,",
+    "and always looks like it's SMILING!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "REAL",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "SUPERHERO!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "cute axolotl"
+   }
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "seahorse",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "समुद्री घोड़े में, बच्चे पापा पैदा करते हैं!",
+   "cap": [
+    "SEAHORSE DADS",
+    "give birth!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "seahorse",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DAD GIVES BIRTH!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मादा सीहॉर्स, अपने अंडे, नर की थैली में डाल देती है।",
+   "cap": [
+    "The female puts her eggs",
+    "into the male's POUCH."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "seahorse pair",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "EGGS TO DAD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "फिर पापा, करीब दो से चार हफ़्ते तक, उन्हें अपनी थैली में रखते हैं।",
+   "cap": [
+    "Dad carries them for about",
+    "2 to 4 WEEKS."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 4,
+    "top": "DAD CARRIES EGGS UP TO",
+    "label": "WEEKS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "seahorse coral"
+   }
+  },
+  {
+   "hi": "और फिर, कुछ दर्जन से लेकर, करीब एक हज़ार बच्चे, पानी में छोड़ देते हैं!",
+   "cap": [
+    "Then he releases from a few dozen",
+    "to about 1,000 BABIES!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "1,000",
+    "top": "BABIES, UP TO",
+    "label": "AT ONCE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "tiny fish swarm",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "लेकिन इनमें से, बहुत कम ही, बड़े हो पाते हैं।",
+   "cap": [
+    "But very few of them",
+    "grow up."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ocean underwater",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TOUGH OCEAN",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "तो फ़ादर्स डे पर, सबसे बड़ा थैंक्यू, सीहॉर्स पापा को!",
+   "cap": [
+    "On Father's Day,",
+    "the BIGGEST thanks goes to seahorse dads!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "HAPPY",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FATHER'S DAY!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "seahorse close up"
+   }
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "hummingbird",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "हमिंगबर्ड का दिल, एक मिनट में, बारह सौ बार धड़कता है!",
+   "cap": [
+    "A HUMMINGBIRD'S heart beats",
+    "1,200 TIMES a minute!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "hummingbird",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "1,200 BEATS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "जब ये उड़ रहा होता है, तब इसका दिल, बारह सौ बार प्रति मिनट धड़कता है।",
+   "cap": [
+    "When it's active, its heart pumps",
+    "1,200 BEATS PER MINUTE."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "1,200",
+    "top": "HUMMINGBIRD HEART",
+    "label": "BEATS PER MINUTE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "hummingbird flying flower"
+   }
+  },
+  {
+   "hi": "उड़ते हुए कबूतर का दिल, करीब छह सौ बार।",
+   "cap": [
+    "A flying PIGEON?",
+    "About 600."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 600,
+    "top": "FLYING PIGEON",
+    "label": "BEATS PER MINUTE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "pigeon flying",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और कसरत करते हुए खिलाड़ी का, बस करीब एक सौ पचास!",
+   "cap": [
+    "And a human athlete exercising?",
+    "Only about 150!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 150,
+    "top": "HUMAN ATHLETE",
+    "label": "BEATS PER MINUTE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "runner sprint"
+   }
+  },
+  {
+   "hi": "यानी इसका दिल, हमारे सबसे तेज़ दिल से भी, आठ गुना तेज़ धड़कता है!",
+   "cap": [
+    "So its heart races about",
+    "8 TIMES faster than ours!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "hummingbird close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "8X FASTER!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मतलब, हमिंगबर्ड का दिल, हमेशा फ़ुल स्पीड पर, लोकल ट्रेन की तरह!",
+   "cap": [
+    "So a hummingbird's heart always runs",
+    "FULL SPEED, like a Mumbai local!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "HEART ON",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FULL SPEED!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "mumbai local train"
+   }
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "sea turtle",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "समुद्री कछुए, सालों बाद, अपने जन्म के किनारे पर लौट आते हैं!",
+   "cap": [
+    "SEA TURTLES come back",
+    "to where they were BORN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sea turtle",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "COMING HOME!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "छोटे कछुए, अंडे से निकलते ही, समुद्र की तरफ़ भागते हैं।",
+   "cap": [
+    "Baby turtles rush to the sea",
+    "right after hatching."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "baby turtles beach",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "RUN TO THE SEA!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "फिर कई सालों तक, बहुत लंबी समुद्री यात्रा करते हैं।",
+   "cap": [
+    "Then they spend YEARS",
+    "on long ocean journeys."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "turtle swimming ocean",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "YEARS AT SEA",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और बड़े होकर, अपने जन्म वाले इलाके में, वापस आ जाते हैं!",
+   "cap": [
+    "And as adults, they return",
+    "to the area where they were BORN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "turtle beach nesting",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BACK HOME!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "दो हज़ार पंद्रह की एक रिसर्च में पाया गया, कि इसमें, धरती का चुंबकीय क्षेत्र, इनकी मदद करता है।",
+   "cap": [
+    "A 2015 study found EARTH'S MAGNETIC FIELD",
+    "helps guide them home."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MAGNETIC",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "GPS!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "compass"
+   }
+  },
+  {
+   "hi": "मतलब, कछुओं के पास, बिना फ़ोन के, नेचुरल जीपीएस है!",
+   "cap": [
+    "So turtles have a NATURAL GPS,",
+    "no phone needed!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO PHONE,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "STILL HOME!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "ocean waves beach"
+   }
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "elephant walking",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "hi": "हाथी, कूद नहीं सकता!",
+   "cap": [
+    "ELEPHANTS",
+    "CAN'T JUMP!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "elephant walking",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO JUMPING!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "एक बड़ा हाथी, औसतन, करीब छत्तीस सौ किलो का होता है।",
+   "cap": [
+    "An adult elephant averages",
+    "about 3,600 KG."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 3600,
+    "top": "AVERAGE ADULT",
+    "label": "KG",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "elephant herd",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "इसके पैरों की हड्डियाँ, सीधी नीचे की तरफ़ होती हैं।",
+   "cap": [
+    "Its leg bones all point",
+    "STRAIGHT DOWN."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "elephant legs",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "STRAIGHT LEGS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इससे भारी वज़न तो संभलता है, पर, ऊपर उछलने वाली स्प्रिंग नहीं मिलती।",
+   "cap": [
+    "Great for holding weight,",
+    "but there's no SPRING for jumping."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "SPRING!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "spring bounce"
+   }
+  },
+  {
+   "hi": "और हाथी, आम तौर पर, दो पैर एक साथ, ज़मीन से नहीं उठाता।",
+   "cap": [
+    "And elephants usually avoid lifting",
+    "TWO FEET off the ground at once."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "elephant baby",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FEET ON GROUND",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "पर टेंशन नहीं, इतने बड़े को, कूदने की ज़रूरत ही क्या है? सब इसको, रास्ता दे देते हैं!",
+   "cap": [
+    "But why jump when you're this big?",
+    "Everyone just MOVES ASIDE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WHY JUMP?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "MAKE WAY!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "elephant road"
+   }
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "elephant walking",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "subscribe & follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "cheetah running"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "ANIMALS",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Janwaron ke 6 gazab facts! 🐾",
+  "description": "Aaj ke 6 gazab facts:\n1. Cheeta 2.5 second mein 72 km/h! 🐆\n2. Ye jeev apna kata pair dobara uga leta hai! 🦎\n3. Seahorse mein papa bachche paida karte hain! 🌊\n4. Hummingbird ka dil minute mein 1200 baar dhadakta hai! 💓\n5. Samudri kachhue saalon baad ghar laut aate hain! 🐢\n6. Haathi kood nahi sakta! 🐘\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Cheetah",
+   "#Animals",
+   "#Speed",
+   "#Axolotl",
+   "#Science",
+   "#Seahorse",
+   "#Ocean",
+   "#Hummingbird",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ },
+ "from_shorts": [
+  "130-cheetah-zero-to-45",
+  "134-axolotl-regrows-legs",
+  "140-seahorse-dads-give-birth",
+  "143-hummingbird-heart-1200",
+  "150-sea-turtles-come-home",
+  "158-elephants-cant-jump"
+ ]
+}
