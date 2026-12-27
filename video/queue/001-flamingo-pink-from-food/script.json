@@ -1,0 +1,278 @@
+{
+ "slug": "flamingo-pink-from-food",
+ "topic": "Flamingos are born white-grey; their pink comes from carotenoids in the algae and brine shrimp they eat",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "theme": {
+  "bg_top": [
+   60,
+   16,
+   40
+  ],
+  "bg_bottom": [
+   14,
+   4,
+   12
+  ],
+  "accent": [
+   255,
+   120,
+   170
+  ],
+  "accent2": [
+   255,
+   205,
+   70
+  ]
+ },
+ "credit_line": "Illustration: J. J. Audubon / R. Havell, 1838 (public domain)",
+ "images": [
+  {
+   "file": "flamingo_audubon.jpg",
+   "frame": true,
+   "crop": [
+    0,
+    90,
+    668,
+    988
+   ],
+   "credit": "Robert Havell after John James Audubon, American Flamingo (1838), National Gallery of Art, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon,_American_Flamingo,_1838,_NGA_32572.jpg"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Smithsonian's National Zoo: Why are flamingos pink? And other flamingo facts",
+   "url": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? फ्लेमिंगो पैदा होते समय गुलाबी नहीं होते!",
+   "cap": [
+    "Did you know?",
+    "Flamingos are NOT born pink!"
+   ],
+   "scene": {
+    "type": "image",
+    "img": "flamingo_audubon.jpg",
+    "zoom": [
+     0.9,
+     1.0
+    ],
+    "y": 0.47,
+    "rot": 3,
+    "size": 0.72,
+    "title": "BORN PINK?",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "फ्लेमिंगो के बच्चे सफ़ेद या ग्रे रंग के होते हैं।",
+   "cap": [
+    "Flamingo chicks hatch",
+    "WHITE or GREY."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 730,
+    "lines": [
+     {
+      "text": "CHICKS",
+      "size": "huge",
+      "color": "white",
+      "at": 0.04
+     },
+     {
+      "text": "WHITE OR GREY",
+      "size": "mid",
+      "color": "grey",
+      "at": 0.45,
+      "dy": 220
+     }
+    ]
+   }
+  },
+  {
+   "hi": "तो फिर ये गुलाबी कैसे बनते हैं? जवाब है, इनका खाना!",
+   "cap": [
+    "So how do they turn pink?",
+    "The answer is their FOOD!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 730,
+    "lines": [
+     {
+      "text": "HOW PINK?",
+      "size": "big",
+      "color": "white",
+      "at": 0.05
+     },
+     {
+      "text": "FOOD!",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.55,
+      "dy": 230
+     }
+    ]
+   }
+  },
+  {
+   "hi": "फ्लेमिंगो छोटे झींगे और शैवाल खाते हैं, जिनमें कैरोटीनॉयड नाम का रंग होता है।",
+   "cap": [
+    "Flamingos eat tiny shrimp and algae,",
+    "full of a pigment called CAROTENOIDS."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 690,
+    "lines": [
+     {
+      "text": "SHRIMP + ALGAE",
+      "size": "big",
+      "color": "white",
+      "at": 0.04
+     },
+     {
+      "text": "= CAROTENOIDS",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.55,
+      "dy": 200
+     }
+    ]
+   }
+  },
+  {
+   "hi": "यही रंग धीरे धीरे इनके पंखों में आता है, और कुछ सालों में ये पूरे गुलाबी हो जाते हैं।",
+   "cap": [
+    "This colour slowly reaches their feathers,",
+    "and in a few YEARS they turn fully pink."
+   ],
+   "scene": {
+    "type": "image",
+    "img": "flamingo_audubon.jpg",
+    "zoom": [
+     0.95,
+     1.05
+    ],
+    "y": 0.52,
+    "size": 0.66,
+    "title": "A FEW YEARS",
+    "sub": "धीरे धीरे गुलाबी"
+   }
+  },
+  {
+   "hi": "मतलब, जैसा खाना, वैसा रंग!",
+   "cap": [
+    "Basically:",
+    "you ARE what you eat!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 730,
+    "lines": [
+     {
+      "text": "YOU ARE",
+      "size": "big",
+      "color": "white",
+      "at": 0.04
+     },
+     {
+      "text": "WHAT YOU EAT!",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.4,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "और हाँ, फ्लेमिंगो अक्सर एक टांग पर खड़े होकर आराम करते हैं।",
+   "cap": [
+    "And yes, flamingos often rest",
+    "standing on ONE leg!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1,
+    "count_secs": 0.5,
+    "y": 700,
+    "top": "THEY OFTEN STAND ON",
+    "label": "LEG"
+   }
+  },
+  {
+   "hi": "तो अगली बार गुलाबी फ्लेमिंगो दिखे, तो याद रखना, ये रंग इनकी थाली से आया है!",
+   "cap": [
+    "Next time you see a pink flamingo,",
+    "remember: that colour came from its PLATE!"
+   ],
+   "scene": {
+    "type": "image",
+    "img": "flamingo_audubon.jpg",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "y": 0.47,
+    "size": 0.7,
+    "title": "FROM THE PLATE!",
+    "title_at": 0.5
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "img": "flamingo_audubon.jpg",
+    "zoom": [
+     0.9,
+     0.95
+    ],
+    "y": 0.6,
+    "size": 0.5
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "FLAMINGOS",
+    "size": 150,
+    "color": "accent"
+   },
+   {
+    "text": "AREN'T BORN PINK!",
+    "size": 130
+   }
+  ]
+ },
+ "post": {
+  "title": "Flamingo paida hote waqt gulabi nahi hote! 🦩 #Shorts",
+  "description": "Flamingo ke bachche safed ya grey hote hain. Gulabi rang unke khaane se aata hai, jhinge aur shaival se. Jaaniye kaise!",
+  "hashtags": [
+   "#GazabGyaani",
+   "#Flamingo",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

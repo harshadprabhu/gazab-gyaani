@@ -1,0 +1,83 @@
+name: Daily video
+
+# Twice a day (9:00 and 18:00 India time) this makes the next video in video/queue/
+# and uploads it to YouTube as a PRIVATE Short. It never makes a video public:
+# Harshad decides that for each video.
+on:
+  schedule:
+    - cron: "30 3 * * *"    # 09:00 IST
+    - cron: "30 12 * * *"   # 18:00 IST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only make the video (no upload, queue unchanged)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-video
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pick the next video
+        id: pick
+        run: |
+          NEXT=$(find video/queue -mindepth 1 -maxdepth 1 -type d | sort | head -1)
+          if [ -z "$NEXT" ]; then echo "::warning::The video queue is empty. Add scripts to video/queue/."; echo "next=" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "next=$NEXT" >> "$GITHUB_OUTPUT"; echo "Next: $NEXT"
+          echo "left=$(find video/queue -mindepth 1 -maxdepth 1 -type d | wc -l)" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        if: steps.pick.outputs.next != ''
+        with:
+          python-version: "3.12"
+      - name: Install tools
+        if: steps.pick.outputs.next != ''
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libfribidi0 libraqm0 >/dev/null
+          python -m pip install --quiet "sherpa-onnx==2.0.4" soundfile numpy pillow
+      - name: Cache voice model
+        if: steps.pick.outputs.next != ''
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/gg
+          key: supertonic3-int8-2026-05-11
+      - name: Make the video
+        if: steps.pick.outputs.next != ''
+        run: bash video/make.sh "${{ steps.pick.outputs.next }}" out
+      - name: Keep the dry-run video for 2 days
+        if: steps.pick.outputs.next != '' && inputs.dry_run == true
+        uses: actions/upload-artifact@v4
+        with:
+          name: dry-run-video
+          path: out/
+          retention-days: 2
+      - name: Upload to YouTube as private
+        if: steps.pick.outputs.next != '' && inputs.dry_run != true
+        env:
+          GG_YT_CLIENT_ID: ${{ secrets.GG_YT_CLIENT_ID }}
+          GG_YT_CLIENT_SECRET: ${{ secrets.GG_YT_CLIENT_SECRET }}
+          GG_YT_REFRESH_TOKEN: ${{ secrets.GG_YT_REFRESH_TOKEN }}
+        run: python -I tools/daily_upload.py out "${{ steps.pick.outputs.next }}"
+      - name: Move it to done and save
+        if: steps.pick.outputs.next != '' && inputs.dry_run != true
+        run: |
+          NAME=$(basename "${{ steps.pick.outputs.next }}")
+          mkdir -p video/done
+          git mv "${{ steps.pick.outputs.next }}" "video/done/$NAME"
+          python3 - "video/done/$NAME" <<'PY'
+          import json, sys, datetime
+          r = json.load(open("out/upload.json")); r["uploaded_at_utc"] = datetime.datetime.utcnow().isoformat(timespec="minutes")
+          json.dump(r, open(sys.argv[1] + "/uploaded.json", "w"), indent=1)
+          PY
+          git add video/done
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Daily video: $NAME uploaded as private"
+          git push
+          echo "Videos left in the queue: $(( ${{ steps.pick.outputs.left }} - 1 ))"

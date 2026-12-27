@@ -1,0 +1,228 @@
+{
+ "slug": "sharks-older-than-trees",
+ "topic": "Shark ancestors appeared about 400 million years ago, before the first trees (about 380-390 million years ago)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "theme": {
+  "bg_top": [
+   8,
+   30,
+   62
+  ],
+  "bg_bottom": [
+   2,
+   6,
+   18
+  ],
+  "accent": [
+   90,
+   200,
+   255
+  ],
+  "accent2": [
+   120,
+   220,
+   120
+  ]
+ },
+ "credit_line": "",
+ "images": [],
+ "sources": [
+  {
+   "name": "Live Science: Are sharks really older than trees? (John Maisey, AMNH; Cindy Looy, UC Berkeley)",
+   "url": "https://www.livescience.com/animals/sharks/are-sharks-really-older-than-trees"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? शार्क धरती पर पेड़ों से भी पहले आ गई थी!",
+   "cap": [
+    "Did you know?",
+    "SHARKS were around",
+    "before TREES!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 730,
+    "lines": [
+     {
+      "text": "SHARKS",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.35
+     },
+     {
+      "text": "BEFORE TREES!",
+      "size": "mid",
+      "color": "green",
+      "at": 0.6,
+      "dy": 220
+     }
+    ]
+   }
+  },
+  {
+   "hi": "शार्क जैसी मछलियों के पूर्वज करीब चालीस करोड़ साल पहले समुद्र में तैर रहे थे।",
+   "cap": [
+    "Shark ancestors were swimming in the sea",
+    "about 400 MILLION years ago."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 400,
+    "suffix": "M",
+    "count_secs": 1.4,
+    "y": 700,
+    "top": "SHARK ANCESTORS",
+    "label": "YEARS AGO"
+   }
+  },
+  {
+   "hi": "और धरती के पहले असली पेड़ उसके बाद आए, करीब अड़तीस करोड़ साल पहले।",
+   "cap": [
+    "The first real trees came later,",
+    "around 380 MILLION years ago."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 380,
+    "suffix": "M",
+    "count_secs": 1.4,
+    "y": 700,
+    "top": "FIRST TREES",
+    "label": "YEARS AGO",
+    "color": "green"
+   }
+  },
+  {
+   "hi": "यानी शार्क का परिवार, पेड़ों से करोड़ों साल सीनियर है!",
+   "cap": [
+    "So the shark family is MILLIONS of years",
+    "older than trees!"
+   ],
+   "scene": {
+    "type": "compare",
+    "y": 880,
+    "title": "WHO CAME FIRST?",
+    "sides": [
+     {
+      "label": "SHARKS",
+      "icon": "drop",
+      "color": "accent",
+      "value": "1st",
+      "note": "about 400M years"
+     },
+     {
+      "label": "TREES",
+      "icon": "circle",
+      "color": "green",
+      "value": "2nd",
+      "note": "about 380M years"
+     }
+    ]
+   }
+  },
+  {
+   "hi": "आज की शार्क थोड़ी नई हैं, पर इनका परिवार बहुत पुराना है।",
+   "cap": [
+    "Today's sharks are newer,",
+    "but their family is REALLY old."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 730,
+    "lines": [
+     {
+      "text": "MODERN SHARKS",
+      "size": "mid",
+      "color": "white",
+      "at": 0.04
+     },
+     {
+      "text": "OLD FAMILY",
+      "size": "big",
+      "color": "accent",
+      "at": 0.5,
+      "dy": 190
+     }
+    ]
+   }
+  },
+  {
+   "hi": "तो अगली बार कोई बोले, बड़ों की इज़्ज़त करो, तो शार्क को सलाम ज़रूर करना!",
+   "cap": [
+    "Next time someone says 'respect your elders',",
+    "give the SHARKS a salute!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 570,
+    "lines": [
+     {
+      "text": "RESPECT",
+      "size": "big",
+      "color": "white",
+      "at": 0.04
+     },
+     {
+      "text": "YOUR ELDERS",
+      "size": "mid",
+      "color": "white",
+      "at": 0.3,
+      "dy": 170
+     },
+     {
+      "text": "SHARKS!",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.7,
+      "dy": 380
+     }
+    ]
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "SHARKS ARE OLDER",
+    "size": 140
+   },
+   {
+    "text": "THAN TREES!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Shark pedon se bhi purani hai! 🦈 #Shorts",
+  "description": "Shark ke purvaj kareeb 40 crore saal pehle samudra mein the, aur dharti ke pehle asli ped uske baad aaye. Gazab hai na?",
+  "hashtags": [
+   "#GazabGyaani",
+   "#Shark",
+   "#Ocean",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
