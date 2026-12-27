@@ -1,0 +1,211 @@
+{
+ "slug": "chess-born-in-india",
+ "topic": "Historians agree chess began in northern India during or shortly before the 5th century CE as chaturanga ('four-limbed': infantry, elephants, cavalry, chariots), then spread to Persia as chatrang",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   34,
+   26,
+   14
+  ],
+  "bg_bottom": [
+   7,
+   5,
+   3
+  ],
+  "accent": [
+   255,
+   210,
+   120
+  ],
+  "accent2": [
+   140,
+   220,
+   160
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "World History Encyclopedia: The History of Chess",
+   "url": "https://www.worldhistory.org/article/2793/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? शतरंज का जन्म भारत में हुआ था!",
+   "cap": [
+    "Did you know?",
+    "CHESS was born",
+    "in INDIA!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "chess board",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MADE IN INDIA",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इतिहासकार मानते हैं, कि ये खेल उत्तर भारत में, करीब पाँचवीं सदी या उससे थोड़ा पहले शुरू हुआ।",
+   "cap": [
+    "Historians agree it began in NORTHERN INDIA,",
+    "in or just before the 5th century."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ancient india temple",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "5TH CENTURY",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तब इसका नाम था, चतुरंग।",
+   "cap": [
+    "Back then it was called",
+    "CHATURANGA."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "CHATURANGA",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "चतुरंग",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "chess pieces"
+   }
+  },
+  {
+   "hi": "यानी सेना के चार अंग: पैदल सैनिक, हाथी, घुड़सवार और रथ।",
+   "cap": [
+    "Meaning the army's 4 parts:",
+    "INFANTRY, ELEPHANTS, CAVALRY, CHARIOTS."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 4,
+    "top": "PARTS OF THE ARMY",
+    "label": "DIVISIONS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "elephant"
+   }
+  },
+  {
+   "hi": "फिर ये खेल भारत से फ़ारस पहुँचा, और वहाँ इसे शतरंग कहा जाने लगा।",
+   "cap": [
+    "Then it travelled to PERSIA,",
+    "where it became CHATRANG."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "chess game hands",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TO PERSIA",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार चेकमेट करो, तो याद रखना, ये हमारा खेल है!",
+   "cap": [
+    "Next time you say checkmate,",
+    "remember: it's OUR game!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "CHECKMATE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "MADE IN INDIA",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "chess king"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "chess"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "CHESS WAS BORN",
+    "size": 150
+   },
+   {
+    "text": "IN INDIA!",
+    "size": 180,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Shatranj ka janam Bharat mein hua! ♟️🇮🇳 #Shorts",
+  "description": "Chess ki shuruaat uttar Bharat mein chaturanga ke naam se hui, jismein sena ke 4 ang the: paidal, haathi, ghudsawar aur rath. Phir ye Persia pahuncha!",
+  "hashtags": [
+   "#Chess",
+   "#India",
+   "#History",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

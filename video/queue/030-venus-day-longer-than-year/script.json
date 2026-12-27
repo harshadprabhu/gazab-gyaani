@@ -1,0 +1,201 @@
+{
+ "slug": "venus-day-longer-than-year",
+ "topic": "Venus takes about 243 Earth days to spin once but 225 Earth days to orbit the Sun, so its day is longer than its year; it spins backwards so the Sun rises in the west",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   54,
+   30,
+   10
+  ],
+  "bg_bottom": [
+   12,
+   6,
+   2
+  ],
+  "accent": [
+   255,
+   190,
+   90
+  ],
+  "accent2": [
+   140,
+   200,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NASA Space Place: All About Venus",
+   "url": "https://spaceplace.nasa.gov/all-about-venus/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? शुक्र ग्रह पर, एक दिन, एक साल से भी लंबा है!",
+   "cap": [
+    "Did you know?",
+    "On VENUS, a day is longer",
+    "than a YEAR!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "planet venus",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DAY > YEAR?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "शुक्र को अपनी धुरी पर एक चक्कर लगाने में, धरती के करीब दो सौ तैंतालीस दिन लगते हैं।",
+   "cap": [
+    "Venus takes about 243 Earth days",
+    "to SPIN ONCE."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 243,
+    "top": "ONE VENUS DAY",
+    "label": "EARTH DAYS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "planet rotating"
+   }
+  },
+  {
+   "hi": "लेकिन सूरज का पूरा चक्कर, सिर्फ़ दो सौ पच्चीस दिन में पूरा कर लेता है।",
+   "cap": [
+    "But it goes around the Sun",
+    "in just 225 Earth days."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 225,
+    "top": "ONE VENUS YEAR",
+    "label": "EARTH DAYS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "sun space",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और ये उल्टा घूमता है, इसलिए वहाँ सूरज पश्चिम में उगता है!",
+   "cap": [
+    "And it spins BACKWARDS,",
+    "so the Sun rises in the WEST!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sunrise",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUNRISE IN THE WEST",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये सबसे गर्म ग्रह भी है, क्योंकि इसका मोटा वायुमंडल गर्मी को रोक लेता है।",
+   "cap": [
+    "It's also the HOTTEST planet,",
+    "its thick air traps the heat."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "volcano lava",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HOTTEST PLANET",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो शुक्र पर, बर्थडे जल्दी आता है, पर सुबह बहुत देर से!",
+   "cap": [
+    "On Venus, birthdays come fast,",
+    "but mornings take FOREVER!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BIRTHDAY: SOON",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "MORNING: NEVER!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "birthday cake candles"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "night sky planets"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "ON VENUS, A DAY",
+    "size": 150
+   },
+   {
+    "text": "BEATS A YEAR!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Shukra grah par din, saal se lamba! 🪐 #Shorts",
+  "description": "Venus ko apni dhuri par ek chakkar mein 243 din lagte hain aur Sooraj ka chakkar 225 din mein. Aur wahan sooraj paschim mein ugta hai!",
+  "hashtags": [
+   "#Venus",
+   "#Space",
+   "#Planets",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

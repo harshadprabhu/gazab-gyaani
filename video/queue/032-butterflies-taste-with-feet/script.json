@@ -1,0 +1,200 @@
+{
+ "slug": "butterflies-taste-with-feet",
+ "topic": "Butterflies have taste receptors in their feet that detect chemicals on surfaces they land on; females use them to find the right host plants for laying eggs",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   20,
+   40,
+   20
+  ],
+  "bg_bottom": [
+   4,
+   9,
+   4
+  ],
+  "accent": [
+   255,
+   180,
+   80
+  ],
+  "accent2": [
+   180,
+   140,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Washington State University, Ask Dr. Universe: How butterflies taste with their feet",
+   "url": "https://news.wsu.edu/news/2026/07/23/dr-universe-explains-how-butterflies-taste-with-their-feet/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? तितलियाँ अपने पैरों से स्वाद लेती हैं!",
+   "cap": [
+    "Did you know?",
+    "BUTTERFLIES taste",
+    "with their FEET!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "butterfly",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TASTY FEET?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "उनके पैरों में स्वाद पहचानने वाले रिसेप्टर होते हैं।",
+   "cap": [
+    "Their feet have",
+    "TASTE RECEPTORS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "butterfly on flower",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TASTE SENSORS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "जिस चीज़ पर बैठती हैं, उसका स्वाद, तुरंत पता चल जाता है।",
+   "cap": [
+    "Whatever they land on,",
+    "they can TASTE it right away."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "butterfly landing leaf",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LAND = TASTE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मादा तितली, इससे सही पौधा ढूँढती है, जहाँ वो अंडे दे सके।",
+   "cap": [
+    "Females use it to find the RIGHT PLANT",
+    "for laying their eggs."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "butterfly eggs leaf",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE RIGHT PLANT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "क्योंकि कई इल्लियाँ, सिर्फ़ कुछ ख़ास पौधे ही खाती हैं।",
+   "cap": [
+    "Because many caterpillars eat",
+    "only CERTAIN PLANTS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "caterpillar eating leaf",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "PICKY EATERS",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "सोचिए, अगर हम पैरों से चखते, तो रसगुल्ले पर बैठ जाते!",
+   "cap": [
+    "Imagine if we tasted with our feet,",
+    "we'd SIT on our rasgullas!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TASTE WITH FEET?",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NO THANKS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "bare feet grass"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "butterflies garden"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "BUTTERFLIES TASTE",
+    "size": 130
+   },
+   {
+    "text": "WITH THEIR FEET!",
+    "size": 140,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Titli pairon se swaad leti hai! 🦋 #Shorts",
+  "description": "Titliyon ke pairon mein taste receptors hote hain. Maada titli inse sahi paudha dhoondhti hai jahan ande de sake!",
+  "hashtags": [
+   "#Butterfly",
+   "#Insects",
+   "#Nature",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

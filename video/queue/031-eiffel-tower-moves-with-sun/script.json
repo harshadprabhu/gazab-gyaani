@@ -1,0 +1,211 @@
+{
+ "slug": "eiffel-tower-moves-with-sun",
+ "topic": "The Eiffel Tower's iron expands in heat and shrinks in cold by a few millimetres, and it leans slightly away from the sun so its top can trace a circle about 15 cm across on a sunny day",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   30,
+   30,
+   44
+  ],
+  "bg_bottom": [
+   6,
+   6,
+   10
+  ],
+  "accent": [
+   255,
+   200,
+   110
+  ],
+  "accent2": [
+   140,
+   220,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "La Tour Eiffel (official site): Why does the Eiffel Tower change size?",
+   "url": "https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? पेरिस का एफ़िल टावर, धूप के साथ हिलता है!",
+   "cap": [
+    "Did you know?",
+    "The EIFFEL TOWER moves",
+    "with the SUN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "eiffel tower",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IT MOVES?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये टावर लोहे का बना है, और गर्मी में लोहा थोड़ा फैलता है, ठंड में सिकुड़ता है।",
+   "cap": [
+    "It's made of IRON, which expands in heat",
+    "and shrinks in cold."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "iron metal structure",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IRON EXPANDS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसलिए गर्मी में टावर, कुछ मिलीमीटर बढ़ जाता है।",
+   "cap": [
+    "So in summer the tower grows",
+    "by a FEW MILLIMETRES."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TALLER BY",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "A FEW MM!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "paris summer"
+   }
+  },
+  {
+   "hi": "और धूप एक तरफ़ पड़ती है, तो टावर सूरज से थोड़ा दूर झुक जाता है।",
+   "cap": [
+    "Sun heats one side,",
+    "so the tower LEANS AWAY from the sun."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "eiffel tower sunny",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LEANING AWAY",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "धूप वाले दिन, इसकी चोटी, करीब पंद्रह सेंटीमीटर के गोले में घूम सकती है!",
+   "cap": [
+    "On a sunny day its top can trace",
+    "a circle about 15 CM across!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 15,
+    "top": "TOP MOVES IN A CIRCLE",
+    "label": "CENTIMETRES ACROSS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "eiffel tower top"
+   }
+  },
+  {
+   "hi": "मतलब, एफ़िल टावर भी धूप में थोड़ा नाचता है!",
+   "cap": [
+    "So even the Eiffel Tower",
+    "DANCES a little in the sun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "EIFFEL TOWER",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "DANCES!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "eiffel tower night"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "paris"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "EIFFEL TOWER",
+    "size": 160
+   },
+   {
+    "text": "MOVES WITH SUN!",
+    "size": 140,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Eiffel Tower dhoop ke saath hilta hai! 🗼☀️ #Shorts",
+  "description": "Eiffel Tower lohe ka bana hai jo garmi mein failta hai. Dhoop wale din iski choti kareeb 15 cm ke gole mein ghoom sakti hai!",
+  "hashtags": [
+   "#EiffelTower",
+   "#Paris",
+   "#Physics",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
