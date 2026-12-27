@@ -8,6 +8,8 @@ usage:
   igpost.py check
       Confirms the key works and shows which Instagram account it reaches.
       If GG_IG_USER_ID is not set yet, it lists the Instagram account id(s) linked to the key.
+  igpost.py fbpost VIDEO.mp4 CAPTION_FILE --approved
+      Publishes the video as a Reel on the linked Facebook Page.
   igpost.py perms
       Lists which permissions the key has (names only).
   igpost.py post VIDEO.mp4 CAPTION_FILE --approved
@@ -54,6 +56,74 @@ def call(method, path, params=None, raw=None, headers=None, base=None):
     except urllib.error.HTTPError as e:
         msg = scrub(e.read().decode()[:600])
         raise SystemExit(f"{method} {url.split('?')[0]} failed: HTTP {e.code} {msg}")
+
+
+PAGE_SECRET = []
+
+
+def scrub_all(text):
+    text = scrub(text)
+    for t in PAGE_SECRET:
+        text = text.replace(t, "***")
+    return text
+
+
+def page_token():
+    """The Gazab Gyaani Page's own key, read from the system user key. Never printed."""
+    pages = call("GET", "me/accounts", {"fields": "id,name,access_token,instagram_business_account"})
+    for p in pages.get("data", []):
+        if not IG_ID or (p.get("instagram_business_account") or {}).get("id") == IG_ID:
+            PAGE_SECRET.append(p["access_token"])
+            return p["id"], p["name"], p["access_token"]
+    raise SystemExit("No Facebook Page linked to this Instagram account")
+
+
+def fb_reel(video, caption_file):
+    need_token()
+    if not os.path.exists(video):
+        raise SystemExit(f"no video at {video}")
+    caption = open(caption_file, encoding="utf-8").read().strip()
+    pid, pname, ptok = page_token()
+    base = f"https://graph.facebook.com/{VER}"
+    def pcall(method, path, params):
+        url = f"{base}/{path}"
+        params = dict(params, access_token=ptok)
+        body = None
+        if method == "GET":
+            url += "?" + urllib.parse.urlencode(params)
+        else:
+            body = urllib.parse.urlencode(params).encode()
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, data=body, method=method), timeout=600) as r:
+                return json.loads(r.read().decode() or "{}")
+        except urllib.error.HTTPError as e:
+            raise SystemExit(f"{method} {url.split('?')[0]} failed: HTTP {e.code} {scrub_all(e.read().decode()[:600])}")
+    st = pcall("POST", f"{pid}/video_reels", {"upload_phase": "start"})
+    vid = st["video_id"]
+    size = os.path.getsize(video)
+    r = urllib.request.Request(f"https://rupload.facebook.com/video-upload/{VER}/{vid}", data=open(video, "rb").read(),
+                               method="POST", headers={"Authorization": f"OAuth {ptok}", "offset": "0", "file_size": str(size)})
+    try:
+        with urllib.request.urlopen(r, timeout=600) as resp:
+            resp.read()
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f"Facebook upload failed: HTTP {e.code} {scrub_all(e.read().decode()[:600])}")
+    pcall("POST", f"{pid}/video_reels", {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
+                                         "description": caption})
+    for _ in range(20):
+        s2 = pcall("GET", vid, {"fields": "status,permalink_url"})
+        status = (s2.get("status") or {})
+        vs = status.get("video_status")
+        if vs in ("ready", "published") or (status.get("publishing_phase") or {}).get("status") == "complete":
+            break
+        if vs == "error":
+            raise SystemExit(f"Facebook couldn't process the video: {json.dumps(status)[:400]}")
+        time.sleep(30)
+    link = s2.get("permalink_url") or ""
+    if link.startswith("/"):
+        link = "https://www.facebook.com" + link
+    return {"page": pname, "page_url": f"https://www.facebook.com/{pid}", "video_id": vid, "url": link,
+            "status": status.get("video_status")}
 
 
 def need_token():
@@ -113,6 +183,11 @@ def main(argv):
         raise SystemExit(__doc__)
     if args[0] == "check":
         return check()
+    if args[0] == "fbpost" and len(args) == 3:
+        if "--approved" not in flags:
+            raise SystemExit("Refusing to publish without --approved (Harshad's yes to this exact post)")
+        print(json.dumps(fb_reel(args[1], args[2]), indent=2))
+        return
     if args[0] == "perms":
         need_token()
         d = call("GET", "me/permissions")

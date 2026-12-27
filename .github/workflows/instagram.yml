@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "check, perms, stage (upload but don't publish) or post"
+        description: "check, perms, stage (upload but don't publish), post (Instagram) or fbpost (Facebook Page)"
         required: true
         default: check
       video:
@@ -62,13 +62,13 @@ jobs:
           case "$ACTION" in
             check) python -I tools/igpost.py check ;;
             perms) python -I tools/igpost.py perms ;;
-            stage|post)
+            stage|post|fbpost)
               printf '%s' "$CAPTION" > "$RUNNER_TEMP/caption.txt"
               case "$VIDEO" in *..*|/*) echo "bad video path"; exit 1 ;; esac
-              if [ "$ACTION" = "post" ] && [ "$APPROVED" = "true" ]; then
-                python -I tools/igpost.py post "media/$VIDEO" "$RUNNER_TEMP/caption.txt" --approved
+              if [ "$ACTION" != "stage" ] && [ "$APPROVED" = "true" ]; then
+                python -I tools/igpost.py "$ACTION" "media/$VIDEO" "$RUNNER_TEMP/caption.txt" --approved
               else
                 python -I tools/igpost.py "$ACTION" "media/$VIDEO" "$RUNNER_TEMP/caption.txt"
               fi ;;
-            *) echo "action must be check, perms, stage or post"; exit 1 ;;
+            *) echo "action must be check, perms, stage, post or fbpost"; exit 1 ;;
           esac
