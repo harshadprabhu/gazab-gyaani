@@ -49,6 +49,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Get ffprobe (to tell a Reel from a long video)
+        if: ${{ inputs.action == 'fbpost' }}
+        run: command -v ffprobe || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Run
         env:
           GG_IG_ACCESS_TOKEN: ${{ secrets.GG_IG_ACCESS_TOKEN }}

@@ -78,6 +78,21 @@ def page_token():
     raise SystemExit("No Facebook Page linked to this Instagram account")
 
 
+def fits_fb_reel(video):
+    """Facebook Page Reels take only vertical videos of 3 to 90 seconds."""
+    import subprocess
+    try:
+        out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                              "stream=width,height:format=duration", "-of", "json", video],
+                             capture_output=True, text=True, timeout=60).stdout
+        d = json.loads(out)
+        w, h = d["streams"][0]["width"], d["streams"][0]["height"]
+        dur = float(d["format"]["duration"])
+    except Exception:
+        return True
+    return h > w and 3 <= dur <= 90
+
+
 def fb_reel(video, caption_file):
     need_token()
     if not os.path.exists(video):
@@ -98,6 +113,24 @@ def fb_reel(video, caption_file):
                 return json.loads(r.read().decode() or "{}")
         except urllib.error.HTTPError as e:
             raise SystemExit(f"{method} {url.split('?')[0]} failed: HTTP {e.code} {scrub_all(e.read().decode()[:600])}")
+    if not fits_fb_reel(video):  # long or widescreen: a normal Page video
+        url = os.environ.get("GG_VIDEO_URL", "").strip()
+        if not url:
+            raise SystemExit("A long video needs its public address (GG_VIDEO_URL)")
+        v = pcall("POST", f"{pid}/videos", {"file_url": url, "description": caption, "published": "true"})
+        vid = v["id"]
+        for _ in range(30):
+            s2 = pcall("GET", vid, {"fields": "status,permalink_url"})
+            vs = (s2.get("status") or {}).get("video_status")
+            if vs in ("ready", "published"):
+                break
+            if vs == "error":
+                raise SystemExit(f"Facebook couldn't process the video: {json.dumps(s2.get('status'))[:400]}")
+            time.sleep(30)
+        link = s2.get("permalink_url") or ""
+        if link.startswith("/"):
+            link = "https://www.facebook.com" + link
+        return {"page": pname, "kind": "video", "video_id": vid, "url": link, "status": vs}
     st = pcall("POST", f"{pid}/video_reels", {"upload_phase": "start"})
     vid = st["video_id"]
     size = os.path.getsize(video)
@@ -123,7 +156,7 @@ def fb_reel(video, caption_file):
     if link.startswith("/"):
         link = "https://www.facebook.com" + link
     return {"page": pname, "page_url": f"https://www.facebook.com/{pid}", "video_id": vid, "url": link,
-            "status": status.get("video_status")}
+            "kind": "reel", "status": status.get("video_status")}
 
 
 def need_token():
