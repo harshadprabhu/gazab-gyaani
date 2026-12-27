@@ -1,0 +1,47 @@
+name: Footage check
+
+# Harshad approved (2026-12-27) using free Pexels clips, downloaded here on GitHub.
+# This downloads chosen clips (Pexels license: free to use and edit, no attribution needed)
+# and saves only small preview frames to the "previews" branch. The clips themselves are
+# never committed to this public repo.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Pexels video ids, comma separated"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Download and preview
+        env:
+          IDS: ${{ inputs.ids }}
+        run: |
+          mkdir -p prev clips
+          echo "[" > prev/info.json; first=1
+          for id in $(echo "$IDS" | tr ',' ' '); do
+            case "$id" in (*[!0-9]*|'') echo "skip $id"; continue;; esac
+            code=$(curl -sL -A "Mozilla/5.0" -o "clips/$id.mp4" -w "%{http_code}" "https://www.pexels.com/download/video/$id/" || true)
+            echo "$id -> $code"
+            if ffprobe -v error "clips/$id.mp4" >/dev/null 2>&1; then
+              meta=$(ffprobe -v error -select_streams v -show_entries stream=width,height,r_frame_rate:format=duration -of json "clips/$id.mp4")
+              d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "clips/$id.mp4")
+              ffmpeg -loglevel error -y -i "clips/$id.mp4" -vf "fps=6/$d,scale=200:-2,tile=6x1" -frames:v 1 "prev/$id.jpg" || true
+              [ $first = 1 ] || echo "," >> prev/info.json; first=0
+              echo "{\"id\": $id, \"status\": \"$code\", \"meta\": $meta}" >> prev/info.json
+            fi
+          done
+          echo "]" >> prev/info.json
+      - name: Save previews
+        run: |
+          cd prev && git init -q && git checkout -q -b previews && git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Footage previews"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" previews
