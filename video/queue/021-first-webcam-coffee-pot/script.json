@@ -1,0 +1,200 @@
+{
+ "slug": "first-webcam-coffee-pot",
+ "topic": "At Cambridge University in 1991, researchers pointed a camera at a coffee pot; in 1993 it went on the web as the first webcam; switched off in 2001",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   40,
+   26,
+   14
+  ],
+  "bg_bottom": [
+   10,
+   6,
+   3
+  ],
+  "accent": [
+   255,
+   190,
+   120
+  ],
+  "accent2": [
+   140,
+   220,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "University of Cambridge Computer Laboratory: The story of the Trojan Room coffee pot",
+   "url": "https://www.cl.cam.ac.uk/coffee/qsf/timeline.html"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? दुनिया का पहला वेबकैम, एक कॉफ़ी पॉट देखने के लिए बना था!",
+   "cap": [
+    "Did you know?",
+    "The first WEBCAM was made",
+    "to watch a COFFEE POT!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "coffee pot",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FIRST WEBCAM?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "उन्नीस सौ इक्यानवे में, इंग्लैंड की कैम्ब्रिज यूनिवर्सिटी में, कुछ प्यासे रिसर्चर्स ने एक कॉफ़ी पॉट पर कैमरा लगा दिया।",
+   "cap": [
+    "In 1991, at Cambridge University,",
+    "thirsty researchers pointed a camera at a coffee pot."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1991,
+    "top": "CAMBRIDGE UNIVERSITY",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "coffee brewing"
+   }
+  },
+  {
+   "hi": "उसकी तस्वीर, उनकी कंप्यूटर स्क्रीन पर दिखती थी।",
+   "cap": [
+    "Its picture showed up",
+    "on their COMPUTER SCREENS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "vintage computer screen",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "COFFEE ON SCREEN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "फिर उन्नीस सौ तिरानवे में, इसे इंटरनेट पर डाल दिया गया, और ये बन गया पहला वेबकैम!",
+   "cap": [
+    "Then in 1993 it was put on the web,",
+    "and became the FIRST WEBCAM!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1993,
+    "top": "ON THE WEB",
+    "label": "THE FIRST WEBCAM",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "internet laptop typing"
+   }
+  },
+  {
+   "hi": "ये कैमरा दो हज़ार एक में बंद हुआ, और वो कॉफ़ी पॉट ऑनलाइन नीलाम हुआ!",
+   "cap": [
+    "The camera was switched off in 2001,",
+    "and the coffee pot was AUCTIONED online!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "coffee cup",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SOLD ONLINE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मतलब आज की हर वीडियो कॉल, एक कॉफ़ी की तलब से शुरू हुई!",
+   "cap": [
+    "So every video call today",
+    "started with a COFFEE CRAVING!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "VIDEO CALLS?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "THANK COFFEE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "video call laptop"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "coffee"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "FIRST WEBCAM",
+    "size": 160
+   },
+   {
+    "text": "WATCHED COFFEE!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Pehla webcam coffee pot ke liye bana! ☕📷 #Shorts",
+  "description": "1991 mein Cambridge University ke researchers ne coffee pot par camera lagaya. 1993 mein ye internet par aaya aur duniya ka pehla webcam bana!",
+  "hashtags": [
+   "#Technology",
+   "#Internet",
+   "#Coffee",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

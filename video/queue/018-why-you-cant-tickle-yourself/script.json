@@ -1,0 +1,210 @@
+{
+ "slug": "why-you-cant-tickle-yourself",
+ "topic": "You can't tickle yourself because the brain (cerebellum) predicts the touch and tones down the response in advance (UCL, Sarah-Jayne Blakemore)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   44,
+   20,
+   54
+  ],
+  "bg_bottom": [
+   10,
+   4,
+   14
+  ],
+  "accent": [
+   255,
+   160,
+   230
+  ],
+  "accent2": [
+   140,
+   220,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "University College London: Why can't I tickle myself? (Prof Sarah-Jayne Blakemore)",
+   "url": "https://www.ucl.ac.uk/news/headlines/2016/sep/why-cant-i-tickle-myself"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? आप ख़ुद को गुदगुदी नहीं कर सकते!",
+   "cap": [
+    "Did you know?",
+    "You CAN'T tickle",
+    "YOURSELF!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "laughing friends tickling",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TRY IT!",
+    "title_at": 0.4
+   }
+  },
+  {
+   "hi": "कोई और गुदगुदी करे, तो हँसी रुकती नहीं। लेकिन ख़ुद करो, तो कुछ ख़ास महसूस ही नहीं होता।",
+   "cap": [
+    "When someone else tickles you, you can't stop laughing.",
+    "When you do it, you barely feel it."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "child laughing",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WHY?",
+    "title_at": 0.5
+   }
+  },
+  {
+   "hi": "इसका राज़ है हमारा दिमाग़।",
+   "cap": [
+    "The secret is",
+    "your BRAIN."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "THE SECRET:",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "YOUR BRAIN",
+      "size": "big",
+      "color": "accent",
+      "at": 0.4,
+      "dy": 170
+     }
+    ],
+    "clip_query": "brain neurons animation"
+   }
+  },
+  {
+   "hi": "जब आप ख़ुद को छूते हैं, तो दिमाग़ का एक हिस्सा, सेरिबेलम, पहले से अंदाज़ा लगा लेता है।",
+   "cap": [
+    "When you touch yourself, a part of your brain,",
+    "the CEREBELLUM, predicts it in advance."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "brain scan",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CEREBELLUM",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और उस एहसास को पहले ही धीमा कर देता है, इसलिए गुदगुदी नहीं होती।",
+   "cap": [
+    "And it turns the feeling DOWN beforehand,",
+    "so it doesn't tickle."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "thinking person",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FEELING TURNED DOWN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब आपका दिमाग़ कहता है, भाई, मुझे सरप्राइज़ मत दे, मुझे सब पता है!",
+   "cap": [
+    "Your brain basically says:",
+    "don't surprise me, I KNOW what's coming!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO SURPRISES",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FOR THE BRAIN!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "person smiling surprised"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "people laughing"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "YOU CAN'T TICKLE",
+    "size": 140
+   },
+   {
+    "text": "YOURSELF!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Aap khud ko gudgudi nahi kar sakte! 😂 #Shorts",
+  "description": "Jab aap khud ko chhoote ho, to dimaag ka cerebellum pehle se andaza laga leta hai aur us ehsaas ko dheema kar deta hai. Isliye khud ko gudgudi nahi hoti!",
+  "hashtags": [
+   "#Brain",
+   "#HumanBody",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

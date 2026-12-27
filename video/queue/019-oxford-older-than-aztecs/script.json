@@ -1,0 +1,200 @@
+{
+ "slug": "oxford-older-than-aztecs",
+ "topic": "Teaching at Oxford had started by 1096, while Tenochtitlan, the Aztec capital, was founded in 1325",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   30,
+   30,
+   54
+  ],
+  "bg_bottom": [
+   6,
+   6,
+   14
+  ],
+  "accent": [
+   255,
+   210,
+   110
+  ],
+  "accent2": [
+   140,
+   220,
+   140
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Smithsonian Magazine: Oxford University is older than the Aztecs",
+   "url": "https://www.smithsonianmag.com/smart-news/oxford-university-is-older-than-the-aztecs-1529607/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? इंग्लैंड की ऑक्सफ़र्ड यूनिवर्सिटी, एज़्टेक साम्राज्य से भी पुरानी है!",
+   "cap": [
+    "Did you know?",
+    "OXFORD UNIVERSITY is older",
+    "than the AZTEC EMPIRE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "oxford university",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "OLDER THAN AZTECS?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ऑक्सफ़र्ड में पढ़ाई, सन ग्यारह सौ छियानवे तक शुरू हो चुकी थी।",
+   "cap": [
+    "Teaching at Oxford had started",
+    "by the year 1096."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1096,
+    "top": "TEACHING AT OXFORD BY",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "old university library"
+   }
+  },
+  {
+   "hi": "और एज़्टेक साम्राज्य की राजधानी, तेनोच्तितलान, बसी सन तेरह सौ पच्चीस में।",
+   "cap": [
+    "And the Aztec capital, TENOCHTITLAN,",
+    "was founded in 1325."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1325,
+    "top": "AZTEC CAPITAL FOUNDED",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "mexico ancient pyramid",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "यानी जब एज़्टेक अपनी राजधानी बसा रहे थे, ऑक्सफ़र्ड में दो सौ साल से पढ़ाई चल रही थी!",
+   "cap": [
+    "So when the Aztecs founded their capital,",
+    "Oxford had been teaching for over 200 YEARS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "229",
+    "top": "THE GAP",
+    "label": "YEARS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "ancient ruins mexico"
+   }
+  },
+  {
+   "hi": "आज वो जगह मेक्सिको सिटी है।",
+   "cap": [
+    "Today, that place is",
+    "MEXICO CITY."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "mexico city aerial",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MEXICO CITY TODAY",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब इतिहास में कौन पुराना है, ये अंदाज़े से मत बताइए, तारीख़ देखिए!",
+   "cap": [
+    "So in history, don't guess who's older.",
+    "CHECK THE DATES!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "DON'T GUESS,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "CHECK DATES!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "old books history"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "oxford city"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "OXFORD IS OLDER",
+    "size": 150
+   },
+   {
+    "text": "THAN THE AZTECS!",
+    "size": 140,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Oxford University Aztec samrajya se purani! 🏛️ #Shorts",
+  "description": "Oxford mein padhai 1096 tak shuru ho chuki thi, aur Aztec raajdhani Tenochtitlan 1325 mein basi. Yaani 200 saal se zyada ka fark!",
+  "hashtags": [
+   "#History",
+   "#Oxford",
+   "#Aztec",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

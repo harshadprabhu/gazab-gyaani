@@ -1,0 +1,211 @@
+{
+ "slug": "tomato-pills-medicine",
+ "topic": "In the 1830s tomato pills were sold in the US as a cure-all medicine; later investigations found they contained no tomato at all",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   60,
+   12,
+   10
+  ],
+  "bg_bottom": [
+   14,
+   3,
+   2
+  ],
+  "accent": [
+   255,
+   90,
+   70
+  ],
+  "accent2": [
+   255,
+   210,
+   110
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Popular Science: Ketchup was once a diarrhea cure (history of tomato pills)",
+   "url": "https://www.popsci.com/science/ketchup-history-medicine/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? एक ज़माने में टमाटर को दवाई बताकर गोलियों में बेचा जाता था!",
+   "cap": [
+    "Did you know?",
+    "TOMATOES were once sold",
+    "as MEDICINE pills!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "tomatoes",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TOMATO MEDICINE?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "सन अठारह सौ पैंतीस के आस पास, अमेरिका में टमाटर की गोलियाँ बिकने लगीं।",
+   "cap": [
+    "Around 1835 in America,",
+    "TOMATO PILLS went on sale."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1835,
+    "top": "TOMATO PILLS ON SALE",
+    "label": "AROUND",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "old pharmacy bottles"
+   }
+  },
+  {
+   "hi": "बेचने वाले दावा करते थे, कि ये लगभग हर बीमारी ठीक कर देती हैं!",
+   "cap": [
+    "Sellers claimed they could cure",
+    "almost ANY illness!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "pills medicine",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CURES EVERYTHING?!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन बाद में जाँच हुई, तो पता चला, कि उन गोलियों में टमाटर था ही नहीं!",
+   "cap": [
+    "But later checks found",
+    "the pills had NO TOMATO at all!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TOMATO PILLS",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NO TOMATO!",
+      "size": "big",
+      "color": "red",
+      "at": 0.5,
+      "dy": 170
+     }
+    ],
+    "clip_query": "tomato cut"
+   }
+  },
+  {
+   "hi": "तो सबक साफ़ है: जो चीज़ हर बीमारी का इलाज बताए, उस पर शक करो।",
+   "cap": [
+    "The lesson: be suspicious of anything",
+    "that claims to cure EVERYTHING."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "doctor",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ASK A DOCTOR",
+    "title_at": 0.4
+   }
+  },
+  {
+   "hi": "टमाटर खाइए, सलाद में, चटनी में, पर दवा की जगह नहीं!",
+   "cap": [
+    "Eat tomatoes in salad and chutney,",
+    "but NOT as a replacement for medicine!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SALAD: YES",
+      "size": "big",
+      "color": "green",
+      "at": 0.1
+     },
+     {
+      "text": "MEDICINE: NO",
+      "size": "big",
+      "color": "red",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "tomato salad"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "fresh tomatoes"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "TOMATO WAS SOLD",
+    "size": 150
+   },
+   {
+    "text": "AS MEDICINE!",
+    "size": 160,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Tamatar ko dawai bana kar becha gaya! 🍅💊 #Shorts",
+  "description": "1835 ke aas paas America mein tomato pills bikti thin jo har bimari theek karne ka daawa karti thin. Baad mein pata chala unme tamatar tha hi nahi!",
+  "hashtags": [
+   "#Tomato",
+   "#History",
+   "#Food",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

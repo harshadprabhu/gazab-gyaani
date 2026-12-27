@@ -1,0 +1,209 @@
+{
+ "slug": "sunlight-8-minutes-old",
+ "topic": "Sunlight takes about 8 minutes 20 seconds to reach Earth across about 150 million km, so we always see the Sun as it was 8 minutes ago",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   60,
+   30,
+   6
+  ],
+  "bg_bottom": [
+   14,
+   6,
+   2
+  ],
+  "accent": [
+   255,
+   190,
+   60
+  ],
+  "accent2": [
+   255,
+   120,
+   60
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Smithsonian National Air and Space Museum: How long does it take light from the Sun to get to Earth?",
+   "url": "https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? आप जो सूरज देख रहे हैं, वो आठ मिनट पुराना है!",
+   "cap": [
+    "Did you know?",
+    "The Sun you see",
+    "is 8 MINUTES OLD!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sun sky",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "8 MINUTES OLD?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "सूरज हमसे औसतन पंद्रह करोड़ किलोमीटर दूर है।",
+   "cap": [
+    "The Sun is, on average,",
+    "150 MILLION km away."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "150 MILLION",
+    "top": "SUN TO EARTH",
+    "label": "KILOMETRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "sunrise horizon"
+   }
+  },
+  {
+   "hi": "रोशनी बहुत तेज़ चलती है, लेकिन इतनी दूरी तय करने में उसे भी करीब आठ मिनट बीस सेकंड लगते हैं।",
+   "cap": [
+    "Light is super fast,",
+    "but even it takes about 8 MIN 20 SEC to get here."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "8:20",
+    "top": "LIGHT'S TRAVEL TIME",
+    "label": "MINUTES : SECONDS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "sun rays clouds"
+   }
+  },
+  {
+   "hi": "यानी आप सूरज को हमेशा वैसा देखते हैं, जैसा वो आठ मिनट पहले था।",
+   "cap": [
+    "So you always see the Sun",
+    "as it was 8 MINUTES AGO."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sunset",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A LIVE REPLAY",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "सीधा सूरज की तरफ़ कभी मत देखिए, इससे आँखों को नुकसान हो सकता है।",
+   "cap": [
+    "Never look straight at the Sun,",
+    "it can HURT your eyes."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NEVER STARE",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "AT THE SUN!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "sunglasses sun"
+   }
+  },
+  {
+   "hi": "तो अगली बार कोई लेट आए, तो बोलना, कोई बात नहीं, धूप भी आठ मिनट लेट आती है!",
+   "cap": [
+    "Next time someone is late, say:",
+    "no problem, SUNLIGHT is 8 minutes late too!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "RUNNING LATE?",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "SO IS SUNLIGHT!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.5,
+      "dy": 160
+     }
+    ],
+    "clip_query": "morning sunlight window"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "sun flare"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "THE SUN YOU SEE",
+    "size": 140
+   },
+   {
+    "text": "IS 8 MINUTES OLD!",
+    "size": 140,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Aap 8 minute purana suraj dekhte ho! ☀️ #Shorts",
+  "description": "Suraj se roshni ko dharti tak aane mein kareeb 8 minute 20 second lagte hain. Matlab aap suraj ko waisa dekhte ho jaisa wo 8 minute pehle tha!",
+  "hashtags": [
+   "#Sun",
+   "#Space",
+   "#Light",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
