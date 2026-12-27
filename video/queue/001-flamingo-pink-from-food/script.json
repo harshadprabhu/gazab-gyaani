@@ -29,22 +29,8 @@
    70
   ]
  },
- "credit_line": "Illustration: J. J. Audubon / R. Havell, 1838 (public domain)",
- "images": [
-  {
-   "file": "flamingo_audubon.jpg",
-   "frame": true,
-   "crop": [
-    0,
-    90,
-    668,
-    988
-   ],
-   "credit": "Robert Havell after John James Audubon, American Flamingo (1838), National Gallery of Art, via Wikimedia Commons",
-   "license": "Public domain",
-   "url": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon,_American_Flamingo,_1838,_NGA_32572.jpg"
-  }
- ],
+ "credit_line": "",
+ "images": [],
  "sources": [
   {
    "name": "Smithsonian's National Zoo: Why are flamingos pink? And other flamingo facts",
@@ -59,17 +45,18 @@
     "Flamingos are NOT born pink!"
    ],
    "scene": {
-    "type": "image",
-    "img": "flamingo_audubon.jpg",
-    "zoom": [
-     0.9,
-     1.0
+    "type": "character",
+    "char": "flamingo",
+    "pink": 1,
+    "happy": 1,
+    "look": [
+     0.2,
+     0.4
     ],
-    "y": 0.47,
-    "rot": 3,
-    "size": 0.72,
     "title": "BORN PINK?",
-    "title_at": 0.3
+    "title_at": 0.35,
+    "scale": 0.98,
+    "ground": 0.775
    }
   },
   {
@@ -79,23 +66,13 @@
     "WHITE or GREY."
    ],
    "scene": {
-    "type": "text",
-    "y": 730,
-    "lines": [
-     {
-      "text": "CHICKS",
-      "size": "huge",
-      "color": "white",
-      "at": 0.04
-     },
-     {
-      "text": "WHITE OR GREY",
-      "size": "mid",
-      "color": "grey",
-      "at": 0.45,
-      "dy": 220
-     }
-    ]
+    "type": "character",
+    "char": "chick",
+    "scale": 1.25,
+    "title": "CHICKS",
+    "sub": "WHITE OR GREY",
+    "sub_at": 0.4,
+    "ground": 0.79
    }
   },
   {
@@ -105,23 +82,30 @@
     "The answer is their FOOD!"
    ],
    "scene": {
-    "type": "text",
-    "y": 730,
-    "lines": [
+    "type": "character",
+    "char": "flamingo",
+    "pink": 0.15,
+    "look": [
+     -1,
+     0.6
+    ],
+    "props": [
      {
-      "text": "HOW PINK?",
-      "size": "big",
-      "color": "white",
-      "at": 0.05
-     },
-     {
-      "text": "FOOD!",
-      "size": "huge",
-      "color": "accent",
-      "at": 0.55,
-      "dy": 230
+      "kind": "shrimp",
+      "x": 120,
+      "y": 820,
+      "s": 1.3
      }
-    ]
+    ],
+    "title": "HOW PINK?",
+    "badge": {
+     "text": "FOOD!",
+     "at": 0.5,
+     "x": 0.8,
+     "y": 0.36
+    },
+    "scale": 0.98,
+    "ground": 0.775
    }
   },
   {
@@ -131,21 +115,48 @@
     "full of a pigment called CAROTENOIDS."
    ],
    "scene": {
-    "type": "text",
-    "y": 690,
-    "lines": [
+    "type": "character",
+    "char": "flamingo",
+    "pink": [
+     0.15,
+     0.35
+    ],
+    "eat": "cycle",
+    "props": [
      {
-      "text": "SHRIMP + ALGAE",
-      "size": "big",
-      "color": "white",
-      "at": 0.04
+      "kind": "water",
+      "x": 330,
+      "y": 1240
      },
+     {
+      "kind": "algae",
+      "x": 140,
+      "y": 1190
+     },
+     {
+      "kind": "shrimp",
+      "x": 250,
+      "y": 1180,
+      "eaten": 0.3
+     },
+     {
+      "kind": "shrimp",
+      "x": 420,
+      "y": 1200,
+      "s": 0.9,
+      "eaten": 0.62
+     }
+    ],
+    "title": "SHRIMP + ALGAE",
+    "scale": 0.98,
+    "ground": 0.775,
+    "y": 440,
+    "lines": [
      {
       "text": "= CAROTENOIDS",
       "size": "mid",
-      "color": "accent",
-      "at": 0.55,
-      "dy": 200
+      "color": "white",
+      "at": 0.45
      }
     ]
    }
@@ -157,16 +168,19 @@
     "and in a few YEARS they turn fully pink."
    ],
    "scene": {
-    "type": "image",
-    "img": "flamingo_audubon.jpg",
-    "zoom": [
-     0.95,
-     1.05
+    "type": "character",
+    "char": "flamingo",
+    "pink": [
+     0.35,
+     1.0
     ],
-    "y": 0.52,
-    "size": 0.66,
+    "flap": 0.35,
+    "happy": 1,
     "title": "A FEW YEARS",
-    "sub": "धीरे धीरे गुलाबी"
+    "sub": "धीरे धीरे गुलाबी",
+    "sub_at": 0.3,
+    "scale": 0.98,
+    "ground": 0.775
    }
   },
   {
@@ -176,23 +190,29 @@
     "you ARE what you eat!"
    ],
    "scene": {
-    "type": "text",
-    "y": 730,
+    "type": "character",
+    "char": "flamingo",
+    "pink": 1,
+    "happy": 1,
+    "wave": 1,
+    "y": 290,
     "lines": [
      {
-      "text": "YOU ARE",
-      "size": "big",
+      "text": "YOU ARE WHAT",
+      "size": "mid",
       "color": "white",
-      "at": 0.04
+      "at": 0.05
      },
      {
-      "text": "WHAT YOU EAT!",
+      "text": "YOU EAT!",
       "size": "mid",
       "color": "accent",
-      "at": 0.4,
-      "dy": 190
+      "at": 0.35,
+      "dy": 135
      }
-    ]
+    ],
+    "scale": 0.98,
+    "ground": 0.775
    }
   },
   {
@@ -202,12 +222,22 @@
     "standing on ONE leg!"
    ],
    "scene": {
-    "type": "number",
-    "value": 1,
-    "count_secs": 0.5,
-    "y": 700,
-    "top": "THEY OFTEN STAND ON",
-    "label": "LEG"
+    "type": "character",
+    "char": "flamingo",
+    "pink": 1,
+    "leg": [
+     0,
+     1
+    ],
+    "title": "ONE LEG REST",
+    "badge": {
+     "text": "1 LEG",
+     "at": 0.35,
+     "x": 0.8,
+     "y": 0.4
+    },
+    "scale": 0.98,
+    "ground": 0.775
    }
   },
   {
@@ -217,16 +247,28 @@
     "remember: that colour came from its PLATE!"
    ],
    "scene": {
-    "type": "image",
-    "img": "flamingo_audubon.jpg",
-    "zoom": [
-     1.0,
-     1.08
+    "type": "character",
+    "char": "flamingo",
+    "pink": 1,
+    "happy": 1,
+    "props": [
+     {
+      "kind": "plate",
+      "x": 200,
+      "y": 1250
+     },
+     {
+      "kind": "shrimp",
+      "x": 200,
+      "y": 1205,
+      "eaten": 0.55
+     }
     ],
-    "y": 0.47,
-    "size": 0.7,
+    "wink_at": 0.8,
     "title": "FROM THE PLATE!",
-    "title_at": 0.5
+    "title_at": 0.4,
+    "scale": 0.98,
+    "ground": 0.775
    }
   },
   {
@@ -237,13 +279,12 @@
    ],
    "scene": {
     "type": "end",
-    "img": "flamingo_audubon.jpg",
-    "zoom": [
-     0.9,
-     0.95
-    ],
-    "y": 0.6,
-    "size": 0.5
+    "char": "flamingo",
+    "pink": 1,
+    "happy": 1,
+    "wave": 1,
+    "scale": 0.7,
+    "ground": 0.8
    }
   }
  ],
@@ -274,5 +315,7 @@
    "#HindiFacts",
    "#Shorts"
   ]
- }
+ },
+ "style": "cartoon",
+ "caption_y": 1640
 }

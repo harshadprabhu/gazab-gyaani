@@ -69,6 +69,7 @@ def flamingo(t, pink=1.0, eat=0.0, leg=0.0, flap=0.0, wave=0.0, happy=0.0, wink=
     legc = lerp(GREY_LEG, PINK_LEG, pink) + (255,)
     bob = 8 * math.sin(t * 3.2) * (1 - eat * 0.6)
     hip = (560, 760 + bob)
+    pen.d.ellipse(((hip[0] - 130) * SS, (GROUND - 16) * SS, (hip[0] + 130) * SS, (GROUND + 16) * SS), fill=(0, 0, 0, 70))
     # legs (back-bending "knee" like a real flamingo)
     for i, dx in enumerate((-18, 22)):
         up = leg if i == 1 else 0.0
@@ -85,7 +86,7 @@ def flamingo(t, pink=1.0, eat=0.0, leg=0.0, flap=0.0, wave=0.0, happy=0.0, wink=
     pen.ell(590, 720 + bob, 180, 112, body)
     # neck: S-curve that blends between "up" and "eating" poses
     e = ease(eat)
-    up_pts = [(450, 690), (330, 640), (480, 440), (360, 330)]
+    up_pts = [(460, 680), (250, 620), (560, 470), (380, 320)]
     dn_pts = [(450, 690), (330, 720), (270, 960), (300, 1150)]
     P = [(a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e + bob) for a, b in zip(up_pts, dn_pts)]
     sway = 10 * math.sin(t * 2.1) * (1 - e)
@@ -94,19 +95,19 @@ def flamingo(t, pink=1.0, eat=0.0, leg=0.0, flap=0.0, wave=0.0, happy=0.0, wink=
     hx, hy = P[3]
     # wing (flaps or waves)
     fa = math.radians(-8 + 22 * math.sin(t * 14) * flap - 55 * wave * (0.6 + 0.4 * math.sin(t * 9)))
-    wpts = [(470 + 150 * math.cos(a), 700 + 70 * math.sin(a)) for a in [i * math.pi / 12 for i in range(25)]]
-    wpts = [(x, y + bob) for x, y in rot(wpts, 470, 690 + bob, fa)]
-    pen.poly(wpts + [(700, 690 + bob)], wing, ow=5)
+    wpts = [(610 + 135 * math.cos(a), 705 + 62 * math.sin(a)) for a in [i * math.pi / 12 for i in range(25)]]
+    wpts = rot([(x, y + bob) for x, y in wpts], 500, 700 + bob, fa)
+    pen.poly(wpts, wing, ow=5)
     # head, cheek, eye, beak
-    pen.ell(hx, hy, 60, 56, body)
+    pen.ell(hx, hy, 68, 64, body)
     pen.ell(hx + 22, hy + 26, 16, 10, lerp((235, 200, 205), (255, 70, 120), pink) + (180,), ow=0)
     if wink > 0.5:
         pen.line([(hx - 22, hy - 12), (hx + 14, hy - 20)], 7, INK)
     else:
-        eye(pen, hx - 2, hy - 16, 24, t, blink_at(t), look, skin=body)
+        eye(pen, hx - 4, hy - 18, 31, t, blink_at(t), look, skin=body)
     tilt = math.radians(70 * e)
-    beak = [(hx - 42, hy - 8), (hx - 112, hy + 2), (hx - 128, hy + 52), (hx - 104, hy + 64), (hx - 88, hy + 30), (hx - 40, hy + 28)]
-    tip = [(hx - 112, hy + 2), (hx - 128, hy + 52), (hx - 104, hy + 64), (hx - 96, hy + 18)]
+    beak = [(hx - 50, hy - 14), (hx - 140, hy - 6), (hx - 168, hy + 40), (hx - 150, hy + 92), (hx - 128, hy + 86), (hx - 118, hy + 40), (hx - 48, hy + 34)]
+    tip = [(hx - 158, hy + 22), (hx - 168, hy + 40), (hx - 150, hy + 92), (hx - 128, hy + 86), (hx - 124, hy + 30)]
     beak = rot(beak, hx, hy, tilt); tip = rot(tip, hx, hy, tilt)
     pen.poly(beak, (252, 236, 208, 255), ow=5); pen.poly(tip, (40, 30, 34, 255), ow=0)
     if happy > 0:  # little smile line under the eye

@@ -4,6 +4,8 @@
 import json, math, os, subprocess, sys, random
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import characters as CH
 
 W, H, FPS = 1080, 1920, 30
 SCRIPT, IMGDIR, FONTS, BOUNDS, OUT = sys.argv[1:6]
@@ -197,6 +199,40 @@ def titles(c, sc, t, dur):
         f = F_DEV if any("\u0900" <= ch <= "\u097f" for ch in sc["sub"]) else F_SUB
         stext(c, sc["sub"], f, W / 2, y + 125, (t - at) / 0.4, col(sc.get("sub_color"), WHITE))
 
+def _rng(v, p, d=0.0):
+    """a scene value: a number, or [from, to] eased over the scene"""
+    if v is None: return d
+    if isinstance(v, list): return v[0] + (v[1] - v[0]) * ease(p)
+    return v
+def text_lines(c, sc, t, dur):
+    y = sc.get("y", 520)
+    for i, ln in enumerate(sc.get("lines", [])):
+        f = {"huge": F("Anton.ttf", 210), "big": F_TITLE, "mid": F_BIG}.get(ln.get("size"), F_SUB)
+        stext(c, ln["text"], f, W / 2 + ln.get("dx", 0), y + ln.get("dy", i * 170), (t - ln.get("at", 0.2 * i) * dur) / 0.4, col(ln.get("color")))
+def character_layer(c, sc, t, dur):
+    p = t / max(dur, 0.01); ch = sc.get("char", "flamingo")
+    eat = sc.get("eat")
+    if eat == "cycle": eat = 0.5 - 0.5 * math.cos(min(t, dur) * 2.4)
+    else: eat = _rng(eat, p)
+    if ch == "chick":
+        im, head = CH.chick(t, pink=_rng(sc.get("pink"), p))
+    else:
+        wink = 1.0 if sc.get("wink_at") is not None and sc["wink_at"] * dur < t < sc["wink_at"] * dur + 0.5 else 0.0
+        im, head = CH.flamingo(t, pink=_rng(sc.get("pink"), p, 1.0), eat=eat, leg=_rng(sc.get("leg"), p),
+                               flap=sc.get("flap", 0.0), wave=sc.get("wave", 0.0), happy=sc.get("happy", 0.0), wink=wink,
+                               look=tuple(sc.get("look", [-1, 0.3])))
+    if sc.get("props"):
+        props = [dict(pr, eaten=pr["eaten"] * dur) if pr.get("eaten") is not None else pr for pr in sc["props"]]
+        pl = CH.props_layer(props, t, head); pl.alpha_composite(im); im = pl
+    if sc.get("flip"): im = im.transpose(Image.FLIP_LEFT_RIGHT)
+    s = sc.get("scale", 0.75)
+    if sc.get("pop", True) and ANIM: s *= 0.6 + 0.4 * back(t / 0.5)
+    sq = 1 + (0.03 * math.sin(t * 6.4) if ANIM else 0)  # gentle squash and stretch
+    w, h = int(CH.BW * s / sq), int(CH.BH * s * sq)
+    im = im.resize((w, h), Image.BILINEAR)
+    gx, gy = sc.get("x", 0.5) * W, sc.get("ground", 0.71) * H
+    c.alpha_composite(im, (int(gx - w / 2), int(gy - CH.GROUND / CH.BH * h)))
+
 def scene(k, t, dur, gt):
     sc = LINES[k].get("scene", {}); typ = sc.get("type", "image"); p = t / max(dur, 0.01)
     c = background(gt)
@@ -242,6 +278,15 @@ def scene(k, t, dur, gt):
             if side.get("note"): text(dl, (cx, y + 330), side["note"], fit(side["note"], F_SMALL, 420), (220, 220, 230))
             lay.putalpha(lay.getchannel("A").point(lambda v: int(v * q))); c.alpha_composite(lay, (0, int(30 * (1 - q))))
         titles(c, sc, t, dur)
+    elif typ == "character":
+        character_layer(c, sc, t, dur); text_lines(c, sc, t, dur); titles(c, sc, t, dur)
+        if sc.get("badge"):
+            b = sc["badge"]; q = back((t - b.get("at", 0.3) * dur) / 0.4)
+            if q > 0:
+                d = ImageDraw.Draw(c); bx, by = b.get("x", 0.78) * W, b.get("y", 0.4) * H; r = 120 * q
+                d.ellipse((bx - r, by - r, bx + r, by + r), fill=ACC + (255,), outline=(0, 0, 0, 200), width=6)
+                text(d, (bx, by - 10), b["text"], fit(b["text"], F_BIG, int(1.45 * r) + 1), (30, 20, 30))
+                if b.get("small"): text(d, (bx, by + 62 * q), b["small"], F_SMALL, (30, 20, 30))
     elif typ == "text":
         image_layer(c, sc, p, t, dim=sc.get("dim", 0.6))
         y = sc.get("y", 520)
@@ -253,7 +298,8 @@ def scene(k, t, dur, gt):
                 q = eout((t - ln["strike_at"] * dur) / 0.3); yy0 = y + ln.get("dy", i * 170)
                 d.line((W / 2 - w, yy0, W / 2 - w + 2 * w * q, yy0), fill=(235, 50, 50, 255), width=16)
     else:  # end card
-        image_layer(c, sc, p, t, dim=0.35)
+        if sc.get("char"): character_layer(c, sc, t, dur)
+        else: image_layer(c, sc, p, t, dim=0.35)
         stext(c, sc.get("title", "FOLLOW"), F_TITLE, W / 2, 330, t / 0.4, ACC)
         stext(c, sc.get("sub", "for facts that sound fake"), F_SUB, W / 2, 470, (t - 0.4) / 0.4)
         stext(c, sc.get("sub2", "but are 100% true"), F_SUB, W / 2, 545, (t - 0.7) / 0.4)
