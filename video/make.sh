@@ -26,6 +26,9 @@ NF=$(python3 -c "print(int($TOTAL*30))"); P=${PARTS:-4}
 for i in $(seq 0 $((P-1))); do
   F0=$((NF*i/P)) F1=$((NF*(i+1)/P)) TOTAL=$TOTAL python3 "$D/engine/render.py" "$SCRIPT" "$IMGS" "$FONTS" "$WORK/voice.wav.bounds.json" "$WORK/part$i.mp4" > "$WORK/log$i.txt" 2>&1 &
 done
+if python3 -c "import json,sys;sys.exit(0 if json.load(open(sys.argv[1])).get('format')=='landscape' else 1)" "$SCRIPT"; then
+  while [ -n "$(jobs -r)" ]; do sleep 120; echo "rendering: $(tail -qn1 "$WORK"/log*.txt 2>/dev/null | tr '\n' ' ')"; done
+fi
 wait
 for i in $(seq 0 $((P-1))); do echo "file '$WORK/part$i.mp4'"; done > "$WORK/list.txt"
 ffmpeg -y -loglevel error -f concat -safe 0 -i "$WORK/list.txt" -c copy "$WORK/video.mp4"

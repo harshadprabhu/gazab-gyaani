@@ -226,6 +226,9 @@ class ClipReader:
 READERS = {}
 def clip_layer(c, k, sc, t, p):
     key = (k, sc["clip"])
+    for old in [x for x in READERS if x[0] not in (k, k - 1)]:  # long videos have dozens of scenes: close finished clips
+        r_ = READERS.pop(old)
+        if r_.p: r_.p.kill(); r_.p.wait()
     if key not in READERS:
         READERS[key] = ClipReader(os.path.join(CLIPS_DIR, f"{sc['clip']}.mp4"), sc.get("start", 0.0), sc.get("speed", 1.0))
     fr = READERS[key].get(int(round(t * FPS)))
@@ -457,4 +460,5 @@ ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "
 nf = int(TOTAL * FPS); f0, f1 = int(os.environ.get("F0", 0)), int(os.environ.get("F1", nf))
 for f in range(f0, min(f1, nf)):
     ff.stdin.write(frame(f / FPS).tobytes())
+    if (f - f0) % 300 == 0: print("frame", f, "of", f1, flush=True)
 ff.stdin.close(); ff.wait(); print("part done", f0, f1)
