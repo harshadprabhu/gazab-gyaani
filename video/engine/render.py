@@ -394,14 +394,18 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from watermark import strip as _wm_strip
 WATERMARK = _wm_strip(f"{FONTS}/Poppins-SemiBold.ttf")
 WM_XY = ((W - WATERMARK.width) // 2, 110 - WATERMARK.height // 2)
+_wm = np.asarray(WATERMARK).astype(np.float32)
+WM_RGB, WM_A = _wm[..., :3], _wm[..., 3:] / 255.0
 def finish(c, gt):
     d = ImageDraw.Draw(c)
-    c.alpha_composite(WATERMARK, WM_XY)  # handles: YouTube, Instagram, Facebook
     if ANIM:
         d.rectangle((0, 0, W, 10), fill=(255, 255, 255, 40)); d.rectangle((0, 0, int(W * min(1, gt / TOTAL)), 10), fill=ACC + (230,))
     if CREDIT: d.text((W / 2, H - 70), CREDIT, font=fit(CREDIT, F_TINY, W - 80), fill=(255, 255, 255, 150), anchor="mm")
     a = np.asarray(c.convert("RGB")).astype(np.float32) * VIGNETTE
     a += np.repeat(np.repeat(GRAIN[int(gt * FPS) % len(GRAIN)], 2, 0), 2, 1)[..., None]
+    # handles watermark (YouTube, Instagram, Facebook) goes on last, so the vignette doesn't dim it
+    x0, y0 = WM_XY; h, w = WM_A.shape[:2]
+    a[y0:y0 + h, x0:x0 + w] = a[y0:y0 + h, x0:x0 + w] * (1 - WM_A) + WM_RGB * WM_A
     return np.clip(a, 0, 255).astype(np.uint8)
 
 def frame(gt, with_caps=True):
