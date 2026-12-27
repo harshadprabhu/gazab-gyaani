@@ -1,0 +1,211 @@
+{
+ "slug": "sea-turtles-come-home",
+ "topic": "After multiyear migrations at sea, loggerhead sea turtles return to the area where they were born, and a 2015 UNC study linked this homing to Earth's magnetic field (National Geographic)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   10,
+   34,
+   40
+  ],
+  "bg_bottom": [
+   2,
+   7,
+   9
+  ],
+  "accent": [
+   140,
+   230,
+   210
+  ],
+  "accent2": [
+   255,
+   210,
+   140
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "National Geographic (2015): Loggerhead sea turtles use Earth's magnetic field to find home",
+   "url": "https://www.nationalgeographic.com/animals/article/150115-loggerheads-sea-turtles-navigation-magnetic-field-science"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? समुद्री कछुए, सालों बाद, अपने जन्म के किनारे पर लौट आते हैं!",
+   "cap": [
+    "Did you know?",
+    "SEA TURTLES come back",
+    "to where they were BORN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sea turtle",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "COMING HOME!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "छोटे कछुए, अंडे से निकलते ही, समुद्र की तरफ़ भागते हैं।",
+   "cap": [
+    "Baby turtles rush to the sea",
+    "right after hatching."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "baby turtles beach",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "RUN TO THE SEA!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "फिर कई सालों तक, बहुत लंबी समुद्री यात्रा करते हैं।",
+   "cap": [
+    "Then they spend YEARS",
+    "on long ocean journeys."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "turtle swimming ocean",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "YEARS AT SEA",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और बड़े होकर, अपने जन्म वाले इलाके में, वापस आ जाते हैं!",
+   "cap": [
+    "And as adults, they return",
+    "to the area where they were BORN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "turtle beach nesting",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BACK HOME!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "दो हज़ार पंद्रह की एक रिसर्च में पाया गया, कि इसमें, धरती का चुंबकीय क्षेत्र, इनकी मदद करता है।",
+   "cap": [
+    "A 2015 study found EARTH'S MAGNETIC FIELD",
+    "helps guide them home."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MAGNETIC",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "GPS!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "compass"
+   }
+  },
+  {
+   "hi": "मतलब, कछुओं के पास, बिना फ़ोन के, नेचुरल जीपीएस है!",
+   "cap": [
+    "So turtles have a NATURAL GPS,",
+    "no phone needed!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO PHONE,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "STILL HOME!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "ocean waves beach"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "sea turtle"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "TURTLES FIND",
+    "size": 170
+   },
+   {
+    "text": "THEIR WAY HOME!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Samudri kachhue saalon baad ghar laut aate hain! 🐢 #Shorts",
+  "description": "Loggerhead kachhue saalon ki samudri yatra ke baad apne janam wale ilaake mein laut aate hain. Dharti ka chumbakiya kshetra unhe raasta dikhata hai!",
+  "hashtags": [
+   "#SeaTurtle",
+   "#Ocean",
+   "#Animals",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

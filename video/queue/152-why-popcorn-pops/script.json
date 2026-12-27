@@ -1,0 +1,211 @@
+{
+ "slug": "why-popcorn-pops",
+ "topic": "Each popcorn kernel traps a little water in soft starch inside a hard shell; heating turns the water to expanding steam that builds pressure until the shell bursts and the starch puffs out (USDA National Agricultural Library)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   54,
+   40,
+   14
+  ],
+  "bg_bottom": [
+   12,
+   9,
+   3
+  ],
+  "accent": [
+   255,
+   230,
+   140
+  ],
+  "accent2": [
+   255,
+   120,
+   90
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "USDA National Agricultural Library: How does popcorn pop?",
+   "url": "https://www.nal.usda.gov/exhibits/speccoll/exhibits/show/popcorn/how-does-popcorn-pop-"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? पॉपकॉर्न, अंदर के पानी की वजह से फटता है!",
+   "cap": [
+    "Did you know?",
+    "POPCORN pops because of",
+    "WATER inside!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "popcorn popping",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "POP!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "हर मक्के के दाने में, नरम स्टार्च के अंदर, थोड़ा सा पानी छिपा होता है।",
+   "cap": [
+    "Every kernel hides a little WATER",
+    "inside soft starch."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "corn kernels",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HIDDEN WATER",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और बाहर, एक सख़्त खोल होता है।",
+   "cap": [
+    "And outside, there's a",
+    "HARD SHELL."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "corn close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HARD SHELL",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "गर्म करने पर, पानी भाप बनता है, फैलता है, और अंदर दबाव बढ़ता है।",
+   "cap": [
+    "When heated, the water turns to STEAM,",
+    "expands, and PRESSURE builds."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "STEAM +",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "PRESSURE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "steam pot"
+   }
+  },
+  {
+   "hi": "आख़िर में, खोल फट जाता है, और स्टार्च, बाहर फूल जाता है! पॉप!",
+   "cap": [
+    "Finally the shell BURSTS,",
+    "and the starch PUFFS out! POP!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "popcorn bowl",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BOOM, POPCORN!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, हर पॉपकॉर्न, एक छोटा सा, भाप वाला धमाका है!",
+   "cap": [
+    "So every popcorn is a tiny",
+    "STEAM EXPLOSION!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TINY",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "STEAM BOMB!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "cinema popcorn"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "popcorn"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "WHY POPCORN",
+    "size": 170
+   },
+   {
+    "text": "GOES POP!",
+    "size": 180,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Popcorn kyun phat-ta hai? 🍿 #Shorts",
+  "description": "Har makke ke daane mein thoda paani hota hai. Garam karne par ye bhaap banta hai, dabaav badhta hai aur khol phat jaata hai. Pop!",
+  "hashtags": [
+   "#Popcorn",
+   "#Science",
+   "#Food",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

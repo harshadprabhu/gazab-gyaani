@@ -1,0 +1,211 @@
+{
+ "slug": "sundarbans-mangroves",
+ "topic": "The Sundarbans in the Ganges-Brahmaputra delta has the world's largest area of mangrove forests and the single largest population of tigers; Sundarbans National Park (India) is UNESCO World Heritage since 1987",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   16,
+   36,
+   24
+  ],
+  "bg_bottom": [
+   3,
+   8,
+   5
+  ],
+  "accent": [
+   160,
+   230,
+   170
+  ],
+  "accent2": [
+   255,
+   190,
+   100
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "UNESCO World Heritage Centre: Sundarbans National Park",
+   "url": "https://whc.unesco.org/en/list/452/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? दुनिया का सबसे बड़ा मैंग्रोव जंगल, भारत और बांग्लादेश में है!",
+   "cap": [
+    "Did you know?",
+    "The world's biggest MANGROVE FOREST",
+    "is in INDIA and BANGLADESH!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "mangrove forest",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUNDARBANS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम है, सुंदरबन।",
+   "cap": [
+    "It's called the",
+    "SUNDARBANS."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SUNDARBANS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "सुंदरबन",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "river forest delta"
+   }
+  },
+  {
+   "hi": "ये, गंगा और ब्रह्मपुत्र के, डेल्टा में है, जहाँ नदियाँ समुद्र से मिलती हैं।",
+   "cap": [
+    "It sits in the GANGES-BRAHMAPUTRA delta,",
+    "where rivers meet the sea."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "river delta aerial",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WHERE RIVERS MEET SEA",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "यहाँ, दुनिया में मैंग्रोव जंगलों का, सबसे बड़ा इलाक़ा है।",
+   "cap": [
+    "It has the world's LARGEST area",
+    "of mangrove forests."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "mangrove roots water",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BIGGEST MANGROVES",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और यहाँ रहते हैं, बंगाल टाइगर, यहाँ बाघों की, सबसे बड़ी एक आबादी है।",
+   "cap": [
+    "And it's home to BENGAL TIGERS,",
+    "one of their biggest populations."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bengal tiger",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TIGER LAND",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "उन्नीस सौ सत्तासी से, भारत का सुंदरबन नेशनल पार्क, यूनेस्को धरोहर है! जंगल भी, पानी भी, और बाघ भी!",
+   "cap": [
+    "India's Sundarbans National Park: UNESCO Heritage since 1987.",
+    "Forest, water AND tigers!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SINCE 1987:",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "WORLD HERITAGE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "boat mangroves"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "sundarbans"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "WORLD'S BIGGEST",
+    "size": 150
+   },
+   {
+    "text": "MANGROVE FOREST!",
+    "size": 140,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Duniya ka sabse bada mangrove jungle! 🌳🐅 #Shorts",
+  "description": "Ganga-Brahmaputra delta ka Sundarbans duniya ka sabse bada mangrove ilaaka hai, aur yahan Bengal tiger rehte hain. 1987 se ye UNESCO World Heritage hai!",
+  "hashtags": [
+   "#Sundarbans",
+   "#WestBengal",
+   "#India",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

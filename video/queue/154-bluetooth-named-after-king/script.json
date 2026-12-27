@@ -1,0 +1,212 @@
+{
+ "slug": "bluetooth-named-after-king",
+ "topic": "Bluetooth is named after 10th-century Danish king Harald 'Bluetooth' Gormsson, who united Denmark and Norway; Intel's Jim Kardach suggested it as a code name in 1996 to unite PC and phone industries (Bluetooth SIG)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   14,
+   24,
+   54
+  ],
+  "bg_bottom": [
+   3,
+   5,
+   12
+  ],
+  "accent": [
+   120,
+   180,
+   255
+  ],
+  "accent2": [
+   255,
+   220,
+   140
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Bluetooth SIG: The story behind how Bluetooth technology got its name",
+   "url": "https://bluetooth.com/about-us/bluetooth-origin/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? ब्लूटूथ का नाम, एक राजा के नाम पर है!",
+   "cap": [
+    "Did you know?",
+    "BLUETOOTH is named",
+    "after a KING!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "wireless earbuds",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A KING?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "दसवीं सदी के, डेनमार्क के राजा, हैराल्ड, जिनका निकनेम था, ब्लूटूथ।",
+   "cap": [
+    "10th-century Danish king HARALD,",
+    "nicknamed 'BLUETOOTH'."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "viking ship",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "KING HARALD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "उनका एक दाँत, ख़राब होकर, नीला सा दिखता था!",
+   "cap": [
+    "One of his teeth was dead",
+    "and looked BLUE-GREY!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "A BLUE",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "TOOTH!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "tooth smile"
+   }
+  },
+  {
+   "hi": "उन्होंने, डेनमार्क और नॉर्वे को, एक किया था।",
+   "cap": [
+    "He UNITED",
+    "Denmark and Norway."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "scandinavia landscape",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE UNITER",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसलिए उन्नीस सौ छियानवे में, इंटेल के एक इंजीनियर ने, ये नाम सुझाया, क्योंकि ये तकनीक, कंप्यूटर और फ़ोन को जोड़ने वाली थी।",
+   "cap": [
+    "In 1996 an Intel engineer suggested the name,",
+    "since the tech would UNITE computers and phones."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1996,
+    "top": "NAME SUGGESTED",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "laptop phone",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो अगली बार ईयरबड्स जोड़ो, तो राजा जी को सलाम करना!",
+   "cap": [
+    "Next time you pair your earbuds,",
+    "SALUTE the king!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "PAIRING DONE?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "THANK THE KING!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "headphones phone"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "earbuds"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "BLUETOOTH WAS",
+    "size": 160
+   },
+   {
+    "text": "A KING'S NAME!",
+    "size": 160,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Bluetooth ek raja ke naam par hai! 👑🦷 #Shorts",
+  "description": "10vi sadi ke Danish raja Harald 'Bluetooth' ne Denmark aur Norway ko joda tha. 1996 mein Intel ke engineer ne ye naam sujhaya kyunki ye tech computer aur phone ko jodti hai!",
+  "hashtags": [
+   "#Bluetooth",
+   "#Technology",
+   "#History",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

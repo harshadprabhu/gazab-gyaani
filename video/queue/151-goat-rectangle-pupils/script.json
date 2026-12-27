@@ -1,0 +1,200 @@
+{
+ "slug": "goat-rectangle-pupils",
+ "topic": "Goats, sheep and horses have horizontal pupils that give a wide panoramic view to spot predators; they rotate their eyes while grazing to keep pupils level with the horizon; ambush predators like cats often have vertical slits (UC Berkeley study, via Live Science)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   40,
+   34,
+   20
+  ],
+  "bg_bottom": [
+   9,
+   7,
+   4
+  ],
+  "accent": [
+   240,
+   220,
+   150
+  ],
+  "accent2": [
+   140,
+   210,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Live Science (UC Berkeley study, 2015): Why cats have vertical pupils",
+   "url": "https://www.livescience.com/51787-why-cats-have-vertical-pupils.html"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? बकरी की आँख की पुतली, आयताकार होती है!",
+   "cap": [
+    "Did you know?",
+    "GOATS have",
+    "RECTANGLE PUPILS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "goat eye close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "RECTANGLE EYES!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "बकरी, भेड़ और घोड़े की पुतलियाँ, लेटी हुई पट्टी जैसी होती हैं।",
+   "cap": [
+    "Goats, sheep and horses have",
+    "HORIZONTAL pupils."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sheep",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HORIZONTAL PUPILS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इससे इन्हें, चारों तरफ़ का, बहुत चौड़ा नज़ारा मिलता है, ताकि शिकारी जल्दी दिखे।",
+   "cap": [
+    "That gives a wide PANORAMIC view",
+    "to spot predators early."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "goats mountain",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WIDE VIEW",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और सबसे कमाल: घास चरते वक़्त, ये आँखें घुमाकर, पुतली को सीधा रखते हैं!",
+   "cap": [
+    "And when grazing head-down, they ROTATE their eyes",
+    "to keep the pupils LEVEL!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "goat grazing",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "EYES STAY LEVEL!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "वहीं बिल्ली जैसे, घात लगाकर शिकार करने वालों की, पुतलियाँ खड़ी होती हैं।",
+   "cap": [
+    "Meanwhile, ambush hunters like CATS",
+    "often have VERTICAL slits."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cat eyes",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CATS: VERTICAL",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, आँख देखकर बता सकते हो, कौन शिकार है, और कौन शिकारी!",
+   "cap": [
+    "So the EYES tell you who's the hunter",
+    "and who's the hunted!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "HUNTER OR",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "HUNTED?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "goat portrait"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "goat"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "GOATS HAVE",
+    "size": 170
+   },
+   {
+    "text": "RECTANGLE PUPILS!",
+    "size": 140,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Bakri ki putli aayatakar hoti hai! 🐐 #Shorts",
+  "description": "Bakri, bhed aur ghode ki leti hui putliyan unhe chaudha nazara deti hain taaki shikari jaldi dikhe. Charte waqt ye aankhein ghuma kar putli seedhi rakhte hain!",
+  "hashtags": [
+   "#Goat",
+   "#Animals",
+   "#Eyes",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
