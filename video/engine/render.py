@@ -357,7 +357,7 @@ def scene(k, t, dur, gt):
         stext(c, sc.get("title", "FOLLOW"), F_TITLE, W / 2, 330, t / 0.4, ACC)
         stext(c, sc.get("sub", "for facts that sound fake"), F_SUB, W / 2, 470, (t - 0.4) / 0.4)
         stext(c, sc.get("sub2", "but are 100% true"), F_SUB, W / 2, 545, (t - 0.7) / 0.4)
-        stext(c, "@gazabgyani", F_SUB, W / 2, 640, (t - 1.0) / 0.4, ACC)
+        stext(c, "@gazabgyani" if S.get("lang") == "en" else "@gazab_gyani", F_SUB, W / 2, 640, (t - 1.0) / 0.4, ACC)
     return c
 
 # ---------- captions: spread each line's chunks over its voice time by length ----------
@@ -395,6 +395,44 @@ def caption(c, gt):
                 else:
                     d.text((x, yv + 4 * (1 - eout(q))), w_, font=F_CAP, fill=cc, anchor="lm", stroke_width=7, stroke_fill=(0, 0, 0))
             x += F_CAP.getlength(w_ + " ")
+
+# ---------- subscribe / follow button: slides in, gets tapped, turns grey, slides out ----------
+# Only a picture of the button: YouTube has no clickable buttons inside a video that a script can add.
+NUDGE = ("SUBSCRIBE", "SUBSCRIBED", (235, 30, 35)) if S.get("lang") == "en" else ("FOLLOW", "FOLLOWING", (24, 119, 242))
+NUDGE_SECS = 2.6
+def nudge_times():
+    """start times: after the first surprise in a Short (about 55% in), three times in a long video, never over the end card"""
+    end = STARTS[len(LINES) - 1] if LINES[-1].get("scene", {}).get("type") == "end" else TOTAL
+    ts = [x * end for x in ((0.15, 0.5, 0.85) if LANDSCAPE else (0.55,))]
+    return [t for t in ts if t + NUDGE_SECS < end]
+NUDGES = nudge_times()
+F_BTN = F("Poppins-ExtraBold.ttf", 58)
+def button(tapped, press=1.0):
+    label, bg = (NUDGE[1], (95, 95, 100)) if tapped else (NUDGE[0], NUDGE[2])
+    tw = F_BTN.getlength(label); w, h = int(tw + 110), 124
+    im = Image.new("RGBA", (w + 40, h + 40), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((20, 28, w + 20, h + 28), h // 2, fill=(0, 0, 0, 110))
+    d.rounded_rectangle((20, 20, w + 20, h + 20), h // 2, fill=bg + (255,), outline=(255, 255, 255, 255), width=5)
+    d.text((im.width / 2, h / 2 + 20), label, font=F_BTN, fill=WHITE, anchor="mm")
+    return im if press == 1 else im.resize((int(im.width * press), int(im.height * press)), Image.LANCZOS)
+def tap_icon(c, x, y, ring):
+    d = ImageDraw.Draw(c)
+    if ring > 0: d.ellipse((x - 90 * ring, y - 90 * ring, x + 90 * ring, y + 90 * ring), outline=(255, 255, 255, int(230 * (1 - ring))), width=8)
+    pts = [(0, 0), (0, 92), (22, 72), (38, 106), (56, 98), (41, 65), (70, 63)]   # a mouse-pointer arrow
+    d.polygon([(x + a, y + b) for a, b in pts], fill=(255, 255, 255, 255), outline=(0, 0, 0, 255), width=5)
+def nudge(c, gt):
+    for t0 in NUDGES:
+        t = gt - t0
+        if not 0 <= t < NUDGE_SECS: continue
+        q = back(t / 0.35) if t < NUDGE_SECS - 0.3 else ease((NUDGE_SECS - t) / 0.3)
+        press = 1 - 0.1 * max(0, 1 - abs(t - 1.15) / 0.12)
+        im = button(t > 1.15, press)
+        cx, cy = W / 2, (S.get("caption_y", 1460) - 235) + (1 - q) * 160
+        if t < 0.35 or t > NUDGE_SECS - 0.3: im.putalpha(im.getchannel("A").point(lambda v: int(v * min(1, max(0, q)))))
+        c.alpha_composite(im, (int(cx - im.width / 2), int(cy - im.height / 2)))
+        if 0.45 < t < 1.75:
+            m = eout((t - 0.45) / 0.55)
+            tap_icon(c, cx + 150 + 220 * (1 - m), cy + 12 + 190 * (1 - m), min(1, max(0, (t - 1.15) / 0.4)))
 
 CREDIT = S.get("credit_line", "")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -440,7 +478,7 @@ def frame(gt, with_caps=True):
     if ANIM and k > 0 and TR <= t < TR + 0.3:  # small camera shake as the new scene lands
         a = 1 - (t - TR) / 0.3; dx = int(10 * a * math.sin(t * 90)); dy = int(8 * a * math.cos(t * 77))
         c = c.transform((W, H), Image.AFFINE, (1, 0, dx, 0, 1, dy), Image.BILINEAR)
-    if with_caps: caption(c, gt)
+    if with_caps: caption(c, gt); nudge(c, gt)
     return finish(c, gt)
 
 if EXTRA and EXTRA.endswith(".jpg"):  # cover image

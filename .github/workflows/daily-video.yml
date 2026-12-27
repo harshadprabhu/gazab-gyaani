@@ -7,8 +7,8 @@ name: Daily video
 # (9,600) is the most that fits. The runs sit between quota resets (midnight Pacific).
 on:
   schedule:
-    - cron: "30 1,4,7,10,16 * * *"   # Shorts at 07:00, 10:00, 13:00, 16:00, 22:00 IST
-    - cron: "30 13 * * *"            # the long widescreen video (3.5 to 4 min) at 19:00 IST, from video/queue_long/
+    - cron: "37 1,4,7,10,16 * * *"   # Shorts at 07:07, 10:07, 13:07, 16:07, 22:07 IST (off the busy :00 and :30, when GitHub delays or drops runs)
+    - cron: "37 13 * * *"            # the long widescreen video (3.5 to 4 min) at 19:07 IST, from video/queue_long/
   workflow_dispatch:
     inputs:
       dry_run:
@@ -46,7 +46,7 @@ jobs:
         id: pick
         run: |
           QD=video/queue; DONE=video/done
-          if [ "${{ github.event.schedule }}" = "30 13 * * *" ] || [ "${{ inputs.long }}" = "true" ]; then QD=video/queue_long; DONE=video/done_long; fi
+          if [ "${{ github.event.schedule }}" = "37 13 * * *" ] || [ "${{ inputs.long }}" = "true" ]; then QD=video/queue_long; DONE=video/done_long; fi
           NEXT=$(find $QD -mindepth 1 -maxdepth 1 -type d 2>/dev/null | sort | head -1)
           if [ "${{ inputs.dry_run }}" = "true" ] && [ -n "${{ inputs.folder }}" ] && [ -d "$QD/${{ inputs.folder }}" ]; then NEXT="$QD/${{ inputs.folder }}"; fi
           if [ -z "$NEXT" ]; then echo "::warning::The queue $QD is empty. Add scripts there."; echo "next=" >> "$GITHUB_OUTPUT"; exit 0; fi

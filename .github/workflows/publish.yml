@@ -11,7 +11,7 @@ name: Publish job
 # preview only prints the captions and changes nothing.
 on:
   schedule:
-    - cron: "45 * * * *"
+    - cron: "52 * * * *"
   workflow_call:
     inputs:
       mode:

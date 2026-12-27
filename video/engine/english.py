@@ -100,6 +100,9 @@ EMOJI = re.compile("[\U0001F300-\U0001FAFF\u2600-\u27BF]")
 THEME_EN = {"space": "Space", "body": "Human Body", "animals": "Animal", "india": "India", "tech": "Invention",
             "food": "Food and Nature", "mixed": "Mind-Blowing"}
 
+# ?sub_confirmation=1 opens YouTube's own "Subscribe?" box
+SUB_LINE = "Subscribe for a new amazing true fact every day: https://www.youtube.com/@gazabgyani?sub_confirmation=1"
+
 def post_en(s, short_titles=None):
     hp = s["post"]
     emo = "".join(EMOJI.findall(hp.get("title", "")))[:2]
@@ -108,13 +111,13 @@ def post_en(s, short_titles=None):
         key = s["slug"].split("-")[1]
         title = f"6 Amazing {THEME_EN.get(key, 'Fun')} Facts You Won't Believe! {emo}".strip()
         desc = "Today's 6 amazing facts:\n" + "\n".join(f"{i + 1}. {t}" for i, t in enumerate(short_titles or [])) + \
-               "\n\nWhich one was your favourite? Comment its number!"
+               "\n\nWhich one was your favourite? Comment its number!\n\n" + SUB_LINE
     else:
         cover = " ".join(l["text"] for l in s.get("cover", {}).get("lines", []))
         title = (title_case(cover) + " " + emo).strip() + " #Shorts"
         desc = s.get("topic", "")
         desc = desc[0].upper() + desc[1:] if desc else ""
-        desc += "\n\nFollow Gazab Gyaani for more amazing true facts!"
+        desc += "\n\n" + SUB_LINE
     if "#EnglishFacts" not in tags: tags = tags + ["#AmazingFacts"]
     return {"title": title[:100], "description": desc, "hashtags": tags}
 
@@ -122,6 +125,12 @@ def english_copy(s, short_titles=None):
     e = json.loads(json.dumps(s))
     for l in e["lines"]:
         l["speak_en"] = line_en(l["cap"])
+    # the English copy goes to YouTube, where the button is Subscribe (Instagram and Facebook say Follow)
+    last = e["lines"][-1]
+    if last.get("scene", {}).get("type") == "end":
+        last["cap"] = ["SUBSCRIBE to GAZAB GYAANI", "for more true facts!"]
+        last["speak_en"] = line_en(last["cap"])
+        last["scene"]["title"] = "SUBSCRIBE"
     e["lang"] = "en"
     e["post_hi"] = s["post"]
     e["post"] = post_en(s, short_titles)
