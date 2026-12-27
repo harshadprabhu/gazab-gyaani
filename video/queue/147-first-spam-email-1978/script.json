@@ -1,0 +1,200 @@
+{
+ "slug": "first-spam-email-1978",
+ "topic": "On 3 May 1978 Gary Thuerk of Digital Equipment Corp. sent what is called the first spam email, to about 400 ARPANET users on the West Coast (ARPANET had about 2,600), advertising computer open houses (Smithsonian Magazine)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   30,
+   30,
+   30
+  ],
+  "bg_bottom": [
+   6,
+   6,
+   6
+  ],
+  "accent": [
+   230,
+   230,
+   230
+  ],
+  "accent2": [
+   255,
+   120,
+   100
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Smithsonian Magazine: People have been email-spamming since the dawn of (internet) time",
+   "url": "https://www.smithsonianmag.com/smithsonianmag/people-have-been-email-spamming-dawn-internet-time-180963070/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? पहला स्पैम ईमेल, उन्नीस सौ अठहत्तर में भेजा गया था!",
+   "cap": [
+    "Did you know?",
+    "The first SPAM EMAIL was sent",
+    "back in 1978!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "email inbox",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FIRST SPAM!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "तीन मई, उन्नीस सौ अठहत्तर को, एक कंप्यूटर कंपनी के, मार्केटिंग मैनेजर ने, ये ईमेल भेजा।",
+   "cap": [
+    "On 3 MAY 1978, a computer company's",
+    "marketing manager sent it."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1978,
+    "top": "FIRST SPAM EMAIL",
+    "label": "3 MAY",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "vintage office computer"
+   }
+  },
+  {
+   "hi": "उस वक़्त, इंटरनेट से पहले के नेटवर्क, अरपानेट पर, कुल करीब छब्बीस सौ लोग थे।",
+   "cap": [
+    "Back then, ARPANET, the network before the internet,",
+    "had about 2,600 users."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2,600",
+    "top": "ARPANET USERS",
+    "label": "ABOUT",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "old network cables"
+   }
+  },
+  {
+   "hi": "और ये मेल, करीब चार सौ लोगों को, एक साथ चला गया!",
+   "cap": [
+    "And this mail went to about",
+    "400 of them at once!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 400,
+    "top": "PEOPLE SPAMMED",
+    "label": "ABOUT",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "many messages notifications",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "इसमें, नए कंप्यूटर दिखाने वाले, एक इवेंट का न्योता था।",
+   "cap": [
+    "It invited them to OPEN HOUSES",
+    "showing new computers."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "computer exhibition",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "AN INVITE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और आज? हर दिन, हमारा इनबॉक्स, इसी परंपरा को निभा रहा है!",
+   "cap": [
+    "And today? Our inboxes keep",
+    "that 'tradition' alive EVERY DAY!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "1978: 400 PEOPLE",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "TODAY: EVERYONE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "phone notifications"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "email"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "FIRST SPAM",
+    "size": 180
+   },
+   {
+    "text": "WAS IN 1978!",
+    "size": 160,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Pehla spam email 1978 mein! 📧🙄 #Shorts",
+  "description": "3 May 1978 ko ek company ke marketing manager ne ARPANET ke kareeb 400 logon ko ek saath email bheja. Ise pehla spam kaha jaata hai!",
+  "hashtags": [
+   "#Spam",
+   "#Email",
+   "#Technology",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

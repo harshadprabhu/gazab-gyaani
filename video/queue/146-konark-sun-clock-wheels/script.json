@@ -1,0 +1,200 @@
+{
+ "slug": "konark-sun-clock-wheels",
+ "topic": "The Konark Sun Temple in Odisha, over eight centuries old and a UNESCO World Heritage site, is conceived as the Sun god Surya's chariot with 24 carved stone wheels nearly 10 feet wide and seven horses; the wheels work as sundials (Incredible India)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   44,
+   30,
+   16
+  ],
+  "bg_bottom": [
+   10,
+   6,
+   3
+  ],
+  "accent": [
+   255,
+   200,
+   110
+  ],
+  "accent2": [
+   140,
+   210,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Incredible India (Ministry of Tourism): Konark Temple",
+   "url": "https://www.incredibleindia.gov.in/en/odisha/puri/konark-temple"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? कोणार्क मंदिर के पहिए, घड़ी का काम करते हैं!",
+   "cap": [
+    "Did you know?",
+    "The wheels of KONARK TEMPLE",
+    "work like CLOCKS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "konark sun temple",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "STONE CLOCKS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ओडिशा का कोणार्क सूर्य मंदिर, आठ सौ साल से भी ज़्यादा पुराना है।",
+   "cap": [
+    "Odisha's KONARK SUN TEMPLE is",
+    "over 800 YEARS old."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 800,
+    "top": "TEMPLE AGE, OVER",
+    "label": "YEARS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "odisha temple"
+   }
+  },
+  {
+   "hi": "इसे, सूर्य देव के रथ के रूप में बनाया गया है।",
+   "cap": [
+    "It's built as the CHARIOT",
+    "of the Sun god, SURYA."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ancient chariot carving",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SURYA'S CHARIOT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इस रथ में, पत्थर के चौबीस पहिए हैं, हर एक करीब दस फ़ुट चौड़ा, और सात घोड़े!",
+   "cap": [
+    "It has 24 STONE WHEELS, each nearly 10 feet wide,",
+    "and SEVEN horses!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 24,
+    "top": "CARVED STONE WHEELS",
+    "label": "PLUS 7 HORSES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "stone wheel carving"
+   }
+  },
+  {
+   "hi": "और इन पहियों की तीलियों पर पड़ने वाली परछाई से, समय पता चलता है!",
+   "cap": [
+    "Shadows falling on the wheel SPOKES",
+    "tell the TIME!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sundial shadow",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUNDIAL WHEELS!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, घड़ी भूल गए? कोणार्क चलो, पहिया देखो, टाइम बताओ!",
+   "cap": [
+    "Forgot your watch? Go to KONARK,",
+    "check a wheel, tell the time!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO WATCH?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ASK KONARK!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "temple sunset india"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "konark"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "KONARK WHEELS",
+    "size": 160
+   },
+   {
+    "text": "TELL THE TIME!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Konark mandir ke pahiye ghadi hain! ⏰🛕 #Shorts",
+  "description": "Odisha ka Konark Sun Temple Surya dev ke rath ki tarah bana hai, 24 pattar ke pahiye aur 7 ghode. Pahiyon par padti parchhai se samay pata chalta hai!",
+  "hashtags": [
+   "#Konark",
+   "#Odisha",
+   "#India",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "slug": "hummingbird-heart-1200",
+ "topic": "An active hummingbird's heart pumps about 1,200 beats per minute, versus about 600 for a flying pigeon and around 150 for an exercising human athlete (Audubon)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   20,
+   40,
+   30
+  ],
+  "bg_bottom": [
+   4,
+   9,
+   6
+  ],
+  "accent": [
+   140,
+   240,
+   190
+  ],
+  "accent2": [
+   255,
+   110,
+   150
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Audubon: Hummingbird hearts beat 10 times faster than yours",
+   "url": "https://www.audubon.org/news/hummingbird-hearts-beat-10-times-faster-yours"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? हमिंगबर्ड का दिल, एक मिनट में, बारह सौ बार धड़कता है!",
+   "cap": [
+    "Did you know?",
+    "A HUMMINGBIRD'S heart beats",
+    "1,200 TIMES a minute!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "hummingbird",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "1,200 BEATS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "जब ये उड़ रहा होता है, तब इसका दिल, बारह सौ बार प्रति मिनट धड़कता है।",
+   "cap": [
+    "When it's active, its heart pumps",
+    "1,200 BEATS PER MINUTE."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "1,200",
+    "top": "HUMMINGBIRD HEART",
+    "label": "BEATS PER MINUTE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "hummingbird flying flower"
+   }
+  },
+  {
+   "hi": "उड़ते हुए कबूतर का दिल, करीब छह सौ बार।",
+   "cap": [
+    "A flying PIGEON?",
+    "About 600."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 600,
+    "top": "FLYING PIGEON",
+    "label": "BEATS PER MINUTE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "pigeon flying",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और कसरत करते हुए खिलाड़ी का, बस करीब एक सौ पचास!",
+   "cap": [
+    "And a human athlete exercising?",
+    "Only about 150!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 150,
+    "top": "HUMAN ATHLETE",
+    "label": "BEATS PER MINUTE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "runner sprint"
+   }
+  },
+  {
+   "hi": "यानी इसका दिल, हमारे सबसे तेज़ दिल से भी, आठ गुना तेज़ धड़कता है!",
+   "cap": [
+    "So its heart races about",
+    "8 TIMES faster than ours!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "hummingbird close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "8X FASTER!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मतलब, हमिंगबर्ड का दिल, हमेशा फ़ुल स्पीड पर, लोकल ट्रेन की तरह!",
+   "cap": [
+    "So a hummingbird's heart always runs",
+    "FULL SPEED, like a Mumbai local!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "HEART ON",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FULL SPEED!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "mumbai local train"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "hummingbird"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "1,200 HEARTBEATS",
+    "size": 150
+   },
+   {
+    "text": "A MINUTE!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Hummingbird ka dil minute mein 1200 baar dhadakta hai! 💓 #Shorts",
+  "description": "Udte waqt hummingbird ka dil 1,200 beats per minute dhadakta hai. Kabootar ka 600 aur exercise karte khiladi ka sirf 150!",
+  "hashtags": [
+   "#Hummingbird",
+   "#Birds",
+   "#Animals",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

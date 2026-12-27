@@ -1,0 +1,210 @@
+{
+ "slug": "why-onions-make-you-cry",
+ "topic": "Cutting an onion releases an enzyme, lachrymatory-factor synthase, that leads to a gas called syn-propanethial-S-oxide; it irritates the eyes' lachrymal glands, which release tears (Library of Congress)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   40,
+   20,
+   40
+  ],
+  "bg_bottom": [
+   9,
+   4,
+   9
+  ],
+  "accent": [
+   230,
+   170,
+   255
+  ],
+  "accent2": [
+   255,
+   220,
+   140
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Library of Congress, Everyday Mysteries: Why does chopping an onion make you cry?",
+   "url": "https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? प्याज़ काटते वक़्त, आँसू क्यों आते हैं?",
+   "cap": [
+    "Why does cutting ONIONS",
+    "make you CRY?"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cutting onion",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ONION TEARS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "प्याज़ काटते ही, उसके अंदर से, एक एंज़ाइम निकलता है।",
+   "cap": [
+    "The moment you cut an onion,",
+    "it releases an ENZYME."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "onion slices",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "AN ENZYME",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इससे, कई केमिकल रिएक्शन होते हैं, और एक गैस बनती है।",
+   "cap": [
+    "That sets off chemical reactions",
+    "that make a GAS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "kitchen steam",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A GAS FORMS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इस गैस का नाम है, सिन प्रोपेनथियल एस ऑक्साइड! नाम ही रुला देगा!",
+   "cap": [
+    "It's called SYN-PROPANETHIAL-S-OXIDE!",
+    "The name alone could make you cry!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SYN-PROPANETHIAL",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "-S-OXIDE",
+      "size": "big",
+      "color": "white",
+      "at": 0.4,
+      "dy": 170
+     }
+    ],
+    "clip_query": "chemistry lab"
+   }
+  },
+  {
+   "hi": "ये गैस, आँखों तक पहुँचकर, आँसू की ग्रंथियों को परेशान करती है, और आँसू निकल आते हैं।",
+   "cap": [
+    "It reaches your eyes and irritates",
+    "the TEAR GLANDS, so you cry."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "eye tears",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TEARS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "तो अगली बार किचन में रोओ, तो बोलना, मैं इमोशनल नहीं, केमिकल हूँ!",
+   "cap": [
+    "Next time you cry in the kitchen, say:",
+    "it's not EMOTIONAL, it's CHEMICAL!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NOT EMOTIONAL,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "CHEMICAL!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "indian kitchen cooking"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "onions"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "WHY ONIONS",
+    "size": 170
+   },
+   {
+    "text": "MAKE YOU CRY!",
+    "size": 160,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Pyaaz kaatne par aansoo kyun aate hain? 🧅😢 #Shorts",
+  "description": "Pyaaz kaatne par ek enzyme nikalta hai jo syn-propanethial-S-oxide gas banata hai. Ye gas aankhon ki tear glands ko pareshan karti hai!",
+  "hashtags": [
+   "#Onion",
+   "#Chemistry",
+   "#Food",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

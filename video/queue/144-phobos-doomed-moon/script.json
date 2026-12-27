@@ -1,0 +1,200 @@
+{
+ "slug": "phobos-doomed-moon",
+ "topic": "Mars has two moons, Phobos and Deimos, discovered by Asaph Hall in 1877; Phobos is moving toward Mars by about 1.8 m per century and in about 50 million years will crash into Mars or break into a ring (NASA)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   50,
+   24,
+   14
+  ],
+  "bg_bottom": [
+   11,
+   5,
+   3
+  ],
+  "accent": [
+   255,
+   160,
+   110
+  ],
+  "accent2": [
+   200,
+   200,
+   220
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NASA Science: Mars moons",
+   "url": "https://science.nasa.gov/mars/moons"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? मंगल का एक चाँद, धीरे धीरे, मंगल पर गिर रहा है!",
+   "cap": [
+    "Did you know?",
+    "One of MARS' moons is slowly",
+    "FALLING toward Mars!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "mars moon",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DOOMED MOON!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मंगल के दो चाँद हैं: फ़ोबोस और डाइमोस।",
+   "cap": [
+    "Mars has TWO moons:",
+    "PHOBOS and DEIMOS."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 2,
+    "top": "MARS MOONS",
+    "label": "PHOBOS & DEIMOS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "mars planet"
+   }
+  },
+  {
+   "hi": "इन्हें, अठारह सौ सतहत्तर में, एसाफ़ हॉल ने खोजा।",
+   "cap": [
+    "ASAPH HALL discovered them",
+    "in 1877."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1877,
+    "top": "MOONS DISCOVERED",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "telescope old observatory"
+   }
+  },
+  {
+   "hi": "फ़ोबोस, हर सौ साल में, करीब एक दशमलव आठ मीटर, मंगल के पास आ रहा है।",
+   "cap": [
+    "Phobos creeps about 1.8 METRES closer",
+    "every CENTURY."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "1.8",
+    "top": "CLOSER EVERY CENTURY",
+    "label": "METRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "rocky asteroid space",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "करीब पाँच करोड़ साल में, ये या तो मंगल से टकरा जाएगा, या टूटकर एक छल्ला बन जाएगा!",
+   "cap": [
+    "In about 50 MILLION YEARS, it will crash into Mars",
+    "or break into a RING!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "planet rings",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CRASH OR RING!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो मंगल को, भविष्य में, शनि जैसा छल्ला मिल सकता है!",
+   "cap": [
+    "So one day, Mars might get",
+    "a ring like SATURN!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "FUTURE MARS:",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "WITH A RING?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "saturn rings"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "mars"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "A MOON FALLING",
+    "size": 160
+   },
+   {
+    "text": "INTO MARS!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Mangal ka chaand Mangal par gir raha hai! 🌑🔴 #Shorts",
+  "description": "Mars ke 2 chaand hain, Phobos aur Deimos. Phobos har sau saal mein 1.8 m paas aa raha hai aur 5 crore saal mein takra jaayega ya chhalla ban jaayega!",
+  "hashtags": [
+   "#Mars",
+   "#Phobos",
+   "#Space",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
