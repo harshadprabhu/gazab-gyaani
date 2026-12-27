@@ -1,0 +1,210 @@
+{
+ "slug": "lonar-crater-maharashtra",
+ "topic": "Lonar Crater in Maharashtra was likely made by a meteorite hitting Deccan basalt 35,000 to 50,000 years ago; it is about 1,830 m wide and 150 m deep, with a lake inside",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   24,
+   34,
+   20
+  ],
+  "bg_bottom": [
+   5,
+   7,
+   4
+  ],
+  "accent": [
+   190,
+   235,
+   140
+  ],
+  "accent2": [
+   255,
+   190,
+   120
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NASA Earth Observatory: Lonar Crater, India",
+   "url": "https://science.nasa.gov/earth/earth-observatory/lonar-crater-india-8654/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? महाराष्ट्र में, एक झील उल्कापिंड के गिरने से बनी!",
+   "cap": [
+    "Did you know?",
+    "A lake in MAHARASHTRA was made",
+    "by a METEORITE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "crater lake",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "METEORITE LAKE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम है, लोणार क्रेटर।",
+   "cap": [
+    "It's called",
+    "LONAR CRATER."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "LONAR",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "CRATER",
+      "size": "big",
+      "color": "white",
+      "at": 0.4,
+      "dy": 180
+     }
+    ],
+    "clip_query": "lake aerial"
+   }
+  },
+  {
+   "hi": "माना जाता है, कि पैंतीस से पचास हज़ार साल पहले, एक उल्कापिंड यहाँ की ज़मीन से टकराया।",
+   "cap": [
+    "About 35,000 to 50,000 years ago,",
+    "a METEORITE likely slammed into the ground here."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "50,000",
+    "top": "UP TO",
+    "label": "YEARS AGO",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "meteor shooting star"
+   }
+  },
+  {
+   "hi": "क्रेटर करीब एक दशमलव आठ किलोमीटर चौड़ा, और एक सौ पचास मीटर गहरा है।",
+   "cap": [
+    "The crater is about 1.8 KM wide",
+    "and 150 METRES deep."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 150,
+    "top": "CRATER DEPTH",
+    "label": "METRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "canyon"
+   }
+  },
+  {
+   "hi": "और इसके अंदर, एक झील है, जिसके चारों तरफ़ हरियाली है।",
+   "cap": [
+    "And inside it sits a LAKE,",
+    "ringed with greenery."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "green lake forest",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A LAKE INSIDE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली ट्रिप, गोवा नहीं, लोणार! अंतरिक्ष से आया तोहफ़ा देखने!",
+   "cap": [
+    "Next trip: skip Goa,",
+    "see LONAR, a gift from SPACE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NEXT TRIP:",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "LONAR!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "road trip india"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "lake sunset"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "A METEORITE",
+    "size": 160
+   },
+   {
+    "text": "MADE THIS LAKE!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Maharashtra ki jheel jo ulkapind se bani! ☄️ #Shorts",
+  "description": "Lonar crater kareeb 35,000 se 50,000 saal pehle ek meteorite ke takrane se bana. Ye 1.8 km chauda aur 150 m gehra hai, aur andar ek jheel hai!",
+  "hashtags": [
+   "#Lonar",
+   "#Maharashtra",
+   "#India",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

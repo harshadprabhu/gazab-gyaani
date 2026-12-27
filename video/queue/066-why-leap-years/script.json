@@ -1,0 +1,221 @@
+{
+ "slug": "why-leap-years",
+ "topic": "A solar year is about 365.2422 days, so we add a day every four years; century years are leap years only if divisible by 400 (2000 was, 1900 wasn't)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   30,
+   20,
+   50
+  ],
+  "bg_bottom": [
+   6,
+   4,
+   11
+  ],
+  "accent": [
+   255,
+   200,
+   120
+  ],
+  "accent2": [
+   160,
+   220,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Royal Museums Greenwich: Which years are leap years?",
+   "url": "https://www.rmg.co.uk/stories/time/which-years-are-leap-years-can-you-have-leap-seconds"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? उन्नीस सौ, लीप ईयर नहीं था!",
+   "cap": [
+    "Did you know?",
+    "The year 1900 was",
+    "NOT a leap year!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "calendar",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NOT A LEAP YEAR?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "धरती को सूरज का चक्कर लगाने में, तीन सौ पैंसठ दिन नहीं, बल्कि करीब तीन सौ पैंसठ दशमलव दो चार दिन लगते हैं।",
+   "cap": [
+    "Earth takes not 365 days, but about",
+    "365.24 DAYS to go round the Sun."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "365.24",
+    "top": "ONE SOLAR YEAR",
+    "label": "DAYS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "earth orbit sun"
+   }
+  },
+  {
+   "hi": "इसलिए, हर चार साल में, फ़रवरी में एक दिन जोड़ा जाता है।",
+   "cap": [
+    "So every 4 years,",
+    "we add a day to FEBRUARY."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 29,
+    "top": "FEBRUARY",
+    "label": "THE EXTRA DAY",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "calendar february"
+   }
+  },
+  {
+   "hi": "लेकिन ये थोड़ा ज़्यादा हो जाता है, इसलिए सौ वाले साल, सिर्फ़ तभी लीप ईयर होते हैं, जब वो चार सौ से कटें।",
+   "cap": [
+    "But that's a bit too much, so century years are leap years",
+    "ONLY if divisible by 400."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "÷ 400 = LEAP",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "OTHERWISE: NO",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "math notebook"
+   }
+  },
+  {
+   "hi": "इसलिए दो हज़ार लीप ईयर था, लेकिन उन्नीस सौ नहीं।",
+   "cap": [
+    "That's why 2000 WAS a leap year,",
+    "but 1900 was NOT."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "2000: YES",
+      "size": "big",
+      "color": "green",
+      "at": 0.1
+     },
+     {
+      "text": "1900: NO",
+      "size": "big",
+      "color": "red",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "old clock"
+   }
+  },
+  {
+   "hi": "और उनतीस फ़रवरी को जन्मे लोग? उनका असली बर्थडे, चार साल में एक बार!",
+   "cap": [
+    "Born on 29 February?",
+    "Your real birthday comes once in 4 YEARS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BIRTHDAY",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "EVERY 4 YEARS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "birthday balloons"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "calendar"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "1900 WAS NOT",
+    "size": 160
+   },
+   {
+    "text": "A LEAP YEAR!",
+    "size": 160,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "1900 leap year kyun nahi tha? 📅 #Shorts",
+  "description": "Dharti ka saal kareeb 365.24 din ka hai, isliye har 4 saal mein Feb 29 aata hai. Par 100 wale saal tabhi leap year hain jab 400 se katein. Isliye 2000 tha, 1900 nahi!",
+  "hashtags": [
+   "#LeapYear",
+   "#Calendar",
+   "#Science",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

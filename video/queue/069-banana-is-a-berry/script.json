@@ -1,0 +1,200 @@
+{
+ "slug": "banana-is-a-berry",
+ "topic": "Botanically a berry comes from one flower with one ovary and has fleshy layers and seeds; bananas qualify, strawberries (from many ovaries, seeds outside) don't; tomatoes, grapes and watermelons are berries too",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   54,
+   44,
+   10
+  ],
+  "bg_bottom": [
+   12,
+   10,
+   2
+  ],
+  "accent": [
+   255,
+   230,
+   90
+  ],
+  "accent2": [
+   255,
+   90,
+   110
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Live Science: Why are bananas berries but strawberries aren't?",
+   "url": "https://www.livescience.com/57477-why-are-bananas-considered-berries.html"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? केला एक बेरी है, लेकिन स्ट्रॉबेरी नहीं!",
+   "cap": [
+    "Did you know?",
+    "A BANANA is a berry,",
+    "but a STRAWBERRY isn't!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bananas",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BANANA = BERRY?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "वनस्पति विज्ञान में, बेरी वो है, जो एक फूल के एक अंडाशय से बने, और जिसमें बीज अंदर हों।",
+   "cap": [
+    "In botany, a berry grows from ONE flower with ONE ovary,",
+    "with seeds INSIDE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "flower close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE BERRY RULE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "केला इस नियम में फ़िट बैठता है, बस इसका छिलका थोड़ा सख़्त है।",
+   "cap": [
+    "The banana fits the rule,",
+    "it just has a tougher PEEL."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "banana peel",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BANANA: YES!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन स्ट्रॉबेरी, कई अंडाशय से बनती है, और उसके बीज, बाहर होते हैं!",
+   "cap": [
+    "But a strawberry comes from MANY ovaries,",
+    "and its seeds are OUTSIDE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "strawberry",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "STRAWBERRY: NO!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और मज़ेदार बात, टमाटर, अंगूर और तरबूज़ भी बेरी हैं!",
+   "cap": [
+    "Fun part: TOMATOES, GRAPES",
+    "and WATERMELONS are berries too!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "watermelon",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WATERMELON = BERRY!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार कोई बोले, बेरी खाओ, तो केला पकड़ा देना!",
+   "cap": [
+    "Next time someone says eat berries,",
+    "hand them a BANANA!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "EAT BERRIES?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "HAVE A BANANA!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "fruit basket"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "fruits"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "BANANA IS A BERRY,",
+    "size": 130
+   },
+   {
+    "text": "STRAWBERRY ISN'T!",
+    "size": 140,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Kela berry hai, strawberry nahi! 🍌🍓 #Shorts",
+  "description": "Botany mein berry ek phool ke ek ovary se banti hai aur beej andar hote hain. Kela berry hai, strawberry nahi! Tamatar aur tarbooz bhi berry hain!",
+  "hashtags": [
+   "#Banana",
+   "#Fruits",
+   "#Botany",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

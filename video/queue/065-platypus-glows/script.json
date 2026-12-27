@@ -1,0 +1,211 @@
+{
+ "slug": "platypus-glows",
+ "topic": "A 2020 study in Mammalia found platypus fur glows blue-green under ultraviolet light; platypuses are egg-laying mammals and males have venomous ankle spurs",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   14,
+   30,
+   40
+  ],
+  "bg_bottom": [
+   3,
+   6,
+   9
+  ],
+  "accent": [
+   120,
+   255,
+   220
+  ],
+  "accent2": [
+   255,
+   190,
+   120
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Smithsonian Magazine: Platypuses glow green under ultraviolet light",
+   "url": "https://www.smithsonianmag.com/smart-news/platypuses-glow-green-under-ultraviolet-light-180976196/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? प्लैटिपस, यूवी लाइट में चमकता है!",
+   "cap": [
+    "Did you know?",
+    "The PLATYPUS glows",
+    "under UV LIGHT!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "platypus",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IT GLOWS?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "दो हज़ार बीस की एक रिसर्च में, म्यूज़ियम के प्लैटिपस पर, यूवी लाइट डाली गई।",
+   "cap": [
+    "In a 2020 study, scientists shone UV light",
+    "on museum platypus specimens."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 2020,
+    "top": "GLOW DISCOVERED",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "ultraviolet light"
+   }
+  },
+  {
+   "hi": "और भूरा फ़र, नीला हरा चमकने लगा!",
+   "cap": [
+    "And the brown fur glowed",
+    "BLUE-GREEN!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BROWN FUR",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "GLOWS GREEN!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "neon glow"
+   }
+  },
+  {
+   "hi": "ये जानवर वैसे भी अजीब है: ये स्तनधारी है, फिर भी अंडे देता है!",
+   "cap": [
+    "This animal is already weird:",
+    "a MAMMAL that LAYS EGGS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "eggs nest",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MAMMAL + EGGS!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और नर प्लैटिपस के, पैरों पर ज़हरीले काँटे होते हैं!",
+   "cap": [
+    "And males have",
+    "VENOMOUS SPURS on their ankles!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "river australia",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "VENOM SPURS!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, बत्तख की चोंच, अंडे, ज़हर, और अब चमक भी! ये जानवर है या सुपरहीरो?",
+   "cap": [
+    "Duck bill, eggs, venom, and now a GLOW!",
+    "Animal or SUPERHERO?"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ANIMAL OR",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "SUPERHERO?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "platypus swimming"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "platypus"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "PLATYPUS",
+    "size": 180
+   },
+   {
+    "text": "GLOWS IN UV!",
+    "size": 160,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Platypus UV light mein chamakta hai! ✨ #Shorts",
+  "description": "2020 ki research mein pata chala ki platypus ka fur UV light mein neela-hara chamakta hai. Ye mammal hai par ande deta hai, aur nar ke pairon mein zehar hota hai!",
+  "hashtags": [
+   "#Platypus",
+   "#Animals",
+   "#Australia",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
