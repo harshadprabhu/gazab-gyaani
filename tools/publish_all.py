@@ -6,6 +6,9 @@ Runs in GitHub Actions only after Harshad has said yes to this exact set of vide
 usage:
   publish_all.py preview NAME [NAME ...]
       Prints the captions each platform would get. Changes nothing.
+  publish_all.py auto
+      Only when the repository variable AUTO_PUBLISH is true (Harshad's own switch): publishes every
+      finished video that has a ready copy and isn't on all three yet.
   publish_all.py publish NAME [NAME ...] --approved
       For each video: makes the YouTube upload public (adding links to Instagram and Facebook),
       posts it on Instagram, and posts it on the Facebook Page. Refuses without --approved.
@@ -94,6 +97,25 @@ def yt_public(video_id, s, cap):
 def main(argv):
     flags = [a for a in argv if a.startswith("--")]
     args = [a for a in argv if not a.startswith("--")]
+    if args and args[0] == "auto":
+        if os.environ.get("AUTO_PUBLISH", "").strip().lower() != "true":
+            print("Auto mode is off (repository variable AUTO_PUBLISH is not true). Nothing published.")
+            return
+        names = []
+        for d in ("video/done", "video/done_long"):
+            for n in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+                f = os.path.join(d, n)
+                pj = os.path.join(f, "published.json")
+                done = json.load(open(pj)) if os.path.exists(pj) else {}
+                if done.get("closed") or all((done.get(k) or {}).get("ok") for k in ("youtube", "instagram", "facebook")):
+                    continue
+                if os.path.exists(os.path.join(f, "uploaded.json")) and os.path.exists(os.path.join("ready", "ready", f"{n}.mp4")):
+                    names.append(n)
+        if not names:
+            print("Auto mode: no new videos waiting.")
+            return
+        print("Auto mode: publishing " + " ".join(names))
+        args, flags = ["publish"] + names, flags + ["--approved"]
     if len(args) < 2 or args[0] not in ("preview", "publish"):
         raise SystemExit(__doc__)
     mode, names = args[0], args[1:]

@@ -143,8 +143,13 @@ def fb_reel(video, caption_file):
         raise SystemExit(f"Facebook upload failed: HTTP {e.code} {scrub_all(e.read().decode()[:600])}")
     pcall("POST", f"{pid}/video_reels", {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
                                          "description": caption})
+    s2, status = {}, {}
     for _ in range(20):
-        s2 = pcall("GET", vid, {"fields": "status,permalink_url"})
+        try:
+            s2 = pcall("GET", vid, {"fields": "status,permalink_url"})
+        except SystemExit:  # just after publishing, Facebook can briefly say the video doesn't exist
+            time.sleep(30)
+            continue
         status = (s2.get("status") or {})
         vs = status.get("video_status")
         if vs in ("ready", "published") or (status.get("publishing_phase") or {}).get("status") == "complete":
@@ -152,7 +157,7 @@ def fb_reel(video, caption_file):
         if vs == "error":
             raise SystemExit(f"Facebook couldn't process the video: {json.dumps(status)[:400]}")
         time.sleep(30)
-    link = s2.get("permalink_url") or ""
+    link = s2.get("permalink_url") or f"/reel/{vid}/"
     if link.startswith("/"):
         link = "https://www.facebook.com" + link
     return {"page": pname, "page_url": f"https://www.facebook.com/{pid}", "video_id": vid, "url": link,
