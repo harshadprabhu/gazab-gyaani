@@ -52,8 +52,8 @@ save("055-snakes-smell-with-tongue", "snakes-smell-with-tongue", "Snakes flick t
    clip(q="snake hunting", title="FOOD NEARBY?", title_at=0.3)),
   ("और साँप के बाहर कान नहीं होते, लेकिन वो जबड़े से कंपन महसूस करता है।", ["Snakes have NO outer ears,", "but feel VIBRATIONS through the jaw."],
    clip(q="snake on ground", title="NO EARS!", title_at=0.3)),
-  ("मतलब साँप आपकी आवाज़ कम, और आपके क़दमों की धमक ज़्यादा महसूस करता है!", ["So a snake feels your FOOTSTEPS", "more than it hears your voice!"],
-   txt([("DON'T SHOUT,", "big", "white", 0.1, None), ("IT FEELS IT!", "big", "accent", 0.45, 170)], q="cobra")),
+  ("मतलब साँप, कान से नहीं, पूरे शरीर से दुनिया को महसूस करता है!", ["So a snake senses the world", "with its WHOLE BODY, not ears!"],
+   txt([("NO EARS?", "big", "white", 0.1, None), ("NO PROBLEM!", "big", "accent", 0.45, 170)], q="cobra")),
  ],
  {"line": 0, "t": 2.5, "y": 1300, "lines": [{"text": "SNAKES SMELL", "size": 160}, {"text": "WITH THEIR TONGUE!", "size": 130, "color": "accent"}], "end_scene": end(q="snake")},
  {"title": "Saanp jeebh se soonghta hai! 🐍 #Shorts", "description": "Saanp jeebh se hawa se chemical jaankari ikattha karta hai aur Jacobson's organ se pehchanta hai. Saanp ke baahar kaan bhi nahi hote!", "hashtags": ["#Snakes", "#Animals", "#Reptiles"] + HT})

@@ -139,10 +139,10 @@
    }
   },
   {
-   "hi": "मतलब साँप आपकी आवाज़ कम, और आपके क़दमों की धमक ज़्यादा महसूस करता है!",
+   "hi": "मतलब साँप, कान से नहीं, पूरे शरीर से दुनिया को महसूस करता है!",
    "cap": [
-    "So a snake feels your FOOTSTEPS",
-    "more than it hears your voice!"
+    "So a snake senses the world",
+    "with its WHOLE BODY, not ears!"
    ],
    "scene": {
     "type": "text",
@@ -150,13 +150,13 @@
     "clip_dim": 0.35,
     "lines": [
      {
-      "text": "DON'T SHOUT,",
+      "text": "NO EARS?",
       "size": "big",
       "color": "white",
       "at": 0.1
      },
      {
-      "text": "IT FEELS IT!",
+      "text": "NO PROBLEM!",
       "size": "big",
       "color": "accent",
       "at": 0.45,
