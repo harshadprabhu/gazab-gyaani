@@ -1,0 +1,356 @@
+{
+ "slug": "hummingbird-flies-backwards",
+ "topic": "Hummingbirds are the only birds that can fly backwards; wings beat up to about 5,400 times a minute while hovering; heart is about 2.5% of body weight",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "theme": {
+  "bg_top": [
+   8,
+   48,
+   52
+  ],
+  "bg_bottom": [
+   2,
+   12,
+   16
+  ],
+  "accent": [
+   80,
+   230,
+   170
+  ],
+  "accent2": [
+   255,
+   205,
+   70
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "sources": [
+  {
+   "name": "UC Davis Hummingbird Health and Conservation Program: Interesting facts on hummingbirds",
+   "url": "https://hummingbirds.vetmed.ucdavis.edu/node/871"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? दुनिया में सिर्फ़ एक तरह की चिड़िया उल्टा, यानी पीछे की तरफ़ उड़ सकती है!",
+   "cap": [
+    "Did you know?",
+    "Only ONE kind of bird",
+    "can fly BACKWARDS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 670,
+    "lines": [
+     {
+      "text": "ONLY ONE BIRD",
+      "size": "mid",
+      "color": "white",
+      "at": 0.04
+     },
+     {
+      "text": "BACKWARDS!",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.6,
+      "dy": 200
+     }
+    ],
+    "clip": 11850198,
+    "start": 0,
+    "zoom": [
+     1.0,
+     1.1
+    ]
+   },
+   "speak_en": "Did you know? Only One kind of bird can fly Backwards!"
+  },
+  {
+   "hi": "वो है हमिंगबर्ड, एक छोटी सी, रंग बिरंगी चिड़िया।",
+   "cap": [
+    "It's the HUMMINGBIRD,",
+    "a tiny, colourful bird."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 670,
+    "lines": [
+     {
+      "text": "HUMMINGBIRD",
+      "size": "big",
+      "color": "accent",
+      "at": 0.04
+     },
+     {
+      "text": "TINY + COLOURFUL",
+      "size": "mid",
+      "color": "white",
+      "at": 0.5,
+      "dy": 190
+     }
+    ],
+    "clip": 32022386,
+    "start": 2,
+    "zoom": [
+     1.0,
+     1.12
+    ]
+   },
+   "speak_en": "It's the Hummingbird, a tiny, colourful bird."
+  },
+  {
+   "hi": "हमिंगबर्ड हवा में एक जगह रुक सकती है, आगे उड़ सकती है, और पीछे भी!",
+   "cap": [
+    "A hummingbird can hover in one spot,",
+    "fly forwards, and even BACKWARDS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 550,
+    "lines": [
+     {
+      "text": "HOVER",
+      "size": "mid",
+      "color": "white",
+      "at": 0.04,
+      "dy": 0
+     },
+     {
+      "text": "FORWARD",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 160
+     },
+     {
+      "text": "BACKWARD!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.7,
+      "dy": 340
+     }
+    ],
+    "clip": 18761877,
+    "start": 5,
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.45,
+     0.85
+    ]
+   },
+   "speak_en": "A hummingbird can hover in one spot, fly forwards, and even Backwards!"
+  },
+  {
+   "hi": "हवा में रुकते वक्त इनके पंख एक मिनट में पाँच हज़ार से भी ज़्यादा बार फड़क सकते हैं।",
+   "cap": [
+    "While hovering, their wings can beat",
+    "over 5,000 times a MINUTE!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 5400,
+    "count_secs": 1.6,
+    "y": 700,
+    "top": "WINGBEATS IN ONE MINUTE",
+    "label": "UP TO, WHILE HOVERING",
+    "clip": 11850198,
+    "start": 4,
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "focus": [
+     0.45,
+     0.3
+    ],
+    "clip_dim": 0.35
+   },
+   "speak_en": "While hovering, their wings can beat over five thousand times a Minute!"
+  },
+  {
+   "hi": "और इनका दिल? पूरे शरीर के वज़न का करीब ढाई प्रतिशत!",
+   "cap": [
+    "And their heart?",
+    "About 2.5% of their whole body weight!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2.5%",
+    "y": 700,
+    "top": "HEART SIZE",
+    "label": "OF BODY WEIGHT",
+    "clip": 40983515,
+    "start": 3,
+    "clip_dim": 0.45
+   },
+   "speak_en": "And their heart? About two point five percent of their whole body weight!"
+  },
+  {
+   "hi": "इतनी मेहनत के लिए, इतना बड़ा दिल तो चाहिए ही!",
+   "cap": [
+    "With that much work,",
+    "you NEED a big heart!"
+   ],
+   "scene": {
+    "type": "icons",
+    "icon": "heart",
+    "count": 1,
+    "r": 200,
+    "y": 820,
+    "highlight": [
+     0
+    ],
+    "highlight_at": 0.1,
+    "labels": [
+     "BIG HEART"
+    ],
+    "title": "BIG HEART!",
+    "title_at": 0.4,
+    "clip": 40983516,
+    "start": 2,
+    "clip_dim": 0.3
+   },
+   "speak_en": "With that much work, you Need a big heart!"
+  },
+  {
+   "hi": "तो अगली बार कोई बोले, पीछे मत हटो, तो बोलना, हमिंगबर्ड तो हटती है!",
+   "cap": [
+    "Next time someone says 'never go backwards',",
+    "say: a HUMMINGBIRD does!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 550,
+    "lines": [
+     {
+      "text": "NEVER GO BACK?",
+      "size": "mid",
+      "color": "white",
+      "at": 0.04
+     },
+     {
+      "text": "HUMMINGBIRD",
+      "size": "big",
+      "color": "accent",
+      "at": 0.6,
+      "dy": 200
+     },
+     {
+      "text": "DOES!",
+      "size": "big",
+      "color": "white",
+      "at": 0.75,
+      "dy": 370
+     }
+    ],
+    "clip": 13479593,
+    "start": 1,
+    "zoom": [
+     1.0,
+     1.1
+    ]
+   },
+   "speak_en": "Next time someone says 'never go backwards', say: a Hummingbird does!"
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip": 32022386,
+    "start": 8
+   },
+   "speak_en": "For more amazing true facts, follow Gazab Gyaani!"
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.8,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "THIS BIRD FLIES",
+    "size": 140
+   },
+   {
+    "text": "BACKWARDS!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "This Bird Flies Backwards! 🐦 #Shorts",
+  "description": "Hummingbirds are the only birds that can fly backwards; wings beat up to about 5,400 times a minute while hovering; heart is about 2.5% of body weight\n\nFollow Gazab Gyaani for more amazing true facts!",
+  "hashtags": [
+   "#GazabGyaani",
+   "#Hummingbird",
+   "#Birds",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#Shorts",
+   "#AmazingFacts"
+  ]
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "clips": [
+  {
+   "id": 11850198,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/close-up-of-hummingbird-flying-to-bird-feeder-11850198/"
+  },
+  {
+   "id": 32022386,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/vibrant-hummingbirds-in-lush-greenery-32022386/"
+  },
+  {
+   "id": 18761877,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/a-hummingbird-is-feeding-from-a-red-feeder-18761877/"
+  },
+  {
+   "id": 40983515,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/hummingbirds-feeding-at-vibrant-red-feeder-40983515/"
+  },
+  {
+   "id": 40983516,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/hummingbird-feeding-in-lush-jungle-setting-40983516/"
+  },
+  {
+   "id": 13479593,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/close-up-of-hummingbird-13479593/"
+  }
+ ],
+ "lang": "en",
+ "post_hi": {
+  "title": "Ye chidiya ulta ud sakti hai! 🐦 #Shorts",
+  "description": "Hummingbird duniya ki akeli chidiya hai jo peeche ki taraf ud sakti hai. Iske pankh ek minute mein hazaaron baar fadakte hain!",
+  "hashtags": [
+   "#GazabGyaani",
+   "#Hummingbird",
+   "#Birds",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
