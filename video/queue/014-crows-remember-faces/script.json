@@ -1,0 +1,211 @@
+{
+ "slug": "crows-remember-faces",
+ "topic": "In a University of Washington study, wild crows learned to recognize and scold a mask worn by people who caught them, remembered it for years, and other crows joined in",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   24,
+   24,
+   32
+  ],
+  "bg_bottom": [
+   4,
+   4,
+   8
+  ],
+  "accent": [
+   200,
+   200,
+   255
+  ],
+  "accent2": [
+   255,
+   200,
+   90
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "National Wildlife Federation: Crows can distinguish faces in a crowd (John Marzluff, University of Washington)",
+   "url": "https://nwf.org/Magazines/National-Wildlife/2013/DecJan/Animals/Crows-Recognizing-Faces"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? कौए इंसानों के चेहरे पहचान सकते हैं, और सालों तक याद रखते हैं!",
+   "cap": [
+    "Did you know?",
+    "CROWS can recognize human faces",
+    "and remember them for YEARS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "crow bird",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CROWS NEVER FORGET",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "अमेरिका में वैज्ञानिकों ने एक ख़ास मास्क पहनकर, कुछ कौओं को पकड़ा, और फिर छोड़ दिया।",
+   "cap": [
+    "In the US, scientists wore a special MASK",
+    "while catching some crows, then let them go."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "crow on branch",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE MASK TEST",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "बाद में जब भी कोई वही मास्क पहनकर निकला, कौए उस पर चिल्लाने लगे, और झुंड बनाकर पीछे पड़ गए!",
+   "cap": [
+    "Later, whoever wore THAT mask",
+    "got scolded and mobbed by crows!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "crows flying group",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ANGRY CROWS!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "कपड़े बदलने से कोई फ़र्क़ नहीं पड़ा, बस चेहरा मायने रखता था।",
+   "cap": [
+    "Clothes didn't matter.",
+    "Only the FACE mattered."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "CLOTHES?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NO. FACE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "crow close up"
+   }
+  },
+  {
+   "hi": "करीब सात साल बाद भी, कौए उस मास्क को देखकर भड़क जाते थे, और जिन कौओं ने पकड़ना देखा भी नहीं था, वो भी साथ देने लगे!",
+   "cap": [
+    "Even about 7 years later, they still attacked it,",
+    "and crows that never saw it JOINED IN!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 7,
+    "top": "STILL REMEMBERED AFTER",
+    "label": "YEARS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "crow perched"
+   }
+  },
+  {
+   "hi": "तो कौओं से पंगा मत लेना, वो भूलते नहीं!",
+   "cap": [
+    "So don't mess with crows.",
+    "They DON'T FORGET!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "DON'T MESS",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "WITH CROWS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "crow looking"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "crow flying"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "CROWS REMEMBER",
+    "size": 150
+   },
+   {
+    "text": "YOUR FACE!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Kauve aapka chehra yaad rakhte hain! 🐦‍⬛ #Shorts",
+  "description": "Ek study mein kauvon ne mask pehne insaan ko pehchana aur kareeb 7 saal baad bhi uspar chillate rahe. Doosre kauve bhi saath dene lage!",
+  "hashtags": [
+   "#Crow",
+   "#Animals",
+   "#Birds",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

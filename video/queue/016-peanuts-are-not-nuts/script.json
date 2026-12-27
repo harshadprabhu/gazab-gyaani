@@ -1,0 +1,214 @@
+{
+ "slug": "peanuts-are-not-nuts",
+ "topic": "Peanuts are legumes like beans and peas, not tree nuts; the flowers bloom above ground and the peanuts grow underground",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   60,
+   40,
+   18
+  ],
+  "bg_bottom": [
+   14,
+   8,
+   3
+  ],
+  "accent": [
+   255,
+   200,
+   110
+  ],
+  "accent2": [
+   140,
+   220,
+   120
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Live Science: How do peanuts grow?",
+   "url": "https://www.livescience.com/44500-how-do-peanuts-grow.html"
+  },
+  {
+   "name": "Encyclopaedia Britannica: Peanut (also called groundnut)",
+   "url": "https://www.britannica.com/plant/peanut"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? मूँगफली असल में नट है ही नहीं!",
+   "cap": [
+    "Did you know?",
+    "A PEANUT",
+    "is not really a nut!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "peanuts",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NOT A NUT?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मूँगफली, दालों और मटर के परिवार की है, जिसे लेग्यूम कहते हैं।",
+   "cap": [
+    "Peanuts belong to the family of beans and peas,",
+    "called LEGUMES."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "beans peas lentils",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BEAN FAMILY",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "अखरोट और बादाम जैसे नट पेड़ों पर उगते हैं।",
+   "cap": [
+    "Nuts like walnuts and almonds",
+    "grow on TREES."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "walnuts almonds",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TREE NUTS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन मूँगफली के फूल ज़मीन के ऊपर खिलते हैं, और मूँगफली ज़मीन के अंदर बनती है!",
+   "cap": [
+    "But peanut flowers bloom ABOVE the ground,",
+    "and the peanuts grow UNDERGROUND!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "peanut plant field",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "GROWS UNDERGROUND",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसीलिए अंग्रेज़ी में मूँगफली को ग्राउंडनट भी कहते हैं, यानी ज़मीन वाला नट!",
+   "cap": [
+    "That's why peanuts are also called",
+    "GROUNDNUTS in English!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "PEANUT",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "= GROUNDNUT",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "roasted peanuts"
+   }
+  },
+  {
+   "hi": "तो अगली बार मूँगफली खाओ, तो बोलना, मैं दाल का परिवार खा रहा हूँ!",
+   "cap": [
+    "So next time you eat peanuts, say:",
+    "I'm eating the BEAN family!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TIMEPASS?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BEAN FAMILY!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "eating peanuts"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "peanuts bowl"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "PEANUT IS",
+    "size": 160
+   },
+   {
+    "text": "NOT A NUT!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Moongphali nut hai hi nahi! 🥜 #Shorts",
+  "description": "Moongphali daal aur matar ke parivaar ki hai, jise legume kehte hain. Iske phool zameen ke upar khilte hain aur moongphali zameen ke andar banti hai!",
+  "hashtags": [
+   "#Peanut",
+   "#Food",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "slug": "moon-footprints-last",
+ "topic": "Footprints on the Moon can last a very long time because the Moon has no wind or water; only meteorites and the solar wind slowly erase them",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   20,
+   22,
+   34
+  ],
+  "bg_bottom": [
+   4,
+   4,
+   8
+  ],
+  "accent": [
+   210,
+   220,
+   255
+  ],
+  "accent2": [
+   255,
+   200,
+   90
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Space.com: How long do footprints last on the Moon?",
+   "url": "https://www.space.com/14740-footprints-moon.html"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? चाँद पर बने अंतरिक्ष यात्रियों के पैरों के निशान, बहुत लंबे समय तक वैसे ही रह सकते हैं!",
+   "cap": [
+    "Did you know?",
+    "Astronaut FOOTPRINTS on the Moon",
+    "can stay for a very long time!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moon surface",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FOOTPRINTS FOREVER?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "धरती पर हवा और पानी, निशानों को जल्दी मिटा देते हैं।",
+   "cap": [
+    "On Earth, WIND and WATER",
+    "wipe footprints away fast."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "footprints sand beach waves",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "EARTH: GONE FAST",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन चाँद पर न हवा है, न पानी, क्योंकि वहाँ वायुमंडल ही नहीं है।",
+   "cap": [
+    "But the Moon has no wind and no water,",
+    "because it has NO ATMOSPHERE."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO WIND",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NO WATER",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "moon night sky"
+   }
+  },
+  {
+   "hi": "तो निशान बस वहीं के वहीं पड़े रहते हैं।",
+   "cap": [
+    "So the footprints just",
+    "stay right where they are."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moon crater close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "STILL THERE!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इन्हें मिटा सकता है बस कोई छोटा उल्का पिंड, या सूरज से आने वाली हवा, जो बहुत बहुत धीरे असर करती है।",
+   "cap": [
+    "Only a small METEORITE could wipe one out,",
+    "or the solar wind, which works very, very slowly."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "meteor shower",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ONLY SPACE ROCKS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब चाँद पर एक बार क़दम रखा, तो समझो ऑटोग्राफ़ दे दिया!",
+   "cap": [
+    "So one step on the Moon",
+    "is basically an AUTOGRAPH!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ONE STEP =",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "AUTOGRAPH!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "full moon"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "moon rising"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "MOON FOOTPRINTS",
+    "size": 150,
+    "color": "accent"
+   },
+   {
+    "text": "CAN LAST AGES!",
+    "size": 150
+   }
+  ]
+ },
+ "post": {
+  "title": "Chaand par pairon ke nishaan mit-te nahi! 🌕👣 #Shorts",
+  "description": "Chaand par hawa aur paani nahi hai, isliye astronauts ke pairon ke nishaan bahut lambe samay tak waise hi reh sakte hain. Bas ulka pind ya solar wind hi inhe mita sakte hain.",
+  "hashtags": [
+   "#Moon",
+   "#Space",
+   "#Apollo",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

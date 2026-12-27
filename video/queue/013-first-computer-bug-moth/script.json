@@ -1,0 +1,211 @@
+{
+ "slug": "first-computer-bug-moth",
+ "topic": "In 1947 engineers on the Harvard Mark II found a moth stuck in the computer and taped it in the log as the first actual case of bug being found; the word bug for machine faults is older",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   14,
+   34,
+   30
+  ],
+  "bg_bottom": [
+   2,
+   8,
+   8
+  ],
+  "accent": [
+   120,
+   255,
+   170
+  ],
+  "accent2": [
+   255,
+   200,
+   90
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Smithsonian National Museum of American History: Log book with computer bug",
+   "url": "https://www.si.edu/object/log-book-computer-bug:nmah_334663"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? कंप्यूटर में मिला पहला असली बग, सच में एक कीड़ा था!",
+   "cap": [
+    "Did you know?",
+    "One of the first computer BUGS",
+    "was a real INSECT!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moth insect",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A REAL BUG!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "उन्नीस सौ सैंतालीस में, अमेरिका की हार्वर्ड यूनिवर्सिटी में, मार्क टू नाम का एक बड़ा कंप्यूटर था।",
+   "cap": [
+    "In 1947, at Harvard University,",
+    "there was a huge computer called the MARK II."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1947,
+    "top": "HARVARD MARK II",
+    "label": "THE YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "old computer vintage"
+   }
+  },
+  {
+   "hi": "इंजीनियरों को उसके अंदर एक पतंगा फँसा हुआ मिला।",
+   "cap": [
+    "Engineers found a MOTH",
+    "stuck inside it."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moth close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MOTH INSIDE!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "उन्होंने उसे लॉग बुक में चिपका दिया, और लिखा, बग मिलने का पहला असली मामला!",
+   "cap": [
+    "They taped it into the log book and wrote:",
+    "'First actual case of BUG being found.'"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "“FIRST ACTUAL CASE",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "OF BUG BEING FOUND”",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.4,
+      "dy": 140
+     }
+    ],
+    "clip_query": "notebook writing"
+   }
+  },
+  {
+   "hi": "और मज़े की बात, मशीन की गड़बड़ी को बग कहना, इससे भी पहले से चलता आ रहा था।",
+   "cap": [
+    "Fun twist: calling machine faults 'bugs'",
+    "was already OLDER than this!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "vintage machine gears",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE WORD WAS OLDER",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार कंप्यूटर हैंग हो, तो अंदर झाँककर देख लेना, कहीं कोई पतंगा तो नहीं!",
+   "cap": [
+    "Next time your computer hangs,",
+    "check for a MOTH inside!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "COMPUTER HANG?",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "CHECK FOR MOTHS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.5,
+      "dy": 160
+     }
+    ],
+    "clip_query": "laptop frustrated"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "computer code screen"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "THE FIRST BUG",
+    "size": 150
+   },
+   {
+    "text": "WAS A REAL MOTH!",
+    "size": 140,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Computer ka pehla bug ek asli keeda tha! 🐛💻 #Shorts",
+  "description": "1947 mein Harvard ke Mark II computer mein ek patanga phansa mila. Engineers ne use log book mein chipka kar likha: first actual case of bug being found!",
+  "hashtags": [
+   "#Technology",
+   "#Computer",
+   "#History",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

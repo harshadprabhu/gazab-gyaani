@@ -1,0 +1,217 @@
+{
+ "slug": "more-trees-than-stars",
+ "topic": "Earth has about 3 trillion trees, more than the 100 to 400 billion stars estimated in the Milky Way; humans cut about 15 billion trees a year",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   16,
+   40,
+   22
+  ],
+  "bg_bottom": [
+   3,
+   10,
+   5
+  ],
+  "accent": [
+   140,
+   230,
+   120
+  ],
+  "accent2": [
+   255,
+   220,
+   120
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NPR: Tree counter is astonished by how many trees there are (Nature study, 2015)",
+   "url": "https://www.npr.org/sections/goatsandsoda/2015/09/02/436919052/tree-counter-is-astonished-by-how-many-trees-there-are"
+  },
+  {
+   "name": "NASA Goddard Blueshift: How many stars in the Milky Way?",
+   "url": "https://asd.gsfc.nasa.gov/blueshift/?p=7791"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? धरती पर पेड़, हमारी आकाशगंगा के तारों से भी ज़्यादा हैं!",
+   "cap": [
+    "Did you know?",
+    "Earth has more TREES",
+    "than the Milky Way has STARS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "forest aerial",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TREES VS STARS",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "वैज्ञानिकों के अनुमान से, धरती पर तीन लाख करोड़ से भी ज़्यादा पेड़ हैं।",
+   "cap": [
+    "Scientists estimate Earth has",
+    "more than 3 TRILLION trees."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "3 TRILLION",
+    "top": "TREES ON EARTH",
+    "label": "AND MORE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "forest trees"
+   }
+  },
+  {
+   "hi": "और हमारी आकाशगंगा, मिल्की वे में, करीब सौ से चार सौ अरब तारे हैं।",
+   "cap": [
+    "And our galaxy, the Milky Way,",
+    "has about 100 to 400 BILLION stars."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "100-400 BN",
+    "top": "STARS IN THE MILKY WAY",
+    "label": "ESTIMATED",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "milky way night sky",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "यानी पेड़ों की गिनती, तारों से कई गुना ज़्यादा है!",
+   "cap": [
+    "So trees outnumber the stars",
+    "many times over!"
+   ],
+   "scene": {
+    "type": "compare",
+    "y": 820,
+    "title": "WHO WINS?",
+    "clip_query": "starry sky forest",
+    "blur": 8,
+    "clip_dim": 0.4,
+    "sides": [
+     {
+      "label": "TREES",
+      "icon": "circle",
+      "color": "green",
+      "value": "3 TN",
+      "note": "on Earth"
+     },
+     {
+      "label": "STARS",
+      "icon": "star",
+      "color": "accent",
+      "value": "0.4 TN",
+      "note": "at most"
+     }
+    ]
+   }
+  },
+  {
+   "hi": "लेकिन इंसान हर साल करीब पंद्रह अरब पेड़ काट देते हैं।",
+   "cap": [
+    "But humans cut down about",
+    "15 BILLION trees every year."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "15 BILLION",
+    "top": "TREES CUT EVERY YEAR",
+    "label": "BY HUMANS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "deforestation logging",
+    "color": "red"
+   }
+  },
+  {
+   "hi": "तो चलिए, तारे तो गिन नहीं सकते, पर एक पेड़ ज़रूर लगा सकते हैं!",
+   "cap": [
+    "We can't count the stars,",
+    "but we CAN plant a tree!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "PLANT",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "A TREE!",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.4,
+      "dy": 190
+     }
+    ],
+    "clip_query": "planting tree"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "forest sunlight"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "MORE TREES",
+    "size": 160,
+    "color": "accent"
+   },
+   {
+    "text": "THAN STARS!",
+    "size": 160
+   }
+  ]
+ },
+ "post": {
+  "title": "Dharti par taaron se zyada ped hain! 🌳✨ #Shorts",
+  "description": "Dharti par 3 lakh crore se zyada ped hain, jabki Milky Way mein kareeb 100 se 400 arab taare. Par insaan har saal kareeb 15 arab ped kaat dete hain.",
+  "hashtags": [
+   "#Trees",
+   "#Nature",
+   "#Space",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
