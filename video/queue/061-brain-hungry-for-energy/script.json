@@ -1,0 +1,198 @@
+{
+ "slug": "brain-hungry-for-energy",
+ "topic": "The brain is about 2% of body weight but uses roughly a fifth to a quarter of the body's energy, even at rest (Smithsonian Human Origins)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   44,
+   20,
+   44
+  ],
+  "bg_bottom": [
+   10,
+   4,
+   10
+  ],
+  "accent": [
+   255,
+   160,
+   230
+  ],
+  "accent2": [
+   140,
+   220,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Smithsonian National Museum of Natural History, Human Origins: Our big hungry brain",
+   "url": "https://humanorigins.si.edu/education/fun-facts/our-big-hungry-brain"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? हमारा दिमाग़, शरीर की बहुत ज़्यादा ऊर्जा खाता है!",
+   "cap": [
+    "Did you know?",
+    "Your BRAIN is",
+    "an ENERGY HOG!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "brain",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HUNGRY BRAIN",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "दिमाग़ का वज़न, शरीर के वज़न का सिर्फ़ दो प्रतिशत है।",
+   "cap": [
+    "Your brain is just about",
+    "2% of your body weight."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2%",
+    "top": "BRAIN'S SHARE OF",
+    "label": "BODY WEIGHT",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "human body"
+   }
+  },
+  {
+   "hi": "लेकिन ये शरीर की करीब बीस से पच्चीस प्रतिशत ऊर्जा इस्तेमाल करता है!",
+   "cap": [
+    "But it uses about a FIFTH to a QUARTER",
+    "of your body's energy!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "20-25%",
+    "top": "BRAIN'S SHARE OF",
+    "label": "ENERGY",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "energy light",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और ये, आराम करते वक़्त भी!",
+   "cap": [
+    "And that's even",
+    "while you're RESTING!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "person sleeping",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "EVEN AT REST",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसीलिए दिमाग़ को, अच्छा खाना और अच्छी नींद चाहिए।",
+   "cap": [
+    "That's why your brain needs",
+    "good FOOD and good SLEEP."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "healthy breakfast",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FEED YOUR BRAIN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो पढ़ाई के बाद भूख लगे, तो समझ जाना, दिमाग़ ने खाना माँगा है!",
+   "cap": [
+    "Hungry after studying?",
+    "Your BRAIN ordered food!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "HUNGRY?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BRAIN'S ORDER!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "student books"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "thinking person"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "YOUR BRAIN",
+    "size": 170
+   },
+   {
+    "text": "EATS ENERGY!",
+    "size": 160,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Dimaag sharir ki 20% energy khata hai! 🧠⚡ #Shorts",
+  "description": "Dimaag sharir ke wazan ka sirf 2% hai, par sharir ki kareeb 20 se 25% energy use karta hai, aaram karte waqt bhi!",
+  "hashtags": [
+   "#Brain",
+   "#HumanBody",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
