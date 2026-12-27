@@ -20,7 +20,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import igpost  # noqa: E402
 
 YT_LINK = "youtube.com/@gazabgyani"
-IG_LINK = "instagram.com/gazab_gyaani"
+IG_LINK = "instagram.com/gazab_gyani"
 FB_LINK = "facebook.com/1595789770277742"
 REPO = os.environ.get("GITHUB_REPOSITORY", "harshadprabhu/gazab-gyaani")
 
