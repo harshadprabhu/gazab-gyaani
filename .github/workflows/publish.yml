@@ -1,0 +1,75 @@
+name: Publish job
+
+# Makes finished videos public on all three: YouTube (private -> public), Instagram and the
+# Facebook Page, with each caption linking the other two pages.
+# Started only by Claude after Harshad's yes to that exact set of videos and captions.
+# preview only prints the captions and changes nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "preview or publish"
+        required: true
+        default: preview
+      names:
+        description: "Finished video folder names, separated by spaces"
+        required: true
+      approved:
+        description: "Harshad approved this exact set"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-job
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the ready video files
+        if: ${{ inputs.mode == 'publish' }}
+        uses: actions/checkout@v4
+        with:
+          ref: ready-videos
+          path: ready
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Get ffprobe
+        if: ${{ inputs.mode == 'publish' }}
+        run: command -v ffprobe || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Run
+        env:
+          GG_YT_CLIENT_ID: ${{ secrets.GG_YT_CLIENT_ID }}
+          GG_YT_CLIENT_SECRET: ${{ secrets.GG_YT_CLIENT_SECRET }}
+          GG_YT_REFRESH_TOKEN: ${{ secrets.GG_YT_REFRESH_TOKEN }}
+          GG_IG_ACCESS_TOKEN: ${{ secrets.GG_IG_ACCESS_TOKEN }}
+          GG_IG_USER_ID: ${{ secrets.GG_IG_USER_ID }}
+          MODE: ${{ inputs.mode }}
+          NAMES: ${{ inputs.names }}
+          APPROVED: ${{ inputs.approved }}
+        run: |
+          for n in $NAMES; do case "$n" in *[!A-Za-z0-9._-]*) echo "bad name: $n"; exit 1 ;; esac; done
+          if [ "$MODE" = "publish" ] && [ "$APPROVED" = "true" ]; then
+            python -I tools/publish_all.py publish $NAMES --approved
+          elif [ "$MODE" = "preview" ]; then
+            python -I tools/publish_all.py preview $NAMES
+          else
+            echo "publish needs approved=true"; exit 1
+          fi
+      - name: Save what was published
+        if: ${{ always() && inputs.mode == 'publish' }}
+        run: |
+          git add video/done*/*/published.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Published: $NAMES"
+            git pull -q --rebase && git push -q
+          fi
+        env:
+          NAMES: ${{ inputs.names }}

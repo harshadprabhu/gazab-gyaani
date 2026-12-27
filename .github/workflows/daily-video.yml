@@ -98,6 +98,20 @@ jobs:
           GG_YT_CLIENT_SECRET: ${{ secrets.GG_YT_CLIENT_SECRET }}
           GG_YT_REFRESH_TOKEN: ${{ secrets.GG_YT_REFRESH_TOKEN }}
         run: python -I tools/daily_upload.py out "${{ steps.pick.outputs.next }}"
+      - name: Keep a copy for Instagram and Facebook
+        if: steps.pick.outputs.next != '' && inputs.dry_run != true
+        run: |
+          # Instagram and Facebook fetch the file from this public branch once Harshad says yes.
+          NAME=$(basename "${{ steps.pick.outputs.next }}")
+          SRC=out/video.mp4
+          if [ "$(stat -c %s $SRC)" -gt 90000000 ]; then
+            ffmpeg -loglevel error -y -i $SRC -c:v libx264 -preset medium -crf 28 -maxrate 2500k -bufsize 5000k -c:a aac -b:a 128k out/ready.mp4 && SRC=out/ready.mp4
+          fi
+          if [ "$(stat -c %s $SRC)" -gt 95000000 ]; then echo "::warning::Copy is over 95 MB, so Instagram and Facebook can't fetch it"; exit 0; fi
+          rm -rf ready && git clone -q --depth 1 --branch ready-videos "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ready 2>/dev/null || (mkdir ready && cd ready && git init -q && git checkout -q -b ready-videos)
+          mkdir -p ready/ready && cp $SRC "ready/ready/$NAME.mp4"
+          cd ready && git add -A && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Ready: $NAME"
+          git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:ready-videos
       - name: Move it to done and save
         if: steps.pick.outputs.next != '' && inputs.dry_run != true
         run: |

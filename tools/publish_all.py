@@ -1,0 +1,144 @@
+#!/usr/bin/env python3
+"""Publish finished Gazab Gyaani videos on all three: YouTube (private -> public), Instagram, Facebook Page.
+
+Runs in GitHub Actions only after Harshad has said yes to this exact set of videos and captions.
+
+usage:
+  publish_all.py preview NAME [NAME ...]
+      Prints the captions each platform would get. Changes nothing.
+  publish_all.py publish NAME [NAME ...] --approved
+      For each video: makes the YouTube upload public (adding links to Instagram and Facebook),
+      posts it on Instagram, and posts it on the Facebook Page. Refuses without --approved.
+
+NAME is a folder in video/done/ or video/done_long/ (it holds script.json and uploaded.json).
+The video file itself is read from the ready-videos branch: ready/NAME.mp4 (checked out into ready/).
+Writes video/done*/NAME/published.json with the links, so a video is never posted twice.
+"""
+import json, os, sys, urllib.parse, urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import igpost  # noqa: E402
+
+YT_LINK = "youtube.com/@gazabgyani"
+IG_LINK = "instagram.com/gazab_gyaani"
+FB_LINK = "facebook.com/1595789770277742"
+REPO = os.environ.get("GITHUB_REPOSITORY", "harshadprabhu/gazab-gyaani")
+
+
+def folder(name):
+    for d in ("video/done", "video/done_long"):
+        p = os.path.join(d, name)
+        if os.path.isdir(p):
+            return p
+    raise SystemExit(f"No finished video called {name}")
+
+
+def credits(s, with_urls):
+    lines = []
+    if s.get("sources"):
+        if with_urls:
+            lines.append("Sources:\n" + "\n".join(f"- {x['name']}: {x['url']}" for x in s["sources"]))
+        else:
+            lines.append("Sources: " + ", ".join(x["name"] for x in s["sources"]))
+    if s.get("images"):
+        lines.append("Images: " + "; ".join(f"{x['credit']} ({x['license']})" for x in s["images"]))
+    if s.get("clips"):
+        srcs = " and ".join(sorted({c.get("source", "pexels").capitalize() for c in s["clips"]}))
+        lines.append("Video clips: " + srcs)
+    return "\n\n".join(lines)
+
+
+def tags(s, keep_shorts):
+    return " ".join(t for t in s["post"].get("hashtags", []) if keep_shorts or t.lower() != "#shorts")
+
+
+def captions(s):
+    d = s["post"]["description"].strip()
+    ig = f"{d}\n\n{credits(s, False)}\n\nYouTube par aur videos: {YT_LINK}\nFacebook: Gazab Gyani\n\n{tags(s, False)}"
+    fb = (f"{d}\n\n{credits(s, False)}\n\nYouTube: https://{YT_LINK}\nInstagram: https://{IG_LINK}"
+          f"\n\n{tags(s, False)}")
+    yt = (f"{d}\n\n{credits(s, True)}\n\nInstagram: https://{IG_LINK}\nFacebook: https://{FB_LINK}"
+          f"\n\n{tags(s, True)}")
+    return {"youtube_title": s["post"]["title"][:100], "youtube_description": yt[:4900],
+            "instagram": ig[:2200], "facebook": fb}
+
+
+def yt_token():
+    data = urllib.parse.urlencode({
+        "client_id": os.environ["GG_YT_CLIENT_ID"], "client_secret": os.environ["GG_YT_CLIENT_SECRET"],
+        "refresh_token": os.environ["GG_YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+    with urllib.request.urlopen("https://oauth2.googleapis.com/token", data, timeout=30) as r:
+        return json.load(r)["access_token"]
+
+
+def yt_public(video_id, s, cap):
+    at = yt_token()
+    p = s["post"]
+    body = {"id": video_id,
+            "snippet": {"title": cap["youtube_title"], "description": cap["youtube_description"],
+                        "tags": [t.lstrip("#") for t in p.get("hashtags", [])], "categoryId": "27",
+                        "defaultLanguage": "hi", "defaultAudioLanguage": "hi"},
+            "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
+    rq = urllib.request.Request("https://www.googleapis.com/youtube/v3/videos?part=snippet,status",
+                                data=json.dumps(body).encode(), method="PUT",
+                                headers={"Authorization": f"Bearer {at}", "Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(rq, timeout=60) as r:
+            v = json.load(r)
+    except urllib.error.HTTPError as e:
+        return {"ok": False, "error": f"HTTP {e.code} {e.read().decode()[:300]}"}
+    return {"ok": True, "privacy": v.get("status", {}).get("privacyStatus"),
+            "url": f"https://youtu.be/{video_id}"}
+
+
+def main(argv):
+    flags = [a for a in argv if a.startswith("--")]
+    args = [a for a in argv if not a.startswith("--")]
+    if len(args) < 2 or args[0] not in ("preview", "publish"):
+        raise SystemExit(__doc__)
+    mode, names = args[0], args[1:]
+    if mode == "publish" and "--approved" not in flags:
+        raise SystemExit("Refusing to publish without --approved (Harshad's yes to this exact set)")
+    results = {}
+    for name in names:
+        f = folder(name)
+        s = json.load(open(os.path.join(f, "script.json"), encoding="utf-8"))
+        cap = captions(s)
+        if mode == "preview":
+            results[name] = cap
+            continue
+        pj = os.path.join(f, "published.json")
+        done = json.load(open(pj)) if os.path.exists(pj) else {}
+        if all((done.get(k) or {}).get("ok") for k in ("youtube", "instagram", "facebook")):
+            results[name] = {"skipped": "already published on all three"}
+            continue
+        up = json.load(open(os.path.join(f, "uploaded.json")))
+        video = os.path.join("ready", "ready", f"{name}.mp4")
+        os.environ["GG_VIDEO_URL"] = f"https://raw.githubusercontent.com/{REPO}/ready-videos/ready/{name}.mp4"
+        out = dict(done)
+        if not (done.get("youtube") or {}).get("ok"):
+            out["youtube"] = yt_public(up["video_id"], s, cap)
+        tmp = os.path.join(os.environ.get("RUNNER_TEMP", "/tmp"), f"{name}-cap.txt")
+        for key in ("instagram", "facebook"):
+            if (done.get(key) or {}).get("ok"):
+                continue
+            try:
+                open(tmp, "w", encoding="utf-8").write(cap[key])
+                if key == "instagram":
+                    cid = igpost.upload(video, tmp)
+                    pub = igpost.call("POST", f"{igpost.IG_ID}/media_publish", {"creation_id": cid})
+                    info = igpost.call("GET", pub["id"], {"fields": "permalink"})
+                    out[key] = {"ok": True, "url": info.get("permalink")}
+                else:
+                    r = igpost.fb_reel(video, tmp)
+                    out[key] = {"ok": True, "url": r.get("url"), "kind": r.get("kind")}
+            except SystemExit as e:
+                out[key] = {"ok": False, "error": str(e)[:300]}
+        results[name] = out
+        if any(v.get("ok") for v in out.values()):
+            json.dump(out, open(pj, "w"), indent=1)
+    print(json.dumps(results, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])
