@@ -1,0 +1,192 @@
+{
+ "slug": "heart-beats-100000-a-day",
+ "topic": "The heart beats about 100,000 times a day, pumps about 5.7 litres a minute and more than 2.6 billion beats in a lifetime",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   60,
+   10,
+   20
+  ],
+  "bg_bottom": [
+   14,
+   2,
+   5
+  ],
+  "accent": [
+   255,
+   90,
+   110
+  ],
+  "accent2": [
+   255,
+   200,
+   90
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Cleveland Clinic: Facts about the heart",
+   "url": "https://health.clevelandclinic.org/facts-about-the-heart"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? आपका दिल एक दिन में करीब एक लाख बार धड़कता है!",
+   "cap": [
+    "Did you know?",
+    "Your heart beats about",
+    "100,000 TIMES a day!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 100000,
+    "top": "YOUR HEART BEATS",
+    "label": "TIMES A DAY",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "heartbeat monitor"
+   }
+  },
+  {
+   "hi": "और ये बिना रुके, बिना छुट्टी लिए, हर रोज़ काम करता है।",
+   "cap": [
+    "And it works every single day,",
+    "with NO holiday!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "people walking city",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO HOLIDAYS!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "हर मिनट, आपका दिल करीब पौने छह लीटर खून पंप करता है।",
+   "cap": [
+    "Every minute, your heart pumps",
+    "about 5.7 LITRES of blood."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "5.7 L",
+    "top": "BLOOD PUMPED",
+    "label": "EVERY MINUTE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "running jogging"
+   }
+  },
+  {
+   "hi": "पूरी ज़िंदगी में, ये दो सौ साठ करोड़ से भी ज़्यादा बार धड़कता है।",
+   "cap": [
+    "In a lifetime, it beats",
+    "more than 2.6 BILLION times!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2.6 BILLION",
+    "top": "IN A LIFETIME",
+    "label": "HEARTBEATS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "old couple walking"
+   }
+  },
+  {
+   "hi": "और बड़ों का दिल, दोनों हाथ जोड़ने जितना बड़ा होता है।",
+   "cap": [
+    "And an adult heart is about the size",
+    "of two hands clasped together."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "hands clasped",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TWO HANDS BIG",
+    "title_at": 0.4
+   }
+  },
+  {
+   "hi": "तो आज अपने दिल को थैंक यू बोलिए, बेचारा कितना काम करता है!",
+   "cap": [
+    "So say thank you to your heart today.",
+    "It works SO hard!"
+   ],
+   "scene": {
+    "type": "icons",
+    "icon": "heart",
+    "count": 1,
+    "r": 200,
+    "y": 820,
+    "highlight": [
+     0
+    ],
+    "highlight_at": 0.05,
+    "labels": [
+     "THANK YOU!"
+    ],
+    "clip_query": "smiling people",
+    "clip_dim": 0.35
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "heart shape"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.6,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "1 LAKH BEATS",
+    "size": 160,
+    "color": "accent"
+   },
+   {
+    "text": "EVERY DAY!",
+    "size": 150
+   }
+  ]
+ },
+ "post": {
+  "title": "Aapka dil roz 1 lakh baar dhadakta hai! ❤️ #Shorts",
+  "description": "Aapka dil ek din mein kareeb 1 lakh baar dhadakta hai aur har minute kareeb 5.7 litre khoon pump karta hai. Puri zindagi mein 260 crore se zyada baar!",
+  "hashtags": [
+   "#Heart",
+   "#HumanBody",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

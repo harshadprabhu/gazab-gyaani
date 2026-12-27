@@ -17,7 +17,8 @@ fi
 WORK="$(mktemp -d)"; trap 'rm -rf "$WORK"' EXIT
 python3 "$D/engine/check_script.py" "$SCRIPT" "$IMGS"
 export CLIPS_DIR="${CLIPS_DIR:-$WORK/clips}"
-python3 "$D/engine/fetch_clips.py" "$SCRIPT" "$CLIPS_DIR"
+python3 "$D/engine/fetch_clips.py" "$SRC/script.json" "$CLIPS_DIR" "$WORK/script.json" "$D/used_clips.txt"
+SCRIPT="$WORK/script.json"
 python3 "$D/engine/voice.py" "$MODEL" "$SCRIPT" "$WORK/voice.wav"
 TOTAL=$(python3 -c "import json,sys;b=json.load(open(sys.argv[1]));print(round(b[-1][1]+0.3+1.4,2))" "$WORK/voice.wav.bounds.json")
 python3 "$D/engine/music.py" "$WORK/music.wav" "$TOTAL"
@@ -39,4 +40,5 @@ DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUT/video.mp4
 python3 -c "import sys; d,t=float(sys.argv[1]),float(sys.argv[2]); sys.exit(0 if abs(d-t)<0.3 else 'STOP: video is %.2fs, expected %.2fs' % (d,t))" "$DUR" "$TOTAL"
 TOTAL=$TOTAL python3 "$D/engine/render.py" "$SCRIPT" "$IMGS" "$FONTS" "$WORK/voice.wav.bounds.json" "$WORK/x.mp4" "$OUT/cover.jpg"
 python3 "$D/engine/post_text.py" "$SCRIPT" > "$OUT/post.txt"
+cp "$SCRIPT" "$OUT/script.resolved.json"
 echo "DONE $OUT/video.mp4 ($(du -h "$OUT/video.mp4" | cut -f1), ${TOTAL}s)"

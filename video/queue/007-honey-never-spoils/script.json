@@ -1,0 +1,199 @@
+{
+ "slug": "honey-never-spoils",
+ "topic": "Sealed honey almost never spoils: low water, acidic (pH about 3 to 4.5), and hydrogen peroxide from a bee enzyme",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   60,
+   38,
+   6
+  ],
+  "bg_bottom": [
+   16,
+   9,
+   2
+  ],
+  "accent": [
+   255,
+   190,
+   40
+  ],
+  "accent2": [
+   255,
+   120,
+   60
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Smithsonian Magazine: The science behind honey's eternal shelf life",
+   "url": "https://www.smithsonianmag.com/science-nature/the-science-behind-honey-s-eternal-shelf-life-1218690/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? शहद को ठीक से बंद रखा जाए, तो वो लगभग कभी ख़राब नहीं होता!",
+   "cap": [
+    "Did you know?",
+    "HONEY, kept sealed,",
+    "almost never goes bad!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "honey dripping",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NEVER SPOILS?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "पहला राज़: शहद में पानी बहुत कम होता है, इसलिए कीटाणु उसमें ज़िंदा नहीं रह पाते।",
+   "cap": [
+    "Secret one: honey has very little WATER,",
+    "so germs can't survive in it."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "honey jar",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SECRET 1: LOW WATER",
+    "title_at": 0.1
+   }
+  },
+  {
+   "hi": "दूसरा राज़: शहद एसिडिक होता है, यानी थोड़ा खट्टा।",
+   "cap": [
+    "Secret two: honey is ACIDIC."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "honeycomb close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SECRET 2: ACIDIC",
+    "title_at": 0.1
+   }
+  },
+  {
+   "hi": "तीसरा राज़: मधुमक्खियों का एक एंज़ाइम, शहद में हाइड्रोजन पेरॉक्साइड बनाने में मदद करता है, जो कीटाणुओं से लड़ता है।",
+   "cap": [
+    "Secret three: an enzyme from the bees",
+    "helps make HYDROGEN PEROXIDE,",
+    "which fights germs."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bees honeycomb",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SECRET 3: BEE POWER",
+    "title_at": 0.1
+   }
+  },
+  {
+   "hi": "लेकिन ध्यान रहे, अगर शहद में पानी या नमी चली जाए, तो वो ख़राब हो सकता है।",
+   "cap": [
+    "But careful: if water or moisture gets in,",
+    "honey CAN spoil."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "pouring honey spoon",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "KEEP IT DRY!",
+    "title_at": 0.4
+   }
+  },
+  {
+   "hi": "तो शहद का डिब्बा हमेशा अच्छे से बंद रखिए!",
+   "cap": [
+    "So always keep the honey jar",
+    "tightly CLOSED!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "CLOSE",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "THE JAR!",
+      "size": "big",
+      "color": "white",
+      "at": 0.4,
+      "dy": 220
+     }
+    ],
+    "clip_query": "honey jar lid"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "honey bee flower"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "HONEY ALMOST",
+    "size": 150
+   },
+   {
+    "text": "NEVER SPOILS!",
+    "size": 160,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Shahad kabhi kharab nahi hota! 🍯 #Shorts",
+  "description": "Band rakha shahad lagbhag kabhi kharab nahi hota. Isme paani kam hota hai, ye acidic hota hai, aur madhumakkhi ka enzyme hydrogen peroxide banane mein madad karta hai.",
+  "hashtags": [
+   "#Honey",
+   "#Food",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "slug": "koala-sleeps-22-hours",
+ "topic": "Koalas may sleep 18 to 22 hours a day because eucalyptus leaves are toxic, hard to digest and give little energy",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   24,
+   44,
+   30
+  ],
+  "bg_bottom": [
+   5,
+   12,
+   8
+  ],
+  "accent": [
+   140,
+   220,
+   140
+  ],
+  "accent2": [
+   255,
+   200,
+   90
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "National Geographic: Koala",
+   "url": "https://www.nationalgeographic.com/animals/mammals/k/koala/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? कोआला दिन में बाईस घंटे तक सो सकता है!",
+   "cap": [
+    "Did you know?",
+    "A KOALA can sleep",
+    "up to 22 HOURS a day!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "koala sleeping",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "22 HOURS OF SLEEP?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "कोआला ऑस्ट्रेलिया में, पेड़ों पर रहता है।",
+   "cap": [
+    "Koalas live in Australia,",
+    "up in the TREES."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "koala tree",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TREE LIFE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये यूकेलिप्टस की पत्तियाँ खाता है, जो ज़हरीली होती हैं, और इन्हें पचाने में बहुत मेहनत लगती है।",
+   "cap": [
+    "They eat EUCALYPTUS leaves,",
+    "which are toxic and hard to digest."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "koala eating eucalyptus",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TOXIC SNACK",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इन पत्तियों से कोआला को बहुत कम ताक़त मिलती है।",
+   "cap": [
+    "These leaves give them",
+    "very little ENERGY."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "koala",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LOW BATTERY",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसीलिए कोआला दिन में अठारह से बाईस घंटे तक सोता रहता है!",
+   "cap": [
+    "That's why koalas sleep",
+    "18 to 22 HOURS a day!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "18-22",
+    "top": "KOALA SLEEP PER DAY",
+    "label": "HOURS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "sleepy koala"
+   }
+  },
+  {
+   "hi": "मतलब, कोआला की ज़िंदगी: खाओ, सो जाओ, और फिर से सो जाओ!",
+   "cap": [
+    "Koala life: eat, sleep,",
+    "and SLEEP again!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "EAT.",
+      "size": "big",
+      "color": "white",
+      "at": 0.05
+     },
+     {
+      "text": "SLEEP.",
+      "size": "big",
+      "color": "accent",
+      "at": 0.35,
+      "dy": 160
+     },
+     {
+      "text": "REPEAT.",
+      "size": "big",
+      "color": "white",
+      "at": 0.65,
+      "dy": 320
+     }
+    ],
+    "clip_query": "koala resting"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "koala"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "KOALAS SLEEP",
+    "size": 150
+   },
+   {
+    "text": "22 HOURS A DAY!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Koala din mein 22 ghante sota hai! 🐨 #Shorts",
+  "description": "Koala eucalyptus ki pattiyan khata hai jinse use bahut kam taakat milti hai. Isliye wo din mein 18 se 22 ghante tak sota hai!",
+  "hashtags": [
+   "#Koala",
+   "#Animals",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

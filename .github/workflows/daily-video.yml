@@ -14,6 +14,10 @@ on:
         description: "Only make the video (no upload, queue unchanged)"
         type: boolean
         default: true
+      folder:
+        description: "Dry run only: queue folder name to make instead of the next one"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -32,6 +36,7 @@ jobs:
         id: pick
         run: |
           NEXT=$(find video/queue -mindepth 1 -maxdepth 1 -type d | sort | head -1)
+          if [ "${{ inputs.dry_run }}" = "true" ] && [ -n "${{ inputs.folder }}" ] && [ -d "video/queue/${{ inputs.folder }}" ]; then NEXT="video/queue/${{ inputs.folder }}"; fi
           if [ -z "$NEXT" ]; then echo "::warning::The video queue is empty. Add scripts to video/queue/."; echo "next=" >> "$GITHUB_OUTPUT"; exit 0; fi
           echo "next=$NEXT" >> "$GITHUB_OUTPUT"; echo "Next: $NEXT"
           echo "left=$(find video/queue -mindepth 1 -maxdepth 1 -type d | wc -l)" >> "$GITHUB_OUTPUT"
@@ -51,8 +56,18 @@ jobs:
           path: ~/.cache/gg
           key: supertonic3-int8-2026-05-11
       - name: Make the video
+        id: make
         if: steps.pick.outputs.next != ''
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: bash video/make.sh "${{ steps.pick.outputs.next }}" out
+      - name: Set a failed script aside so the next one runs
+        if: failure() && steps.make.outcome == 'failure' && inputs.dry_run != true
+        run: |
+          NAME=$(basename "${{ steps.pick.outputs.next }}")
+          mkdir -p video/failed && git mv "${{ steps.pick.outputs.next }}" "video/failed/$NAME"
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Daily video: $NAME failed, set aside"
+          git push
       - name: Keep the dry-run video for 2 days
         if: steps.pick.outputs.next != '' && inputs.dry_run == true
         uses: actions/upload-artifact@v4
@@ -84,7 +99,8 @@ jobs:
           r = json.load(open("out/upload.json")); r["uploaded_at_utc"] = datetime.datetime.utcnow().isoformat(timespec="minutes")
           json.dump(r, open(sys.argv[1] + "/uploaded.json", "w"), indent=1)
           PY
-          git add video/done
+          python3 -c "import json;print('\n'.join(str(c['id']) for c in json.load(open('out/script.resolved.json')).get('clips',[])))" >> video/used_clips.txt
+          git add video/done video/used_clips.txt
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Daily video: $NAME uploaded as private"
           git push
           echo "Videos left in the queue: $(( ${{ steps.pick.outputs.left }} - 1 ))"

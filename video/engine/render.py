@@ -286,7 +286,7 @@ def scene(k, t, dur, gt):
         shown = v if isinstance(v, str) else int(round(v * eout(t / dd)))
         d = ImageDraw.Draw(c)
         if sc.get("top"): text(d, (W / 2, y - 230), sc["top"], fit(sc["top"], F_SUB, W - 100), (230, 230, 240))
-        text(d, (W / 2, y), f"{shown}{sc.get('suffix', '')}", F_NUM, col(sc.get("color"), ACC))
+        ns = f"{shown}{sc.get('suffix', '')}"; text(d, (W / 2, y), ns, fit(ns, F_NUM, W - 90), col(sc.get("color"), ACC))
         if sc.get("label"): text(d, (W / 2, y + 210), sc["label"], fit(sc["label"], F_SUB, W - 100), (230, 230, 240))
         for i, ln in enumerate(sc.get("after", [])):
             stext(c, ln["text"], F_BIG if ln.get("big") else F_SUB, W / 2, y + 380 + i * 130, (t - ln.get("at", 0.5) * dur) / 0.4, col(ln.get("color")))

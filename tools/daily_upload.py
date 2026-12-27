@@ -23,12 +23,14 @@ def token():
 
 def main():
     out, q = sys.argv[1], sys.argv[2]
-    s = json.load(open(os.path.join(q, "script.json"))); p = s["post"]
+    rs = os.path.join(out, "script.resolved.json")
+    s = json.load(open(rs if os.path.exists(rs) else os.path.join(q, "script.json"))); p = s["post"]
     desc = p["description"] + "\n\nSources:\n" + "\n".join(f"- {x['name']}: {x['url']}" for x in s["sources"])
     if s.get("images"):
         desc += "\n\nImage credits:\n" + "\n".join(f"- {x['credit']} ({x['license']})" for x in s["images"])
     if s.get("clips"):
-        desc += "\n\nVideo clips: Pexels (free license)"
+        makers = sorted({c.get("by") for c in s["clips"] if c.get("by")})
+        desc += "\n\nVideo clips: Pexels" + (" (" + ", ".join(makers) + ")" if makers else "")
     desc += "\n\n" + " ".join(p.get("hashtags", []))
     meta = {"snippet": {"title": p["title"][:100], "description": desc[:4900],
                         "tags": [t.lstrip("#") for t in p.get("hashtags", [])], "categoryId": "27",
