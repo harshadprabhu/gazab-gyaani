@@ -93,5 +93,9 @@ for ln in s["lines"]:
         if not ok:
             print("clip", c, "could not be downloaded; using graphics"); sc.pop("clip")
 s["clips"] = [c for cid, c in clips.items() if any(cid_of(l.get("scene", {}).get("clip")) == cid for l in s["lines"] if l.get("scene", {}).get("clip") is not None)]
+# the on-screen credit names where this video's clips really came from
+if s.get("credit_line", "").startswith("Videos:"):
+    srcs = sorted({c.get("source", "pexels").capitalize() for c in s["clips"]})
+    s["credit_line"] = ("Videos: " + " & ".join(srcs) + " (free license)") if srcs else ""
 json.dump(s, open(dst, "w"), ensure_ascii=False, indent=1)
 print("clips in video:", len(s["clips"]))

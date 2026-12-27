@@ -30,7 +30,7 @@ def end(q=None, cid=None):
 def save(folder, slug, topic, theme, sources, lines, cover, post, clips=()):
     s = {"slug": slug, "topic": topic, "voice": VOICE, "style": "real-clips", "caption_y": 1600,
          "theme": dict(zip(["bg_top", "bg_bottom", "accent", "accent2"], theme)),
-         "credit_line": "Videos: Pexels (free license)", "images": [],
+         "credit_line": "Videos: free stock clips (free license)", "images": [],
          "clips": [{"id": i, "source": "pexels", "url": P + u} for i, u in clips],
          "sources": [{"name": n, "url": u} for n, u in sources],
          "lines": [{"hi": h, "cap": c, "scene": sc} for h, c, sc in lines] + [{"hi": END_HI, "cap": END_CAP, "scene": cover.pop("end_scene")}],
