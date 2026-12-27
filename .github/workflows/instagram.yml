@@ -58,7 +58,11 @@ jobs:
           VIDEO: ${{ inputs.video }}
           CAPTION: ${{ inputs.caption }}
           APPROVED: ${{ inputs.approved }}
+          MEDIA_REF: ${{ inputs.media_ref }}
         run: |
+          if [ -n "$MEDIA_REF" ] && [ -n "$VIDEO" ]; then
+            export GG_VIDEO_URL="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${MEDIA_REF}/${VIDEO}"
+          fi
           case "$ACTION" in
             check) python -I tools/igpost.py check ;;
             perms) python -I tools/igpost.py perms ;;

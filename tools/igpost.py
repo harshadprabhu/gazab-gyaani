@@ -160,12 +160,18 @@ def upload(video, caption_file):
     if not os.path.exists(video):
         raise SystemExit(f"no video at {video}")
     caption = open(caption_file, encoding="utf-8").read().strip()[:2200]
-    c = call("POST", f"{IG_ID}/media", {"media_type": "REELS", "upload_type": "resumable",
-                                          "caption": caption, "share_to_feed": "true"})
-    cid = c["id"]
-    size = os.path.getsize(video)
-    call("POST", cid, raw=open(video, "rb").read(), base=RUPLOAD,
-         headers={"Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(size)})
+    public_url = os.environ.get("GG_VIDEO_URL", "").strip()
+    if public_url:  # Instagram fetches the file itself from this public address
+        c = call("POST", f"{IG_ID}/media", {"media_type": "REELS", "video_url": public_url,
+                                              "caption": caption, "share_to_feed": "true"})
+        cid = c["id"]
+    else:
+        c = call("POST", f"{IG_ID}/media", {"media_type": "REELS", "upload_type": "resumable",
+                                              "caption": caption, "share_to_feed": "true"})
+        cid = c["id"]
+        size = os.path.getsize(video)
+        call("POST", cid, raw=open(video, "rb").read(), base=RUPLOAD,
+             headers={"Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(size)})
     for _ in range(20):  # Meta suggests about one check a minute
         st = call("GET", cid, {"fields": "status_code,status"})
         if st.get("status_code") == "FINISHED":
