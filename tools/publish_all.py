@@ -58,7 +58,7 @@ def credits(s, with_urls):
 
 def tags(s, keep_shorts, social=False):
     p = (s.get("post_hi") or s["post"]) if social else s["post"]
-    return " ".join(t for t in p.get("hashtags", []) if keep_shorts or t.lower() != "#shorts")
+    return " ".join(t for t in p.get("hashtags", []) if t.lower() != "#hindifacts" and (keep_shorts or t.lower() != "#shorts"))
 
 
 def captions(s):
