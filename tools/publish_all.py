@@ -109,7 +109,7 @@ def main(argv):
             continue
         pj = os.path.join(f, "published.json")
         done = json.load(open(pj)) if os.path.exists(pj) else {}
-        if all((done.get(k) or {}).get("ok") for k in ("youtube", "instagram", "facebook")):
+        if done.get("closed") or all((done.get(k) or {}).get("ok") for k in ("youtube", "instagram", "facebook")):
             results[name] = {"skipped": "already published on all three"}
             continue
         up = json.load(open(os.path.join(f, "uploaded.json")))
