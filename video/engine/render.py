@@ -390,9 +390,13 @@ def caption(c, gt):
             x += F_CAP.getlength(w_ + " ")
 
 CREDIT = S.get("credit_line", "")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from watermark import strip as _wm_strip
+WATERMARK = _wm_strip(f"{FONTS}/Poppins-SemiBold.ttf")
+WM_XY = ((W - WATERMARK.width) // 2, 110 - WATERMARK.height // 2)
 def finish(c, gt):
     d = ImageDraw.Draw(c)
-    d.text((W / 2, 110), "GAZAB GYAANI", font=F_SMALL, fill=ACC + (200,), anchor="mm")
+    c.alpha_composite(WATERMARK, WM_XY)  # handles: YouTube, Instagram, Facebook
     if ANIM:
         d.rectangle((0, 0, W, 10), fill=(255, 255, 255, 40)); d.rectangle((0, 0, int(W * min(1, gt / TOTAL)), 10), fill=ACC + (230,))
     if CREDIT: d.text((W / 2, H - 70), CREDIT, font=fit(CREDIT, F_TINY, W - 80), fill=(255, 255, 255, 150), anchor="mm")
