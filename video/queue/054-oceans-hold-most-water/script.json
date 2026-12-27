@@ -1,0 +1,198 @@
+{
+ "slug": "oceans-hold-most-water",
+ "topic": "The oceans hold about 96.5% of all Earth's water; of the fresh water, over 68% is locked in ice and glaciers and about 30% is underground, leaving very little in lakes and rivers",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   10,
+   30,
+   54
+  ],
+  "bg_bottom": [
+   2,
+   6,
+   12
+  ],
+  "accent": [
+   120,
+   200,
+   255
+  ],
+  "accent2": [
+   200,
+   240,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "U.S. Geological Survey, Water Science School: How much water is there on Earth?",
+   "url": "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? धरती का लगभग सारा पानी, पीने लायक नहीं है!",
+   "cap": [
+    "Did you know?",
+    "Almost ALL of Earth's water",
+    "is NOT drinkable!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ocean waves",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SO MUCH WATER...",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "धरती के कुल पानी का, करीब साढ़े छियानवे प्रतिशत, समुद्रों में है, यानी खारा।",
+   "cap": [
+    "About 96.5% of all Earth's water",
+    "is in the OCEANS, salty."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "96.5%",
+    "top": "IN THE OCEANS",
+    "label": "SALTY WATER",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "sea aerial"
+   }
+  },
+  {
+   "hi": "और जो मीठा पानी है, उसका भी, अड़सठ प्रतिशत से ज़्यादा, बर्फ़ और ग्लेशियर में जमा है।",
+   "cap": [
+    "And of the FRESH water, over 68%",
+    "is frozen in ICE and GLACIERS."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "68%",
+    "top": "FRESH WATER FROZEN",
+    "label": "ICE & GLACIERS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "glacier ice",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "करीब तीस प्रतिशत, ज़मीन के नीचे है।",
+   "cap": [
+    "About 30%",
+    "is UNDERGROUND."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "30%",
+    "top": "FRESH WATER",
+    "label": "UNDERGROUND",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "water well"
+   }
+  },
+  {
+   "hi": "झीलों और नदियों में, बस बहुत थोड़ा सा हिस्सा बचता है!",
+   "cap": [
+    "Lakes and rivers hold",
+    "just a TINY bit!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "river",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "JUST A TINY BIT",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसलिए, नल खुला मत छोड़ो, हर बूँद क़ीमती है!",
+   "cap": [
+    "So don't leave the tap running,",
+    "EVERY DROP counts!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "CLOSE THE TAP!",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "SAVE WATER",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "water tap drop"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "water drop"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "MOST OF EARTH'S",
+    "size": 140
+   },
+   {
+    "text": "WATER IS SALTY!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Dharti ka zyada tar paani peene layak nahi! 🌊 #Shorts",
+  "description": "Dharti ka kareeb 96.5% paani samudron mein hai. Meethe paani ka bhi 68% se zyada barf mein jama hai. Nadiyon aur jheelon mein bas thoda sa!",
+  "hashtags": [
+   "#Water",
+   "#Earth",
+   "#SaveWater",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

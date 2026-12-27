@@ -1,0 +1,210 @@
+{
+ "slug": "glass-is-not-liquid",
+ "topic": "Glass is an amorphous solid, not a slowly flowing liquid; old windows are thicker at the bottom because panes were uneven and installed thick side down; flow would take longer than the universe has existed",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   20,
+   34,
+   44
+  ],
+  "bg_bottom": [
+   4,
+   7,
+   10
+  ],
+  "accent": [
+   180,
+   230,
+   255
+  ],
+  "accent2": [
+   255,
+   200,
+   120
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Scientific American: Fact or fiction, glass is a (supercooled) liquid",
+   "url": "https://www.scientificamerican.com/article/fact-fiction-glass-liquid/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "आपने सुना होगा, कि काँच असल में, धीरे धीरे बहने वाला तरल है। ये ग़लत है!",
+   "cap": [
+    "You may have heard glass is a slow liquid.",
+    "That's a MYTH!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "glass window",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MYTH BUSTED!",
+    "title_at": 0.4
+   }
+  },
+  {
+   "hi": "कहते हैं, पुराने चर्च की खिड़कियों का काँच, नीचे से मोटा है, क्योंकि वो बहकर नीचे आ गया।",
+   "cap": [
+    "People say old church windows are thicker at the bottom",
+    "because the glass FLOWED down."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "stained glass church window",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "OLD WINDOWS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "असल वजह: पुराने ज़माने में काँच एक जैसा मोटा नहीं बनता था, और लोग मोटी तरफ़ नीचे लगाते थे।",
+   "cap": [
+    "Truth: old panes were UNEVEN,",
+    "and builders put the THICK side down."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "glass making",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THICK SIDE DOWN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "काँच एक ख़ास तरह का ठोस है, जिसे अमॉर्फ़स सॉलिड कहते हैं।",
+   "cap": [
+    "Glass is a special kind of solid:",
+    "an AMORPHOUS SOLID."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "AMORPHOUS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "SOLID",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "glass texture"
+   }
+  },
+  {
+   "hi": "एक हिसाब के मुताबिक़, खिड़की का काँच बहने में, ब्रह्मांड की उम्र से भी ज़्यादा वक़्त लेगा!",
+   "cap": [
+    "One model says window glass would need longer",
+    "than the AGE OF THE UNIVERSE to flow!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "galaxy universe",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LONGER THAN THE UNIVERSE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो काँच के गिलास से पानी पियो, वो बहकर भागेगा नहीं!",
+   "cap": [
+    "So drink from your glass in peace,",
+    "it's NOT going anywhere!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "YOUR GLASS",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "WON'T MELT!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "drinking glass water"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "glass"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "GLASS IS NOT",
+    "size": 160
+   },
+   {
+    "text": "A LIQUID!",
+    "size": 180,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Kaanch behta nahi hai! Myth busted 🪟 #Shorts",
+  "description": "Purani khidkiyon ka kaanch neeche se mota isliye hai kyunki tab kaanch ek jaisa nahi banta tha, aur mota hissa neeche lagaya jaata tha. Kaanch ek amorphous solid hai!",
+  "hashtags": [
+   "#Glass",
+   "#Myth",
+   "#Science",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

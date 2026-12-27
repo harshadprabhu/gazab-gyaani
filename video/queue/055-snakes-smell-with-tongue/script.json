@@ -1,0 +1,211 @@
+{
+ "slug": "snakes-smell-with-tongue",
+ "topic": "Snakes flick their tongues to collect chemical information and touch it to the Jacobson's organ in the mouth; they have no external ears but have inner ears and sense vibrations through the jaw",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   20,
+   34,
+   14
+  ],
+  "bg_bottom": [
+   4,
+   7,
+   3
+  ],
+  "accent": [
+   190,
+   240,
+   120
+  ],
+  "accent2": [
+   255,
+   200,
+   120
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Smithsonian's National Zoo: Do snakes have ears? And other sensational serpent questions",
+   "url": "https://nationalzoo.si.edu/animals/news/do-snakes-have-ears-and-other-sensational-serpent-questions"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? साँप अपनी जीभ से सूँघता है!",
+   "cap": [
+    "Did you know?",
+    "SNAKES smell",
+    "with their TONGUE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "snake tongue",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TONGUE NOSE?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "साँप बार बार जीभ बाहर निकालता है, ये उसका तरीका है हवा से जानकारी इकट्ठा करने का।",
+   "cap": [
+    "A snake flicks its tongue to collect",
+    "CHEMICAL clues from the air."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "snake close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FLICK FLICK",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "फिर वो जीभ को, मुँह के अंदर एक ख़ास अंग से छूता है, जिसे जैकबसन ऑर्गन कहते हैं।",
+   "cap": [
+    "Then it touches the tongue to a special part",
+    "in its mouth: the JACOBSON'S ORGAN."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "JACOBSON'S",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "ORGAN",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "snake head"
+   }
+  },
+  {
+   "hi": "इससे उसे पता चलता है, कि आस पास खाना है या नहीं।",
+   "cap": [
+    "That tells it whether",
+    "FOOD is nearby."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "snake hunting",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FOOD NEARBY?",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और साँप के बाहर कान नहीं होते, लेकिन वो जबड़े से कंपन महसूस करता है।",
+   "cap": [
+    "Snakes have NO outer ears,",
+    "but feel VIBRATIONS through the jaw."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "snake on ground",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO EARS!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब साँप आपकी आवाज़ कम, और आपके क़दमों की धमक ज़्यादा महसूस करता है!",
+   "cap": [
+    "So a snake feels your FOOTSTEPS",
+    "more than it hears your voice!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "DON'T SHOUT,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "IT FEELS IT!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "cobra"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "snake"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "SNAKES SMELL",
+    "size": 160
+   },
+   {
+    "text": "WITH THEIR TONGUE!",
+    "size": 130,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Saanp jeebh se soonghta hai! 🐍 #Shorts",
+  "description": "Saanp jeebh se hawa se chemical jaankari ikattha karta hai aur Jacobson's organ se pehchanta hai. Saanp ke baahar kaan bhi nahi hote!",
+  "hashtags": [
+   "#Snakes",
+   "#Animals",
+   "#Reptiles",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
