@@ -1,0 +1,211 @@
+{
+ "slug": "carrots-were-purple",
+ "topic": "The earliest domesticated carrots were purple and yellowish, wild carrots were white, and orange carrots came later; their orange colour comes from beta-carotene, which the body turns into vitamin A (Washington State University, Ask Dr. Universe)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   44,
+   20,
+   46
+  ],
+  "bg_bottom": [
+   10,
+   4,
+   10
+  ],
+  "accent": [
+   230,
+   160,
+   240
+  ],
+  "accent2": [
+   255,
+   170,
+   90
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Washington State University, Ask Dr. Universe: Why are carrots orange?",
+   "url": "https://askdruniverse.wsu.edu/2020/04/17/why-are-carrots-orange/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? पहले, गाजर, बैंगनी होती थी!",
+   "cap": [
+    "Did you know?",
+    "CARROTS used to be",
+    "PURPLE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "purple carrots",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "PURPLE CARROTS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "जंगली गाजर, असल में, सफ़ेद होती थी।",
+   "cap": [
+    "WILD carrots were actually",
+    "WHITE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "wild carrot flower",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WILD = WHITE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और जब इंसानों ने, गाजर उगाना शुरू किया, तो शुरुआती गाजरें, बैंगनी और पीली थीं।",
+   "cap": [
+    "The first farmed carrots were",
+    "PURPLE and YELLOW."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "colorful carrots",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "PURPLE & YELLOW",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "नारंगी गाजर, बाद में आई, और लोगों को, इतनी पसंद आई, कि वही चल पड़ी!",
+   "cap": [
+    "ORANGE carrots came later,",
+    "and people loved them!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "orange carrots",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ORANGE WINS!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "नारंगी रंग, बीटा कैरोटीन से आता है, जिसे शरीर, विटामिन ए में बदलता है।",
+   "cap": [
+    "The orange comes from BETA-CAROTENE,",
+    "which your body turns into VITAMIN A."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BETA-CAROTENE",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "= VITAMIN A",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "carrot juice"
+   }
+  },
+  {
+   "hi": "तो अगली बार, गाजर का हलवा खाओ, तो याद रखना, ये कभी, बैंगनी भी हो सकता था!",
+   "cap": [
+    "Next time you eat gajar ka halwa,",
+    "remember: it could have been PURPLE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "PURPLE",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "HALWA?!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "indian sweets"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "carrots"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "CARROTS WERE",
+    "size": 170
+   },
+   {
+    "text": "PURPLE!",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Pehle gajar baingani hoti thi! 🥕 #Shorts",
+  "description": "Jungli gajar safed thi, aur pehli ugaayi gayi gajar baingani aur peeli. Orange gajar baad mein aayi. Orange rang beta-carotene se aata hai!",
+  "hashtags": [
+   "#Carrot",
+   "#Food",
+   "#Plants",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

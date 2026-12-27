@@ -1,0 +1,222 @@
+{
+ "slug": "snakes-ladders-india",
+ "topic": "Snakes and ladders began in India as Moksha Patam, a game about karma whose winner reached moksha; ladders led toward heavens and snakes led down; British officers took it to Britain in the 19th century (Country Life)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   46,
+   28,
+   14
+  ],
+  "bg_bottom": [
+   10,
+   6,
+   3
+  ],
+  "accent": [
+   255,
+   210,
+   140
+  ],
+  "accent2": [
+   150,
+   230,
+   170
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Country Life: Where did the Snakes and Ladders board game come from?",
+   "url": "https://www.countrylife.co.uk/luxury/art-and-antiques/curious-questions-where-did-the-snakes-and-ladders-board-game-come-from"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? साँप सीढ़ी का खेल, भारत से आया है!",
+   "cap": [
+    "Did you know?",
+    "SNAKES AND LADDERS",
+    "came from INDIA!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "board game dice",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MADE IN INDIA!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका पुराना नाम था, मोक्ष पटम।",
+   "cap": [
+    "Its old name was",
+    "MOKSHA PATAM."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MOKSHA",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "PATAM",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "old paper texture"
+   }
+  },
+  {
+   "hi": "ये खेल, बच्चों को, कर्म के बारे में सिखाने के लिए बना था।",
+   "cap": [
+    "It was made to teach children",
+    "about KARMA."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "children playing board game",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A LESSON IN KARMA",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "सीढ़ियाँ, ऊपर स्वर्ग की तरफ़ ले जाती थीं, और साँप, नीचे गिरा देते थे।",
+   "cap": [
+    "LADDERS climbed toward the heavens,",
+    "SNAKES sent you down."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ladder sky",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "UP AND DOWN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और जो सबसे ऊपर पहुँचे, उसे मिलता था, मोक्ष!",
+   "cap": [
+    "And whoever reached the top",
+    "won MOKSHA!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TOP SQUARE =",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "MOKSHA!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "temple sunrise"
+   }
+  },
+  {
+   "hi": "उन्नीसवीं सदी में, अंग्रेज़ अफ़सर, इसे ब्रिटेन ले गए। तो अगली बार, साँप काटे, तो समझो, कर्म का हिसाब हो गया!",
+   "cap": [
+    "British officers took it to Britain in the 1800s.",
+    "Bitten by a snake? That's KARMA!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SNAKE BITE?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "KARMA!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "snake"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "board game"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "SNAKES & LADDERS",
+    "size": 150
+   },
+   {
+    "text": "IS FROM INDIA!",
+    "size": 160,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Saanp seedhi ka khel India se aaya! 🐍🪜 #Shorts",
+  "description": "Saanp seedhi ka purana naam Moksha Patam tha, jo bachchon ko karma sikhaata tha. Sabse upar pahuncho to moksha! 1800s mein British isse Britain le gaye.",
+  "hashtags": [
+   "#SnakesAndLadders",
+   "#IndianHistory",
+   "#Games",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

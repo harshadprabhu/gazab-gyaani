@@ -1,0 +1,222 @@
+{
+ "slug": "titan-methane-lakes",
+ "topic": "Saturn's moon Titan is the only place besides Earth known to have liquids on its surface: rivers, lakes and seas of methane and ethane, with methane rain; it is larger than the planet Mercury (NASA)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   46,
+   32,
+   12
+  ],
+  "bg_bottom": [
+   10,
+   7,
+   2
+  ],
+  "accent": [
+   255,
+   200,
+   120
+  ],
+  "accent2": [
+   150,
+   210,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NASA Science: Titan facts",
+   "url": "https://science.nasa.gov/saturn/moons/titan/facts/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? शनि के एक चाँद पर, नदियाँ और झीलें हैं!",
+   "cap": [
+    "Did you know?",
+    "A moon of SATURN has",
+    "RIVERS and LAKES!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "saturn planet",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TITAN!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इस चाँद का नाम है, टाइटन। ये, बुध ग्रह से भी बड़ा है!",
+   "cap": [
+    "This moon is TITAN.",
+    "It's bigger than planet MERCURY!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TITAN >",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "MERCURY!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "moon space"
+   }
+  },
+  {
+   "hi": "धरती के अलावा, सिर्फ़ टाइटन पर ही, सतह पर तरल मिला है।",
+   "cap": [
+    "Besides Earth, it's the ONLY known place",
+    "with liquid on its surface."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "lake aerial",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ONLY ONE BESIDES EARTH",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन ये पानी नहीं, बल्कि मीथेन और ईथेन है!",
+   "cap": [
+    "But it's not water.",
+    "It's METHANE and ETHANE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NOT WATER,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "METHANE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "gas flame"
+   }
+  },
+  {
+   "hi": "और वहाँ, मीथेन की, बारिश भी होती है!",
+   "cap": [
+    "And it even RAINS",
+    "METHANE there!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "rain storm",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "METHANE RAIN!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, वहाँ छाता ले जाओ, पर माचिस, बिल्कुल मत जलाना!",
+   "cap": [
+    "So carry an umbrella there,",
+    "but DON'T light a match!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "UMBRELLA: YES",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "MATCHSTICK: NO!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "umbrella rain"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "saturn"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "TITAN HAS",
+    "size": 180
+   },
+   {
+    "text": "METHANE LAKES!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Is chaand par methane ki baarish hoti hai! 🌧️🪐 #Shorts",
+  "description": "Saturn ka chaand Titan, Dharti ke alawa akela jagah hai jahan surface par nadiyan aur jheelein hain. Par ye methane aur ethane ki hain, aur wahan methane ki baarish hoti hai!",
+  "hashtags": [
+   "#Titan",
+   "#Saturn",
+   "#NASA",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

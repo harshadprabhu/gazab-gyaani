@@ -1,0 +1,222 @@
+{
+ "slug": "moon-sky-is-black",
+ "topic": "The Moon's sky looks black even in daytime because it has no atmosphere to scatter sunlight; Earth's sky is blue because air scatters blue light most strongly (Astronomy magazine)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   16,
+   16,
+   30
+  ],
+  "bg_bottom": [
+   3,
+   3,
+   7
+  ],
+  "accent": [
+   200,
+   200,
+   240
+  ],
+  "accent2": [
+   150,
+   200,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Astronomy magazine: Why the sky looks black in space and on the Moon even in sunlight",
+   "url": "https://www.astronomy.com/observing/how-is-it-that-in-space-despite-the-suns-presence-the-surroundings-look-black-apollo-photos-show-a-black-sky-even-with-strong-sunlight-on-the-surface/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? चाँद पर, दिन में भी, आसमान काला दिखता है!",
+   "cap": [
+    "Did you know?",
+    "On the MOON, the sky is BLACK",
+    "even in DAYTIME!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moon surface",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BLACK SKY!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "वहाँ सूरज चमक रहा होता है, फिर भी आसमान, एकदम काला!",
+   "cap": [
+    "The Sun is shining,",
+    "yet the sky is pitch BLACK!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moon astronaut",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUN + BLACK SKY",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "क्योंकि चाँद पर, हवा, यानी वायुमंडल ही नहीं है।",
+   "cap": [
+    "Because the Moon has",
+    "NO ATMOSPHERE."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO AIR,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NO BLUE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "space stars"
+   }
+  },
+  {
+   "hi": "धरती पर, हवा, सूरज की रोशनी को, चारों तरफ़ बिखेर देती है।",
+   "cap": [
+    "On Earth, air SCATTERS sunlight",
+    "all around."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "blue sky clouds",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "AIR SCATTERS LIGHT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और नीली रोशनी, सबसे ज़्यादा बिखरती है, इसलिए हमारा आसमान, नीला दिखता है!",
+   "cap": [
+    "And BLUE light scatters the most,",
+    "so our sky looks BLUE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BLUE LIGHT",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "SCATTERS MOST!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "sky sunrise"
+   }
+  },
+  {
+   "hi": "मतलब, हमारा नीला आसमान, हवा का गिफ़्ट है! चाँद को, ये गिफ़्ट मिला ही नहीं।",
+   "cap": [
+    "So our blue sky is a GIFT from the air.",
+    "The Moon never got one!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BLUE SKY =",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "AIR'S GIFT!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "earth from space"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "moon"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "MOON'S SKY IS",
+    "size": 160
+   },
+   {
+    "text": "BLACK AT NOON!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Chaand par din mein bhi kaala aasmaan! 🌑 #Shorts",
+  "description": "Chaand par hawa nahi hai jo roshni bikhere, isliye din mein bhi aasmaan kaala dikhta hai. Dharti par hawa neeli roshni sabse zyada bikherti hai!",
+  "hashtags": [
+   "#Moon",
+   "#Space",
+   "#Sky",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
