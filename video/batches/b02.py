@@ -101,7 +101,7 @@ save("015-more-trees-than-stars", "more-trees-than-stars", "Earth has about 3 tr
 
 save("016-peanuts-are-not-nuts", "peanuts-are-not-nuts", "Peanuts are legumes like beans and peas, not tree nuts; the flowers bloom above ground and the peanuts grow underground",
  [[60, 40, 18], [14, 8, 3], [255, 200, 110], [140, 220, 120]],
- [("Live Science: How do peanuts grow?", "https://www.livescience.com/44500-how-do-peanuts-grow.html"), ("Encyclopaedia Britannica: Peanut (also called groundnut)", "https://www.britannica.com/plant/peanut")],
+ [("Live Science: How do peanuts grow?", "https://www.livescience.com/44500-how-do-peanuts-grow.html"), ("Cornell University World Crops: Peanut (groundnut)", "https://blogs.cornell.edu/worldcrops/crops/crops-alphabetical/peanut-groundnut")],
  [("क्या आप जानते हैं? मूँगफली असल में नट है ही नहीं!", ["Did you know?", "A PEANUT", "is not really a nut!"],
    clip(q="peanuts", title="NOT A NUT?!", title_at=0.35)),
   ("मूँगफली, दालों और मटर के परिवार की है, जिसे लेग्यूम कहते हैं।", ["Peanuts belong to the family of beans and peas,", "called LEGUMES."],
