@@ -1,6 +1,6 @@
 # Gazab Gyaani script queue
 
-186 scripts, about 31 days at 6 uploads a day. Each fact was checked against the source page listed here before the script was written. The daily workflow uploads the first folder in `queue/` as a private video and removes it from the queue.
+186 scripts, about 31 days at 6 uploads a day. Each fact was checked against the source page listed here before the script was written. The daily workflow uploads the first folder in `queue/` as a private video and then moves it to `video/done/`. This list is a snapshot of the queue as written on 27 Dec 2026.
 
 | # | Title | Source |
 |---|---|---|
