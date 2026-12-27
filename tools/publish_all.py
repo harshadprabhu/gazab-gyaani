@@ -51,16 +51,21 @@ def credits(s, with_urls):
     return "\n\n".join(lines)
 
 
-def tags(s, keep_shorts):
-    return " ".join(t for t in s["post"].get("hashtags", []) if keep_shorts or t.lower() != "#shorts")
+def tags(s, keep_shorts, social=False):
+    p = (s.get("post_hi") or s["post"]) if social else s["post"]
+    return " ".join(t for t in p.get("hashtags", []) if keep_shorts or t.lower() != "#shorts")
 
 
 def captions(s):
-    d = s["post"]["description"].strip()
-    ig = f"{d}\n\n{credits(s, False)}\n\nYouTube par aur videos: {YT_LINK}\nFacebook: Gazab Gyani\n\n{tags(s, False)}"
+    # YouTube gets the English upload's text from "post"; Instagram and Facebook get the Hindi
+    # copy's text from "post_hi" when the script has one (else "post").
+    soc = s.get("post_hi") or s["post"]
+    d = soc["description"].strip()
+    ytd = s["post"]["description"].strip()
+    ig = f"{d}\n\n{credits(s, False)}\n\nYouTube par aur videos: {YT_LINK}\nFacebook: Gazab Gyani\n\n{tags(s, False, True)}"
     fb = (f"{d}\n\n{credits(s, False)}\n\nYouTube: https://{YT_LINK}\nInstagram: https://{IG_LINK}"
-          f"\n\n{tags(s, False)}")
-    yt = (f"{d}\n\n{credits(s, True)}\n\nInstagram: https://{IG_LINK}\nFacebook: https://{FB_LINK}"
+          f"\n\n{tags(s, False, True)}")
+    yt = (f"{ytd}\n\n{credits(s, True)}\n\nInstagram: https://{IG_LINK}\nFacebook: https://{FB_LINK}"
           f"\n\n{tags(s, True)}")
     return {"youtube_title": s["post"]["title"][:100], "youtube_description": yt[:4900],
             "instagram": ig[:2200], "facebook": fb}
@@ -77,10 +82,11 @@ def yt_token():
 def yt_public(video_id, s, cap):
     at = yt_token()
     p = s["post"]
+    lang = "en" if s.get("post_hi") else "hi"  # with a separate Hindi copy, the YouTube upload is the English one
     body = {"id": video_id,
             "snippet": {"title": cap["youtube_title"], "description": cap["youtube_description"],
                         "tags": [t.lstrip("#") for t in p.get("hashtags", [])], "categoryId": "27",
-                        "defaultLanguage": "hi", "defaultAudioLanguage": "hi"},
+                        "defaultLanguage": lang, "defaultAudioLanguage": lang},
             "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
     rq = urllib.request.Request("https://www.googleapis.com/youtube/v3/videos?part=snippet,status",
                                 data=json.dumps(body).encode(), method="PUT",
