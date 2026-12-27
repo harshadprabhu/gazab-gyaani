@@ -1,0 +1,38 @@
+name: Sealed watch-time check
+# Gets watch time and retention for the given videos and prints it ONLY in encrypted form,
+# sealed with the public key passed in. Logs are public; only the key holder can read the result.
+on:
+  workflow_dispatch:
+    inputs:
+      video_ids:
+        description: "Video IDs, space separated"
+        required: true
+      pubkey_b64:
+        description: "Base64 of the PEM public key to seal the result with"
+        required: true
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get and seal
+        env:
+          GG_YT_CLIENT_ID: ${{ secrets.GG_YT_CLIENT_ID }}
+          GG_YT_CLIENT_SECRET: ${{ secrets.GG_YT_CLIENT_SECRET }}
+          GG_YT_REFRESH_TOKEN: ${{ secrets.GG_YT_REFRESH_TOKEN }}
+          IDS: ${{ inputs.video_ids }}
+          PUB: ${{ inputs.pubkey_b64 }}
+        run: |
+          set -e
+          umask 077
+          echo "$PUB" | base64 -d > pub.pem
+          python3 -I tools/ytretention.py out.json $IDS
+          openssl rand -out k.bin 32
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in out.json -out out.enc -pass file:k.bin
+          openssl pkeyutl -encrypt -pubin -inkey pub.pem -pkeyopt rsa_padding_mode:oaep -in k.bin -out k.enc
+          rm -f k.bin out.json
+          echo "SEALED_KEY=$(base64 -w0 k.enc)"
+          echo "SEALED_DATA=$(base64 -w0 out.enc)"
