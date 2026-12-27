@@ -47,17 +47,9 @@ def main():
     with urllib.request.urlopen(up, timeout=600) as r:
         vid = json.load(r)
     res = {"video_id": vid["id"], "privacy": vid.get("status", {}).get("privacyStatus", PRIVACY)}
-    cover = os.path.join(out, "cover.jpg")
-    if os.path.exists(cover):  # custom thumbnails can fail on some channels; not fatal
-        try:
-            t = urllib.request.Request(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid['id']}",
-                                       data=open(cover, "rb").read(), method="POST",
-                                       headers={"Authorization": f"Bearer {at}", "Content-Type": "image/jpeg"})
-            urllib.request.urlopen(t, timeout=60).read(); res["thumbnail"] = "set"
-        except Exception as e:
-            res["thumbnail"] = "not set (" + type(e).__name__ + ")"
+    # No custom thumbnail call: it costs 50 quota units, and 6 uploads a day already use 9,600 of 10,000.
     json.dump(res, open(os.path.join(out, "upload.json"), "w"))
-    print(f"Uploaded as {res['privacy']}: video id {res['video_id']}, thumbnail {res.get('thumbnail')}")
+    print(f"Uploaded as {res['privacy']}: video id {res['video_id']}")
 
 
 if __name__ == "__main__":

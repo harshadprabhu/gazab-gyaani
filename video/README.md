@@ -1,6 +1,6 @@
 # Gazab Gyaani daily videos
 
-The **Daily video** workflow runs at 9:00 and 18:00 India time. Each run takes the first
+The **Daily video** workflow runs six times a day, every 4 hours (7, 11, 15, 19, 23 and 3 India time). Each run takes the first
 folder in `video/queue/`, makes the Short, uploads it to YouTube as **private**, and moves the
 folder to `video/done/` with the video id. A video goes public only when Harshad says so for that video.
 

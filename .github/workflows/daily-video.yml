@@ -1,12 +1,13 @@
 name: Daily video
 
-# Twice a day (9:00 and 18:00 India time) this makes the next video in video/queue/
-# and uploads it to YouTube as a PRIVATE Short. It never makes a video public:
-# Harshad decides that for each video.
+# Six times a day (every 4 hours) this makes the next video in video/queue/ and uploads it
+# to YouTube as a PRIVATE Short. It never makes a video public: Harshad watches each one and
+# makes it public himself in YouTube Studio.
+# Quota: one upload costs 1,600 of the free 10,000 daily YouTube API units, so 6 uploads a day
+# (9,600) is the most that fits. The runs sit between quota resets (midnight Pacific).
 on:
   schedule:
-    - cron: "30 3 * * *"    # 09:00 IST
-    - cron: "30 12 * * *"   # 18:00 IST
+    - cron: "30 1,5,9,13,17,21 * * *"   # 07:00, 11:00, 15:00, 19:00, 23:00, 03:00 IST
   workflow_dispatch:
     inputs:
       dry_run:
