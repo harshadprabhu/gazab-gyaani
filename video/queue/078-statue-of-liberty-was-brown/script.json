@@ -1,0 +1,201 @@
+{
+ "slug": "statue-of-liberty-was-brown",
+ "topic": "The Statue of Liberty's copper skin was reddish-brown like a penny when unveiled in 1886; air, salt water and pollution formed a green patina, noticed by 1903 and complete around 1920; it protects the metal",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   20,
+   44,
+   40
+  ],
+  "bg_bottom": [
+   4,
+   10,
+   9
+  ],
+  "accent": [
+   140,
+   240,
+   210
+  ],
+  "accent2": [
+   255,
+   170,
+   110
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "History.com: Why is the Statue of Liberty green?",
+   "url": "https://www.history.com/news/statue-of-liberty-green-color-change"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? स्टैच्यू ऑफ़ लिबर्टी, पहले हरी नहीं थी!",
+   "cap": [
+    "Did you know?",
+    "The STATUE OF LIBERTY",
+    "wasn't always GREEN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "statue of liberty",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NOT GREEN?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "अठारह सौ छियासी में, जब इसका उद्घाटन हुआ, ये ताँबे के रंग की चमकदार भूरी थी।",
+   "cap": [
+    "When it was unveiled in 1886, its copper skin",
+    "was a shiny reddish BROWN."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1886,
+    "top": "UNVEILED",
+    "label": "SHINY BROWN COPPER",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "copper metal"
+   }
+  },
+  {
+   "hi": "फिर हवा, समुद्र के खारे पानी और प्रदूषण से, ताँबे पर हरी परत जमने लगी।",
+   "cap": [
+    "Then AIR, SALT WATER and POLLUTION",
+    "formed a GREEN coating on the copper."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ocean harbor new york",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "AIR + SALT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और करीब उन्नीस सौ बीस तक, पूरी मूर्ति हरी हो गई!",
+   "cap": [
+    "By around 1920,",
+    "the whole statue was GREEN!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1920,
+    "top": "FULLY GREEN BY ABOUT",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "green statue",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "ये हरी परत, असल में, अंदर के धातु को बचाती है।",
+   "cap": [
+    "This green layer actually",
+    "PROTECTS the metal underneath."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "statue of liberty close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A PROTECTIVE COAT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार पुराना ताँबे का बर्तन हरा दिखे, तो बोलना: लिबर्टी लुक!",
+   "cap": [
+    "Next time an old copper pot turns green,",
+    "call it the LIBERTY LOOK!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "GREEN COPPER?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "LIBERTY LOOK!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "copper pot"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "new york"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "LADY LIBERTY",
+    "size": 160
+   },
+   {
+    "text": "WAS BROWN!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Statue of Liberty pehle bhoori thi! 🗽 #Shorts",
+  "description": "1886 mein Statue of Liberty chamakdaar taambe ke rang ki thi. Hawa aur khaare paani se hari parat jami aur 1920 tak poori hari ho gayi!",
+  "hashtags": [
+   "#StatueOfLiberty",
+   "#Chemistry",
+   "#History",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

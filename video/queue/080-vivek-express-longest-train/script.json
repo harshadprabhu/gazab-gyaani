@@ -1,0 +1,199 @@
+{
+ "slug": "vivek-express-longest-train",
+ "topic": "India's longest train route is the Vivek Express from Dibrugarh in Assam to Kanniyakumari, about 4,154 km in about 75.5 hours",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   44,
+   24,
+   14
+  ],
+  "bg_bottom": [
+   10,
+   5,
+   3
+  ],
+  "accent": [
+   255,
+   190,
+   110
+  ],
+  "accent2": [
+   140,
+   220,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Business Today (Dec 2026): Three days on one train, India's longest routes",
+   "url": "https://www.businesstoday.in/latest/trends/photo/three-days-on-one-train-indias-longest-routes-distances-hours-and-average-speeds-573210-2026-12-15"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? भारत की सबसे लंबी ट्रेन यात्रा, तीन दिन से भी ज़्यादा की है!",
+   "cap": [
+    "Did you know?",
+    "India's LONGEST train journey",
+    "takes MORE THAN 3 DAYS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "indian train",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "3+ DAYS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये है विवेक एक्सप्रेस, असम के डिब्रूगढ़ से, कन्याकुमारी तक।",
+   "cap": [
+    "It's the VIVEK EXPRESS,",
+    "from DIBRUGARH in Assam to KANNIYAKUMARI."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "railway tracks",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "VIVEK EXPRESS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये ट्रेन, करीब चार हज़ार एक सौ चौवन किलोमीटर चलती है।",
+   "cap": [
+    "It travels about",
+    "4,154 KM."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "4,154",
+    "top": "DISTANCE",
+    "label": "KILOMETRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "train countryside"
+   }
+  },
+  {
+   "hi": "और पूरा सफ़र, करीब साढ़े पचहत्तर घंटे का है!",
+   "cap": [
+    "And the full trip takes about",
+    "75.5 HOURS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "75.5",
+    "top": "JOURNEY TIME",
+    "label": "HOURS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "train window view",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "नॉर्थ ईस्ट से, देश के दक्षिणी छोर तक, एक ही ट्रेन में!",
+   "cap": [
+    "From the NORTH-EAST to the SOUTHERN TIP,",
+    "on ONE train!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "kanyakumari sea",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NORTH-EAST TO SOUTH",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो इस ट्रेन में चढ़ो, तो चाय वाले से दोस्ती पक्की!",
+   "cap": [
+    "Board this train,",
+    "and you'll be BEST FRIENDS with the chai wala!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "3 DAYS OF",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "TRAIN CHAI!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "tea train"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "train station india"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "INDIA'S LONGEST",
+    "size": 150
+   },
+   {
+    "text": "TRAIN RIDE!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Bharat ki sabse lambi train yatra! 🚂 #Shorts",
+  "description": "Vivek Express Dibrugarh (Assam) se Kanniyakumari tak kareeb 4,154 km chalti hai aur kareeb 75.5 ghante leti hai!",
+  "hashtags": [
+   "#IndianRailways",
+   "#India",
+   "#Travel",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

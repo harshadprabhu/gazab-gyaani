@@ -1,0 +1,209 @@
+{
+ "slug": "stomach-doesnt-digest-itself",
+ "topic": "The stomach doesn't digest itself because goblet cells secrete a mucus layer, and bicarbonate trapped in it neutralises acid that gets through",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   50,
+   20,
+   26
+  ],
+  "bg_bottom": [
+   11,
+   4,
+   6
+  ],
+  "accent": [
+   255,
+   150,
+   170
+  ],
+  "accent2": [
+   160,
+   240,
+   180
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Scientific American: Why don't our digestive acids eat away our stomachs?",
+   "url": "https://www.scientificamerican.com/article/why-dont-our-digestive-ac/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? पेट का तेज़ाब, पेट को ही क्यों नहीं गलाता?",
+   "cap": [
+    "Why doesn't stomach ACID",
+    "eat your STOMACH?"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "food digestion",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ACID INSIDE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "हमारे पेट में, खाना पचाने के लिए, बहुत तेज़ तेज़ाब बनता है।",
+   "cap": [
+    "Your stomach makes strong ACID",
+    "to digest food."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "lemon acid",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "STRONG ACID",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन पेट की दीवार पर, एक चिपचिपी परत होती है, जिसे म्यूकस कहते हैं।",
+   "cap": [
+    "But the stomach wall has a slimy",
+    "protective layer: MUCUS."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MUCUS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "SHIELD!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "slime gel"
+   }
+  },
+  {
+   "hi": "और इस परत में, बाइकार्बोनेट होता है, जो तेज़ाब को बेअसर कर देता है।",
+   "cap": [
+    "Inside it, BICARBONATE",
+    "neutralises acid that gets through."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "baking soda",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ACID NEUTRALISED",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "यानी, पेट ने ख़ुद के लिए, एक सुरक्षा कवच बना रखा है!",
+   "cap": [
+    "So your stomach has its own",
+    "BUILT-IN ARMOUR!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "shield",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BUILT-IN ARMOUR",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार, गोलगप्पे का खट्टा पानी पियो, तो पेट को थैंक्यू बोलना!",
+   "cap": [
+    "Next time you enjoy tangy golgappa water,",
+    "say THANK YOU to your stomach!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "GOLGAPPA TIME,",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "THANK YOU, PET!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "street food india"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "healthy food"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "WHY ACID DOESN'T",
+    "size": 140
+   },
+   {
+    "text": "EAT YOUR STOMACH!",
+    "size": 130,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Pet ka tezaab pet ko kyun nahi galata? 🧪 #Shorts",
+  "description": "Pet ki deewar par mucus ki parat hoti hai aur usme bicarbonate tezaab ko be-asar kar deta hai. Yahi pet ka suraksha kavach hai!",
+  "hashtags": [
+   "#HumanBody",
+   "#Science",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

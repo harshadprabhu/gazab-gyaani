@@ -1,0 +1,211 @@
+{
+ "slug": "moonquakes",
+ "topic": "The Moon has moonquakes, detected by seismometers the Apollo astronauts left; quakes from the Moon shrinking start about 20-30 km deep and can last over 10 minutes",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   20,
+   20,
+   30
+  ],
+  "bg_bottom": [
+   4,
+   4,
+   7
+  ],
+  "accent": [
+   220,
+   220,
+   240
+  ],
+  "accent2": [
+   255,
+   190,
+   110
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NASA Science: Moonquakes",
+   "url": "https://science.nasa.gov/moon/moonquakes"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? चाँद पर भी भूकंप आते हैं!",
+   "cap": [
+    "Did you know?",
+    "The MOON has",
+    "EARTHQUAKES too!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moon surface",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MOONQUAKES!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इन्हें कहते हैं, मूनक्वेक।",
+   "cap": [
+    "They're called",
+    "MOONQUAKES."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MOON",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "QUAKES!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.4,
+      "dy": 180
+     }
+    ],
+    "clip_query": "full moon night"
+   }
+  },
+  {
+   "hi": "अपोलो मिशन के अंतरिक्ष यात्री, चाँद पर भूकंप नापने वाली मशीनें छोड़ आए थे।",
+   "cap": [
+    "APOLLO astronauts left instruments on the Moon",
+    "that measure quakes."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "astronaut moon",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "APOLLO SENSORS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और उन्होंने, सच में, चाँद को हिलते हुए पकड़ा!",
+   "cap": [
+    "And they really caught",
+    "the Moon SHAKING!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "seismograph",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CAUGHT SHAKING!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "चाँद धीरे धीरे सिकुड़ रहा है, और इससे आने वाले कुछ भूकंप, दस मिनट से भी ज़्यादा चलते हैं!",
+   "cap": [
+    "The Moon is slowly SHRINKING, and some quakes from that",
+    "last MORE THAN 10 MINUTES!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 10,
+    "top": "SOME MOONQUAKES LAST OVER",
+    "label": "MINUTES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "moon craters"
+   }
+  },
+  {
+   "hi": "तो चाँद पर घर बनाना हो, तो भूकंप वाली मज़बूत नींव, ज़रूर डालना!",
+   "cap": [
+    "Building a house on the Moon?",
+    "Make it QUAKE-PROOF!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MOON HOUSE?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "QUAKE-PROOF!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "moon base"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "moon"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "THE MOON",
+    "size": 180
+   },
+   {
+    "text": "HAS QUAKES!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Chaand par bhi bhookamp aate hain! 🌙 #Shorts",
+  "description": "Apollo astronauts ne chaand par bhookamp naapne wali machines chhodi thin. Chaand ke sikudne se aane wale kuch moonquakes 10 minute se zyada chalte hain!",
+  "hashtags": [
+   "#Moon",
+   "#Space",
+   "#NASA",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
