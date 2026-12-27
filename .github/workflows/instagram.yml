@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "check, stage (upload but don't publish) or post"
+        description: "check, perms, stage (upload but don't publish) or post"
         required: true
         default: check
       video:
@@ -61,6 +61,7 @@ jobs:
         run: |
           case "$ACTION" in
             check) python -I tools/igpost.py check ;;
+            perms) python -I tools/igpost.py perms ;;
             stage|post)
               printf '%s' "$CAPTION" > "$RUNNER_TEMP/caption.txt"
               case "$VIDEO" in *..*|/*) echo "bad video path"; exit 1 ;; esac
@@ -69,5 +70,5 @@ jobs:
               else
                 python -I tools/igpost.py "$ACTION" "media/$VIDEO" "$RUNNER_TEMP/caption.txt"
               fi ;;
-            *) echo "action must be check, stage or post"; exit 1 ;;
+            *) echo "action must be check, perms, stage or post"; exit 1 ;;
           esac

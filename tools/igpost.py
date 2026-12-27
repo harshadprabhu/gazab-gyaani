@@ -8,6 +8,8 @@ usage:
   igpost.py check
       Confirms the key works and shows which Instagram account it reaches.
       If GG_IG_USER_ID is not set yet, it lists the Instagram account id(s) linked to the key.
+  igpost.py perms
+      Lists which permissions the key has (names only).
   igpost.py post VIDEO.mp4 CAPTION_FILE --approved
       Uploads the video as a Reel and publishes it. Refuses without --approved,
       which is set only after Harshad has said yes to this exact post.
@@ -111,6 +113,12 @@ def main(argv):
         raise SystemExit(__doc__)
     if args[0] == "check":
         return check()
+    if args[0] == "perms":
+        need_token()
+        d = call("GET", "me/permissions")
+        print(json.dumps({"granted": sorted(x["permission"] for x in d.get("data", []) if x.get("status") == "granted"),
+                          "not_granted": sorted(x["permission"] for x in d.get("data", []) if x.get("status") != "granted")}, indent=2))
+        return
     if args[0] in ("stage", "post") and len(args) == 3:
         if args[0] == "post" and "--approved" not in flags:
             raise SystemExit("Refusing to publish without --approved (Harshad's yes to this exact post)")
