@@ -21,6 +21,7 @@ import shutil
 import stat
 import sys
 import tempfile
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -71,8 +72,14 @@ def granted_scopes(s):
     data = urllib.parse.urlencode({
         "client_id": s["GG_YT_CLIENT_ID"], "client_secret": s["GG_YT_CLIENT_SECRET"],
         "refresh_token": s["GG_YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
-    with urllib.request.urlopen("https://oauth2.googleapis.com/token", data, timeout=30) as r:
-        tok = json.load(r)
+    try:
+        with urllib.request.urlopen("https://oauth2.googleapis.com/token", data, timeout=30) as r:
+            tok = json.load(r)
+    except urllib.error.HTTPError as e:
+        try: err = json.load(e)
+        except Exception: err = {}
+        # only Google's short error code and description; never the keys
+        sys.exit(json.dumps({"error": "Google refused the YouTube login key", "google_error": err.get("error"), "detail": err.get("error_description")}))
     return tok.get("scope", "").split()
 
 
