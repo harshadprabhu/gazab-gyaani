@@ -227,6 +227,17 @@ def main(argv):
             raise SystemExit("Refusing to publish without --approved (Harshad's yes to this exact post)")
         print(json.dumps(fb_reel(args[1], args[2]), indent=2))
         return
+    if args[0] == "fbrecent":
+        need_token()
+        pid, pname, ptok = page_token()
+        url = f"https://graph.facebook.com/{VER}/{pid}/video_reels?" + urllib.parse.urlencode(
+            {"fields": "id,description,created_time,permalink_url", "limit": "10", "access_token": ptok})
+        with urllib.request.urlopen(url, timeout=60) as r:
+            d = json.loads(r.read().decode())
+        print(json.dumps([{"id": x.get("id"), "created": x.get("created_time"),
+                           "starts": (x.get("description") or "")[:40], "url": x.get("permalink_url")}
+                          for x in d.get("data", [])], indent=2, ensure_ascii=False))
+        return
     if args[0] == "perms":
         need_token()
         d = call("GET", "me/permissions")

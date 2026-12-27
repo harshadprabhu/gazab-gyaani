@@ -69,6 +69,7 @@ jobs:
           case "$ACTION" in
             check) python -I tools/igpost.py check ;;
             perms) python -I tools/igpost.py perms ;;
+            fbrecent) python -I tools/igpost.py fbrecent ;;
             stage|post|fbpost)
               printf '%s' "$CAPTION" > "$RUNNER_TEMP/caption.txt"
               case "$VIDEO" in *..*|/*) echo "bad video path"; exit 1 ;; esac
