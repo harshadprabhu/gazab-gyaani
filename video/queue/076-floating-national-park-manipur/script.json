@@ -1,0 +1,211 @@
+{
+ "slug": "floating-national-park-manipur",
+ "topic": "Keibul Lamjao in Manipur, on Loktak Lake, is described as the world's only floating national park; it sits on phumdis (floating mats of plants and soil) and protects the Sangai deer",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   20,
+   40,
+   24
+  ],
+  "bg_bottom": [
+   4,
+   9,
+   5
+  ],
+  "accent": [
+   170,
+   240,
+   160
+  ],
+  "accent2": [
+   255,
+   200,
+   120
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Incredible India (Ministry of Tourism): Keibul Lamjao National Park",
+   "url": "https://www.incredibleindia.gov.in/en/manipur/imphal/keibul-lamjao-national-park"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? भारत में, एक तैरता हुआ नेशनल पार्क है!",
+   "cap": [
+    "Did you know?",
+    "India has a",
+    "FLOATING NATIONAL PARK!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "floating islands lake",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IT FLOATS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मणिपुर में, लोकटक झील पर है, कैबुल लामजाओ नेशनल पार्क।",
+   "cap": [
+    "In MANIPUR, on LOKTAK LAKE,",
+    "sits KEIBUL LAMJAO National Park."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "lake mountains india",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LOKTAK LAKE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये पार्क, फुमदी नाम के, तैरते हुए घास, पौधों और मिट्टी के ढेरों पर बना है।",
+   "cap": [
+    "It's built on PHUMDIS:",
+    "floating mats of plants and soil."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "PHUMDIS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "FLOATING GRASS",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "green grass water"
+   }
+  },
+  {
+   "hi": "ये इतने मज़बूत होते हैं, कि उन पर हिरण, और इंसान भी चल सकते हैं!",
+   "cap": [
+    "They're strong enough for DEER,",
+    "and even PEOPLE, to walk on!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "deer wetland",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WALK ON WATER!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "यहाँ रहता है, संगाई हिरण, जो सिर्फ़ इसी इलाके में पाया जाता है।",
+   "cap": [
+    "It's home to the SANGAI DEER,",
+    "found only in this region."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "deer antlers",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SANGAI DEER",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो पानी पे चलना हो, तो मणिपुर चलो!",
+   "cap": [
+    "Want to WALK ON WATER?",
+    "Come to MANIPUR!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WALK ON WATER?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "VISIT MANIPUR!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "boat lake sunrise"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "lake"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "INDIA'S PARK",
+    "size": 160
+   },
+   {
+    "text": "THAT FLOATS!",
+    "size": 160,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Bharat ka tairta hua national park! 🌿🛶 #Shorts",
+  "description": "Manipur ki Loktak jheel par Keibul Lamjao, duniya ka iklauta tairta national park hai. Ye phumdi par bana hai aur yahan Sangai hiran rehta hai!",
+  "hashtags": [
+   "#Manipur",
+   "#India",
+   "#Nature",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

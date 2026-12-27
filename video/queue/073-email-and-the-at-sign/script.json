@@ -1,0 +1,222 @@
+{
+ "slug": "email-and-the-at-sign",
+ "topic": "In 1971 Ray Tomlinson at BBN sent the first network email between two computers in his office and chose @ to separate user from machine, calling it the only preposition on the keyboard",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   16,
+   26,
+   44
+  ],
+  "bg_bottom": [
+   3,
+   5,
+   10
+  ],
+  "accent": [
+   140,
+   200,
+   255
+  ],
+  "accent2": [
+   255,
+   200,
+   110
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NPR: In memoriam, Ray Tomlinson, who put the @ sign in your email",
+   "url": "https://www.npr.org/sections/alltechconsidered/2016/03/07/469492182/in-memoriam-ray-tomlinson-who-put-the-sign-in-your-email"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? ईमेल में ऐट का निशान, कहाँ से आया?",
+   "cap": [
+    "Did you know?",
+    "Where did the @ in",
+    "EMAIL come from?"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "email laptop",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WHY @?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "उन्नीस सौ इकहत्तर में, इंजीनियर रे टॉमलिंसन ने, पहला नेटवर्क ईमेल भेजा।",
+   "cap": [
+    "In 1971, engineer RAY TOMLINSON",
+    "sent the first network email."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1971,
+    "top": "FIRST NETWORK EMAIL",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "vintage computer"
+   }
+  },
+  {
+   "hi": "मज़े की बात, दोनों कंप्यूटर, उसी कमरे में थे, बस करीब दस फ़ुट दूर!",
+   "cap": [
+    "Funny part: both computers were in the SAME ROOM,",
+    "about 10 feet apart!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "old office computers",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SAME ROOM!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "उन्हें यूज़र का नाम, और कंप्यूटर का नाम, अलग करने के लिए, एक निशान चाहिए था।",
+   "cap": [
+    "He needed a symbol to separate",
+    "the USER from the MACHINE."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "USER",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "@ MACHINE",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "keyboard typing"
+   }
+  },
+  {
+   "hi": "उन्होंने चुना ऐट, क्योंकि ये कीबोर्ड पर, अकेला प्रीपोज़िशन था!",
+   "cap": [
+    "He picked @, calling it the ONLY PREPOSITION",
+    "on the keyboard!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "@",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "= 'AT'",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "keyboard close up"
+   }
+  },
+  {
+   "hi": "और पहला ईमेल क्या था? उन्हें ख़ुद याद नहीं, बोले, बिल्कुल भूलने लायक था!",
+   "cap": [
+    "What did the first email say? He didn't remember.",
+    "He said it was COMPLETELY FORGETTABLE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "FIRST EMAIL?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FORGOTTEN!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "inbox notification"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "laptop"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "WHY EMAIL",
+    "size": 170
+   },
+   {
+    "text": "HAS @!",
+    "size": 180,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Email mein @ kahan se aaya? 📧 #Shorts",
+  "description": "1971 mein Ray Tomlinson ne pehla network email bheja aur user aur computer ko alag karne ke liye @ chuna. Pehla email kya tha? Unhe khud yaad nahi!",
+  "hashtags": [
+   "#Email",
+   "#Technology",
+   "#Internet",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

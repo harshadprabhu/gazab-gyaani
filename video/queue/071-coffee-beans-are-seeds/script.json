@@ -1,0 +1,200 @@
+{
+ "slug": "coffee-beans-are-seeds",
+ "topic": "Coffee beans are not beans but seeds inside the coffee cherry, the fruit of the coffee tree; most cherries hold two, and about 5% are single-seed peaberries",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   40,
+   22,
+   12
+  ],
+  "bg_bottom": [
+   9,
+   5,
+   3
+  ],
+  "accent": [
+   230,
+   160,
+   110
+  ],
+  "accent2": [
+   255,
+   90,
+   90
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "National Coffee Association (About Coffee): What is coffee?",
+   "url": "https://www.aboutcoffee.org/origins/what-is-coffee/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? कॉफ़ी बीन असल में बीन नहीं, एक फल का बीज है!",
+   "cap": [
+    "Did you know?",
+    "COFFEE BEANS aren't beans,",
+    "they're SEEDS of a FRUIT!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "coffee beans",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NOT A BEAN?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "कॉफ़ी के पेड़ पर, छोटे फल लगते हैं, जिन्हें कॉफ़ी चेरी कहते हैं।",
+   "cap": [
+    "Coffee trees grow small fruits",
+    "called COFFEE CHERRIES."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "coffee cherries tree",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "COFFEE CHERRIES",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इन चेरी के अंदर, जो बीज होते हैं, वही हैं कॉफ़ी बीन।",
+   "cap": [
+    "The SEEDS inside these cherries",
+    "are the coffee beans."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "coffee harvest hands",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SEEDS INSIDE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ज़्यादातर चेरी में, दो बीज होते हैं।",
+   "cap": [
+    "Most cherries hold",
+    "TWO seeds."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 2,
+    "top": "SEEDS IN MOST",
+    "label": "COFFEE CHERRIES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "green coffee beans"
+   }
+  },
+  {
+   "hi": "और करीब पाँच प्रतिशत में, सिर्फ़ एक गोल बीज होता है, जिसे पीबेरी कहते हैं।",
+   "cap": [
+    "About 5% have just ONE round seed,",
+    "called a PEABERRY."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "5%",
+    "top": "SINGLE-SEED CHERRIES",
+    "label": "PEABERRIES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "roasted coffee",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो अगली बार कॉफ़ी पियो, तो बोलना: मैं फल का बीज पी रहा हूँ!",
+   "cap": [
+    "Next time you sip coffee, say:",
+    "I'm drinking FRUIT SEEDS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "COFFEE?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FRUIT SEED!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "coffee cup"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "coffee"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "COFFEE BEANS",
+    "size": 160
+   },
+   {
+    "text": "ARE FRUIT SEEDS!",
+    "size": 140,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Coffee bean asal mein phal ka beej hai! ☕🍒 #Shorts",
+  "description": "Coffee bean, coffee cherry naam ke phal ka beej hai. Zyada tar cherry mein 2 beej hote hain, aur 5% mein sirf ek, jise peaberry kehte hain!",
+  "hashtags": [
+   "#Coffee",
+   "#Food",
+   "#Plants",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "slug": "earth-not-perfect-sphere",
+ "topic": "Earth is not a perfect sphere; it bulges at the equator because of its rotation, making it an irregularly shaped ellipsoid (NOAA)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   12,
+   30,
+   50
+  ],
+  "bg_bottom": [
+   2,
+   6,
+   11
+  ],
+  "accent": [
+   140,
+   210,
+   255
+  ],
+  "accent2": [
+   160,
+   240,
+   160
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NOAA National Ocean Service: Is the Earth round?",
+   "url": "https://oceanservice.noaa.gov/facts/earth-round.html"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? धरती पूरी तरह गोल नहीं है!",
+   "cap": [
+    "Did you know?",
+    "EARTH is not",
+    "PERFECTLY ROUND!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "earth from space",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NOT A BALL?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "धरती लगातार घूमती रहती है।",
+   "cap": [
+    "Earth is always",
+    "SPINNING."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "earth rotating",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ALWAYS SPINNING",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इस घुमाव की वजह से, बीच का हिस्सा, यानी भूमध्य रेखा, थोड़ा बाहर की तरफ़ उभर जाता है।",
+   "cap": [
+    "That spin makes the middle,",
+    "the EQUATOR, BULGE outwards."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "EQUATOR",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "BULGES OUT!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "globe spinning"
+   }
+  },
+  {
+   "hi": "इसलिए धरती, थोड़ी चपटी गेंद जैसी है।",
+   "cap": [
+    "So Earth is shaped more like",
+    "a slightly SQUASHED ball."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ball squash",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A SQUASHED BALL",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "वैज्ञानिक इसे कहते हैं, अनियमित दीर्घवृत्ताभ, यानी इररेगुलर एलिप्सॉइड!",
+   "cap": [
+    "Scientists call it an",
+    "IRREGULAR ELLIPSOID!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "IRREGULAR",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ELLIPSOID",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "planet earth night"
+   }
+  },
+  {
+   "hi": "तो धरती भी, हमारी तरह, बीच से थोड़ी मोटी है!",
+   "cap": [
+    "So Earth, like many of us,",
+    "is a bit wider in the MIDDLE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "A LITTLE WIDE",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "IN THE MIDDLE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "earth sunrise"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "earth"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "EARTH ISN'T",
+    "size": 170
+   },
+   {
+    "text": "PERFECTLY ROUND!",
+    "size": 140,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Dharti poori gol nahi hai! 🌍 #Shorts",
+  "description": "Dharti ke ghoomne ki wajah se equator bahar ki taraf ubhar jaata hai. Isliye dharti thodi chapti gend jaisi hai!",
+  "hashtags": [
+   "#Earth",
+   "#Geography",
+   "#Science",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
