@@ -29,6 +29,7 @@ import igpost  # noqa: E402
 YT_LINK = "youtube.com/@gazabgyani"
 IG_LINK = "instagram.com/gazab_gyani"
 FB_LINK = "facebook.com/1595789770277742"
+YT_SUBSCRIBE = f"https://www.{YT_LINK}?sub_confirmation=1"  # opens YouTube's own subscribe box
 REPO = os.environ.get("GITHUB_REPOSITORY", "harshadprabhu/gazab-gyaani")
 
 
@@ -66,10 +67,11 @@ def captions(s):
     soc = s.get("post_hi") or s["post"]
     d = soc["description"].strip()
     ytd = s["post"]["description"].strip()
-    ig = f"{d}\n\n{credits(s, False)}\n\nYouTube par aur videos: {YT_LINK}\nFacebook: Gazab Gyani\n\n{tags(s, False, True)}"
-    fb = (f"{d}\n\n{credits(s, False)}\n\nYouTube: https://{YT_LINK}\nInstagram: https://{IG_LINK}"
+    # Instagram never makes web links in captions tappable, but it does link @names
+    ig = f"{d}\n\nFollow karein: @gazab_gyani\n\n{credits(s, False)}\n\nYouTube par aur videos: {YT_LINK}\nFacebook: Gazab Gyani\n\n{tags(s, False, True)}"
+    fb = (f"{d}\n\n{credits(s, False)}\n\nYouTube par subscribe karein: {YT_SUBSCRIBE}\nInstagram par follow karein: https://www.{IG_LINK}"
           f"\n\n{tags(s, False, True)}")
-    yt = (f"{ytd}\n\n{credits(s, True)}\n\nInstagram: https://{IG_LINK}\nFacebook: https://{FB_LINK}"
+    yt = (f"{ytd}\n\n{credits(s, True)}\n\nFollow on Instagram: https://www.{IG_LINK}\nFollow on Facebook: https://www.{FB_LINK}"
           f"\n\n{tags(s, True)}")
     return {"youtube_title": s["post"]["title"][:100], "youtube_description": yt[:4900],
             "instagram": ig[:2200], "facebook": fb}

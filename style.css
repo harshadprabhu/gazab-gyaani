@@ -3,3 +3,7 @@ main{max-width:720px;margin:0 auto;padding:48px 22px}
 h1{color:#ffc440;margin:.2em 0}h2{color:#ffc440;font-size:1.15em;margin-top:1.8em}
 a{color:#7fb6ff}img{border-radius:50%;display:block}
 footer{margin-top:48px;font-size:.9em;color:#9aa6b5}
+.links{display:flex;flex-direction:column;gap:12px;margin:22px 0}
+.links a{display:block;padding:14px 18px;border-radius:12px;color:#fff;font-weight:700;text-align:center;text-decoration:none}
+.links .yt{background:#d3121a}.links .ig{background:#b8327d}.links .fb{background:#0a5fd6}
+@media(min-width:600px){.links{flex-direction:row}.links a{flex:1}}
