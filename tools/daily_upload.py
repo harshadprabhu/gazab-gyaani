@@ -36,7 +36,7 @@ def main():
     meta = {"snippet": {"title": p["title"][:100], "description": desc[:4900],
                         "tags": [t.lstrip("#") for t in p.get("hashtags", [])], "categoryId": "27",
                         "defaultLanguage": s.get("lang", "hi"), "defaultAudioLanguage": s.get("lang", "hi")},
-            "status": {"privacyStatus": PRIVACY, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
+            "status": {"privacyStatus": PRIVACY, "embeddable": True, "publicStatsViewable": True, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
     assert meta["status"]["privacyStatus"] == "private" and "publishAt" not in meta["status"]
     at = token(); video = os.path.join(out, "video.mp4"); size = os.path.getsize(video)
     rq = urllib.request.Request(
