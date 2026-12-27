@@ -1,0 +1,199 @@
+{
+ "slug": "great-wall-not-visible-from-space",
+ "topic": "The Great Wall of China generally isn't visible to the naked eye from low Earth orbit; China's astronaut Yang Liwei said he couldn't see it; it blends with the land around it",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   40,
+   34,
+   22
+  ],
+  "bg_bottom": [
+   8,
+   7,
+   4
+  ],
+  "accent": [
+   235,
+   200,
+   140
+  ],
+  "accent2": [
+   140,
+   220,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NASA: China's Wall Less Great in View from Space",
+   "url": "https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "आपने सुना होगा, कि चीन की दीवार अंतरिक्ष से दिखती है। लेकिन ये सच नहीं है!",
+   "cap": [
+    "You've heard the Great Wall of China",
+    "is visible from space. It's a MYTH!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "great wall of china",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MYTH BUSTED!",
+    "title_at": 0.4
+   }
+  },
+  {
+   "hi": "नासा के मुताबिक़, धरती के पास वाली कक्षा से भी, ये दीवार आम तौर पर नंगी आँखों से नहीं दिखती।",
+   "cap": [
+    "NASA says even from low Earth orbit,",
+    "it generally ISN'T visible to the naked eye."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "earth from space",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NOT VISIBLE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "चीन के अपने अंतरिक्ष यात्री, यांग लिवेई ने भी कहा, कि उन्हें दीवार नहीं दिखी।",
+   "cap": [
+    "Even China's own astronaut, YANG LIWEI,",
+    "said he couldn't see it."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "astronaut space station",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HE COULDN'T SEE IT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "वजह? दीवार का रंग और बनावट, आस पास की ज़मीन जैसी ही है, इसलिए ये उसमें घुल मिल जाती है।",
+   "cap": [
+    "Why? Its colour and texture match the land around it,",
+    "so it BLENDS IN."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "mountains landscape",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IT BLENDS IN",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "दीवार है बहुत लंबी, बहुत शानदार, बस अंतरिक्ष से नहीं दिखती।",
+   "cap": [
+    "The wall is long and amazing,",
+    "it's just NOT visible from space."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "great wall china mountains",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "STILL AMAZING",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार कोई ये बोले, तो बोलना, नासा से पूछ लो!",
+   "cap": [
+    "Next time someone says it,",
+    "tell them: ASK NASA!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "HEARD IT?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ASK NASA!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "earth night from space"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "great wall"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "GREAT WALL",
+    "size": 160
+   },
+   {
+    "text": "NOT SEEN FROM SPACE!",
+    "size": 120,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Chin ki deewar space se nahi dikhti! 🧱🚀 #Shorts",
+  "description": "NASA ke mutabik Great Wall of China low Earth orbit se bhi aam taur par nangi aankh se nahi dikhti. China ke astronaut Yang Liwei ko bhi nahi dikhi!",
+  "hashtags": [
+   "#GreatWall",
+   "#Space",
+   "#Myth",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

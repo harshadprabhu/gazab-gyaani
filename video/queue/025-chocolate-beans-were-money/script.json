@@ -1,0 +1,201 @@
+{
+ "slug": "chocolate-beans-were-money",
+ "topic": "In pre-modern Latin America cacao beans were valuable enough to use as money; a 16th-century Aztec document says one bean bought a tamale and 100 beans a good turkey hen",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   50,
+   26,
+   12
+  ],
+  "bg_bottom": [
+   10,
+   5,
+   2
+  ],
+  "accent": [
+   230,
+   170,
+   110
+  ],
+  "accent2": [
+   255,
+   220,
+   120
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Smithsonian Magazine: A Brief History of Chocolate",
+   "url": "https://www.smithsonianmag.com/history/a-brief-history-of-chocolate-21860917/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? एक ज़माने में, चॉकलेट के बीज पैसे की तरह चलते थे!",
+   "cap": [
+    "Did you know?",
+    "CHOCOLATE BEANS were once",
+    "used as MONEY!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cacao beans",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CHOCOLATE MONEY?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "पुराने लैटिन अमेरिका में, कोको के बीज इतने कीमती थे, कि उनसे चीज़ें ख़रीदी जाती थीं।",
+   "cap": [
+    "In old Latin America, cacao beans were so valuable",
+    "people BOUGHT THINGS with them."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cacao pod",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BEANS = CASH",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "सोलहवीं सदी के एक एज़्टेक दस्तावेज़ के मुताबिक़, एक बीज में एक तमाले मिलता था।",
+   "cap": [
+    "A 16th-century Aztec record says",
+    "ONE bean bought a tamale."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1,
+    "top": "BEAN BUYS",
+    "label": "TAMALE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "corn food mexico"
+   }
+  },
+  {
+   "hi": "और सौ बीज देकर, एक अच्छी टर्की मुर्गी ख़रीदी जा सकती थी!",
+   "cap": [
+    "And 100 beans bought",
+    "a good TURKEY HEN!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 100,
+    "top": "BEANS BUY",
+    "label": "TURKEY HEN",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "turkey bird",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "सोचिए, जेब में पैसे नहीं, चॉकलेट के बीज!",
+   "cap": [
+    "Imagine: no coins in your pocket,",
+    "just CHOCOLATE BEANS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "chocolate",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "POCKET FULL OF COCOA",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार चॉकलेट खाओ, तो सोचना, आप पैसा खा रहे हो!",
+   "cap": [
+    "Next time you eat chocolate,",
+    "remember: you're eating MONEY!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "EATING CHOCOLATE?",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "EATING MONEY!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "chocolate bar"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "cocoa powder"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "CHOCOLATE BEANS",
+    "size": 140
+   },
+   {
+    "text": "WERE MONEY!",
+    "size": 160,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Chocolate ke beej paisa the! 🍫💰 #Shorts",
+  "description": "Purane Latin America mein cacao beans paise ki tarah chalte the. Ek Aztec record ke mutabik 1 beej mein ek tamale aur 100 beej mein ek turkey milti thi!",
+  "hashtags": [
+   "#Chocolate",
+   "#History",
+   "#Money",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

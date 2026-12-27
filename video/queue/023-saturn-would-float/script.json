@@ -1,0 +1,222 @@
+{
+ "slug": "saturn-would-float",
+ "topic": "Saturn is made mostly of gas and is less dense than water, so it would float in a big enough body of water; it is the least dense planet",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   40,
+   30,
+   14
+  ],
+  "bg_bottom": [
+   8,
+   6,
+   3
+  ],
+  "accent": [
+   255,
+   210,
+   130
+  ],
+  "accent2": [
+   140,
+   200,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Caltech IPAC Cool Cosmos: Can Saturn really float on water?",
+   "url": "https://coolcosmos.ipac.caltech.edu/ask/113-Can-Saturn-really-float-on-water-"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? शनि ग्रह, पानी पर तैर सकता है!",
+   "cap": [
+    "Did you know?",
+    "SATURN could",
+    "FLOAT ON WATER!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "saturn planet",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SATURN FLOATS?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "शनि बहुत बड़ा है, धरती से कई गुना बड़ा।",
+   "cap": [
+    "Saturn is huge,",
+    "MANY TIMES bigger than Earth."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "planet space",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A GIANT PLANET",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन ये ज़्यादातर गैस से बना है, इसलिए ये पानी से भी हल्का है, यानी इसका घनत्व पानी से कम है।",
+   "cap": [
+    "But it's made mostly of GAS,",
+    "so it's LESS DENSE than water."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "LIGHTER",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "THAN WATER!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "gas clouds space"
+   }
+  },
+  {
+   "hi": "सौर मंडल में, शनि सबसे कम घनत्व वाला ग्रह है।",
+   "cap": [
+    "In our solar system, Saturn is",
+    "the LEAST DENSE planet."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "LEAST DENSE",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "PLANET OF ALL",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "solar system"
+   }
+  },
+  {
+   "hi": "तो अगर कोई इतना बड़ा बाथटब मिल जाए, तो शनि उसमें डूबेगा नहीं, तैरेगा!",
+   "cap": [
+    "So if you found a big enough bathtub,",
+    "Saturn would FLOAT, not sink!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bathtub water",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "GIANT BATHTUB!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "बस बाथटब ढूँढना थोड़ा मुश्किल है!",
+   "cap": [
+    "Finding that bathtub",
+    "is the HARD part!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "FIRST,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FIND THE TUB!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "rubber duck water"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "saturn rings"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "SATURN COULD",
+    "size": 160
+   },
+   {
+    "text": "FLOAT ON WATER!",
+    "size": 140,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Shani grah paani par tair sakta hai! 🪐 #Shorts",
+  "description": "Shani zyada tar gas se bana hai aur paani se kam ghana hai. Itna bada bathtub mile to Shani doobega nahi, tairega!",
+  "hashtags": [
+   "#Saturn",
+   "#Space",
+   "#Planets",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

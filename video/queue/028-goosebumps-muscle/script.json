@@ -1,0 +1,210 @@
+{
+ "slug": "goosebumps-muscle",
+ "topic": "Goosebumps happen when a tiny muscle under the skin contracts and makes the hair stand on end; in furry animals it may protect from cold, while humans don't seem to benefit much",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   44,
+   24,
+   40
+  ],
+  "bg_bottom": [
+   10,
+   5,
+   9
+  ],
+  "accent": [
+   255,
+   170,
+   210
+  ],
+  "accent2": [
+   140,
+   220,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Harvard Stem Cell and Regenerative Biology: The real reason behind goosebumps",
+   "url": "https://hscrb.harvard.edu/news/the-real-reason-behind-goosebumps"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? रोंगटे खड़े होने के पीछे, एक छोटी सी माँसपेशी है!",
+   "cap": [
+    "Did you know?",
+    "GOOSEBUMPS are caused by",
+    "a TINY MUSCLE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "goosebumps skin",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "GOOSEBUMPS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "हमारी त्वचा के नीचे, हर बाल के पास, एक छोटी सी माँसपेशी होती है।",
+   "cap": [
+    "Under the skin, near each hair,",
+    "there's a TINY MUSCLE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "skin close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A TINY MUSCLE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ठंड लगने पर ये सिकुड़ती है, और बाल खड़े हो जाते हैं। यही हैं रोंगटे!",
+   "cap": [
+    "When you feel cold, it CONTRACTS",
+    "and the hair stands up. That's goosebumps!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cold winter person",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HAIR STANDS UP",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मोटे फ़र वाले जानवरों में, ये शायद ठंड से बचाने में मदद करता है।",
+   "cap": [
+    "In animals with thick fur,",
+    "it may help PROTECT FROM COLD."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cat fur",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FUR POWER",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "लेकिन हम इंसानों को, इससे कुछ ख़ास फ़ायदा होता नहीं दिखता!",
+   "cap": [
+    "But for us humans,",
+    "it doesn't seem to help MUCH!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "FOR HUMANS?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NOT MUCH USE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "man shivering cold"
+   }
+  },
+  {
+   "hi": "फिर भी, एक बढ़िया गाना सुनकर, रोंगटे तो खड़े हो ही जाते हैं!",
+   "cap": [
+    "But a great song still",
+    "gives us GOOSEBUMPS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "GREAT SONG?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "GOOSEBUMPS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "person headphones music"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "music concert crowd"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "GOOSEBUMPS =",
+    "size": 160
+   },
+   {
+    "text": "A TINY MUSCLE!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Rongte khade kyun hote hain? 😱 #Shorts",
+  "description": "Twacha ke neeche har baal ke paas ek chhoti si muscle hoti hai. Thand mein ye sikudti hai aur baal khade ho jaate hain. Yahi hain goosebumps!",
+  "hashtags": [
+   "#Goosebumps",
+   "#HumanBody",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

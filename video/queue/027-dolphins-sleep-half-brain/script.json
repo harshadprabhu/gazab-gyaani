@@ -1,0 +1,211 @@
+{
+ "slug": "dolphins-sleep-half-brain",
+ "topic": "Dolphins sleep with one half of the brain at a time (unihemispheric slow-wave sleep), keeping one eye open; the awake half handles surfacing to breathe and watching for predators",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   10,
+   34,
+   54
+  ],
+  "bg_bottom": [
+   2,
+   7,
+   12
+  ],
+  "accent": [
+   120,
+   220,
+   255
+  ],
+  "accent2": [
+   255,
+   220,
+   120
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Scientific American: Meet the animals that literally sleep with one eye open",
+   "url": "https://www.scientificamerican.com/article/meet-the-animals-that-literally-sleep-with-one-eye-open/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? डॉल्फ़िन आधा दिमाग़ सुलाकर सोती है!",
+   "cap": [
+    "Did you know?",
+    "DOLPHINS sleep with",
+    "HALF their brain!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "dolphin",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HALF ASLEEP?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "सोते वक़्त, उनके दिमाग़ का एक हिस्सा आराम करता है, और दूसरा हिस्सा जागता रहता है।",
+   "cap": [
+    "While sleeping, one half of the brain rests,",
+    "and the other half STAYS AWAKE."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ONE HALF: SLEEP",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "ONE HALF: AWAKE",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "dolphins underwater"
+   }
+  },
+  {
+   "hi": "और इस दौरान, उनकी एक आँख खुली रहती है!",
+   "cap": [
+    "And during this,",
+    "ONE EYE stays open!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "dolphin close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ONE EYE OPEN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "जागता हुआ हिस्सा, तैरते रहने और साँस लेने के लिए ऊपर आने का काम संभालता है।",
+   "cap": [
+    "The awake half keeps it swimming",
+    "and coming up to BREATHE."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "dolphin surface ocean",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TIME TO BREATHE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और खुली आँख से, वो ख़तरे पर भी नज़र रखती है।",
+   "cap": [
+    "And the open eye",
+    "WATCHES FOR DANGER."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "shark ocean",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ON GUARD",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मतलब, एक आँख खोल के सोना, डॉल्फ़िन के लिए मुहावरा नहीं, सच है!",
+   "cap": [
+    "For dolphins, sleeping with one eye open",
+    "isn't a saying. It's REAL!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ONE EYE OPEN:",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FOR REAL!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "dolphins jumping"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "dolphin ocean"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "DOLPHINS SLEEP",
+    "size": 150
+   },
+   {
+    "text": "WITH HALF A BRAIN!",
+    "size": 130,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Dolphin aadha dimaag sula kar soti hai! 🐬 #Shorts",
+  "description": "Dolphin sote waqt dimaag ka ek hissa sulati hai aur doosra jaagta rehta hai. Ek aankh khuli rehti hai taaki saans le sake aur khatre par nazar rakh sake!",
+  "hashtags": [
+   "#Dolphins",
+   "#Animals",
+   "#Ocean",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
