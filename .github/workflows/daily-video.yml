@@ -7,7 +7,7 @@ name: Daily video
 # (9,600) is the most that fits. The runs sit between quota resets (midnight Pacific).
 on:
   schedule:
-    - cron: "30 1,5,9,17,21 * * *"   # Shorts at 07:00, 11:00, 15:00, 23:00, 03:00 IST
+    - cron: "30 1,4,7,10,16 * * *"   # Shorts at 07:00, 10:00, 13:00, 16:00, 22:00 IST
     - cron: "30 13 * * *"            # the long widescreen video (3.5 to 4 min) at 19:00 IST, from video/queue_long/
   workflow_dispatch:
     inputs:
@@ -28,7 +28,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: daily-video
+  # test runs (dry_run) get their own group so they never wait behind, or hold up, a real run
+  group: ${{ inputs.dry_run == true && format('daily-video-test-{0}', github.run_id) || 'daily-video' }}
   cancel-in-progress: false
 
 jobs:
@@ -68,7 +69,16 @@ jobs:
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-        run: bash video/make.sh "${{ steps.pick.outputs.next }}" out
+        run: |
+          # A Short is made twice from the same fact and clips: Hindi (Instagram and Facebook) and
+          # English (YouTube, so its automatic dubbing reaches about 20 languages). A long video is English only.
+          export CLIPS_DIR="$PWD/clips"
+          if [ "${{ steps.pick.outputs.done }}" = "video/done_long" ]; then
+            VOICE_LANG=en bash video/make.sh "${{ steps.pick.outputs.next }}" out
+          else
+            bash video/make.sh "${{ steps.pick.outputs.next }}" out_hi
+            VOICE_LANG=en SRC_SCRIPT="$PWD/out_hi/script.resolved.json" bash video/make.sh "${{ steps.pick.outputs.next }}" out
+          fi
       - name: Set a failed script aside so the next one runs
         if: failure() && steps.make.outcome == 'failure' && inputs.dry_run != true
         run: |
@@ -81,13 +91,16 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: dry-run-video
-          path: out/
+          path: |
+            out/
+            out_hi/
           retention-days: 2
       - name: Save the dry-run video to the dry-run branch
         if: steps.pick.outputs.next != '' && inputs.dry_run == true
         run: |
           # GitHub refuses files over 100 MB, so a long video stays in the run's artifact only
           if [ "$(stat -c %s out/video.mp4)" -gt 95000000 ]; then echo "Video is over 95 MB: get it from this run's dry-run-video artifact"; exit 0; fi
+          if [ -d out_hi ]; then mkdir -p out/hindi && cp out_hi/video.mp4 out_hi/cover.jpg out_hi/post.txt out/hindi/; fi
           cd out && git init -q && git checkout -q -b dry-run && git add -A
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Dry-run video"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" dry-run
@@ -103,7 +116,9 @@ jobs:
         run: |
           # Instagram and Facebook fetch the file from this public branch once Harshad says yes.
           NAME=$(basename "${{ steps.pick.outputs.next }}")
-          SRC=out/video.mp4
+          # Instagram and Facebook get the Hindi version; a long video (English only) gets no copy here
+          if [ ! -f out_hi/video.mp4 ]; then echo "Long video: YouTube only, no Instagram/Facebook copy"; exit 0; fi
+          SRC=out_hi/video.mp4
           if [ "$(stat -c %s $SRC)" -gt 90000000 ]; then
             ffmpeg -loglevel error -y -i $SRC -c:v libx264 -preset medium -crf 28 -maxrate 2500k -bufsize 5000k -c:a aac -b:a 128k out/ready.mp4 && SRC=out/ready.mp4
           fi
@@ -118,12 +133,16 @@ jobs:
           NAME=$(basename "${{ steps.pick.outputs.next }}")
           DONE="${{ steps.pick.outputs.done }}"; mkdir -p "$DONE"
           git mv "${{ steps.pick.outputs.next }}" "$DONE/$NAME"
+          # keep the Hindi script, and store the English copy as script.json: its "post" is the YouTube text,
+          # "post_hi" the Instagram and Facebook text
+          git mv "$DONE/$NAME/script.json" "$DONE/$NAME/script_hi.json"
+          cp out/script.resolved.json "$DONE/$NAME/script.json"
           python3 - "$DONE/$NAME" <<'PY'
           import json, sys, datetime
           r = json.load(open("out/upload.json")); r["uploaded_at_utc"] = datetime.datetime.utcnow().isoformat(timespec="minutes")
           json.dump(r, open(sys.argv[1] + "/uploaded.json", "w"), indent=1)
           PY
-          python3 -c "import json;print('\n'.join(str(c['id']) for c in json.load(open('out/script.resolved.json')).get('clips',[])))" >> video/used_clips.txt
+          python3 -c "import json;print('\n'.join(str(c['id']) for c in json.load(open('out/script.resolved.json')).get('clips',[])))" | sort -u >> video/used_clips.txt
           git add "$DONE" video/used_clips.txt
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Daily video: $NAME uploaded as private"
           git push

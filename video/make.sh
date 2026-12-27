@@ -15,9 +15,13 @@ if [ ! -f "$MODEL/vocoder.int8.onnx" ]; then
   rm -rf "$MODEL"; mv "$(dirname "$MODEL")/dl/sherpa-onnx-supertonic-3-tts-int8-2026-05-11" "$MODEL"; rm -rf "$(dirname "$MODEL")/dl"
 fi
 WORK="$(mktemp -d)"; trap 'rm -rf "$WORK"' EXIT
-python3 "$D/engine/check_script.py" "$SCRIPT" "$IMGS"
+# SRC_SCRIPT: start from another copy of the script (e.g. the Hindi run's resolved one, to reuse its clips).
+# VOICE_LANG=en: make the English version (English voice and post), for YouTube.
+IN="${SRC_SCRIPT:-$SRC/script.json}"
+if [ "${VOICE_LANG:-hi}" = "en" ]; then python3 "$D/engine/english.py" "$IN" "$WORK/script.in.json"; IN="$WORK/script.in.json"; fi
+python3 "$D/engine/check_script.py" "$IN" "$IMGS"
 export CLIPS_DIR="${CLIPS_DIR:-$WORK/clips}"
-python3 "$D/engine/fetch_clips.py" "$SRC/script.json" "$CLIPS_DIR" "$WORK/script.json" "$D/used_clips.txt"
+python3 "$D/engine/fetch_clips.py" "$IN" "$CLIPS_DIR" "$WORK/script.json" "$D/used_clips.txt"
 SCRIPT="$WORK/script.json"
 python3 "$D/engine/voice.py" "$MODEL" "$SCRIPT" "$WORK/voice.wav"
 TOTAL=$(python3 -c "import json,sys;b=json.load(open(sys.argv[1]));print(round(b[-1][1]+0.3+1.4,2))" "$WORK/voice.wav.bounds.json")
