@@ -1,0 +1,223 @@
+{
+ "slug": "gol-gumbaz-echo",
+ "topic": "Gol Gumbaz in Vijayapura (Bijapur), Karnataka, the mausoleum of Sultan Mohammed Adil Shah, has a dome about 44 m across; its whispering gallery 33 m above the floor carries sound and echoes it back many times; work began after 1627 and stopped at his death in 1656 (Atlas Obscura)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   30,
+   34,
+   40
+  ],
+  "bg_bottom": [
+   6,
+   7,
+   9
+  ],
+  "accent": [
+   200,
+   220,
+   240
+  ],
+  "accent2": [
+   255,
+   210,
+   140
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Atlas Obscura: Gol Gumbaz",
+   "url": "https://www.atlasobscura.com/places/gol-gumbaz"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? कर्नाटक में एक गुंबद है, जहाँ आवाज़, कई बार गूँजती है!",
+   "cap": [
+    "Did you know?",
+    "A dome in KARNATAKA",
+    "echoes again and again!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "dome monument",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ECHO DOME!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम है, गोल गुंबज़, बीजापुर में, यानी विजयपुरा में।",
+   "cap": [
+    "It's GOL GUMBAZ,",
+    "in Vijayapura (Bijapur)."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "GOL",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "GUMBAZ",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "historic monument india"
+   }
+  },
+  {
+   "hi": "ये, सुल्तान मोहम्मद आदिल शाह का, मक़बरा है।",
+   "cap": [
+    "It's the tomb of",
+    "Sultan Mohammed Adil Shah."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "tomb architecture",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A ROYAL TOMB",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसका गुंबद, करीब चवालीस मीटर चौड़ा है!",
+   "cap": [
+    "Its dome is about",
+    "44 METRES across!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 44,
+    "top": "DOME WIDTH",
+    "label": "METRES",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "dome interior",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और ऊपर, तैंतीस मीटर पर, एक गैलरी है, जहाँ हल्की सी आवाज़ भी, फैलकर, कई बार लौटकर आती है!",
+   "cap": [
+    "Its gallery, 33 m up, carries even soft sounds",
+    "and ECHOES them back many times!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "HELLO...",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "HELLO... HELLO...",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "dome ceiling"
+   }
+  },
+  {
+   "hi": "तो वहाँ, किसी की बुराई, धीरे से भी मत करना, पूरा गुंबद सुन लेगा!",
+   "cap": [
+    "So never gossip there,",
+    "even softly. The WHOLE DOME hears!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO GOSSIP!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "DOME IS LISTENING!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "people whispering"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "dome"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "GOL GUMBAZ:",
+    "size": 170
+   },
+   {
+    "text": "THE ECHO DOME!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Gol Gumbaz: jahan awaaz baar baar goonjti hai! 🕌 #Shorts",
+  "description": "Vijayapura (Bijapur) ka Gol Gumbaz Sultan Mohammed Adil Shah ka maqbara hai. 44 metre chaude dome ki gallery mein halki awaaz bhi kai baar goonjti hai!",
+  "hashtags": [
+   "#GolGumbaz",
+   "#Karnataka",
+   "#IndianHistory",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

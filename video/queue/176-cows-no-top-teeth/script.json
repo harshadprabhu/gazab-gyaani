@@ -1,0 +1,211 @@
+{
+ "slug": "cows-no-top-teeth",
+ "topic": "Cows have no top front teeth; a hard leathery dental pad takes their place, they grip grass with the tongue and bite it off, and later chew cud (rumination) to help digestion (US FDA)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   30,
+   40,
+   20
+  ],
+  "bg_bottom": [
+   6,
+   9,
+   4
+  ],
+  "accent": [
+   200,
+   240,
+   170
+  ],
+  "accent2": [
+   255,
+   220,
+   150
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "US FDA Animal Health Literacy: How cows eat grass",
+   "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/how-cows-eat-grass"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? गाय के, ऊपर के आगे वाले दाँत, होते ही नहीं!",
+   "cap": [
+    "Did you know?",
+    "COWS have no",
+    "TOP FRONT TEETH!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cow face close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO TOP TEETH!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "उनकी जगह, एक सख़्त, चमड़े जैसा, पैड होता है।",
+   "cap": [
+    "Instead, there's a hard,",
+    "leathery DENTAL PAD."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cow mouth",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DENTAL PAD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "आगे के दाँत, सिर्फ़ नीचे के जबड़े में होते हैं।",
+   "cap": [
+    "The front teeth are only",
+    "on the BOTTOM jaw."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TOP: PAD",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BOTTOM: TEETH",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "cow grazing"
+   }
+  },
+  {
+   "hi": "गाय, जीभ से घास पकड़ती है, और फिर, काट लेती है।",
+   "cap": [
+    "A cow grabs grass with its TONGUE,",
+    "then bites it off."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cow eating grass",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TONGUE GRAB!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "बाद में, बैठकर, खाना वापस मुँह में लाकर, फिर से चबाती है, इसे जुगाली कहते हैं।",
+   "cap": [
+    "Later it brings food back up and chews again.",
+    "That's CHEWING THE CUD!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cow lying field",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CHEWING CUD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, गाय का खाना, दो राउंड में होता है! पहले पेट भरो, फिर आराम से, दोबारा चबाओ!",
+   "cap": [
+    "So a cow eats in TWO ROUNDS!",
+    "Eat first, chew again later!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ROUND 1: EAT",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ROUND 2: RE-CHEW!",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "cows pasture"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "cow"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "COWS HAVE NO",
+    "size": 170
+   },
+   {
+    "text": "TOP FRONT TEETH!",
+    "size": 145,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Gaay ke upar ke aage wale daant nahi hote! 🐄 #Shorts",
+  "description": "Gaay ke upar ke aage daanton ki jagah ek sakht dental pad hota hai. Wo jeebh se ghaas pakadti hai aur baad mein jugaali karti hai!",
+  "hashtags": [
+   "#Cow",
+   "#Animals",
+   "#Farm",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

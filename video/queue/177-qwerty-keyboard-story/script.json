@@ -1,0 +1,223 @@
+{
+ "slug": "qwerty-keyboard-story",
+ "topic": "The QWERTY layout came from Christopher Latham Sholes's typewriter in the 1870s, sold by Remington from 1874; the popular story that it was meant to stop jams or slow typists is contested, and Kyoto University researchers linked it to telegraph operators (Smithsonian)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   24,
+   28,
+   40
+  ],
+  "bg_bottom": [
+   5,
+   6,
+   9
+  ],
+  "accent": [
+   190,
+   210,
+   255
+  ],
+  "accent2": [
+   255,
+   210,
+   140
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Smithsonian Magazine: Fact or fiction, the legend of the QWERTY keyboard",
+   "url": "https://www.smithsonianmag.com/innovation/fact-of-fiction-the-legend-of-the-qwerty-keyboard-49863249/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? आपके कीबोर्ड पर, अक्षर ए बी सी डी में क्यों नहीं हैं?",
+   "cap": [
+    "Did you know?",
+    "Why isn't your keyboard",
+    "in ABC ORDER?"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "keyboard typing",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "WHY QWERTY?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इस लेआउट को, क्वर्टी कहते हैं, ऊपर की लाइन के, पहले छह अक्षरों से।",
+   "cap": [
+    "It's called QWERTY,",
+    "after the first 6 letters on top."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "Q W E",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "R T Y",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "keyboard close up"
+   }
+  },
+  {
+   "hi": "ये, अठारह सौ सत्तर के दशक में, क्रिस्टोफ़र शोल्स के, टाइपराइटर से आया।",
+   "cap": [
+    "It came from Christopher Sholes's",
+    "TYPEWRITER in the 1870s."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "vintage typewriter",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "1870s TYPEWRITER",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "अठारह सौ चौहत्तर से, रेमिंग्टन कंपनी ने, इसे बेचना शुरू किया।",
+   "cap": [
+    "REMINGTON started selling it",
+    "in 1874."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1874,
+    "top": "ON SALE",
+    "label": "YEAR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "old office",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "मशहूर कहानी है, कि ये, मशीन को अटकने से बचाने के लिए बना। पर ये बात, पक्की नहीं है।",
+   "cap": [
+    "The famous story: it stopped jams.",
+    "But that story is CONTESTED."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "FAMOUS STORY?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NOT SO SURE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "question mark"
+   }
+  },
+  {
+   "hi": "जापान के रिसर्चर्स कहते हैं, इसमें, टेलीग्राफ़ ऑपरेटरों का हाथ था! डेढ़ सौ साल बाद भी, हम वही टाइप कर रहे हैं!",
+   "cap": [
+    "Kyoto researchers link it to TELEGRAPH operators.",
+    "150 years on, we still type QWERTY!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "150 YEARS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "STILL QWERTY!",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "laptop typing"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "keyboard"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "WHY IS IT",
+    "size": 180
+   },
+   {
+    "text": "QWERTY?",
+    "size": 200,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Keyboard ABCD order mein kyun nahi? ⌨️ #Shorts",
+  "description": "QWERTY layout 1870s mein Christopher Sholes ke typewriter se aaya aur 1874 se Remington ne becha. Jam rokne wali kahani pakki nahi hai, researchers telegraph operators ka haath maante hain!",
+  "hashtags": [
+   "#Keyboard",
+   "#QWERTY",
+   "#Technology",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

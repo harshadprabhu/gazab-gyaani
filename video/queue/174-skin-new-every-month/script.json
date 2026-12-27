@@ -1,0 +1,201 @@
+{
+ "slug": "skin-new-every-month",
+ "topic": "Skin is the body's largest organ; the epidermis keeps making new cells to replace about 40,000 old skin cells shed every day, and you have new skin about every 30 days; skin has three layers (Cleveland Clinic)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   50,
+   30,
+   26
+  ],
+  "bg_bottom": [
+   11,
+   7,
+   6
+  ],
+  "accent": [
+   255,
+   200,
+   180
+  ],
+  "accent2": [
+   170,
+   220,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Cleveland Clinic: Skin, layers, structure and function",
+   "url": "https://my.clevelandclinic.org/health/body/10978-skin"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? हर महीने, आपकी त्वचा, नई हो जाती है!",
+   "cap": [
+    "Did you know?",
+    "You get NEW SKIN",
+    "about every month!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "hand skin close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NEW SKIN!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "त्वचा, शरीर का, सबसे बड़ा अंग है।",
+   "cap": [
+    "Skin is your body's",
+    "LARGEST ORGAN."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "person stretching",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BIGGEST ORGAN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "हम रोज़, करीब चालीस हज़ार, पुरानी त्वचा की कोशिकाएँ, गिरा देते हैं!",
+   "cap": [
+    "Every day, you shed about",
+    "40,000 old skin cells!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 40000,
+    "top": "SKIN CELLS SHED",
+    "label": "PER DAY",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "dust in light",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और ऊपर की परत, लगातार नई कोशिकाएँ बनाकर, उनकी जगह भरती रहती है।",
+   "cap": [
+    "The top layer keeps making NEW cells",
+    "to replace them."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "skin care",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ALWAYS RENEWING",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसी तरह, करीब हर तीस दिन में, आपकी त्वचा, नई हो जाती है!",
+   "cap": [
+    "That way, you have new skin",
+    "about every 30 DAYS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 30,
+    "top": "NEW SKIN EVERY",
+    "label": "DAYS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "calendar"
+   }
+  },
+  {
+   "hi": "त्वचा की, तीन परतें होती हैं। मतलब, आप हर महीने, नया अपडेट डाउनलोड करते हो!",
+   "cap": [
+    "Skin has THREE layers.",
+    "You get a new UPDATE every month!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SKIN UPDATE",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "DOWNLOADED!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "phone update"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "skin"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "NEW SKIN",
+    "size": 180
+   },
+   {
+    "text": "EVERY MONTH!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Har mahine nayi skin! 🧴 #Shorts",
+  "description": "Hum roz lagbhag 40,000 purani skin cells gira dete hain, aur nayi cells unki jagah le leti hain. Lagbhag har 30 din mein nayi skin!",
+  "hashtags": [
+   "#Skin",
+   "#HumanBody",
+   "#Health",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
