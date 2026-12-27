@@ -1,0 +1,198 @@
+{
+ "slug": "taller-in-the-morning",
+ "topic": "You can be up to about an inch (2.5 cm) taller in the morning, because the water-rich discs between your vertebrae compress during the day and refill when you lie down (A Moment of Science, Indiana Public Media)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   26,
+   34,
+   44
+  ],
+  "bg_bottom": [
+   5,
+   7,
+   10
+  ],
+  "accent": [
+   200,
+   230,
+   255
+  ],
+  "accent2": [
+   255,
+   200,
+   140
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Indiana Public Media, A Moment of Science: Taller in the morning",
+   "url": "https://www.ipm.org/show/amomentofscience/2019-09-18/tall"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? आप सुबह, शाम से ज़्यादा लंबे होते हो!",
+   "cap": [
+    "Did you know?",
+    "You're TALLER in the morning",
+    "than at night!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "morning stretch",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TALLER AT DAWN!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "दिन भर में, आप करीब ढाई सेंटीमीटर तक छोटे हो सकते हो!",
+   "cap": [
+    "Over a day, you can lose up to",
+    "about 2.5 CM of height!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2.5",
+    "top": "HEIGHT LOST BY NIGHT",
+    "label": "CM, UP TO",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "measuring height"
+   }
+  },
+  {
+   "hi": "वजह है, रीढ़ की हड्डियों के बीच की गद्दियाँ, जिन्हें डिस्क कहते हैं, और जिनमें ज़्यादातर पानी होता है।",
+   "cap": [
+    "The reason: DISCS between your spine bones,",
+    "which are mostly WATER."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "spine anatomy",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SPINE DISCS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "दिन भर खड़े रहने से, इन पर दबाव पड़ता है, और पानी थोड़ा बाहर निकल जाता है।",
+   "cap": [
+    "Standing all day squeezes them,",
+    "and some water seeps OUT."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "people walking city",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SQUEEZED!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और रात को लेटने पर, पानी वापस आ जाता है, और आप फिर लंबे!",
+   "cap": [
+    "Lying down at night lets water seep back,",
+    "and you're TALL again!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sleeping bed",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "RECHARGE AT NIGHT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो हाइट नपवानी हो, तो सुबह सुबह जाना!",
+   "cap": [
+    "Getting your height measured?",
+    "Go in the MORNING!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MEASURE HEIGHT?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "GO EARLY!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "morning coffee"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "sunrise"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "YOU'RE TALLER",
+    "size": 160
+   },
+   {
+    "text": "IN THE MORNING!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Aap subah zyada lambe hote ho! 📏 #Shorts",
+  "description": "Reedh ki haddiyon ke beech ke discs din bhar dab jaate hain, isliye shaam tak aap 2.5 cm tak chhote ho sakte ho. Raat ko lete rehne se wapas lambe!",
+  "hashtags": [
+   "#HumanBody",
+   "#Science",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

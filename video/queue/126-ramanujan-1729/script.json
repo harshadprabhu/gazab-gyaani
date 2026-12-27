@@ -1,0 +1,212 @@
+{
+ "slug": "ramanujan-1729",
+ "topic": "When G.H. Hardy called his taxi number 1729 dull, Srinivasa Ramanujan replied it is the smallest number expressible as the sum of two cubes in two different ways: 1³+12³ = 9³+10³ (Plus Magazine, Cambridge)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   30,
+   24,
+   44
+  ],
+  "bg_bottom": [
+   6,
+   5,
+   10
+  ],
+  "accent": [
+   255,
+   210,
+   120
+  ],
+  "accent2": [
+   140,
+   220,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Plus Magazine (University of Cambridge): Ramanujan",
+   "url": "https://plus.maths.org/ramanujan"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? सत्रह सौ उनतीस, एक बहुत ख़ास नंबर है!",
+   "cap": [
+    "Did you know?",
+    "The number 1729",
+    "is VERY special!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "taxi",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "1729?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "गणितज्ञ हार्डी, बीमार रामानुजन से मिलने, टैक्सी नंबर सत्रह सौ उनतीस में आए।",
+   "cap": [
+    "Mathematician HARDY visited a sick RAMANUJAN",
+    "in TAXI NUMBER 1729."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1729,
+    "top": "THE TAXI NUMBER",
+    "label": "",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "old taxi city"
+   }
+  },
+  {
+   "hi": "हार्डी बोले, ये तो बड़ा बोरिंग नंबर है।",
+   "cap": [
+    "Hardy said it seemed",
+    "a rather DULL number."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "man thinking",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BORING?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "रामानुजन ने तुरंत कहा, नहीं! ये सबसे छोटा नंबर है, जो दो अलग तरीकों से, दो घनों का जोड़ बनता है!",
+   "cap": [
+    "Ramanujan replied: No! It's the SMALLEST number that is",
+    "the sum of two cubes in TWO different ways!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "1³ + 12³",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "= 9³ + 10³",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "chalkboard maths"
+   }
+  },
+  {
+   "hi": "एक का घन और बारह का घन जोड़ो, या नौ का घन और दस का घन, दोनों का जवाब, सत्रह सौ उनतीस!",
+   "cap": [
+    "1 + 1728 and 729 + 1000,",
+    "BOTH make 1729!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1729,
+    "top": "1+1728 = 729+1000 =",
+    "label": "",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "numbers",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "तो जो कहते हैं, गणित बोरिंग है, उन्हें रामानुजन की ये कहानी सुनाओ!",
+   "cap": [
+    "To anyone who says maths is boring,",
+    "tell them RAMANUJAN'S story!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BORING NUMBER?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NOT FOR RAMANUJAN!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 140
+     }
+    ],
+    "clip_query": "india maths"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "mathematics"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "1729: RAMANUJAN'S",
+    "size": 140
+   },
+   {
+    "text": "MAGIC NUMBER!",
+    "size": 160,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "1729: Ramanujan ka jaadui number! 🔢 #Shorts",
+  "description": "Hardy ne kaha taxi number 1729 boring hai. Ramanujan bole: ye sabse chhota number hai jo do tareekon se do cubes ka jod hai! 1³+12³ = 9³+10³",
+  "hashtags": [
+   "#Ramanujan",
+   "#Maths",
+   "#India",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

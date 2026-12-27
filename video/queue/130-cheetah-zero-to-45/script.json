@@ -1,0 +1,200 @@
+{
+ "slug": "cheetah-zero-to-45",
+ "topic": "Cheetahs, the fastest land mammals, can bolt at up to 60-70 mph and go from zero to 45 mph in about 2.5 seconds; each cheetah's spot pattern is distinctive (Smithsonian's National Zoo)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   54,
+   40,
+   14
+  ],
+  "bg_bottom": [
+   12,
+   9,
+   3
+  ],
+  "accent": [
+   255,
+   200,
+   90
+  ],
+  "accent2": [
+   160,
+   230,
+   140
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Smithsonian's National Zoo: Why do cheetahs have spots? And other cheetah facts",
+   "url": "https://nationalzoo.si.edu/node/10504"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? चीता, ढाई सेकंड में, बहत्तर किलोमीटर प्रति घंटा पकड़ लेता है!",
+   "cap": [
+    "Did you know?",
+    "A CHEETAH hits about 72 KM/H",
+    "in just 2.5 SECONDS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cheetah running",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ZOOM!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "चीता, ज़मीन पर सबसे तेज़ दौड़ने वाला स्तनधारी है।",
+   "cap": [
+    "The cheetah is the",
+    "FASTEST land mammal."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cheetah",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FASTEST ON LAND",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये, करीब सौ से एक सौ दस किलोमीटर प्रति घंटा तक भाग सकता है!",
+   "cap": [
+    "It can bolt at about",
+    "100 to 110 KM/H!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 110,
+    "top": "TOP SPEED, UP TO",
+    "label": "KM PER HOUR",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "cheetah sprint"
+   }
+  },
+  {
+   "hi": "और शून्य से बहत्तर तक, बस ढाई सेकंड में!",
+   "cap": [
+    "And from ZERO to about 72 KM/H",
+    "in just 2.5 SECONDS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2.5",
+    "top": "0 TO 72 KM/H IN",
+    "label": "SECONDS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "sports car",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और हर चीते के धब्बे, फ़िंगरप्रिंट की तरह, अलग होते हैं।",
+   "cap": [
+    "And every cheetah's SPOTS are unique,",
+    "like fingerprints."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cheetah spots close up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "UNIQUE SPOTS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, चीते से रेस लगानी हो, तो बाइक पर भी, हार पक्की!",
+   "cap": [
+    "Racing a cheetah?",
+    "Even on a BIKE, you'd LOSE!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "RACE A CHEETAH?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "YOU LOSE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "motorbike road"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "cheetah"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "CHEETAH: 0-72",
+    "size": 160
+   },
+   {
+    "text": "IN 2.5 SECONDS!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Cheeta 2.5 second mein 72 km/h! 🐆 #Shorts",
+  "description": "Cheeta zameen ka sabse tez mammal hai, 100-110 km/h tak! Aur 0 se 72 km/h sirf 2.5 second mein. Har cheete ke dhabbe alag hote hain!",
+  "hashtags": [
+   "#Cheetah",
+   "#Animals",
+   "#Speed",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "slug": "sunflowers-face-east",
+ "topic": "Young sunflower heads track the sun during the day; as they mature they stop and face east, where morning warmth draws more bees and east-facing plants made larger, heavier seeds (UC Davis, New Phytologist 2021)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   50,
+   40,
+   10
+  ],
+  "bg_bottom": [
+   11,
+   9,
+   2
+  ],
+  "accent": [
+   255,
+   210,
+   60
+  ],
+  "accent2": [
+   140,
+   200,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "UC Davis: Why sunflowers face east",
+   "url": "https://www.ucdavis.edu/curiosity/news/why-sunflowers-face-east"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? बड़ा सूरजमुखी, हमेशा पूर्व की तरफ़ देखता है!",
+   "cap": [
+    "Did you know?",
+    "Grown-up SUNFLOWERS",
+    "always face EAST!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sunflower",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FACING EAST!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "छोटे सूरजमुखी, दिन भर, सूरज के साथ अपना सिर घुमाते हैं।",
+   "cap": [
+    "Young sunflowers turn their heads",
+    "to FOLLOW THE SUN all day."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sunflower field sun",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FOLLOWING THE SUN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन बड़े होने पर, ये घूमना बंद कर देते हैं, और सुबह के सूरज की तरफ़ टिक जाते हैं।",
+   "cap": [
+    "But when they mature, they STOP turning",
+    "and settle facing the MORNING SUN."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sunrise field",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FACING SUNRISE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "वजह? सुबह की धूप से फूल जल्दी गर्म होता है, और मधुमक्खियाँ ज़्यादा आती हैं!",
+   "cap": [
+    "Why? Morning sun WARMS the flower,",
+    "and draws MORE BEES!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bee on sunflower",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MORE BEES!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और पूर्व की तरफ़ वाले पौधों के, बीज भी बड़े और भारी निकले!",
+   "cap": [
+    "And east-facing plants made",
+    "BIGGER, HEAVIER seeds!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sunflower seeds",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BIGGER SEEDS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, सूरजमुखी भी जानता है, सुबह जल्दी उठने का फ़ायदा!",
+   "cap": [
+    "So even sunflowers know",
+    "the perks of RISING EARLY!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "EARLY RISER",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "= WINNER!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "morning sunshine"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "sunflowers"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "SUNFLOWERS",
+    "size": 170
+   },
+   {
+    "text": "FACE EAST!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Bada surajmukhi hamesha poorab ki taraf! 🌻 #Shorts",
+  "description": "Chhote surajmukhi din bhar sooraj ke saath ghoomte hain, par bade hokar poorab ki taraf tik jaate hain. Subah ki dhoop se zyada madhumakkhiyan aati hain!",
+  "hashtags": [
+   "#Sunflower",
+   "#Plants",
+   "#Nature",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
