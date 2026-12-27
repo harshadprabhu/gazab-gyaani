@@ -33,6 +33,10 @@ TOKEN = os.environ.get("GG_IG_ACCESS_TOKEN", "").strip()
 IG_ID = os.environ.get("GG_IG_USER_ID", "").strip()
 
 
+class MaybePosted(SystemExit):
+    """The publish request was sent but no clear answer came back: the post may be live, so never retry it blindly."""
+
+
 def scrub(text):
     return text.replace(TOKEN, "***") if TOKEN else text
 
@@ -56,6 +60,23 @@ def call(method, path, params=None, raw=None, headers=None, base=None):
     except urllib.error.HTTPError as e:
         msg = scrub(e.read().decode()[:600])
         raise SystemExit(f"{method} {url.split('?')[0]} failed: HTTP {e.code} {msg}")
+
+
+def ig_publish(cid):
+    """Publish a processed Instagram upload. Returns (post id, link or None)."""
+    body = urllib.parse.urlencode({"creation_id": cid, "access_token": TOKEN}).encode()
+    try:
+        with urllib.request.urlopen(urllib.request.Request(f"{GRAPH}/{IG_ID}/media_publish", data=body, method="POST"), timeout=600) as r:
+            pid = json.loads(r.read().decode())["id"]
+    except urllib.error.HTTPError as e:
+        msg = f"Instagram publish failed: HTTP {e.code} {scrub(e.read().decode()[:600])}"
+        raise MaybePosted(msg) if e.code >= 500 else SystemExit(msg)
+    except Exception as e:
+        raise MaybePosted(f"Instagram publish gave no clear answer: {type(e).__name__}")
+    try:  # the post is live from here on: a failed link lookup must not look like a failed post
+        return pid, call("GET", pid, {"fields": "permalink"}).get("permalink")
+    except (SystemExit, Exception):
+        return pid, None
 
 
 PAGE_SECRET = []
@@ -117,10 +138,20 @@ def fb_reel(video, caption_file):
         url = os.environ.get("GG_VIDEO_URL", "").strip()
         if not url:
             raise SystemExit("A long video needs its public address (GG_VIDEO_URL)")
-        v = pcall("POST", f"{pid}/videos", {"file_url": url, "description": caption, "published": "true"})
+        try:
+            v = pcall("POST", f"{pid}/videos", {"file_url": url, "description": caption, "published": "true"})
+        except SystemExit as e:
+            raise MaybePosted(str(e)) if "failed: HTTP 5" in str(e) else e
+        except Exception as e:
+            raise MaybePosted(f"Facebook publish gave no clear answer: {type(e).__name__}")
         vid = v["id"]
+        s2, vs = {}, None
         for _ in range(30):
-            s2 = pcall("GET", vid, {"fields": "status,permalink_url"})
+            try:
+                s2 = pcall("GET", vid, {"fields": "status,permalink_url"})
+            except (SystemExit, OSError, ValueError):
+                time.sleep(30)
+                continue
             vs = (s2.get("status") or {}).get("video_status")
             if vs in ("ready", "published"):
                 break
@@ -141,13 +172,18 @@ def fb_reel(video, caption_file):
             resp.read()
     except urllib.error.HTTPError as e:
         raise SystemExit(f"Facebook upload failed: HTTP {e.code} {scrub_all(e.read().decode()[:600])}")
-    pcall("POST", f"{pid}/video_reels", {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
-                                         "description": caption})
+    try:
+        pcall("POST", f"{pid}/video_reels", {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
+                                             "description": caption})
+    except SystemExit as e:
+        raise MaybePosted(str(e)) if "failed: HTTP 5" in str(e) else e
+    except Exception as e:
+        raise MaybePosted(f"Facebook publish gave no clear answer: {type(e).__name__}")
     s2, status = {}, {}
     for _ in range(20):
         try:
             s2 = pcall("GET", vid, {"fields": "status,permalink_url"})
-        except SystemExit:  # just after publishing, Facebook can briefly say the video doesn't exist
+        except (SystemExit, OSError, ValueError):  # just after publishing, Facebook can briefly say the video doesn't exist
             time.sleep(30)
             continue
         status = (s2.get("status") or {})
@@ -257,9 +293,8 @@ def main(argv):
             print(json.dumps({"staged": True, "published": False}, indent=2))
             print("Video processed fine. Nothing was published.")
             return
-        pub = call("POST", f"{IG_ID}/media_publish", {"creation_id": cid})
-        info = call("GET", pub["id"], {"fields": "permalink"})
-        print(json.dumps({"published": True, "id": pub["id"], "url": info.get("permalink")}, indent=2))
+        pid, link = ig_publish(cid)
+        print(json.dumps({"published": True, "id": pid, "url": link}, indent=2))
         return
     raise SystemExit(__doc__)
 

@@ -1,8 +1,8 @@
 name: Daily video
 
-# Six times a day (every 4 hours) this makes the next video in video/queue/ and uploads it
-# to YouTube as a PRIVATE Short. It never makes a video public: Harshad watches each one and
-# makes it public himself in YouTube Studio.
+# Six times a day this makes the next video in video/queue/ (or video/queue_long/) and uploads it
+# to YouTube as PRIVATE. This job never makes a video public. The Publish job does that, every hour,
+# while the repository variable AUTO_PUBLISH is true.
 # Quota: one upload costs 1,600 of the free 10,000 daily YouTube API units, so 6 uploads a day
 # (9,600) is the most that fits. The runs sit between quota resets (midnight Pacific).
 on:
@@ -38,6 +38,10 @@ jobs:
     timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
+        with:
+          # the branch as it is now, not as it was when this run was queued: a run that waited behind
+          # another one would otherwise make (and upload) the same video again
+          ref: ${{ github.ref }}
       - name: Pick the next video
         id: pick
         run: |
@@ -85,7 +89,8 @@ jobs:
           NAME=$(basename "${{ steps.pick.outputs.next }}")
           mkdir -p video/failed && git mv "${{ steps.pick.outputs.next }}" "video/failed/$NAME"
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Daily video: $NAME failed, set aside"
-          git push
+          for i in 1 2 3 4 5; do git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" pull -q --rebase && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 5)); done
+          echo "::error::Could not save to the repository"; exit 1
       - name: Keep the dry-run video for 2 days
         if: steps.pick.outputs.next != '' && inputs.dry_run == true
         uses: actions/upload-artifact@v4
@@ -105,6 +110,7 @@ jobs:
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Dry-run video"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" dry-run
       - name: Upload to YouTube as private
+        id: upload
         if: steps.pick.outputs.next != '' && inputs.dry_run != true
         env:
           GG_YT_CLIENT_ID: ${{ secrets.GG_YT_CLIENT_ID }}
@@ -112,7 +118,9 @@ jobs:
           GG_YT_REFRESH_TOKEN: ${{ secrets.GG_YT_REFRESH_TOKEN }}
         run: python -I tools/daily_upload.py out "${{ steps.pick.outputs.next }}"
       - name: Keep a copy for Instagram and Facebook
+        id: copy
         if: steps.pick.outputs.next != '' && inputs.dry_run != true
+        continue-on-error: true   # the video is already on YouTube: it must still be moved to done below
         run: |
           # Instagram and Facebook fetch the file from this public branch once Harshad says yes.
           NAME=$(basename "${{ steps.pick.outputs.next }}")
@@ -125,10 +133,15 @@ jobs:
           if [ "$(stat -c %s $SRC)" -gt 95000000 ]; then echo "::warning::Copy is over 95 MB, so Instagram and Facebook can't fetch it"; exit 0; fi
           rm -rf ready && git clone -q --depth 1 --branch ready-videos "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ready 2>/dev/null || (mkdir ready && cd ready && git init -q && git checkout -q -b ready-videos)
           mkdir -p ready/ready && cp $SRC "ready/ready/$NAME.mp4"
-          cd ready && git add -A && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Ready: $NAME"
-          git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:ready-videos
+          # Drop copies already posted everywhere, and keep the branch as one commit: at about 20 MB a
+          # video its history would otherwise grow by gigabytes a month.
+          python -I tools/publish_all.py posted > posted.txt
+          while read -r n; do rm -f "ready/ready/$n.mp4"; done < posted.txt
+          cd ready && git checkout -q --orphan fresh && git add -A && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Ready: $NAME"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:ready-videos
       - name: Move it to done and save
-        if: steps.pick.outputs.next != '' && inputs.dry_run != true
+        # runs whenever the upload worked, so an uploaded video can never stay in the queue
+        if: ${{ !cancelled() && steps.upload.outcome == 'success' }}
         run: |
           NAME=$(basename "${{ steps.pick.outputs.next }}")
           DONE="${{ steps.pick.outputs.done }}"; mkdir -p "$DONE"
@@ -145,5 +158,7 @@ jobs:
           python3 -c "import json;print('\n'.join(str(c['id']) for c in json.load(open('out/script.resolved.json')).get('clips',[])))" | sort -u >> video/used_clips.txt
           git add "$DONE" video/used_clips.txt
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Daily video: $NAME uploaded as private"
-          git push
           echo "Videos left in the queue: $(( ${{ steps.pick.outputs.left }} - 1 ))"
+          if [ "${{ steps.copy.outcome }}" = "failure" ]; then echo "::warning::$NAME has no Instagram/Facebook copy: saving it failed"; fi
+          for i in 1 2 3 4 5; do git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" pull -q --rebase && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 5)); done
+          echo "::error::Could not save to the repository"; exit 1

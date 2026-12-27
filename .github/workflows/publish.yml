@@ -4,7 +4,7 @@ name: Publish job
 # Facebook Page, with each caption linking the other two pages.
 #
 # Two ways to run:
-# - auto: every hour, and when the Daily video job calls it. It publishes only if Harshad has set
+# - auto: every hour. It publishes only if Harshad has set
 #   the repository variable AUTO_PUBLISH to true (Settings > Secrets and variables > Actions >
 #   Variables). With it unset or anything else, auto does nothing.
 # - publish: by hand for named videos, with approved = true after Harshad's yes.
@@ -91,5 +91,7 @@ jobs:
           git add video/done*/*/published.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Published to YouTube, Instagram and Facebook"
-            git pull -q --rebase && git push -q
+            # must be saved: without this record the next hourly run would post the same videos again
+            for i in 1 2 3 4 5; do git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" pull -q --rebase && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 5)); done
+            echo "::error::Could not save published.json. Turn AUTO_PUBLISH off until it is saved."; exit 1
           fi

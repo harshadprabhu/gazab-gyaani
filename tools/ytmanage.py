@@ -109,7 +109,12 @@ def main():
         os.environ["YOUTUBE_MCP_CLIENT_SECRET"] = str(Path(tmp) / "no-client-secret.json")
 
         from youtube_mcp import server  # noqa: registers tools
-        from youtube_mcp.auth import SCOPES
+        import youtube_mcp.auth as yt_auth
+        SCOPES = list(yt_auth.SCOPES)
+        if s:
+            # The library refuses to run at all when any permission is missing, even for tools that don't
+            # need it. Ask it only for what this key has; a tool that needs more gets Google's own refusal.
+            yt_auth.SCOPES = [x for x in SCOPES if x in scopes]
         import youtube_mcp.tools as tools_pkg
         fns = {}
         for mod_name in ("channel", "search", "transcripts", "analytics", "publishing",

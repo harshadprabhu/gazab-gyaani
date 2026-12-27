@@ -1,8 +1,10 @@
 # Gazab Gyaani daily videos
 
-The **Daily video** workflow runs six times a day, every 4 hours (7, 11, 15, 19, 23 and 3 India time). Each run takes the first
-folder in `video/queue/`, makes the Short, uploads it to YouTube as **private**, and moves the
-folder to `video/done/` with the video id. A video goes public only when Harshad says so for that video.
+The **Daily video** workflow runs six times a day. At 7, 10, 13, 16 and 22 India time it takes the first
+folder in `video/queue/` and makes the Short twice, in English (YouTube) and Hindi (Instagram, Facebook).
+At 19:00 it makes a long widescreen English video from `video/queue_long/` for YouTube. Each is uploaded to
+YouTube as **private** and its folder moves to `video/done/` or `video/done_long/` with the video id.
+The hourly **Publish job** makes finished videos public while the repository variable `AUTO_PUBLISH` is `true`.
 
 - `queue/NNN-slug/script.json` plus its pictures: one video. Facts come from the listed sources;
   pictures are public domain or licensed, with credits in the script.
