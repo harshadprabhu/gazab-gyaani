@@ -1,0 +1,222 @@
+{
+ "slug": "why-we-yawn",
+ "topic": "Scientists haven't settled why we yawn; main ideas are that it boosts alertness or cools the brain; yawning is contagious, linked to empathy, and we catch yawns more from close friends and family (Arizona State University, Ask A Biologist)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   30,
+   26,
+   46
+  ],
+  "bg_bottom": [
+   6,
+   5,
+   10
+  ],
+  "accent": [
+   210,
+   190,
+   255
+  ],
+  "accent2": [
+   255,
+   210,
+   150
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Arizona State University, Ask A Biologist: Why do we yawn?",
+   "url": "https://askabiologist.asu.edu/questions/why-do-we-yawn"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? उबासी, सिर्फ़ नींद की वजह से नहीं आती!",
+   "cap": [
+    "Did you know?",
+    "YAWNING isn't",
+    "only about sleep!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "person yawning",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "YAAAWN!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "सच ये है, कि वैज्ञानिक भी, अभी तक, पक्का नहीं जानते, हम उबासी क्यों लेते हैं!",
+   "cap": [
+    "Truth is, scientists still",
+    "AREN'T SURE why we yawn!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "EVEN SCIENTISTS",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "DON'T KNOW!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "scientist thinking"
+   }
+  },
+  {
+   "hi": "एक सोच है, कि उबासी, दिमाग़ को, थोड़ा अलर्ट कर देती है।",
+   "cap": [
+    "One idea: a yawn makes",
+    "your brain more ALERT."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "morning wake up",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BRAIN RESET?",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "दूसरी सोच, कि ये, गर्म दिमाग़ को, ठंडा करती है!",
+   "cap": [
+    "Another idea: it COOLS",
+    "an overheated brain!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BRAIN",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "AC ON!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "cool breeze"
+   }
+  },
+  {
+   "hi": "और उबासी, फैलती भी है! किसी को देखकर, या इसके बारे में पढ़कर भी, आ सकती है।",
+   "cap": [
+    "And it's CONTAGIOUS!",
+    "Seeing or even reading about one can set it off."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "people yawning",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IT SPREADS!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और दोस्तों और घरवालों से, ये, ज़्यादा जल्दी लगती है। अब सच बताओ, आपको अभी उबासी आई ना?",
+   "cap": [
+    "We catch it more from FRIENDS and FAMILY.",
+    "Be honest: did you just yawn?"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "DID YOU",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "JUST YAWN?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "friends laughing"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "yawning"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "WHY DO WE",
+    "size": 180
+   },
+   {
+    "text": "YAWN?",
+    "size": 200,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Hum ubaasi kyun lete hain? 🥱 #Shorts",
+  "description": "Scientists bhi pakka nahi jaante! Ek soch hai ki ubaasi dimaag ko alert karti hai, doosri ki ye dimaag thanda karti hai. Aur ye doston se zyada jaldi lagti hai!",
+  "hashtags": [
+   "#Yawning",
+   "#HumanBody",
+   "#Brain",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "slug": "chilika-lake",
+ "topic": "Chilika Lake in Odisha is described as Asia's largest brackish water lake, covering over 1,100 sq km and fed by 52 rivers and rivulets; it is home to endangered Irrawaddy dolphins and is a major wintering ground for migratory birds (Incredible India)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   14,
+   36,
+   44
+  ],
+  "bg_bottom": [
+   3,
+   8,
+   10
+  ],
+  "accent": [
+   140,
+   220,
+   240
+  ],
+  "accent2": [
+   255,
+   190,
+   170
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Incredible India (Ministry of Tourism): Chilika Lake",
+   "url": "https://incredibleindia.gov.in/en/odisha/bhubaneswar/chilika-lake"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? एशिया की, सबसे बड़ी खारे पानी वाली झील, ओडिशा में है!",
+   "cap": [
+    "Did you know?",
+    "Asia's biggest BRACKISH-WATER lake",
+    "is in ODISHA!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "lake boats sunrise",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CHILIKA!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम है, चिलिका झील।",
+   "cap": [
+    "It's",
+    "CHILIKA LAKE."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "CHILIKA",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "चिलिका",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "lake landscape"
+   }
+  },
+  {
+   "hi": "ये झील, ग्यारह सौ वर्ग किलोमीटर से भी, ज़्यादा में फैली है!",
+   "cap": [
+    "It covers over",
+    "1,100 SQUARE KILOMETRES!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 1100,
+    "top": "LAKE AREA",
+    "label": "SQ KM+",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "aerial lake",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "इसमें, बावन नदियाँ और छोटी धाराएँ, आकर मिलती हैं।",
+   "cap": [
+    "52 rivers and streams",
+    "flow into it."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 52,
+    "top": "RIVERS & STREAMS",
+    "label": "FEEDING IT",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "river flowing"
+   }
+  },
+  {
+   "hi": "यहाँ, ख़तरे में पड़ी, इरावदी डॉल्फ़िन रहती हैं!",
+   "cap": [
+    "It's home to endangered",
+    "IRRAWADDY DOLPHINS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "dolphin water",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DOLPHINS!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और सर्दियों में, फ़्लेमिंगो जैसे, प्रवासी पक्षी, यहाँ आते हैं। मतलब, ओडिशा में, पक्षियों का विंटर वेकेशन!",
+   "cap": [
+    "In winter, migratory birds like FLAMINGOS arrive.",
+    "A bird WINTER VACATION in Odisha!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BIRD WINTER",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "VACATION!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "flamingos flock"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "lake birds"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "ASIA'S BIGGEST",
+    "size": 160
+   },
+   {
+    "text": "BRACKISH LAKE!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Asia ki sabse badi khaare paani ki jheel Odisha mein! 🐬 #Shorts",
+  "description": "Odisha ki Chilika jheel 1,100 sq km se zyada mein phaili hai aur 52 nadiyan isme milti hain. Yahan Irrawaddy dolphins rehti hain aur sardiyon mein flamingos aate hain!",
+  "hashtags": [
+   "#Chilika",
+   "#Odisha",
+   "#India",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

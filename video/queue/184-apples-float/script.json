@@ -1,0 +1,212 @@
+{
+ "slug": "apples-float",
+ "topic": "Apples float in water because about 25% of their volume is air, which makes them less dense than water (Ministry of Science and Technology, Sri Lanka, Vidya e-News)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   50,
+   16,
+   16
+  ],
+  "bg_bottom": [
+   11,
+   3,
+   3
+  ],
+  "accent": [
+   255,
+   150,
+   150
+  ],
+  "accent2": [
+   160,
+   240,
+   170
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Vidya e-News (Sri Lanka Ministry of Science): Have you ever tried putting an apple in water?",
+   "url": "https://vidyaenews.most.gov.lk/science-insider/have-you-ever-tried-putting-an-apple-in-water/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? सेब, पानी में, तैरता है!",
+   "cap": [
+    "Did you know?",
+    "APPLES",
+    "FLOAT in water!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "apple water splash",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "IT FLOATS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "एक सेब को, पानी की बाल्टी में डालो, तो वो डूबता नहीं।",
+   "cap": [
+    "Drop an apple in a bucket of water,",
+    "and it won't sink."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "apples in water",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO SINKING!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "क्योंकि, सेब के अंदर, करीब पच्चीस प्रतिशत, हवा होती है!",
+   "cap": [
+    "Because about 25% of an apple",
+    "is AIR!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 25,
+    "top": "AIR INSIDE",
+    "label": "% OF VOLUME",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "apple cut half",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "इस हवा की वजह से, सेब, पानी से, हल्का पड़ता है।",
+   "cap": [
+    "That air makes the apple",
+    "LESS DENSE than water."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "AIR INSIDE",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "= FLOATS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip_query": "bubbles water"
+   }
+  },
+  {
+   "hi": "यानी, एक चौथाई सेब, असल में, हवा है!",
+   "cap": [
+    "So about ONE QUARTER",
+    "of an apple is air!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "red apples",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "1/4 AIR!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली बार, चिप्स के पैकेट में हवा देखकर, गुस्सा आए, तो याद रखना, सेब भी, यही करता है!",
+   "cap": [
+    "Annoyed by air in chip packets?",
+    "Remember: APPLES do it too!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "APPLES ALSO",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "HAVE AIR!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "chips packet"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "apple"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "APPLES FLOAT",
+    "size": 170
+   },
+   {
+    "text": "IN WATER!",
+    "size": 180,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Seb paani mein tairta hai! 🍎 #Shorts",
+  "description": "Seb ke andar lagbhag 25% hawa hoti hai, isliye wo paani se halka padta hai aur tairta hai. Ek chauthai seb asal mein hawa hai!",
+  "hashtags": [
+   "#Apple",
+   "#Science",
+   "#Food",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
