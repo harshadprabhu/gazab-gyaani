@@ -1,0 +1,199 @@
+{
+ "slug": "bee-makes-tiny-honey",
+ "topic": "An average forager honeybee makes about 1/12 teaspoon of honey in her lifetime, and foragers visit about 2 million flowers to make one pound of honey (NASA HoneyBeeNet)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   54,
+   40,
+   8
+  ],
+  "bg_bottom": [
+   12,
+   9,
+   2
+  ],
+  "accent": [
+   255,
+   210,
+   60
+  ],
+  "accent2": [
+   160,
+   230,
+   140
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NASA HoneyBeeNet: Honey bee basics",
+   "url": "https://honeybeenet.gsfc.nasa.gov/Honeybees/Basics.htm"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? एक मधुमक्खी, पूरी ज़िंदगी में, बस चुटकी भर शहद बनाती है!",
+   "cap": [
+    "Did you know?",
+    "One bee makes just a TINY bit",
+    "of honey in its WHOLE LIFE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "honey bee flower",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A TINY BIT!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "एक मज़दूर मधुमक्खी, अपनी पूरी ज़िंदगी में, एक चम्मच का बस बारहवाँ हिस्सा शहद बनाती है।",
+   "cap": [
+    "A worker bee makes about",
+    "1/12 of a TEASPOON in her life."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "1/12",
+    "top": "TEASPOON PER BEE",
+    "label": "IN A LIFETIME",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "honey spoon"
+   }
+  },
+  {
+   "hi": "और आधा किलो से थोड़ा कम, यानी एक पाउंड शहद के लिए, करीब बीस लाख फूलों से रस इकट्ठा करना पड़ता है!",
+   "cap": [
+    "For ONE POUND of honey, bees visit about",
+    "2 MILLION flowers!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2 M",
+    "top": "FLOWERS FOR",
+    "label": "ONE POUND OF HONEY",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "flower field",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "इसलिए, एक बोतल शहद, हज़ारों मधुमक्खियों की मेहनत है।",
+   "cap": [
+    "So one jar of honey is the work",
+    "of THOUSANDS of bees."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "beehive",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TEAM WORK!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये टीमवर्क की सबसे मीठी मिसाल है!",
+   "cap": [
+    "It's the SWEETEST example",
+    "of teamwork!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "honeycomb",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SWEET TEAMWORK",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "तो शहद की एक बूँद भी, बर्बाद मत करना!",
+   "cap": [
+    "So don't waste",
+    "even ONE DROP of honey!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "EVERY DROP",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "COUNTS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "honey dripping"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "honey"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "ONE BEE'S LIFE =",
+    "size": 150
+   },
+   {
+    "text": "1/12 TEASPOON!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Ek madhumakkhi zindagi mein chutki bhar shahad banati hai! 🍯 #Shorts",
+  "description": "Ek worker bee poori zindagi mein sirf 1/12 chammach shahad banati hai. Ek pound shahad ke liye 20 lakh phoolon se ras ikattha karna padta hai!",
+  "hashtags": [
+   "#Honey",
+   "#Bees",
+   "#Nature",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

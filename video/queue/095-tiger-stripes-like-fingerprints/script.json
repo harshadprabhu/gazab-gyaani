@@ -1,0 +1,200 @@
+{
+ "slug": "tiger-stripes-like-fingerprints",
+ "topic": "Like human fingerprints, each tiger's stripe pattern is one of a kind; researchers use stripes to identify individual tigers in camera-trap photos (WWF)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   54,
+   30,
+   8
+  ],
+  "bg_bottom": [
+   12,
+   6,
+   2
+  ],
+  "accent": [
+   255,
+   170,
+   60
+  ],
+  "accent2": [
+   160,
+   230,
+   140
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "WWF: Top 10 facts about tigers",
+   "url": "https://tigers.panda.org/news_and_stories/stories/wwfs_top_10_facts_about_tigers"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? हर बाघ की धारियाँ, अलग होती हैं!",
+   "cap": [
+    "Did you know?",
+    "Every TIGER has",
+    "UNIQUE STRIPES!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "tiger",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ONE OF A KIND",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "जैसे हर इंसान का फ़िंगरप्रिंट अलग होता है।",
+   "cap": [
+    "Just like every human",
+    "has a unique FINGERPRINT."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "fingerprint",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LIKE FINGERPRINTS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "वैसे ही, किन्हीं दो बाघों की धारियाँ, एक जैसी नहीं होतीं।",
+   "cap": [
+    "No two tigers",
+    "have the SAME stripes."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "tiger close up face",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO TWO ALIKE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "जंगल में, कैमरा ट्रैप की फ़ोटो से, वैज्ञानिक बाघों को उनकी धारियों से पहचानते हैं।",
+   "cap": [
+    "In the wild, scientists use CAMERA TRAP photos",
+    "to identify tigers by their stripes."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "forest camera trap",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CAMERA TRAPS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और इसी से, बाघों की गिनती में मदद मिलती है।",
+   "cap": [
+    "That helps them",
+    "COUNT the tigers."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "tiger walking forest india",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TIGER CENSUS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, बाघ का आधार कार्ड, उसकी धारियाँ हैं!",
+   "cap": [
+    "So a tiger's stripes are",
+    "its AADHAAR CARD!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "TIGER ID:",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ITS STRIPES!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "tiger cub"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "tiger"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "TIGER STRIPES =",
+    "size": 150
+   },
+   {
+    "text": "FINGERPRINTS!",
+    "size": 160,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Har baagh ki dhaariyan alag hoti hain! 🐯 #Shorts",
+  "description": "Insaan ke fingerprint ki tarah har baagh ki dhaariyan alag hoti hain. Camera trap photos se scientists baaghon ko pehchaante aur ginte hain!",
+  "hashtags": [
+   "#Tiger",
+   "#Wildlife",
+   "#India",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

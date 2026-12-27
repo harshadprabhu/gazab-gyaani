@@ -1,0 +1,211 @@
+{
+ "slug": "moon-same-face",
+ "topic": "We always see the same side of the Moon because it spins on its axis in exactly the time it takes to orbit Earth (synchronous tidal locking); spacecraft like NASA's LRO have imaged the far side",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   20,
+   20,
+   34
+  ],
+  "bg_bottom": [
+   4,
+   4,
+   8
+  ],
+  "accent": [
+   230,
+   230,
+   255
+  ],
+  "accent2": [
+   255,
+   200,
+   120
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "NASA Science: Tidal locking",
+   "url": "https://science.nasa.gov/moon/tidal-locking/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? हम हमेशा, चाँद का एक ही चेहरा देखते हैं!",
+   "cap": [
+    "Did you know?",
+    "We always see",
+    "the SAME SIDE of the Moon!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "full moon",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SAME FACE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "चाँद अपनी धुरी पर घूमता है, और धरती के चक्कर भी लगाता है।",
+   "cap": [
+    "The Moon spins on its axis,",
+    "AND circles the Earth."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moon orbit earth",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SPIN + ORBIT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मज़े की बात, दोनों में, बिल्कुल एक जितना वक़्त लगता है!",
+   "cap": [
+    "The funny part: both take",
+    "EXACTLY THE SAME TIME!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "1 SPIN",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "= 1 ORBIT",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "moon phases"
+   }
+  },
+  {
+   "hi": "इसे कहते हैं, टाइडल लॉकिंग, जो धरती के गुरुत्वाकर्षण की वजह से हुआ।",
+   "cap": [
+    "It's called TIDAL LOCKING,",
+    "caused by Earth's GRAVITY."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "earth from space",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TIDAL LOCKING",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "चाँद का पिछला हिस्सा, धरती से कभी नहीं दिखता, बस अंतरिक्ष यानों ने उसकी फ़ोटो ली है।",
+   "cap": [
+    "The far side is never seen from Earth,",
+    "only SPACECRAFT have photographed it."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moon surface craters",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE HIDDEN SIDE",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, चाँद हमेशा, अपना फ़ोटोजेनिक साइड ही दिखाता है!",
+   "cap": [
+    "So the Moon always shows us",
+    "its PHOTOGENIC side!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MOON'S",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BEST ANGLE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "moon night clouds"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "moon"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "WE ONLY SEE",
+    "size": 170
+   },
+   {
+    "text": "ONE MOON FACE!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Hum chaand ka ek hi chehra dekhte hain! 🌕 #Shorts",
+  "description": "Chaand ko apni dhuri par ghoomne aur dharti ka chakkar lagane mein bilkul ek jitna waqt lagta hai. Ise tidal locking kehte hain!",
+  "hashtags": [
+   "#Moon",
+   "#Space",
+   "#NASA",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
