@@ -1,0 +1,211 @@
+{
+ "slug": "hippo-red-sunscreen",
+ "topic": "Hippos secrete a red-orange fluid that is neither blood nor really sweat; its pigments act as sunscreen and antibiotic (Kimiko Hashimoto, Kyoto Pharmaceutical University, 2004)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   50,
+   20,
+   18
+  ],
+  "bg_bottom": [
+   11,
+   4,
+   3
+  ],
+  "accent": [
+   255,
+   120,
+   90
+  ],
+  "accent2": [
+   140,
+   220,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Nature News (2004): Hippo sweat is natural sunscreen",
+   "url": "https://www.nature.com/news/2004/040524/full/news040524-7.html"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? दरियाई घोड़े का पसीना, लाल रंग का होता है!",
+   "cap": [
+    "Did you know?",
+    "HIPPOS ooze",
+    "RED 'SWEAT'!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "hippo",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "RED SWEAT?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "देखने में ये ख़ून जैसा लगता है, लेकिन ये ना ख़ून है, ना असली पसीना।",
+   "cap": [
+    "It looks like blood,",
+    "but it's NOT blood, and not really sweat."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "hippo water",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NOT BLOOD!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये है लाल और नारंगी रंग का, एक ख़ास मिश्रण।",
+   "cap": [
+    "It's a special mix of",
+    "RED and ORANGE pigments."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "RED + ORANGE",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "PIGMENTS",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "hippo close up"
+   }
+  },
+  {
+   "hi": "और ये, धूप से बचाने वाली सनस्क्रीन का काम करता है!",
+   "cap": [
+    "And it works as",
+    "a natural SUNSCREEN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "hot sun africa",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SUNSCREEN!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "साथ ही, ये कुछ बीमारी वाले बैक्टीरिया को भी रोकता है।",
+   "cap": [
+    "It also holds back",
+    "some harmful BACTERIA."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "hippo mud",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "+ GERM GUARD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, दरियाई घोड़ा, अपनी सनस्क्रीन ख़ुद बनाता है, कोई दुकान नहीं जाता!",
+   "cap": [
+    "So the hippo makes its OWN sunscreen,",
+    "no shopping needed!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "DIY SUNSCREEN",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BY HIPPO!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "hippo yawning"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "hippos river"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "HIPPOS MAKE",
+    "size": 160
+   },
+   {
+    "text": "RED SUNSCREEN!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Hippo ka laal 'paseena' sunscreen hai! 🦛☀️ #Shorts",
+  "description": "Dariyai ghode ka laal paseena na khoon hai na asli paseena. Ye natural sunscreen aur germ guard ka kaam karta hai!",
+  "hashtags": [
+   "#Hippo",
+   "#Animals",
+   "#Nature",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

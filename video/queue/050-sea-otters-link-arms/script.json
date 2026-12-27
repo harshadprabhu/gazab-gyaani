@@ -1,0 +1,211 @@
+{
+ "slug": "sea-otters-link-arms",
+ "topic": "Sea otters often link arms or hold on to kelp while sleeping so they don't drift apart; a resting group is called a raft; their fur is the densest of any mammal",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   16,
+   30,
+   40
+  ],
+  "bg_bottom": [
+   3,
+   6,
+   9
+  ],
+  "accent": [
+   170,
+   220,
+   255
+  ],
+  "accent2": [
+   255,
+   200,
+   140
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "National Marine Sanctuary Foundation: Sea otter fun facts",
+   "url": "https://marinesanctuary.org/blog/sea-otter-fun-facts"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? सी ऑटर, सोते वक़्त एक दूसरे का हाथ पकड़ लेते हैं!",
+   "cap": [
+    "Did you know?",
+    "SEA OTTERS link arms",
+    "while they SLEEP!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sea otter",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "HOLDING ON!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये पानी पर पीठ के बल तैरते हुए सोते हैं।",
+   "cap": [
+    "They sleep floating",
+    "on their BACKS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sea otter floating",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FLOAT AND NAP",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और दूर ना बह जाएँ, इसलिए एक दूसरे को पकड़ लेते हैं, या समुद्री घास, केल्प, को पकड़ लेते हैं।",
+   "cap": [
+    "So they don't DRIFT AWAY, they hold each other,",
+    "or hold on to KELP."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "kelp forest",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "KELP ANCHOR",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "साथ आराम कर रहे ऑटर्स के झुंड को, राफ़्ट कहते हैं!",
+   "cap": [
+    "A group of resting otters",
+    "is called a RAFT!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "A GROUP =",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "A RAFT!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "otters group"
+   }
+  },
+  {
+   "hi": "और इनका फ़र, किसी भी स्तनधारी जानवर से ज़्यादा घना होता है!",
+   "cap": [
+    "And their fur is the DENSEST",
+    "of any mammal!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "otter fur close",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DENSEST FUR",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, सोते वक़्त भी, दोस्ती नहीं छोड़ते!",
+   "cap": [
+    "Even asleep,",
+    "they never let go of friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "FRIENDS",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "HOLD ON!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "cute otter"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "sea otters"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "OTTERS HOLD ON",
+    "size": 150
+   },
+   {
+    "text": "WHILE SLEEPING!",
+    "size": 150,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Sea otter haath pakad kar sote hain! 🦦 #Shorts",
+  "description": "Sea otters paani par sote waqt ek doosre ko ya kelp ko pakad lete hain taaki beh na jaayein. Inka fur sabse ghana hota hai!",
+  "hashtags": [
+   "#Otters",
+   "#Animals",
+   "#Ocean",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

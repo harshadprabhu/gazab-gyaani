@@ -1,0 +1,211 @@
+{
+ "slug": "pencils-have-no-lead",
+ "topic": "Pencils never contained lead; the 'lead' is graphite mixed with clay, and more graphite makes a softer, darker mark",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   44,
+   36,
+   14
+  ],
+  "bg_bottom": [
+   10,
+   8,
+   3
+  ],
+  "accent": [
+   255,
+   210,
+   90
+  ],
+  "accent2": [
+   160,
+   200,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "McGill Office for Science and Society: Pencils never contained lead",
+   "url": "https://www.mcgill.ca/oss/article/did-you-know/pencils-never-contained-lead"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? पेंसिल में, लेड यानी सीसा, होता ही नहीं!",
+   "cap": [
+    "Did you know?",
+    "PENCILS have",
+    "NO LEAD in them!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "pencils",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO LEAD?!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "हम इसे पेंसिल लेड बोलते हैं, लेकिन पेंसिल में कभी सीसा था ही नहीं।",
+   "cap": [
+    "We call it pencil lead,",
+    "but pencils NEVER had lead."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "pencil writing",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NEVER HAD LEAD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "असल में ये है, ग्रेफ़ाइट और मिट्टी का मिश्रण।",
+   "cap": [
+    "It's actually a mix of",
+    "GRAPHITE and CLAY."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "GRAPHITE",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "+ CLAY",
+      "size": "big",
+      "color": "white",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "pencil sharpening"
+   }
+  },
+  {
+   "hi": "जितना ज़्यादा ग्रेफ़ाइट, उतनी गहरी और मुलायम लिखावट।",
+   "cap": [
+    "More graphite means",
+    "a SOFTER, DARKER mark."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "pencil drawing sketch",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MORE GRAPHITE = DARKER",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "नाम शायद पुराने रोमन लोगों से आया, जो असली सीसे से लकीरें खींचते थे।",
+   "cap": [
+    "The name probably comes from ancient ROMANS,",
+    "who drew lines with real lead."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ancient rome ruins",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BLAME THE ROMANS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो पेंसिल चबाने की आदत हो, तो भी सीसे का डर नहीं, पर फिर भी मत चबाओ!",
+   "cap": [
+    "So chewing a pencil won't give you lead,",
+    "but still, DON'T chew it!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO LEAD,",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "STILL DON'T CHEW!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 150
+     }
+    ],
+    "clip_query": "student studying"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "colored pencils"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "PENCILS HAVE",
+    "size": 160
+   },
+   {
+    "text": "NO LEAD!",
+    "size": 180,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Pencil mein lead hota hi nahi! ✏️ #Shorts",
+  "description": "Pencil mein kabhi seesa (lead) tha hi nahi. Ye graphite aur mitti ka mishran hai. Naam shayad Romans se aaya!",
+  "hashtags": [
+   "#Pencil",
+   "#Science",
+   "#Chemistry",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

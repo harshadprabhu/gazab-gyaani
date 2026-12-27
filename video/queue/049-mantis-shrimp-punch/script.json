@@ -1,0 +1,200 @@
+{
+ "slug": "mantis-shrimp-punch",
+ "topic": "The mantis shrimp's club strikes at up to about 23 m/s with huge acceleration, creating cavitation bubbles; it smashes snail shells and has broken aquarium glass (UC Berkeley, Sheila Patek, 2004)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   30,
+   14,
+   44
+  ],
+  "bg_bottom": [
+   7,
+   3,
+   10
+  ],
+  "accent": [
+   120,
+   240,
+   200
+  ],
+  "accent2": [
+   255,
+   120,
+   160
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "UC Berkeley News (2004): Mantis shrimp's fast punch",
+   "url": "https://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? एक छोटा सा झींगा, सबसे तेज़ मुक्का मारता है!",
+   "cap": [
+    "Did you know?",
+    "A small SHRIMP throws one of",
+    "the FASTEST PUNCHES!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "mantis shrimp",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SHRIMP BOXER!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इसका नाम है मैंटिस श्रिम्प, और ये बहुत रंग बिरंगा होता है।",
+   "cap": [
+    "It's called the MANTIS SHRIMP,",
+    "and it's super colourful."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "colorful sea creature reef",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MANTIS SHRIMP",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसका मुक्का, करीब तेईस मीटर प्रति सेकंड की रफ़्तार तक पहुँचता है!",
+   "cap": [
+    "Its punch reaches up to about",
+    "23 METRES PER SECOND!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 23,
+    "top": "PUNCH SPEED",
+    "label": "METRES / SECOND",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "coral reef underwater"
+   }
+  },
+  {
+   "hi": "इतना तेज़, कि पानी में छोटे छोटे बुलबुले बनकर फूटते हैं।",
+   "cap": [
+    "So fast that tiny BUBBLES",
+    "form and burst in the water."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "underwater bubbles",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BUBBLE BLAST",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये घोंघे के कवच तोड़ देता है, और कभी कभी एक्वेरियम का काँच भी!",
+   "cap": [
+    "It smashes SNAIL SHELLS,",
+    "and has even cracked AQUARIUM GLASS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "aquarium glass",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "GLASS BREAKER!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "तो इसे पालने का सोच रहे हो, तो मोटा काँच ले आना!",
+   "cap": [
+    "Planning to keep one?",
+    "Get THICK glass!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "PET SHRIMP?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "THICK GLASS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "fish tank"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "reef fish"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "THIS SHRIMP",
+    "size": 170
+   },
+   {
+    "text": "BREAKS GLASS!",
+    "size": 160,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Ye jheenga kaanch tod deta hai! 🦐👊 #Shorts",
+  "description": "Mantis shrimp ka mukka 23 meter per second tak jaata hai. Ye ghonghe ke kawach aur kabhi aquarium ka kaanch bhi tod deta hai!",
+  "hashtags": [
+   "#MantisShrimp",
+   "#Ocean",
+   "#Animals",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

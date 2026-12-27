@@ -1,0 +1,211 @@
+{
+ "slug": "no-sound-in-space",
+ "topic": "Sound needs molecules to travel through; space is a vacuum with almost none, so sound can't travel there",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   12,
+   12,
+   30
+  ],
+  "bg_bottom": [
+   2,
+   2,
+   7
+  ],
+  "accent": [
+   180,
+   200,
+   255
+  ],
+  "accent2": [
+   255,
+   160,
+   120
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Smithsonian National Air and Space Museum: How does sound travel in space?",
+   "url": "https://howthingsfly.si.edu/ask-an-explainer/how-does-sound-travel-space"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? अंतरिक्ष में, कोई आवाज़ नहीं होती!",
+   "cap": [
+    "Did you know?",
+    "In SPACE, there is",
+    "NO SOUND!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "space stars",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TOTAL SILENCE",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "आवाज़ को चलने के लिए, हवा या पानी जैसी कोई चीज़ चाहिए।",
+   "cap": [
+    "Sound needs something to travel through,",
+    "like AIR or WATER."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sound waves speaker",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SOUND NEEDS AIR",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "आवाज़, असल में, कणों का कंपन है, जो एक से दूसरे तक जाता है।",
+   "cap": [
+    "Sound is really molecules VIBRATING",
+    "and passing it along."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "guitar string vibrating",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "VIBRATIONS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन अंतरिक्ष लगभग ख़ाली है, वहाँ ये कण होते ही नहीं।",
+   "cap": [
+    "But space is almost EMPTY,",
+    "there are hardly any molecules."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SPACE =",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "VACUUM",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "dark space nebula"
+   }
+  },
+  {
+   "hi": "इसलिए, बड़े से बड़ा धमाका भी, वहाँ सुनाई नहीं देगा!",
+   "cap": [
+    "So even a HUGE explosion",
+    "would make NO sound there!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "explosion",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BOOM? NOPE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "तो फ़िल्मों में जो अंतरिक्ष के धमाके सुनते हो, वो सब फ़िल्मी है!",
+   "cap": [
+    "Those space explosions in movies?",
+    "Pure FILMY sound effects!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "MOVIE BOOMS?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ALL FAKE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "cinema audience"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "galaxy stars"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "SPACE HAS",
+    "size": 170
+   },
+   {
+    "text": "NO SOUND!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Space mein koi awaaz nahi hoti! 🔇🚀 #Shorts",
+  "description": "Awaaz ko chalne ke liye hawa jaisi cheez chahiye. Space lagbhag khaali hai, isliye wahan bada dhamaka bhi sunai nahi dega!",
+  "hashtags": [
+   "#Space",
+   "#Sound",
+   "#Physics",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
