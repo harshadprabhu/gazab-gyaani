@@ -59,6 +59,7 @@ jobs:
         id: make
         if: steps.pick.outputs.next != ''
         env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: bash video/make.sh "${{ steps.pick.outputs.next }}" out
       - name: Set a failed script aside so the next one runs

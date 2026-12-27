@@ -30,7 +30,8 @@ def main():
         desc += "\n\nImage credits:\n" + "\n".join(f"- {x['credit']} ({x['license']})" for x in s["images"])
     if s.get("clips"):
         makers = sorted({c.get("by") for c in s["clips"] if c.get("by")})
-        desc += "\n\nVideo clips: Pexels" + (" (" + ", ".join(makers) + ")" if makers else "")
+        srcs = " and ".join(sorted({c.get("source", "pexels").capitalize() for c in s["clips"]}))
+        desc += "\n\nVideo clips: " + srcs + (" (" + ", ".join(makers) + ")" if makers else "")
     desc += "\n\n" + " ".join(p.get("hashtags", []))
     meta = {"snippet": {"title": p["title"][:100], "description": desc[:4900],
                         "tags": [t.lstrip("#") for t in p.get("hashtags", [])], "categoryId": "27",
