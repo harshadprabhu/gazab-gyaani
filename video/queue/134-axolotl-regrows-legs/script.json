@@ -1,0 +1,211 @@
+{
+ "slug": "axolotl-regrows-legs",
+ "topic": "Axolotls, salamanders native to Mexico and critically endangered in the wild, can regrow lost limbs and organs, from a whole leg to a single toe (National Geographic)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   50,
+   24,
+   40
+  ],
+  "bg_bottom": [
+   11,
+   5,
+   9
+  ],
+  "accent": [
+   255,
+   170,
+   220
+  ],
+  "accent2": [
+   140,
+   230,
+   200
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "National Geographic: Axolotls can regrow limbs. Could they one day help us do the same?",
+   "url": "https://www.nationalgeographic.com/health/article/axolotl-regrow-limbs-retinoic-acid-human-medicine"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? एक्सोलोटल, अपना कटा हुआ पैर, दोबारा उगा लेता है!",
+   "cap": [
+    "Did you know?",
+    "The AXOLOTL can REGROW",
+    "a lost LEG!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "axolotl",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "REGROWS LEGS!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये एक तरह का सैलामैंडर है, जो मेक्सिको का रहने वाला है।",
+   "cap": [
+    "It's a kind of SALAMANDER",
+    "native to MEXICO."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "salamander",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FROM MEXICO",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "चोट लगे, तो ये पूरा पैर, या बस एक छोटी उँगली, फिर से उगा सकता है!",
+   "cap": [
+    "Hurt, it can regrow a WHOLE LEG,",
+    "or just a tiny TOE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "axolotl underwater",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LEG OR TOE!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "और कुछ अंग भी, दोबारा बना लेता है!",
+   "cap": [
+    "It can even regrow",
+    "some ORGANS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "REGROWS",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "ORGANS TOO!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "aquarium pink"
+   }
+  },
+  {
+   "hi": "लेकिन जंगल में, ये बहुत ख़तरे में है, लगभग लुप्त होने की कगार पर।",
+   "cap": [
+    "But in the wild,",
+    "it's CRITICALLY ENDANGERED."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "lake mexico",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CRITICALLY ENDANGERED",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "मतलब, असली सुपरहीरो, पानी में रहता है, और हँसता हुआ दिखता है!",
+   "cap": [
+    "So a real SUPERHERO lives in water,",
+    "and always looks like it's SMILING!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "REAL",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "SUPERHERO!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "cute axolotl"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "axolotl"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "AXOLOTLS",
+    "size": 180
+   },
+   {
+    "text": "REGROW LEGS!",
+    "size": 160,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Ye jeev apna kata pair dobara uga leta hai! 🦎 #Shorts",
+  "description": "Mexico ka axolotl poora pair ya ek chhoti ungli bhi dobara uga leta hai, aur kuch organs bhi! Par jungle mein ye bahut khatre mein hai.",
+  "hashtags": [
+   "#Axolotl",
+   "#Animals",
+   "#Science",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

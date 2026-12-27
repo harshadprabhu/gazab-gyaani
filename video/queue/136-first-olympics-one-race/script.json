@@ -1,0 +1,200 @@
+{
+ "slug": "first-olympics-one-race",
+ "topic": "The first recorded ancient Olympic Games were held at Olympia in 776 BC in honour of Zeus; the first event was the stadion footrace, won by Koroibos of Elis; the Games ran every four years until 393 AD (World History Encyclopedia)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   40,
+   30,
+   14
+  ],
+  "bg_bottom": [
+   9,
+   6,
+   3
+  ],
+  "accent": [
+   255,
+   210,
+   110
+  ],
+  "accent2": [
+   140,
+   200,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "World History Encyclopedia: Ancient Olympic Games",
+   "url": "https://www.worldhistory.org/Olympic_Games/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? पहले ओलंपिक में, बस एक दौड़ थी!",
+   "cap": [
+    "Did you know?",
+    "The first OLYMPICS had",
+    "just ONE RACE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "running track",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ONE RACE!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "पहले ओलंपिक खेल, ईसा पूर्व सात सौ छिहत्तर में, यूनान के ओलंपिया में हुए।",
+   "cap": [
+    "The first recorded Olympics were held in 776 BC",
+    "at OLYMPIA in Greece."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "776 BC",
+    "top": "FIRST OLYMPICS",
+    "label": "OLYMPIA, GREECE",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "greek ruins"
+   }
+  },
+  {
+   "hi": "ये खेल, देवता ज़्यूस के सम्मान में होते थे।",
+   "cap": [
+    "They were held in honour of",
+    "the god ZEUS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "ancient greek temple",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FOR ZEUS",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "पहला इवेंट था, स्टेडियन, यानी एक स्टेडियम लंबी दौड़, और जीते कोरोइबोस।",
+   "cap": [
+    "The first event was the STADION, a one-stadium sprint,",
+    "won by KOROIBOS."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sprinter running",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE STADION",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ये खेल, हर चार साल में होते रहे, तीन सौ तिरानवे ईस्वी तक।",
+   "cap": [
+    "The Games ran EVERY 4 YEARS",
+    "until 393 AD."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 393,
+    "top": "LAST ANCIENT OLYMPICS",
+    "label": "AD",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "stadium crowd",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "और आज? ओलंपिक में, सैकड़ों इवेंट होते हैं! एक दौड़ से, कहाँ तक पहुँच गए!",
+   "cap": [
+    "And today, hundreds of events!",
+    "From ONE race to ALL THIS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "1 RACE",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "→ HUNDREDS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "olympic rings fireworks"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "athletics"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "FIRST OLYMPICS:",
+    "size": 160
+   },
+   {
+    "text": "ONE RACE!",
+    "size": 180,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Pehle Olympics mein bas ek daud thi! 🏃 #Shorts",
+  "description": "776 BC mein Olympia mein pehle Olympics hue, Zeus ke sammaan mein. Pehla event tha stadion daud, jise Koroibos ne jeeta!",
+  "hashtags": [
+   "#Olympics",
+   "#History",
+   "#Sports",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
