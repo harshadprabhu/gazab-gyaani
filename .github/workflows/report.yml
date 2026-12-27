@@ -1,0 +1,29 @@
+name: Private channel report
+# Pulls the channel's video list and YouTube Analytics, then ENCRYPTS it with tools/report_pubkey.pem
+# and saves only the encrypted file to the "reports" branch. Logs are public, so no numbers are printed.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make the report
+        env:
+          GG_YT_CLIENT_ID: ${{ secrets.GG_YT_CLIENT_ID }}
+          GG_YT_CLIENT_SECRET: ${{ secrets.GG_YT_CLIENT_SECRET }}
+          GG_YT_REFRESH_TOKEN: ${{ secrets.GG_YT_REFRESH_TOKEN }}
+        run: python3 -I tools/ytreport.py rep
+      - name: Encrypt it and save to the reports branch
+        run: |
+          cd rep
+          openssl rand -out k.bin 32
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in report.json -out report.json.enc -pass file:k.bin
+          openssl pkeyutl -encrypt -pubin -inkey ../tools/report_pubkey.pem -pkeyopt rsa_padding_mode:oaep -in k.bin -out k.bin.enc
+          rm -f k.bin report.json
+          git init -q && git checkout -q -b reports && git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Encrypted report"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" reports
