@@ -1,0 +1,16 @@
+{
+ "youtube": {
+  "ok": true,
+  "privacy": "public",
+  "url": "https://youtu.be/IXu21dmX77M"
+ },
+ "instagram": {
+  "ok": true,
+  "url": "https://www.instagram.com/reel/DheF2h9v1uU/"
+ },
+ "facebook": {
+  "ok": true,
+  "url": "https://www.facebook.com/reel/1964881658343376/",
+  "kind": "reel"
+ }
+}
