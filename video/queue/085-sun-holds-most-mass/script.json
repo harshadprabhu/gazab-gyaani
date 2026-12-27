@@ -1,0 +1,198 @@
+{
+ "slug": "sun-holds-most-mass",
+ "topic": "The Sun holds about 99.8% of the solar system's mass, roughly 333,000 times Earth's mass (NASA, via Space.com)",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   60,
+   30,
+   6
+  ],
+  "bg_bottom": [
+   14,
+   6,
+   1
+  ],
+  "accent": [
+   255,
+   200,
+   80
+  ],
+  "accent2": [
+   255,
+   120,
+   60
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Space.com: What is the mass of the Sun?",
+   "url": "https://www.space.com/42649-solar-mass.html"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? सौर मंडल का लगभग सारा वज़न, अकेले सूरज में है!",
+   "cap": [
+    "Did you know?",
+    "Almost ALL the solar system's mass",
+    "is in the SUN!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "sun",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE BIG BOSS",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "सूरज में, सौर मंडल के कुल द्रव्यमान का, करीब निन्यानवे दशमलव आठ प्रतिशत है।",
+   "cap": [
+    "The Sun holds about 99.8%",
+    "of the solar system's mass."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "99.8%",
+    "top": "SUN'S SHARE",
+    "label": "OF ALL THE MASS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "solar flare"
+   }
+  },
+  {
+   "hi": "बाक़ी सब, ग्रह, चाँद, धूमकेतु, सब मिलाकर, बस दशमलव दो प्रतिशत!",
+   "cap": [
+    "Everything else, planets, moons, comets,",
+    "adds up to just 0.2%!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "0.2%",
+    "top": "EVERYTHING ELSE",
+    "label": "PLANETS, MOONS, COMETS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "planets solar system",
+    "color": "accent2"
+   }
+  },
+  {
+   "hi": "सूरज का वज़न, करीब तीन लाख तैंतीस हज़ार धरतियों जितना है!",
+   "cap": [
+    "The Sun weighs about as much as",
+    "333,000 EARTHS!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "333,000",
+    "top": "SUN'S MASS =",
+    "label": "EARTHS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "earth planet"
+   }
+  },
+  {
+   "hi": "और जुपिटर, सबसे बड़ा ग्रह होकर भी, उसके आगे छोटा है।",
+   "cap": [
+    "Even JUPITER, the biggest planet,",
+    "is tiny next to it."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "jupiter",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "JUPITER: TINY!",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मतलब, सौर मंडल में, सूरज ही असली बड़ा भाई है!",
+   "cap": [
+    "In our solar system,",
+    "the Sun is the real BADA BHAI!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "SOLAR SYSTEM'S",
+      "size": "mid",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BADA BHAI!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "sunrise"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "sunset"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "THE SUN HOLDS",
+    "size": 160
+   },
+   {
+    "text": "99.8% OF IT ALL!",
+    "size": 140,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Saur mandal ka 99.8% vazan sirf Sooraj mein! ☀️ #Shorts",
+  "description": "Sooraj mein saur mandal ka kareeb 99.8% mass hai. Baaki sab grah aur chaand milkar sirf 0.2%! Sooraj 333,000 dhartiyon jitna bhaari hai.",
+  "hashtags": [
+   "#Sun",
+   "#Space",
+   "#SolarSystem",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
