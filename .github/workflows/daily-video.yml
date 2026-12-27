@@ -60,6 +60,12 @@ jobs:
           name: dry-run-video
           path: out/
           retention-days: 2
+      - name: Save the dry-run video to the dry-run branch
+        if: steps.pick.outputs.next != '' && inputs.dry_run == true
+        run: |
+          cd out && git init -q && git checkout -q -b dry-run && git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Dry-run video"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" dry-run
       - name: Upload to YouTube as private
         if: steps.pick.outputs.next != '' && inputs.dry_run != true
         env:

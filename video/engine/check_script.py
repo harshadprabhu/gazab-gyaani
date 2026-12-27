@@ -7,6 +7,8 @@ if len(s.get("sources", [])) < 1: err.append("need at least one reliable source"
 for i, l in enumerate(s.get("lines", [])):
     if not l.get("hi"): err.append(f"line {i} has no Hindi text 'hi'")
     if not l.get("cap"): err.append(f"line {i} has no English caption 'cap'")
+    cl = l.get("scene", {}).get("clip")
+    if cl is not None and cl not in [x["id"] for x in s.get("clips", [])]: err.append(f"line {i} uses clip {cl} that is not listed in clips")
     im = l.get("scene", {}).get("img")
     if im and im not in [x["file"] for x in s.get("images", [])]: err.append(f"line {i} uses image {im} that is not listed in images")
 for x in s.get("images", []):

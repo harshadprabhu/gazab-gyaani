@@ -16,6 +16,8 @@ if [ ! -f "$MODEL/vocoder.int8.onnx" ]; then
 fi
 WORK="$(mktemp -d)"; trap 'rm -rf "$WORK"' EXIT
 python3 "$D/engine/check_script.py" "$SCRIPT" "$IMGS"
+export CLIPS_DIR="${CLIPS_DIR:-$WORK/clips}"
+python3 "$D/engine/fetch_clips.py" "$SCRIPT" "$CLIPS_DIR"
 python3 "$D/engine/voice.py" "$MODEL" "$SCRIPT" "$WORK/voice.wav"
 TOTAL=$(python3 -c "import json,sys;b=json.load(open(sys.argv[1]));print(round(b[-1][1]+0.3+1.4,2))" "$WORK/voice.wav.bounds.json")
 python3 "$D/engine/music.py" "$WORK/music.wav" "$TOTAL"

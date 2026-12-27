@@ -29,7 +29,7 @@
    70
   ]
  },
- "credit_line": "",
+ "credit_line": "Videos: Pexels (free license)",
  "images": [],
  "sources": [
   {
@@ -45,18 +45,21 @@
     "Flamingos are NOT born pink!"
    ],
    "scene": {
-    "type": "character",
-    "char": "flamingo",
-    "pink": 1,
-    "happy": 1,
-    "look": [
-     0.2,
-     0.4
+    "type": "clip",
+    "clip": 19767770,
+    "start": 0.0,
+    "zoom": [
+     1.0,
+     1.12
     ],
     "title": "BORN PINK?",
-    "title_at": 0.35,
-    "scale": 0.98,
-    "ground": 0.775
+    "title_at": 0.3,
+    "badge": {
+     "text": "NOPE!",
+     "at": 0.65,
+     "x": 0.78,
+     "y": 0.36
+    }
    }
   },
   {
@@ -66,13 +69,20 @@
     "WHITE or GREY."
    ],
    "scene": {
-    "type": "character",
+    "type": "clip",
+    "clip": 34405827,
+    "start": 2.0,
+    "blur": 14,
+    "zoom": [
+     1.0,
+     1.0
+    ],
     "char": "chick",
-    "scale": 1.25,
+    "scale": 1.2,
+    "ground": 0.78,
     "title": "CHICKS",
     "sub": "WHITE OR GREY",
-    "sub_at": 0.4,
-    "ground": 0.79
+    "sub_at": 0.4
    }
   },
   {
@@ -82,30 +92,24 @@
     "The answer is their FOOD!"
    ],
    "scene": {
-    "type": "character",
-    "char": "flamingo",
-    "pink": 0.15,
-    "look": [
-     -1,
-     0.6
+    "type": "clip",
+    "clip": 39438167,
+    "start": 1.0,
+    "zoom": [
+     1.05,
+     1.2
     ],
-    "props": [
-     {
-      "kind": "shrimp",
-      "x": 120,
-      "y": 820,
-      "s": 1.3
-     }
+    "focus": [
+     0.5,
+     0.62
     ],
     "title": "HOW PINK?",
     "badge": {
      "text": "FOOD!",
      "at": 0.5,
-     "x": 0.8,
+     "x": 0.76,
      "y": 0.36
-    },
-    "scale": 0.98,
-    "ground": 0.775
+    }
    }
   },
   {
@@ -115,47 +119,24 @@
     "full of a pigment called CAROTENOIDS."
    ],
    "scene": {
-    "type": "character",
-    "char": "flamingo",
-    "pink": [
-     0.15,
-     0.35
+    "type": "clip",
+    "clip": 39438167,
+    "start": 9.0,
+    "zoom": [
+     1.25,
+     1.4
     ],
-    "eat": "cycle",
-    "props": [
-     {
-      "kind": "water",
-      "x": 330,
-      "y": 1240
-     },
-     {
-      "kind": "algae",
-      "x": 140,
-      "y": 1190
-     },
-     {
-      "kind": "shrimp",
-      "x": 250,
-      "y": 1180,
-      "eaten": 0.3
-     },
-     {
-      "kind": "shrimp",
-      "x": 420,
-      "y": 1200,
-      "s": 0.9,
-      "eaten": 0.62
-     }
+    "focus": [
+     0.5,
+     0.62
     ],
     "title": "SHRIMP + ALGAE",
-    "scale": 0.98,
-    "ground": 0.775,
     "y": 440,
     "lines": [
      {
       "text": "= CAROTENOIDS",
       "size": "mid",
-      "color": "white",
+      "color": "accent",
       "at": 0.45
      }
     ]
@@ -168,19 +149,16 @@
     "and in a few YEARS they turn fully pink."
    ],
    "scene": {
-    "type": "character",
-    "char": "flamingo",
-    "pink": [
-     0.35,
-     1.0
+    "type": "clip",
+    "clip": 39177075,
+    "start": 1.0,
+    "zoom": [
+     1.0,
+     1.1
     ],
-    "flap": 0.35,
-    "happy": 1,
     "title": "A FEW YEARS",
     "sub": "धीरे धीरे गुलाबी",
-    "sub_at": 0.3,
-    "scale": 0.98,
-    "ground": 0.775
+    "sub_at": 0.3
    }
   },
   {
@@ -190,11 +168,13 @@
     "you ARE what you eat!"
    ],
    "scene": {
-    "type": "character",
-    "char": "flamingo",
-    "pink": 1,
-    "happy": 1,
-    "wave": 1,
+    "type": "clip",
+    "clip": 35523502,
+    "start": 0.0,
+    "zoom": [
+     1.0,
+     1.12
+    ],
     "y": 290,
     "lines": [
      {
@@ -210,9 +190,7 @@
       "at": 0.35,
       "dy": 135
      }
-    ],
-    "scale": 0.98,
-    "ground": 0.775
+    ]
    }
   },
   {
@@ -222,22 +200,24 @@
     "standing on ONE leg!"
    ],
    "scene": {
-    "type": "character",
-    "char": "flamingo",
-    "pink": 1,
-    "leg": [
-     0,
-     1
+    "type": "clip",
+    "clip": 39071829,
+    "start": 0.0,
+    "zoom": [
+     1.1,
+     1.2
+    ],
+    "focus": [
+     0.3,
+     0.75
     ],
     "title": "ONE LEG REST",
     "badge": {
      "text": "1 LEG",
      "at": 0.35,
-     "x": 0.8,
-     "y": 0.4
-    },
-    "scale": 0.98,
-    "ground": 0.775
+     "x": 0.78,
+     "y": 0.38
+    }
    }
   },
   {
@@ -247,28 +227,15 @@
     "remember: that colour came from its PLATE!"
    ],
    "scene": {
-    "type": "character",
-    "char": "flamingo",
-    "pink": 1,
-    "happy": 1,
-    "props": [
-     {
-      "kind": "plate",
-      "x": 200,
-      "y": 1250
-     },
-     {
-      "kind": "shrimp",
-      "x": 200,
-      "y": 1205,
-      "eaten": 0.55
-     }
+    "type": "clip",
+    "clip": 29190937,
+    "start": 0.0,
+    "zoom": [
+     1.0,
+     1.1
     ],
-    "wink_at": 0.8,
     "title": "FROM THE PLATE!",
-    "title_at": 0.4,
-    "scale": 0.98,
-    "ground": 0.775
+    "title_at": 0.4
    }
   },
   {
@@ -279,12 +246,12 @@
    ],
    "scene": {
     "type": "end",
-    "char": "flamingo",
-    "pink": 1,
-    "happy": 1,
-    "wave": 1,
-    "scale": 0.7,
-    "ground": 0.8
+    "clip": 39599824,
+    "start": 3.0,
+    "zoom": [
+     1.0,
+     1.08
+    ]
    }
   }
  ],
@@ -316,6 +283,48 @@
    "#Shorts"
   ]
  },
- "style": "cartoon",
- "caption_y": 1640
+ "style": "real-clips",
+ "caption_y": 1600,
+ "clips": [
+  {
+   "id": 19767770,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/flamingos-are-standing-in-a-zoo-enclosure-19767770/"
+  },
+  {
+   "id": 34405827,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/elegant-flamingos-by-a-pond-in-cyprus-34405827/"
+  },
+  {
+   "id": 39438167,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/graceful-flamingo-in-peaceful-wetland-39438167/"
+  },
+  {
+   "id": 39177075,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/vibrant-flamingos-resting-in-lush-zoo-habitat-39177075/"
+  },
+  {
+   "id": 35523502,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/vibrant-flamingos-in-a-lush-outdoor-habitat-35523502/"
+  },
+  {
+   "id": 39071829,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/flamingos-preening-in-lush-garden-setting-39071829/"
+  },
+  {
+   "id": 29190937,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/vibrant-flamingos-by-tropical-poolside-29190937/"
+  },
+  {
+   "id": 39599824,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/aerial-view-of-pink-flamingos-in-formation-39599824/"
+  }
+ ]
 }

@@ -199,6 +199,46 @@ def titles(c, sc, t, dur):
         f = F_DEV if any("\u0900" <= ch <= "\u097f" for ch in sc["sub"]) else F_SUB
         stext(c, sc["sub"], f, W / 2, y + 125, (t - at) / 0.4, col(sc.get("sub_color"), WHITE))
 
+# ---------- real video clips (free stock footage, downloaded at render time) ----------
+CLIPS_DIR = os.environ.get("CLIPS_DIR", "")
+class ClipReader:
+    """reads one clip as 1080x1920 frames at 30 fps, starting at `start` seconds, looping if short"""
+    def __init__(self, path, start, speed=1.0):
+        self.path, self.start, self.speed, self.p, self.pos, self.last = path, start, speed, None, 0, None
+    def _open(self, i):
+        if self.p: self.p.kill()
+        vf = f"setpts=PTS/{self.speed},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}"
+        self.p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-stream_loop", "-1", "-ss", str(self.start + i / FPS * self.speed),
+                                   "-i", self.path, "-an", "-vf", vf, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                                  stdout=subprocess.PIPE, stdin=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        self.pos = i
+    def get(self, i):
+        if self.p is None or i < self.pos or i > self.pos + 90: self._open(i)
+        while self.pos <= i:
+            b = self.p.stdout.read(W * H * 3)
+            if len(b) < W * H * 3: break
+            self.last = b; self.pos += 1
+        return Image.frombuffer("RGB", (W, H), self.last) if self.last else Image.new("RGB", (W, H))
+READERS = {}
+def clip_layer(c, k, sc, t, p):
+    key = (k, sc["clip"])
+    if key not in READERS:
+        READERS[key] = ClipReader(os.path.join(CLIPS_DIR, f"{sc['clip']}.mp4"), sc.get("start", 0.0), sc.get("speed", 1.0))
+    fr = READERS[key].get(int(round(t * FPS)))
+    z = sc.get("zoom", [1.0, 1.08]); zz = z[0] + (z[1] - z[0]) * ease(p)
+    fx, fy = sc.get("focus", [0.5, 0.5])
+    if zz > 1.001:
+        cw, ch = W / zz, H / zz; x0 = (W - cw) * fx; y0 = (H - ch) * fy
+        fr = fr.transform((W, H), Image.EXTENT, (x0, y0, x0 + cw, y0 + ch), Image.BILINEAR)
+    if sc.get("blur"): fr = fr.filter(ImageFilter.GaussianBlur(sc["blur"]))
+    fr = fr.convert("RGBA"); fr.alpha_composite(SHADE)
+    c.alpha_composite(fr)
+_sh = np.zeros((H, W, 4), np.uint8)
+_ys = np.arange(H, dtype=np.float32)
+_a = np.clip((560 - _ys) / 560, 0, 1) * 170 + np.clip((_ys - 1250) / 670, 0, 1) * 200 + 25
+_sh[..., 3] = _a.astype(np.uint8)[:, None]
+SHADE = Image.fromarray(_sh, "RGBA")
+
 def _rng(v, p, d=0.0):
     """a scene value: a number, or [from, to] eased over the scene"""
     if v is None: return d
@@ -236,6 +276,7 @@ def character_layer(c, sc, t, dur):
 def scene(k, t, dur, gt):
     sc = LINES[k].get("scene", {}); typ = sc.get("type", "image"); p = t / max(dur, 0.01)
     c = background(gt)
+    if sc.get("clip") is not None: clip_layer(c, k, sc, t, p)
     if typ == "image":
         image_layer(c, sc, p, t); titles(c, sc, t, dur)
     elif typ == "number":
@@ -278,8 +319,13 @@ def scene(k, t, dur, gt):
             if side.get("note"): text(dl, (cx, y + 330), side["note"], fit(side["note"], F_SMALL, 420), (220, 220, 230))
             lay.putalpha(lay.getchannel("A").point(lambda v: int(v * q))); c.alpha_composite(lay, (0, int(30 * (1 - q))))
         titles(c, sc, t, dur)
-    elif typ == "character":
-        character_layer(c, sc, t, dur); text_lines(c, sc, t, dur); titles(c, sc, t, dur)
+    elif typ in ("character", "clip"):
+        if typ == "character" or sc.get("char"): character_layer(c, sc, t, dur)
+        elif sc.get("props"):
+            pl = CH.props_layer(sc["props"], t); s_ = sc.get("props_scale", 0.8)
+            pl = pl.resize((int(CH.BW * s_), int(CH.BH * s_)), Image.BILINEAR)
+            c.alpha_composite(pl, (int(W / 2 - pl.width / 2), int(sc.get("props_ground", 0.74) * H - CH.GROUND * s_)))
+        text_lines(c, sc, t, dur); titles(c, sc, t, dur)
         if sc.get("badge"):
             b = sc["badge"]; q = back((t - b.get("at", 0.3) * dur) / 0.4)
             if q > 0:
@@ -299,7 +345,7 @@ def scene(k, t, dur, gt):
                 d.line((W / 2 - w, yy0, W / 2 - w + 2 * w * q, yy0), fill=(235, 50, 50, 255), width=16)
     else:  # end card
         if sc.get("char"): character_layer(c, sc, t, dur)
-        else: image_layer(c, sc, p, t, dim=0.35)
+        elif sc.get("clip") is None: image_layer(c, sc, p, t, dim=0.35)
         stext(c, sc.get("title", "FOLLOW"), F_TITLE, W / 2, 330, t / 0.4, ACC)
         stext(c, sc.get("sub", "for facts that sound fake"), F_SUB, W / 2, 470, (t - 0.4) / 0.4)
         stext(c, sc.get("sub2", "but are 100% true"), F_SUB, W / 2, 545, (t - 0.7) / 0.4)

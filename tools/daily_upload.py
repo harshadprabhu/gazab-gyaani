@@ -27,6 +27,8 @@ def main():
     desc = p["description"] + "\n\nSources:\n" + "\n".join(f"- {x['name']}: {x['url']}" for x in s["sources"])
     if s.get("images"):
         desc += "\n\nImage credits:\n" + "\n".join(f"- {x['credit']} ({x['license']})" for x in s["images"])
+    if s.get("clips"):
+        desc += "\n\nVideo clips: Pexels (free license)"
     desc += "\n\n" + " ".join(p.get("hashtags", []))
     meta = {"snippet": {"title": p["title"][:100], "description": desc[:4900],
                         "tags": [t.lstrip("#") for t in p.get("hashtags", [])], "categoryId": "27",
