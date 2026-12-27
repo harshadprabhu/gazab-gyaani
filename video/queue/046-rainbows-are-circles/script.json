@@ -1,0 +1,211 @@
+{
+ "slug": "rainbows-are-circles",
+ "topic": "A rainbow is really a full circle centred opposite the sun; from the ground we usually see less than half, but from a tall building or a plane you can see the whole ring",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   20,
+   30,
+   50
+  ],
+  "bg_bottom": [
+   4,
+   6,
+   12
+  ],
+  "accent": [
+   255,
+   200,
+   120
+  ],
+  "accent2": [
+   160,
+   240,
+   200
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Met Office: Full circle rainbow",
+   "url": "https://www.metoffice.gov.uk/learning/rainbows/full-circle-rainbow"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? इंद्रधनुष असल में, पूरा गोल होता है!",
+   "cap": [
+    "Did you know?",
+    "A RAINBOW is actually",
+    "a FULL CIRCLE!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "rainbow",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "A FULL CIRCLE?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "इंद्रधनुष का बीच का हिस्सा, हमेशा सूरज के ठीक उल्टी तरफ़ होता है।",
+   "cap": [
+    "A rainbow's centre is always",
+    "directly OPPOSITE the sun."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "rainbow field",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "OPPOSITE THE SUN",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "ज़मीन पर खड़े होकर, नीचे का हिस्सा ज़मीन छिपा लेती है।",
+   "cap": [
+    "From the ground,",
+    "the land HIDES the bottom part."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "rainbow landscape",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "GROUND BLOCKS IT",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "इसलिए हमें आम तौर पर, आधे से भी कम गोला दिखता है।",
+   "cap": [
+    "So we usually see",
+    "LESS THAN HALF the circle."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WE SEE",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "< HALF!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 180
+     }
+    ],
+    "clip_query": "rainbow sky clouds"
+   }
+  },
+  {
+   "hi": "लेकिन ऊँची इमारत से, या हवाई जहाज़ की खिड़की से, पूरा गोल इंद्रधनुष दिख सकता है!",
+   "cap": [
+    "But from a TALL BUILDING or a PLANE window,",
+    "you can see the WHOLE RING!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "airplane window clouds",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FROM A PLANE!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो अगली फ़्लाइट में, खिड़की वाली सीट लेना मत भूलना!",
+   "cap": [
+    "So on your next flight,",
+    "grab the WINDOW SEAT!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "WINDOW SEAT",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "= FULL RAINBOW!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 160
+     }
+    ],
+    "clip_query": "airplane flying"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "double rainbow"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "RAINBOWS ARE",
+    "size": 160
+   },
+   {
+    "text": "FULL CIRCLES!",
+    "size": 160,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Indradhanush poora gol hota hai! 🌈 #Shorts",
+  "description": "Rainbow asal mein poora gola hota hai. Zameen se aadha bhi nahi dikhta, par plane ki khidki se poora gol rainbow dikh sakta hai!",
+  "hashtags": [
+   "#Rainbow",
+   "#Weather",
+   "#Science",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

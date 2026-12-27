@@ -1,0 +1,199 @@
+{
+ "slug": "day-was-18-hours",
+ "topic": "About 1.4 billion years ago an Earth day lasted just over 18 hours because the Moon was closer; as the Moon drifts away, Earth's spin slows and days get longer",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   16,
+   20,
+   44
+  ],
+  "bg_bottom": [
+   3,
+   4,
+   10
+  ],
+  "accent": [
+   200,
+   210,
+   255
+  ],
+  "accent2": [
+   255,
+   210,
+   120
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "University of Wisconsin-Madison: Thank the moon for Earth's lengthening day",
+   "url": "https://news.wisc.edu/thank-the-moon-for-earths-lengthening-day"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? एक ज़माने में, धरती का एक दिन सिर्फ़ अठारह घंटे का था!",
+   "cap": [
+    "Did you know?",
+    "An Earth day was once just",
+    "18 HOURS long!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "earth rotating space",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "18-HOUR DAYS?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "ये बात है करीब एक सौ चालीस करोड़ साल पहले की।",
+   "cap": [
+    "That was about",
+    "1.4 BILLION years ago."
+   ],
+   "scene": {
+    "type": "number",
+    "value": "1.4",
+    "top": "BILLION YEARS AGO",
+    "label": "THE 18-HOUR DAY",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "ancient earth volcano"
+   }
+  },
+  {
+   "hi": "तब चाँद, धरती के ज़्यादा पास था, इसलिए धरती तेज़ी से घूमती थी।",
+   "cap": [
+    "The MOON was closer then,",
+    "so Earth SPUN FASTER."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "full moon",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "MOON WAS CLOSER",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "अब चाँद धीरे धीरे दूर जा रहा है, और धरती का घूमना धीमा हो रहा है।",
+   "cap": [
+    "Now the Moon is slowly drifting away,",
+    "and Earth's spin is SLOWING."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "moon night sky",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "DRIFTING AWAY",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "जैसे स्केटिंग करने वाला, हाथ फैलाए, तो धीमा घूमने लगता है।",
+   "cap": [
+    "Like a figure skater who spins slower",
+    "when they STRETCH OUT their arms."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "figure skating spin",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LIKE A SKATER",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "तो जिसे भी दिन छोटा लगता है, उसे बताओ, पहले तो और छोटा था!",
+   "cap": [
+    "If your day feels too short,",
+    "it used to be EVEN SHORTER!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "DAY TOO SHORT?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "IT WAS 18 HRS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "clock time"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "earth moon"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "A DAY WAS ONCE",
+    "size": 150
+   },
+   {
+    "text": "18 HOURS!",
+    "size": 180,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Pehle din sirf 18 ghante ka tha! 🌍🌙 #Shorts",
+  "description": "Kareeb 1.4 arab saal pehle chaand dharti ke paas tha aur din sirf 18 ghante ka hota tha. Ab chaand door ja raha hai aur din lambe ho rahe hain!",
+  "hashtags": [
+   "#Earth",
+   "#Moon",
+   "#Space",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

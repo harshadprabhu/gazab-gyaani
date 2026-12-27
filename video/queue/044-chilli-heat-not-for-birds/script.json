@@ -1,0 +1,211 @@
+{
+ "slug": "chilli-heat-not-for-birds",
+ "topic": "Capsaicin in chillies affects mammals but not birds; in a study, birds spread wild chilli seeds well, while seeds eaten by desert rodents failed to sprout",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   54,
+   10,
+   10
+  ],
+  "bg_bottom": [
+   12,
+   2,
+   2
+  ],
+  "accent": [
+   255,
+   90,
+   70
+  ],
+  "accent2": [
+   160,
+   240,
+   140
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "Scientific American: Chili's heat deters poor seed spreaders",
+   "url": "https://www.scientificamerican.com/article/chilis-heat-deters-poor-s/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? मिर्च का तीखापन, पक्षियों पर असर नहीं करता!",
+   "cap": [
+    "Did you know?",
+    "Chilli heat doesn't",
+    "affect BIRDS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "red chili peppers",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO BURN?",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मिर्च में एक केमिकल होता है, कैप्साइसिन, जो हमें तीखा लगता है।",
+   "cap": [
+    "Chillies have a chemical, CAPSAICIN,",
+    "that makes them HOT for us."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "CAPSAICIN",
+      "size": "big",
+      "color": "red",
+      "at": 0.1
+     },
+     {
+      "text": "= THE HEAT",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "chili cut"
+   }
+  },
+  {
+   "hi": "ये स्तनधारी जानवरों पर असर करता है, लेकिन पक्षियों पर नहीं।",
+   "cap": [
+    "It affects MAMMALS,",
+    "but NOT birds."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bird eating berries",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "BIRDS: NO PROBLEM",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "एक रिसर्च में पाया गया, कि पक्षी मिर्च के बीज साबुत निकालते हैं, और उन्हें दूर दूर तक फैला देते हैं।",
+   "cap": [
+    "Research found birds pass the seeds WHOLE",
+    "and spread them far."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "bird flying",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SEED DELIVERY!",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "लेकिन जो बीज चूहों ने खाए, वो उगे ही नहीं!",
+   "cap": [
+    "But seeds eaten by RODENTS",
+    "didn't sprout at all!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "mouse",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "RODENTS: FAIL",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "मतलब मिर्च कहती है: चूहे दूर रहो, पक्षी स्वागत है!",
+   "cap": [
+    "So the chilli says:",
+    "rodents STAY AWAY, birds WELCOME!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "RODENTS: NO!",
+      "size": "big",
+      "color": "red",
+      "at": 0.1
+     },
+     {
+      "text": "BIRDS: YES!",
+      "size": "big",
+      "color": "green",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "green chili plant"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "parrot"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "BIRDS DON'T",
+    "size": 170
+   },
+   {
+    "text": "FEEL CHILLI HEAT!",
+    "size": 130,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Mirchi ka teekhapan pakshiyon par kaam nahi karta! 🌶️🐦 #Shorts",
+  "description": "Mirchi ka capsaicin mammals par asar karta hai, pakshiyon par nahi. Pakshi beej door tak failate hain, par chuhon ke khaye beej ugte hi nahi!",
+  "hashtags": [
+   "#Chilli",
+   "#Birds",
+   "#Nature",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}

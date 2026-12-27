@@ -1,0 +1,219 @@
+{
+ "slug": "zero-rules-brahmagupta",
+ "topic": "In the 7th century the Indian mathematician Brahmagupta treated zero as a number and set rules for it, such as a number minus itself is zero and any number times zero is zero",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "theme": {
+  "bg_top": [
+   40,
+   26,
+   14
+  ],
+  "bg_bottom": [
+   9,
+   5,
+   3
+  ],
+  "accent": [
+   255,
+   200,
+   110
+  ],
+  "accent2": [
+   140,
+   220,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "clips": [],
+ "sources": [
+  {
+   "name": "MacTutor History of Mathematics (University of St Andrews): A history of Zero",
+   "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "क्या आप जानते हैं? शून्य को एक नंबर की तरह इस्तेमाल करने के नियम, भारत में लिखे गए!",
+   "cap": [
+    "Did you know?",
+    "The RULES for ZERO as a number",
+    "were written in INDIA!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "numbers chalkboard",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE POWER OF 0",
+    "title_at": 0.35
+   }
+  },
+  {
+   "hi": "सातवीं सदी में, गणितज्ञ ब्रह्मगुप्त ने, शून्य को एक पूरा नंबर माना।",
+   "cap": [
+    "In the 7th century, mathematician BRAHMAGUPTA",
+    "treated zero as a real number."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "BRAHMAGUPTA",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "7TH CENTURY",
+      "size": "mid",
+      "color": "white",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "ancient manuscript"
+   }
+  },
+  {
+   "hi": "उन्होंने बताया, किसी नंबर में से वही नंबर घटाओ, तो शून्य बचता है।",
+   "cap": [
+    "He wrote: a number MINUS ITSELF",
+    "gives ZERO."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "5 − 5 = 0",
+      "size": "big",
+      "color": "white",
+      "at": 0.15
+     }
+    ],
+    "clip_query": "math notebook"
+   }
+  },
+  {
+   "hi": "और किसी भी नंबर को, शून्य से गुणा करो, तो जवाब शून्य ही होगा।",
+   "cap": [
+    "And any number TIMES ZERO",
+    "is ZERO."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "100 × 0 = 0",
+      "size": "big",
+      "color": "accent",
+      "at": 0.15
+     }
+    ],
+    "clip_query": "calculator"
+   }
+  },
+  {
+   "hi": "आज कंप्यूटर से लेकर बैंक तक, सब कुछ शून्य पर चलता है।",
+   "cap": [
+    "Today everything from COMPUTERS to BANKS",
+    "runs on zero."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "binary code computer",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "0 RUNS THE WORLD",
+    "title_at": 0.3
+   }
+  },
+  {
+   "hi": "तो जो कहते हैं, ज़ीरो की कोई वैल्यू नहीं, उन्हें ब्रह्मगुप्त से मिलवाओ!",
+   "cap": [
+    "To anyone who says zero has no value,",
+    "introduce them to BRAHMAGUPTA!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ZERO VALUE?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "HERO VALUE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "india temple"
+   }
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "For more amazing true facts,",
+    "follow GAZAB GYAANI!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "mathematics"
+   }
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "ZERO'S RULES",
+    "size": 160
+   },
+   {
+    "text": "CAME FROM INDIA!",
+    "size": 140,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "Zero ke niyam Bharat mein likhe gaye! 0️⃣🇮🇳 #Shorts",
+  "description": "7vi sadi mein Brahmagupta ne zero ko ek number maana aur uske niyam likhe: number minus wahi number = 0, aur kuch bhi guna 0 = 0!",
+  "hashtags": [
+   "#Zero",
+   "#Maths",
+   "#India",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
