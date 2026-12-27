@@ -1,0 +1,1582 @@
+{
+ "slug": "long-animals-01",
+ "topic": "Six fact-checked facts on animals, joined from Shorts: 002-hummingbird-flies-backwards; 003-wombat-cube-poop; 004-sharks-older-than-trees; 009-koala-sleeps-22-hours; 014-crows-remember-faces; 022-cats-cant-taste-sweet",
+ "format": "landscape",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "style": "real-clips",
+ "caption_y": 1640,
+ "theme": {
+  "bg_top": [
+   8,
+   48,
+   52
+  ],
+  "bg_bottom": [
+   2,
+   12,
+   16
+  ],
+  "accent": [
+   80,
+   230,
+   170
+  ],
+  "accent2": [
+   255,
+   205,
+   70
+  ]
+ },
+ "credit_line": "Videos: Pexels & Pixabay (free license)",
+ "images": [],
+ "clips": [
+  {
+   "id": 11850198,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/close-up-of-hummingbird-flying-to-bird-feeder-11850198/"
+  },
+  {
+   "id": 32022386,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/vibrant-hummingbirds-in-lush-greenery-32022386/"
+  },
+  {
+   "id": 18761877,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/a-hummingbird-is-feeding-from-a-red-feeder-18761877/"
+  },
+  {
+   "id": 40983515,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/hummingbirds-feeding-at-vibrant-red-feeder-40983515/"
+  },
+  {
+   "id": 40983516,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/hummingbird-feeding-in-lush-jungle-setting-40983516/"
+  },
+  {
+   "id": 13479593,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/close-up-of-hummingbird-13479593/"
+  },
+  {
+   "id": 20616586,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/a-wombat-is-walking-on-the-side-of-the-road-20616586/"
+  },
+  {
+   "id": 36019216,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/majestic-shark-gliding-through-aquarium-waters-36019216/"
+  },
+  {
+   "id": 30982748,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/majestic-sharks-swimming-in-blue-ocean-depths-30982748/"
+  },
+  {
+   "id": 12210147,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/sharks-in-aquarium-12210147/"
+  },
+  {
+   "id": 28451683,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/nurse-shark-28451683/"
+  },
+  {
+   "id": 37904129,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/majestic-shark-swimming-in-deep-ocean-waters-37904129/"
+  },
+  {
+   "id": "pb67358",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-67358/",
+   "by": "Engin_Akyurt"
+  },
+  {
+   "id": "pb21536",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-21536/",
+   "by": "Engin_Akyurt"
+  },
+  {
+   "id": "pb20072",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-20072/",
+   "by": "Engin_Akyurt"
+  },
+  {
+   "id": "pb26493",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-26493/",
+   "by": "StefWithAnF"
+  },
+  {
+   "id": "pb177369",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-177369/",
+   "by": "j7126"
+  },
+  {
+   "id": "pb109715",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-109715/",
+   "by": "azharkhandeena"
+  },
+  {
+   "id": "pb217511",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-217511/",
+   "by": "xBriantcx"
+  },
+  {
+   "id": "pb304418",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-304418/",
+   "by": "DavidClode"
+  },
+  {
+   "id": "pb219571",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-219571/",
+   "by": "DavidClode"
+  },
+  {
+   "id": "pb233504",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-233504/",
+   "by": "MountainDweller"
+  },
+  {
+   "id": "pb109720",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-109720/",
+   "by": "azharkhandeena"
+  },
+  {
+   "id": "pb149575",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-149575/",
+   "by": "adege"
+  },
+  {
+   "id": "pb208239",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-208239/",
+   "by": "Orioto"
+  },
+  {
+   "id": "pb128853",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-128853/",
+   "by": "RavendraSingh"
+  },
+  {
+   "id": "pb248340",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-248340/",
+   "by": "NickyPe"
+  },
+  {
+   "id": "pb135787",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-135787/",
+   "by": "Eaktas06"
+  },
+  {
+   "id": "pb240445",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-240445/",
+   "by": "TatianaTz"
+  },
+  {
+   "id": "pb207155",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-207155/",
+   "by": "Orioto"
+  },
+  {
+   "id": "pb170617",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-170617/",
+   "by": "u_g0anzkkvlg"
+  },
+  {
+   "id": "pb39009",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-39009/",
+   "by": "yeracastelan"
+  },
+  {
+   "id": "pb215338",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-215338/",
+   "by": "KunalKapoor7"
+  },
+  {
+   "id": "pb205450",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-205450/",
+   "by": "Asif_khanAK"
+  },
+  {
+   "id": "pb213130",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-213130/",
+   "by": "Jaisungwani_1"
+  },
+  {
+   "id": "pb133587",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-133587/",
+   "by": "RoyBuri"
+  },
+  {
+   "id": "pb65438",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-65438/",
+   "by": "Kmeel_com"
+  },
+  {
+   "id": "pb179212",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-179212/",
+   "by": "NickyPe"
+  },
+  {
+   "id": "pb183136",
+   "source": "pixabay",
+   "url": "https://pixabay.com/videos/id-183136/",
+   "by": "StefWithAnF"
+  }
+ ],
+ "sources": [
+  {
+   "name": "UC Davis Hummingbird Health and Conservation Program: Interesting facts on hummingbirds",
+   "url": "https://hummingbirds.vetmed.ucdavis.edu/node/871"
+  },
+  {
+   "name": "University of Tasmania (Dr Scott Carver): Scientists get to the bottom of wombat cubed poo mystery",
+   "url": "https://www.utas.edu.au/about/news-and-stories/articles/2021/1109-scientists-get-to-the-bottom-of-wombat-cubed-poo-mystery"
+  },
+  {
+   "name": "Live Science: Are sharks really older than trees? (John Maisey, AMNH; Cindy Looy, UC Berkeley)",
+   "url": "https://www.livescience.com/animals/sharks/are-sharks-really-older-than-trees"
+  },
+  {
+   "name": "National Geographic: Koala",
+   "url": "https://www.nationalgeographic.com/animals/mammals/k/koala/"
+  },
+  {
+   "name": "National Wildlife Federation: Crows can distinguish faces in a crowd (John Marzluff, University of Washington)",
+   "url": "https://nwf.org/Magazines/National-Wildlife/2013/DecJan/Animals/Crows-Recognizing-Faces"
+  },
+  {
+   "name": "Scientific American: Strange but true, cats cannot taste sweets (Monell Chemical Senses Center)",
+   "url": "https://www.scientificamerican.com/article/strange-but-true-cats-cannot-taste-sweets/"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "नमस्ते दोस्तों! आज जानवरों की दुनिया में, चलते हैं। ये जानवर इतने कमाल हैं, कि इनके सामने, सुपरहीरो भी, शर्मा जाएँ!",
+   "cap": [
+    "Hello friends! Into the ANIMAL world today.",
+    "These animals are so amazing,",
+    "even superheroes would feel shy!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.4,
+    "clip_query": "colorful abstract",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "lines": [
+     {
+      "text": "6 GAZAB FACTS",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "ANIMALS",
+      "size": "mid",
+      "color": "white",
+      "at": 0.35,
+      "dy": 190
+     }
+    ],
+    "clip": "pb67358"
+   },
+   "speak_en": "Hello friends! Into the Animal world today. These animals are so amazing, even superheroes would feel shy!"
+  },
+  {
+   "hi": "नंबर एक! इसे सुनकर, आप भी बोलोगे, गज़ब!",
+   "cap": [
+    "Number 1! You'll say: GAZAB!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "colorful abstract",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#1",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ],
+    "clip": "pb21536"
+   },
+   "speak_en": "Number one! You'll say: Gazab!"
+  },
+  {
+   "hi": "दुनिया में सिर्फ़ एक तरह की चिड़िया उल्टा, यानी पीछे की तरफ़ उड़ सकती है!",
+   "cap": [
+    "Only ONE kind of bird",
+    "can fly BACKWARDS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 670,
+    "lines": [
+     {
+      "text": "ONLY ONE BIRD",
+      "size": "mid",
+      "color": "white",
+      "at": 0.04
+     },
+     {
+      "text": "BACKWARDS!",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.6,
+      "dy": 200
+     }
+    ],
+    "clip": 11850198,
+    "start": 0,
+    "zoom": [
+     1.0,
+     1.1
+    ]
+   },
+   "speak_en": "Only One kind of bird can fly Backwards!"
+  },
+  {
+   "hi": "वो है हमिंगबर्ड, एक छोटी सी, रंग बिरंगी चिड़िया।",
+   "cap": [
+    "It's the HUMMINGBIRD,",
+    "a tiny, colourful bird."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 670,
+    "lines": [
+     {
+      "text": "HUMMINGBIRD",
+      "size": "big",
+      "color": "accent",
+      "at": 0.04
+     },
+     {
+      "text": "TINY + COLOURFUL",
+      "size": "mid",
+      "color": "white",
+      "at": 0.5,
+      "dy": 190
+     }
+    ],
+    "clip": 32022386,
+    "start": 2,
+    "zoom": [
+     1.0,
+     1.12
+    ]
+   },
+   "speak_en": "It's the Hummingbird, a tiny, colourful bird."
+  },
+  {
+   "hi": "हमिंगबर्ड हवा में एक जगह रुक सकती है, आगे उड़ सकती है, और पीछे भी!",
+   "cap": [
+    "A hummingbird can hover in one spot,",
+    "fly forwards, and even BACKWARDS!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 550,
+    "lines": [
+     {
+      "text": "HOVER",
+      "size": "mid",
+      "color": "white",
+      "at": 0.04,
+      "dy": 0
+     },
+     {
+      "text": "FORWARD",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 160
+     },
+     {
+      "text": "BACKWARD!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.7,
+      "dy": 340
+     }
+    ],
+    "clip": 18761877,
+    "start": 5,
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.45,
+     0.85
+    ]
+   },
+   "speak_en": "A hummingbird can hover in one spot, fly forwards, and even Backwards!"
+  },
+  {
+   "hi": "हवा में रुकते वक्त इनके पंख एक मिनट में पाँच हज़ार से भी ज़्यादा बार फड़क सकते हैं।",
+   "cap": [
+    "While hovering, their wings can beat",
+    "over 5,000 times a MINUTE!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 5400,
+    "count_secs": 1.6,
+    "y": 700,
+    "top": "WINGBEATS IN ONE MINUTE",
+    "label": "UP TO, WHILE HOVERING",
+    "clip": 11850198,
+    "start": 4,
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "focus": [
+     0.45,
+     0.3
+    ],
+    "clip_dim": 0.35
+   },
+   "speak_en": "While hovering, their wings can beat over five thousand times a Minute!"
+  },
+  {
+   "hi": "और इनका दिल? पूरे शरीर के वज़न का करीब ढाई प्रतिशत!",
+   "cap": [
+    "And their heart?",
+    "About 2.5% of their whole body weight!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "2.5%",
+    "y": 700,
+    "top": "HEART SIZE",
+    "label": "OF BODY WEIGHT",
+    "clip": 40983515,
+    "start": 3,
+    "clip_dim": 0.45
+   },
+   "speak_en": "And their heart? About two point five percent of their whole body weight!"
+  },
+  {
+   "hi": "इतनी मेहनत के लिए, इतना बड़ा दिल तो चाहिए ही!",
+   "cap": [
+    "With that much work,",
+    "you NEED a big heart!"
+   ],
+   "scene": {
+    "type": "icons",
+    "icon": "heart",
+    "count": 1,
+    "r": 200,
+    "y": 820,
+    "highlight": [
+     0
+    ],
+    "highlight_at": 0.1,
+    "labels": [
+     "BIG HEART"
+    ],
+    "title": "BIG HEART!",
+    "title_at": 0.4,
+    "clip": 40983516,
+    "start": 2,
+    "clip_dim": 0.3
+   },
+   "speak_en": "With that much work, you Need a big heart!"
+  },
+  {
+   "hi": "तो अगली बार कोई बोले, पीछे मत हटो, तो बोलना, हमिंगबर्ड तो हटती है!",
+   "cap": [
+    "Next time someone says 'never go backwards',",
+    "say: a HUMMINGBIRD does!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 550,
+    "lines": [
+     {
+      "text": "NEVER GO BACK?",
+      "size": "mid",
+      "color": "white",
+      "at": 0.04
+     },
+     {
+      "text": "HUMMINGBIRD",
+      "size": "big",
+      "color": "accent",
+      "at": 0.6,
+      "dy": 200
+     },
+     {
+      "text": "DOES!",
+      "size": "big",
+      "color": "white",
+      "at": 0.75,
+      "dy": 370
+     }
+    ],
+    "clip": 13479593,
+    "start": 1,
+    "zoom": [
+     1.0,
+     1.1
+    ]
+   },
+   "speak_en": "Next time someone says 'never go backwards', say: a Hummingbird does!"
+  },
+  {
+   "hi": "नंबर दो! ये वाला, दोस्तों को सुनाना, पक्का!",
+   "cap": [
+    "Number 2! Tell this one to your friends!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "colorful abstract",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#2",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ],
+    "clip": "pb20072"
+   },
+   "speak_en": "Number two! Tell this one to your friends!"
+  },
+  {
+   "hi": "ऑस्ट्रेलिया में एक जानवर है, जिसकी पॉटी चौकोर होती है!",
+   "cap": [
+    "There's an animal in Australia",
+    "whose poop is CUBE-shaped!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 670,
+    "lines": [
+     {
+      "text": "CUBE",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.45
+     },
+     {
+      "text": "SHAPED POOP?!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.7,
+      "dy": 220
+     }
+    ],
+    "clip": 20616586,
+    "start": 0,
+    "zoom": [
+     1.0,
+     1.1
+    ]
+   },
+   "speak_en": "There's an animal in Australia whose poop is Cube-shaped!"
+  },
+  {
+   "hi": "इस जानवर का नाम है वॉम्बैट।",
+   "cap": [
+    "This animal is called",
+    "the WOMBAT."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 670,
+    "lines": [
+     {
+      "text": "WOMBAT",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.3
+     },
+     {
+      "text": "AUSTRALIA",
+      "size": "mid",
+      "color": "white",
+      "at": 0.5,
+      "dy": 220
+     }
+    ],
+    "clip": 20616586,
+    "start": 6,
+    "zoom": [
+     1.1,
+     1.2
+    ]
+   },
+   "speak_en": "This animal is called the Wombat."
+  },
+  {
+   "hi": "वैज्ञानिकों ने पता लगाया कि ये क्यूब इनकी आंत के आखिरी हिस्से में बनते हैं, करीब आखिरी सत्रह प्रतिशत में।",
+   "cap": [
+    "Scientists found the cubes form",
+    "in the LAST part of the intestine,",
+    "roughly the final 17%."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 17,
+    "suffix": "%",
+    "count_secs": 1.2,
+    "y": 700,
+    "top": "CUBES FORM IN THE LAST",
+    "label": "OF THE INTESTINE",
+    "clip": 20616586,
+    "start": 2,
+    "blur": 12,
+    "clip_dim": 0.45
+   },
+   "speak_en": "Scientists found the cubes form in the Last part of the intestine, roughly the final seventeen percent."
+  },
+  {
+   "hi": "वहाँ आंत की दीवार कहीं सख़्त है, और कहीं लचीली। इसी से कोने बनते हैं।",
+   "cap": [
+    "There, the gut wall has STIFF parts",
+    "and FLEXIBLE parts.",
+    "That's what makes the corners!"
+   ],
+   "scene": {
+    "type": "compare",
+    "y": 880,
+    "title": "GUT WALL",
+    "sides": [
+     {
+      "label": "STIFF",
+      "icon": "star",
+      "color": "accent",
+      "value": "STIFF",
+      "note": "holds its shape"
+     },
+     {
+      "label": "FLEXIBLE",
+      "icon": "circle",
+      "color": "blue",
+      "value": "SOFT",
+      "note": "stretches more"
+     }
+    ],
+    "clip": 20616586,
+    "start": 8,
+    "blur": 12,
+    "clip_dim": 0.45
+   },
+   "speak_en": "There, the gut wall has Stiff parts and Flexible parts. That's what makes the corners!"
+  },
+  {
+   "hi": "और ये क्यूब बेकार नहीं जाते। वॉम्बैट इनसे अपने इलाके पर निशान लगाते हैं।",
+   "cap": [
+    "And the cubes have a job:",
+    "wombats use them to MARK their territory."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 590,
+    "lines": [
+     {
+      "text": "POOP =",
+      "size": "big",
+      "color": "white",
+      "at": 0.04
+     },
+     {
+      "text": "TERRITORY",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.5,
+      "dy": 190
+     },
+     {
+      "text": "MARKER",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.6,
+      "dy": 330
+     }
+    ],
+    "clip": 20616586,
+    "start": 4,
+    "zoom": [
+     1.0,
+     1.15
+    ]
+   },
+   "speak_en": "And the cubes have a job: wombats use them to Mark their territory."
+  },
+  {
+   "hi": "मतलब, प्रकृति का अपना पैकिंग सिस्टम!",
+   "cap": [
+    "Basically,",
+    "nature's own PACKING system!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 670,
+    "lines": [
+     {
+      "text": "NATURE'S",
+      "size": "big",
+      "color": "white",
+      "at": 0.04
+     },
+     {
+      "text": "PACKING SYSTEM!",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip": 20616586,
+    "start": 9,
+    "blur": 8,
+    "clip_dim": 0.3
+   },
+   "speak_en": "Basically, nature's own Packing system!"
+  },
+  {
+   "hi": "नंबर तीन! कुर्सी पकड़ के बैठो!",
+   "cap": [
+    "Number 3! Hold on to your chair!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "colorful abstract",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#3",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ],
+    "clip": "pb26493"
+   },
+   "speak_en": "Number three! Hold on to your chair!"
+  },
+  {
+   "hi": "शार्क धरती पर पेड़ों से भी पहले आ गई थी!",
+   "cap": [
+    "SHARKS were around",
+    "before TREES!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 670,
+    "lines": [
+     {
+      "text": "SHARKS",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.35
+     },
+     {
+      "text": "BEFORE TREES!",
+      "size": "mid",
+      "color": "green",
+      "at": 0.6,
+      "dy": 220
+     }
+    ],
+    "clip": 36019216,
+    "start": 0,
+    "zoom": [
+     1.0,
+     1.15
+    ]
+   },
+   "speak_en": "Sharks were around before Trees!"
+  },
+  {
+   "hi": "शार्क जैसी मछलियों के पूर्वज करीब चालीस करोड़ साल पहले समुद्र में तैर रहे थे।",
+   "cap": [
+    "Shark ancestors were swimming in the sea",
+    "about 400 MILLION years ago."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 400,
+    "suffix": "M",
+    "count_secs": 1.4,
+    "y": 700,
+    "top": "SHARK ANCESTORS",
+    "label": "YEARS AGO",
+    "clip": 30982748,
+    "start": 1,
+    "clip_dim": 0.35
+   },
+   "speak_en": "Shark ancestors were swimming in the sea about four hundred Million years ago."
+  },
+  {
+   "hi": "और धरती के पहले असली पेड़ उसके बाद आए, करीब अड़तीस करोड़ साल पहले।",
+   "cap": [
+    "The first real trees came later,",
+    "around 380 MILLION years ago."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 380,
+    "suffix": "M",
+    "count_secs": 1.4,
+    "y": 700,
+    "top": "FIRST TREES",
+    "label": "YEARS AGO",
+    "color": "green"
+   },
+   "speak_en": "The first real trees came later, around three hundred eighty Million years ago."
+  },
+  {
+   "hi": "यानी शार्क का परिवार, पेड़ों से करोड़ों साल सीनियर है!",
+   "cap": [
+    "So the shark family is MILLIONS of years",
+    "older than trees!"
+   ],
+   "scene": {
+    "type": "compare",
+    "y": 880,
+    "title": "WHO CAME FIRST?",
+    "sides": [
+     {
+      "label": "SHARKS",
+      "icon": "drop",
+      "color": "accent",
+      "value": "1st",
+      "note": "about 400M years"
+     },
+     {
+      "label": "TREES",
+      "icon": "circle",
+      "color": "green",
+      "value": "2nd",
+      "note": "about 380M years"
+     }
+    ],
+    "clip": 12210147,
+    "start": 3,
+    "blur": 10,
+    "clip_dim": 0.4
+   },
+   "speak_en": "So the shark family is Millions of years older than trees!"
+  },
+  {
+   "hi": "आज की शार्क थोड़ी नई हैं, पर इनका परिवार बहुत पुराना है।",
+   "cap": [
+    "Today's sharks are newer,",
+    "but their family is REALLY old."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 670,
+    "lines": [
+     {
+      "text": "MODERN SHARKS",
+      "size": "mid",
+      "color": "white",
+      "at": 0.04
+     },
+     {
+      "text": "OLD FAMILY",
+      "size": "big",
+      "color": "accent",
+      "at": 0.5,
+      "dy": 190
+     }
+    ],
+    "clip": 28451683,
+    "start": 0,
+    "zoom": [
+     1.0,
+     1.1
+    ]
+   },
+   "speak_en": "Today's sharks are newer, but their family is Really old."
+  },
+  {
+   "hi": "तो अगली बार कोई बोले, बड़ों की इज़्ज़त करो, तो शार्क को सलाम ज़रूर करना!",
+   "cap": [
+    "Next time someone says 'respect your elders',",
+    "give the SHARKS a salute!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 510,
+    "lines": [
+     {
+      "text": "RESPECT",
+      "size": "big",
+      "color": "white",
+      "at": 0.04
+     },
+     {
+      "text": "YOUR ELDERS",
+      "size": "mid",
+      "color": "white",
+      "at": 0.3,
+      "dy": 170
+     },
+     {
+      "text": "SHARKS!",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.7,
+      "dy": 380
+     }
+    ],
+    "clip": 37904129,
+    "start": 2,
+    "zoom": [
+     1.0,
+     1.1
+    ]
+   },
+   "speak_en": "Next time someone says 'respect your elders', give the Sharks a salute!"
+  },
+  {
+   "hi": "नंबर चार! इसे सुनकर, चाय भी ठंडी हो जाएगी!",
+   "cap": [
+    "Number 4! Your tea will go cold!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "koala sleeping",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#4",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ],
+    "clip": "pb177369"
+   },
+   "speak_en": "Number four! Your tea will go cold!"
+  },
+  {
+   "hi": "कोआला दिन में बाईस घंटे तक सो सकता है!",
+   "cap": [
+    "A KOALA can sleep",
+    "up to 22 HOURS a day!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "koala sleeping",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "22 HOURS OF SLEEP?",
+    "title_at": 0.35,
+    "clip": "pb109715"
+   },
+   "speak_en": "A Koala can sleep up to twenty-two Hours a day!"
+  },
+  {
+   "hi": "कोआला ऑस्ट्रेलिया में, पेड़ों पर रहता है।",
+   "cap": [
+    "Koalas live in Australia,",
+    "up in the TREES."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "koala tree",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TREE LIFE",
+    "title_at": 0.3,
+    "clip": "pb217511"
+   },
+   "speak_en": "Koalas live in Australia, up in the Trees."
+  },
+  {
+   "hi": "ये यूकेलिप्टस की पत्तियाँ खाता है, जो ज़हरीली होती हैं, और इन्हें पचाने में बहुत मेहनत लगती है।",
+   "cap": [
+    "They eat EUCALYPTUS leaves,",
+    "which are toxic and hard to digest."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "koala eating eucalyptus",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TOXIC SNACK",
+    "title_at": 0.3,
+    "clip": "pb304418"
+   },
+   "speak_en": "They eat Eucalyptus leaves, which are toxic and hard to digest."
+  },
+  {
+   "hi": "इन पत्तियों से कोआला को बहुत कम ताक़त मिलती है।",
+   "cap": [
+    "These leaves give them",
+    "very little ENERGY."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "koala",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "LOW BATTERY",
+    "title_at": 0.3,
+    "clip": "pb219571"
+   },
+   "speak_en": "These leaves give them very little Energy."
+  },
+  {
+   "hi": "इसीलिए कोआला दिन में अठारह से बाईस घंटे तक सोता रहता है!",
+   "cap": [
+    "That's why koalas sleep",
+    "18 to 22 HOURS a day!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": "18-22",
+    "top": "KOALA SLEEP PER DAY",
+    "label": "HOURS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "clip_query": "sleepy koala",
+    "clip": "pb233504"
+   },
+   "speak_en": "That's why koalas sleep eighteen to twenty-two Hours a day!"
+  },
+  {
+   "hi": "मतलब, कोआला की ज़िंदगी: खाओ, सो जाओ, और फिर से सो जाओ!",
+   "cap": [
+    "Koala life: eat, sleep,",
+    "and SLEEP again!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "EAT.",
+      "size": "big",
+      "color": "white",
+      "at": 0.05
+     },
+     {
+      "text": "SLEEP.",
+      "size": "big",
+      "color": "accent",
+      "at": 0.35,
+      "dy": 160
+     },
+     {
+      "text": "REPEAT.",
+      "size": "big",
+      "color": "white",
+      "at": 0.65,
+      "dy": 320
+     }
+    ],
+    "clip_query": "koala resting",
+    "clip": "pb109720"
+   },
+   "speak_en": "Koala life: eat, sleep, and Sleep again!"
+  },
+  {
+   "hi": "नंबर पाँच! ये वाला, मेरा फ़ेवरेट है!",
+   "cap": [
+    "Number 5! This one's my favourite!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "crow bird",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#5",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ],
+    "clip": "pb149575"
+   },
+   "speak_en": "Number five! This one's my favourite!"
+  },
+  {
+   "hi": "कौए इंसानों के चेहरे पहचान सकते हैं, और सालों तक याद रखते हैं!",
+   "cap": [
+    "CROWS can recognize human faces",
+    "and remember them for YEARS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "crow bird",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "CROWS NEVER FORGET",
+    "title_at": 0.35,
+    "clip": "pb208239"
+   },
+   "speak_en": "Crows can recognize human faces and remember them for Years!"
+  },
+  {
+   "hi": "अमेरिका में वैज्ञानिकों ने एक ख़ास मास्क पहनकर, कुछ कौओं को पकड़ा, और फिर छोड़ दिया।",
+   "cap": [
+    "In the US, scientists wore a special MASK",
+    "while catching some crows, then let them go."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "crow on branch",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "THE MASK TEST",
+    "title_at": 0.3,
+    "clip": "pb128853"
+   },
+   "speak_en": "In the U.S., scientists wore a special Mask while catching some crows, then let them go."
+  },
+  {
+   "hi": "बाद में जब भी कोई वही मास्क पहनकर निकला, कौए उस पर चिल्लाने लगे, और झुंड बनाकर पीछे पड़ गए!",
+   "cap": [
+    "Later, whoever wore THAT mask",
+    "got scolded and mobbed by crows!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "crows flying group",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "ANGRY CROWS!",
+    "title_at": 0.3,
+    "clip": "pb248340"
+   },
+   "speak_en": "Later, whoever wore That mask got scolded and mobbed by crows!"
+  },
+  {
+   "hi": "कपड़े बदलने से कोई फ़र्क़ नहीं पड़ा, बस चेहरा मायने रखता था।",
+   "cap": [
+    "Clothes didn't matter.",
+    "Only the FACE mattered."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "CLOTHES?",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "NO. FACE!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "crow close up",
+    "clip": "pb135787"
+   },
+   "speak_en": "Clothes didn't matter. Only the Face mattered."
+  },
+  {
+   "hi": "करीब सात साल बाद भी, कौए उस मास्क को देखकर भड़क जाते थे, और जिन कौओं ने पकड़ना देखा भी नहीं था, वो भी साथ देने लगे!",
+   "cap": [
+    "Even about 7 years later, they still attacked it,",
+    "and crows that never saw it JOINED IN!"
+   ],
+   "scene": {
+    "type": "number",
+    "value": 7,
+    "top": "STILL REMEMBERED AFTER",
+    "label": "YEARS",
+    "y": 700,
+    "clip_dim": 0.45,
+    "count_secs": 1.3,
+    "clip_query": "crow perched",
+    "clip": "pb240445"
+   },
+   "speak_en": "Even about seven years later, they still attacked it, and crows that never saw it Joined In!"
+  },
+  {
+   "hi": "तो कौओं से पंगा मत लेना, वो भूलते नहीं!",
+   "cap": [
+    "So don't mess with crows.",
+    "They DON'T FORGET!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "DON'T MESS",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "WITH CROWS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "crow looking",
+    "clip": "pb207155"
+   },
+   "speak_en": "So don't mess with crows. They Don't Forget!"
+  },
+  {
+   "hi": "नंबर छह! और आख़िरी, पर सबसे मज़ेदार!",
+   "cap": [
+    "Number 6! The last, and the most fun!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 820,
+    "clip_dim": 0.55,
+    "clip_query": "cat",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "lines": [
+     {
+      "text": "#6",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.05
+     }
+    ],
+    "clip": "pb170617"
+   },
+   "speak_en": "Number six! The last, and the most fun!"
+  },
+  {
+   "hi": "बिल्ली को मीठा स्वाद आता ही नहीं!",
+   "cap": [
+    "CATS can't taste",
+    "SWEETNESS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cat",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "NO SWEET TOOTH?",
+    "title_at": 0.35,
+    "clip": "pb39009"
+   },
+   "speak_en": "Cats can't taste Sweetness!"
+  },
+  {
+   "hi": "मीठा पहचानने के लिए जीभ पर एक ख़ास रिसेप्टर होता है, जो दो प्रोटीन से बनता है।",
+   "cap": [
+    "Tasting sweet needs a special RECEPTOR,",
+    "made of two proteins."
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cat licking",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "SWEET RECEPTOR",
+    "title_at": 0.3,
+    "clip": "pb215338"
+   },
+   "speak_en": "Tasting sweet needs a special Receptor, made of two proteins."
+  },
+  {
+   "hi": "बिल्लियों में, इनमें से एक प्रोटीन बनाने वाला जीन ख़राब होता है।",
+   "cap": [
+    "In cats, the gene for one of these proteins",
+    "is BROKEN."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "ONE GENE",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "BROKEN!",
+      "size": "big",
+      "color": "red",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "cat face close up",
+    "clip": "pb205450"
+   },
+   "speak_en": "In cats, the gene for one of these proteins is Broken."
+  },
+  {
+   "hi": "और ये सिर्फ़ घर की बिल्ली में नहीं, शेर और बाघ में भी है!",
+   "cap": [
+    "And it's not just house cats,",
+    "LIONS and TIGERS too!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "tiger",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "TIGERS TOO!",
+    "title_at": 0.3,
+    "clip": "pb213130"
+   },
+   "speak_en": "And it's not just house cats, Lions and Tigers too!"
+  },
+  {
+   "hi": "इसीलिए बिल्लियाँ मिठाई के पीछे नहीं, मछली और मांस के पीछे भागती हैं!",
+   "cap": [
+    "That's why cats chase fish and meat,",
+    "not SWEETS!"
+   ],
+   "scene": {
+    "type": "clip",
+    "clip_query": "cat eating fish",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "title": "FISH > SWEETS",
+    "title_at": 0.35,
+    "clip": "pb133587"
+   },
+   "speak_en": "That's why cats chase fish and meat, not Sweets!"
+  },
+  {
+   "hi": "तो अपनी बिल्ली को लड्डू मत खिलाइए, उसे स्वाद ही नहीं आएगा!",
+   "cap": [
+    "So don't feed your cat laddoos.",
+    "It won't even TASTE them!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 540,
+    "clip_dim": 0.35,
+    "lines": [
+     {
+      "text": "NO LADDOOS",
+      "size": "big",
+      "color": "white",
+      "at": 0.1
+     },
+     {
+      "text": "FOR CATS!",
+      "size": "big",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 170
+     }
+    ],
+    "clip_query": "cute cat",
+    "clip": "pb65438"
+   },
+   "speak_en": "So don't feed your cat laddoos. It won't even Taste them!"
+  },
+  {
+   "hi": "तो ये थे, आज के छह गज़ब फ़ैक्ट्स! इनमें से, आपका फ़ेवरेट कौन सा था? कमेंट में, नंबर लिखकर बताओ!",
+   "cap": [
+    "Those were today's 6 GAZAB facts!",
+    "Which one was your favourite?",
+    "Comment its NUMBER below!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 640,
+    "clip_dim": 0.45,
+    "clip_query": "cat",
+    "lines": [
+     {
+      "text": "YOUR FAVOURITE?",
+      "size": "big",
+      "color": "accent",
+      "at": 0.1
+     },
+     {
+      "text": "COMMENT 1 TO 6!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.4,
+      "dy": 190
+     }
+    ],
+    "clip": "pb179212"
+   },
+   "speak_en": "Those were today's six Gazab facts! Which one was your favourite? Comment its Number below!"
+  },
+  {
+   "hi": "ऐसे ही गज़ब और सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को सब्सक्राइब और फ़ॉलो करना मत भूलिए!",
+   "cap": [
+    "SUBSCRIBE to GAZAB GYAANI",
+    "for more true facts!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip_query": "colorful abstract",
+    "title": "SUBSCRIBE",
+    "clip": "pb183136"
+   },
+   "speak_en": "Subscribe to Gazab Gyaani for more true facts!"
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.5,
+  "y": 1250,
+  "lines": [
+   {
+    "text": "6 GAZAB FACTS",
+    "size": 210
+   },
+   {
+    "text": "ANIMALS",
+    "size": 190,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "6 Amazing Animal Facts You Won't Believe! 🐾",
+  "description": "Today's 6 amazing facts:\n\n\nWhich one was your favourite? Comment its number!\n\nSubscribe for a new amazing true fact every day: https://www.youtube.com/@gazabgyani?sub_confirmation=1",
+  "hashtags": [
+   "#Hummingbird",
+   "#Birds",
+   "#Wombat",
+   "#Animals",
+   "#Shark",
+   "#Ocean",
+   "#Koala",
+   "#Crow",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#AmazingFacts"
+  ]
+ },
+ "from_shorts": [
+  "002-hummingbird-flies-backwards",
+  "003-wombat-cube-poop",
+  "004-sharks-older-than-trees",
+  "009-koala-sleeps-22-hours",
+  "014-crows-remember-faces",
+  "022-cats-cant-taste-sweet"
+ ],
+ "lang": "en",
+ "post_hi": {
+  "title": "Janwaron ke 6 gazab facts! 🐾",
+  "description": "Aaj ke 6 gazab facts:\n1. Ye chidiya ulta ud sakti hai! 🐦\n2. Is jaanwar ki potty chaukor hoti hai! 🟫\n3. Shark pedon se bhi purani hai! 🦈\n4. Koala din mein 22 ghante sota hai! 🐨\n5. Kauve aapka chehra yaad rakhte hain! 🐦‍⬛\n6. Billi ko meetha swaad aata hi nahi! 🐱\n\nAapka favourite kaun sa tha? Comment mein number likho!",
+  "hashtags": [
+   "#Hummingbird",
+   "#Birds",
+   "#Wombat",
+   "#Animals",
+   "#Shark",
+   "#Ocean",
+   "#Koala",
+   "#Crow",
+   "#GazabGyaani",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts"
+  ]
+ }
+}
