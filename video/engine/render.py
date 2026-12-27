@@ -78,7 +78,7 @@ for spec in S.get("images", []):
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
 g = (yy / H)[..., None]
 GRAD = Image.fromarray((np.array(BG1) * (1 - g) + np.array(BG2) * g).astype(np.uint8)).convert("RGBA")
-VIGNETTE = np.clip(1.15 - (((xx - W / 2) / (W * 0.75)) ** 2 + ((yy - H / 2) / (H * 0.62)) ** 2), 0.35, 1)[..., None]
+VIGNETTE = np.clip(1.35 - (((xx - W / 2) / (W * 0.75)) ** 2 + ((yy - H / 2) / (H * 0.62)) ** 2), 0.65, 1)[..., None]
 GRAIN = [np.random.default_rng(i).normal(0, 6.0, (H // 2, W // 2)).astype(np.float32) for i in range(8)]
 rng = random.Random(11)
 PARTS = [(rng.uniform(0, W), rng.uniform(0, H), rng.uniform(2, 9), rng.uniform(15, 60), rng.uniform(0, 6.28)) for _ in range(70)]
@@ -243,7 +243,7 @@ def clip_layer(c, k, sc, t, p):
     c.alpha_composite(fr)
 _sh = np.zeros((H, W, 4), np.uint8)
 _ys = np.arange(H, dtype=np.float32)
-_a = np.clip((560 - _ys) / 560, 0, 1) * 170 + np.clip((_ys - 1250) / 670, 0, 1) * 200 + 25
+_a = np.clip((560 - _ys) / 560, 0, 1) * 130 + np.clip((_ys - 1250) / 670, 0, 1) * 140 + 8
 _sh[..., 3] = _a.astype(np.uint8)[:, None]
 SHADE = Image.fromarray(_sh, "RGBA")
 

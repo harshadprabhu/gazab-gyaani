@@ -7,8 +7,21 @@ written alongside the checked Hindi line, so the English video says what the cap
 """
 import json, re, sys
 
-ACR = {"NASA", "ISS", "DNA", "UNESCO", "PIN", "QWERTY", "CERN", "ISRO", "USA", "UK", "UCL", "SRI", "QR", "SMS", "CO₂",
-       "ESA", "TV", "AI", "ID", "OK", "GPS", "BCE", "CE", "BC", "AD", "IBM", "NTT", "MOMA", "SIG", "PNAS", "USGS", "AC"}
+ACR = {"QWERTY", "NASA", "ISS", "DNA", "UNESCO", "PIN", "CERN", "ISRO", "USA", "UK", "UCL", "SRI", "QR", "SMS", "CO₂",
+       "ESA", "TV", "AI", "ID", "OK", "GPS", "BCE", "CE", "BC", "AD", "IBM", "NTT", "MOMA", "SIG", "PNAS", "USGS", "AC", "UV", "UAE", "CCTV", "LED", "USB", "MIT", "FM", "II", "III", "NSSDC"}
+UNITS = {"km/h": "kilometres per hour", "kmph": "kilometres per hour", "kph": "kilometres per hour", "m/s": "metres per second",
+         "sq km": "square kilometres", "square km": "square kilometres", "sq m": "square metres", "km": "kilometres", "cm": "centimetres", "mm": "millimetres",
+         "kg": "kilograms", "m": "metres", "h": "hours", "hrs": "hours", "min": "minutes", "sec": "seconds", "ft": "feet", "g": "grams"}
+MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
+ORDINALS = {1: "first", 2: "second", 3: "third", 4: "fourth", 5: "fifth", 6: "sixth", 7: "seventh", 8: "eighth", 9: "ninth", 10: "tenth",
+            11: "eleventh", 12: "twelfth", 13: "thirteenth", 14: "fourteenth", 15: "fifteenth", 16: "sixteenth", 17: "seventeenth",
+            18: "eighteenth", 19: "nineteenth", 20: "twentieth", 30: "thirtieth"}
+
+def ordinal(n):
+    n = int(n)
+    if n in ORDINALS: return ORDINALS[n]
+    if 20 < n < 100: return TENS[n // 10] + "-" + ORDINALS[n % 10] if n % 10 else TENS[n // 10][:-1] + "ieth"
+    return words(n) + "th"
 ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
 TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
 
@@ -38,22 +51,31 @@ def num_text(m):
 def speakable(text):
     t = text.replace("&", " and ").replace("°C", " degrees Celsius").replace("°F", " degrees Fahrenheit").replace("°", " degrees")
     t = re.sub(r"(\d)%", r"\1 percent", t)
+    t = re.sub(r"\$\s*(\d[\d,]*(?:\.\d+)?)(\s+(?:million|billion|trillion))?", r"\1\2 dollars", t, flags=re.I)
+    t = re.sub(r"\b1/(\d+)(?:th)?\b", lambda m: "one half" if m.group(1) == "2" else "one " + ordinal(m.group(1)), t)
+    t = re.sub(r"(\d)\s*x\s*(\d)", r"\1 by \2", t)
     t = re.sub(r"(\d)\s*x\b", r"\1 times", t)
-    t = re.sub(r"(\d)\s*(km|kilometres|kilometers)\b", r"\1 kilometres", t)
-    t = re.sub(r"(\d)\s*m\b", r"\1 metres", t)
-    t = re.sub(r"(\d)\s*h\b", r"\1 hours", t)
-    t = re.sub(r"(\d)\s*min\b", r"\1 minutes", t)
+    t = re.sub(r"\bvs\b\.?", "versus", t, flags=re.I)
+    t = re.sub(r"\bMark II\b", "Mark Two", t, flags=re.I)
+    # units, only right after a number ("15 CM", "2,000 km/h"), longest first
+    unit = "|".join(re.escape(u) for u in sorted(UNITS, key=len, reverse=True))
+    t = re.sub(r"(\d(?:\s+(?:million|billion))?)\s*(" + unit + r")\b", lambda m: m.group(1) + " " + UNITS[m.group(2).lower()], t, flags=re.I)
+    t = re.sub(r"(\d)³", r"\1 cubed", t).replace("²", " squared").replace("+", " plus ").replace("=", " equals ")
+    t = re.sub(r"\bkm/h\b", "kilometres per hour", t, flags=re.I)
+    t = re.sub(r"\b1 (kilometre|metre|centimetre|millimetre|kilogram|gram|second|minute|hour)s\b", r"1 \1", t)
     t = re.sub(r"(\d)\s*[-–]\s*(\d)", r"\1 to \2", t)
-    ORD = {"1st": "first", "2nd": "second", "3rd": "third", "4th": "fourth", "5th": "fifth", "6th": "sixth", "7th": "seventh",
-           "8th": "eighth", "9th": "ninth", "10th": "tenth", "13th": "thirteenth", "19th": "nineteenth", "20th": "twentieth"}
-    t = re.sub(r"\b(\d+)(st|nd|rd|th)\b", lambda m: ORD.get(m.group(0).lower(), words(m.group(1)) + "th"), t, flags=re.I)
-    t = re.sub(r"\bcm\b", "centimetres", t)
+    t = re.sub(r"\b(?:the )?(\d{1,2}) (" + MONTHS + r")\b", lambda m: "the " + ordinal(m.group(1)) + " of " + m.group(2).capitalize(), t, flags=re.I)
+    t = re.sub(r"\b(\d+)(st|nd|rd|th)\b", lambda m: ordinal(m.group(1)), t, flags=re.I)
     t = re.sub(r"#(\d)", r"number \1", t)
-    t = re.sub(r"\d[\d,]*(?:\.\d+)?", num_text, t)
+    # a comma belongs to the number only when digits follow it ("1,507"), not in "In 1947, at Harvard"
+    t = re.sub(r"\d+(?:,\d{2,3})*(?:\.\d+)?", num_text, t)
     def fixcase(m):
         w = m.group(0)
-        return w if w in ACR or len(w) < 2 else w.capitalize()
-    t = re.sub(r"[A-Z][A-Z'’]+(?:[A-Z])?", fixcase, t)
+        core = re.sub(r"['’].*$", "", w)          # NASA's and NASA'S keep the letters of NASA
+        if core in ACR: return core + w[len(core):].lower()
+        return w if len(core) < 2 and len(w) < 2 else w.capitalize()
+    t = re.sub(r"\b(in|across|to|of|from|and|with) the US\b", r"\1 the U.S.", t, flags=re.I)
+    t = re.sub(r"[^\W\d_a-zà-öø-ÿ]+(?:['’][A-Za-z]+)?", fixcase, t)
     t = re.sub(r"[^\w\s.,!?'’;:()-]", " ", t)   # emoji and symbols out
     t = re.sub(r"\s+", " ", t).strip()
     t = re.sub(r"(^|[.!?]\s+)([a-z])", lambda m: m.group(1) + m.group(2).upper(), t)
@@ -62,8 +84,16 @@ def speakable(text):
 def line_en(cap):
     return speakable(" ".join(c.strip() for c in cap))
 
+TITLE_WORDS = {"YOUTUBE": "YouTube", "KM": "km", "CM": "cm", "MM": "mm", "KM/H": "km/h", "CHATGPT": "ChatGPT", "SEC": "Sec"}
 def title_case(s):
-    s = " ".join(w if w in ACR else w.capitalize() if w.isupper() and len(w) > 1 else w for w in s.split())
+    s = re.sub(r"\b1 LAKH\b", "100,000", s, flags=re.I)   # lakh is not understood outside South Asia
+    def one(w):
+        m = re.match(r"^(\W*)(.*?)(['’][A-Za-z]+)?(\W*)$", w)
+        pre, core, poss, post = m.group(1), m.group(2), m.group(3) or "", m.group(4)
+        if core.upper() in TITLE_WORDS: return pre + TITLE_WORDS[core.upper()] + poss.lower() + post
+        if core in ACR or "°" in core: return pre + core + poss.lower() + post
+        return w.capitalize() if w.isupper() and len(w) > 1 else w
+    s = " ".join(one(w) for w in s.split())
     return s[:1].upper() + s[1:]
 
 EMOJI = re.compile("[\U0001F300-\U0001FAFF\u2600-\u27BF]")

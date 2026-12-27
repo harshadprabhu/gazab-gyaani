@@ -1,0 +1,101 @@
+"""Offline checks for the publishing rules (nothing is sent). Run: python3 -m unittest discover tests"""
+import contextlib, io, json, os, sys, tempfile, unittest, urllib.error
+from unittest import mock
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path[:0] = [os.path.join(ROOT, "tools"), os.path.join(ROOT, "video", "engine")]
+import english, igpost, publish_all, punch  # noqa: E402
+
+SCRIPT = {"post": {"title": "T", "description": "d", "hashtags": []}, "post_hi": {"title": "H", "description": "h", "hashtags": []}}
+
+
+class Publish(unittest.TestCase):
+    def setUp(self):
+        self.old, self.tmp = os.getcwd(), tempfile.TemporaryDirectory()
+        os.chdir(self.tmp.name)
+        for d in ("done/001-a", "done_long/L01"):
+            os.makedirs(f"video/{d}")
+            json.dump(SCRIPT, open(f"video/{d}/script.json", "w"))
+            json.dump({"video_id": "x"}, open(f"video/{d}/uploaded.json", "w"))
+        os.makedirs("ready/ready")
+        open("ready/ready/001-a.mp4", "w").close()
+        self.yt = mock.patch.object(publish_all, "yt_public", return_value={"ok": True}).start()
+        self.up = mock.patch.object(igpost, "upload", return_value="c").start()
+        self.pub = mock.patch.object(igpost, "ig_publish", return_value=("1", None)).start()
+        self.fb = mock.patch.object(igpost, "fb_reel", return_value={"url": "u", "kind": "reel"}).start()
+        mock.patch.dict(os.environ, {"AUTO_PUBLISH": "true", "RUNNER_TEMP": self.tmp.name}).start()
+
+    def tearDown(self):
+        mock.patch.stopall(); os.chdir(self.old); self.tmp.cleanup()
+
+    def run_auto(self, args=("auto",)):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            try: publish_all.main(list(args))
+            except SystemExit as e: return out.getvalue() + str(e)
+        return out.getvalue()
+
+    def record(self): return json.load(open("video/done/001-a/published.json"))
+
+    def test_off_does_nothing(self):
+        with mock.patch.dict(os.environ, {"AUTO_PUBLISH": ""}): self.run_auto()
+        self.yt.assert_not_called()
+
+    def test_short_everywhere_long_youtube_only_and_never_twice(self):
+        self.run_auto(); self.run_auto()
+        self.assertEqual((self.yt.call_count, self.pub.call_count, self.fb.call_count), (2, 1, 1))
+
+    def test_crash_on_facebook_keeps_instagram_record(self):
+        self.fb.side_effect = urllib.error.URLError("down")
+        self.assertIn("Not published: 001-a: facebook", self.run_auto())
+        self.assertTrue(self.record()["instagram"]["ok"])
+        self.fb.side_effect = None
+        self.run_auto()
+        self.assertEqual((self.pub.call_count, self.fb.call_count), (1, 2))
+
+    def test_unclear_answer_is_not_retried(self):
+        self.pub.side_effect = igpost.MaybePosted("timeout")
+        self.run_auto(); self.run_auto()
+        self.assertEqual(self.pub.call_count, 1)
+        self.assertNotIn("001-a", self.run_auto(("posted",)))
+
+    def test_posted_lists_only_confirmed(self):
+        self.assertEqual(self.run_auto(("posted",)), "")
+        self.run_auto()
+        self.assertEqual(self.run_auto(("posted",)).split(), ["001-a"])
+
+
+class InstagramAnswer(unittest.TestCase):
+    def test_timeout_and_server_error_are_unclear_but_refusal_is_not(self):
+        err = lambda c: urllib.error.HTTPError("u", c, "m", {}, io.BytesIO(b"{}"))
+        for side, kind in ((TimeoutError(), igpost.MaybePosted), (err(500), igpost.MaybePosted), (err(400), SystemExit)):
+            with mock.patch("urllib.request.urlopen", side_effect=side), self.assertRaises(SystemExit) as c:
+                igpost.ig_publish("c")
+            self.assertIs(type(c.exception), kind)
+
+
+class English(unittest.TestCase):
+    def test_spoken_numbers(self):
+        for cap, want in {
+            "In 1947, at Harvard": "In nineteen forty-seven, at Harvard",
+            "On 3 December 1992": "On the third of December nineteen ninety-two",
+            "about 15 CM across": "about fifteen centimetres across",
+            "over 2,000 KM/H!": "over two thousand kilometres per hour!",
+            "it cost $3,000!": "it cost three thousand dollars!",
+            "NASA's rover": "NASA's rover", "about 1/12 of": "about one twelfth of", "1,507 METRES": "one thousand five hundred seven Metres",
+        }.items():
+            got = english.speakable(cap)
+            self.assertEqual(got[1:], want[1:])
+
+    def test_every_queued_script(self):
+        import glob, re
+        for f in glob.glob(os.path.join(ROOT, "video/queue*/*/script.json")):
+            s = json.load(open(f, encoding="utf-8")); once = punch.punch(json.loads(json.dumps(s)))
+            self.assertEqual(once, punch.punch(json.loads(json.dumps(once))), f)
+            for l in once["lines"]:
+                self.assertTrue(l["hi"].strip() and l["cap"], f)
+                self.assertIsNone(re.search(r"\d|\b(Km|Cm|Mm|Uv|Ii)\b", english.line_en(l["cap"])), f)
+
+
+if __name__ == "__main__":
+    unittest.main()

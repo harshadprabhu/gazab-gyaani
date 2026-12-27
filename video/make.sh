@@ -18,13 +18,16 @@ WORK="$(mktemp -d)"; trap 'rm -rf "$WORK"' EXIT
 # SRC_SCRIPT: start from another copy of the script (e.g. the Hindi run's resolved one, to reuse its clips).
 # VOICE_LANG=en: make the English version (English voice and post), for YouTube.
 IN="${SRC_SCRIPT:-$SRC/script.json}"
+python3 "$D/engine/punch.py" "$IN" "$WORK/script.punch.json"; IN="$WORK/script.punch.json"
 if [ "${VOICE_LANG:-hi}" = "en" ]; then python3 "$D/engine/english.py" "$IN" "$WORK/script.in.json"; IN="$WORK/script.in.json"; fi
 python3 "$D/engine/check_script.py" "$IN" "$IMGS"
 export CLIPS_DIR="${CLIPS_DIR:-$WORK/clips}"
 python3 "$D/engine/fetch_clips.py" "$IN" "$CLIPS_DIR" "$WORK/script.json" "$D/used_clips.txt"
 SCRIPT="$WORK/script.json"
 python3 "$D/engine/voice.py" "$MODEL" "$SCRIPT" "$WORK/voice.wav"
-TOTAL=$(python3 -c "import json,sys;b=json.load(open(sys.argv[1]));print(round(b[-1][1]+0.3+1.4,2))" "$WORK/voice.wav.bounds.json")
+# time after the last word: 1.4 s for a long video, 0.6 s for a Short so it loops quickly
+TAIL=$(python3 -c "import json,sys;print(1.4 if json.load(open(sys.argv[1])).get('format')=='landscape' else 0.6)" "$SCRIPT")
+TOTAL=$(python3 -c "import json,sys;b=json.load(open(sys.argv[1]));print(round(b[-1][1]+0.3+float(sys.argv[2]),2))" "$WORK/voice.wav.bounds.json" "$TAIL")
 python3 "$D/engine/music.py" "$WORK/music.wav" "$TOTAL"
 NF=$(python3 -c "print(int($TOTAL*30))"); P=${PARTS:-4}
 for i in $(seq 0 $((P-1))); do
