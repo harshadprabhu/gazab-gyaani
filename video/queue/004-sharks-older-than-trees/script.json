@@ -29,7 +29,7 @@
    120
   ]
  },
- "credit_line": "",
+ "credit_line": "Videos: Pexels (free license)",
  "images": [],
  "sources": [
   {
@@ -47,7 +47,7 @@
    ],
    "scene": {
     "type": "text",
-    "y": 730,
+    "y": 670,
     "lines": [
      {
       "text": "SHARKS",
@@ -62,6 +62,12 @@
       "at": 0.6,
       "dy": 220
      }
+    ],
+    "clip": 36019216,
+    "start": 0,
+    "zoom": [
+     1.0,
+     1.15
     ]
    }
   },
@@ -78,7 +84,10 @@
     "count_secs": 1.4,
     "y": 700,
     "top": "SHARK ANCESTORS",
-    "label": "YEARS AGO"
+    "label": "YEARS AGO",
+    "clip": 30982748,
+    "start": 1,
+    "clip_dim": 0.35
    }
   },
   {
@@ -123,7 +132,11 @@
       "value": "2nd",
       "note": "about 380M years"
      }
-    ]
+    ],
+    "clip": 12210147,
+    "start": 3,
+    "blur": 10,
+    "clip_dim": 0.4
    }
   },
   {
@@ -134,7 +147,7 @@
    ],
    "scene": {
     "type": "text",
-    "y": 730,
+    "y": 670,
     "lines": [
      {
       "text": "MODERN SHARKS",
@@ -149,6 +162,12 @@
       "at": 0.5,
       "dy": 190
      }
+    ],
+    "clip": 28451683,
+    "start": 0,
+    "zoom": [
+     1.0,
+     1.1
     ]
    }
   },
@@ -160,7 +179,7 @@
    ],
    "scene": {
     "type": "text",
-    "y": 570,
+    "y": 510,
     "lines": [
      {
       "text": "RESPECT",
@@ -182,6 +201,12 @@
       "at": 0.7,
       "dy": 380
      }
+    ],
+    "clip": 37904129,
+    "start": 2,
+    "zoom": [
+     1.0,
+     1.1
     ]
    }
   },
@@ -192,7 +217,9 @@
     "follow GAZAB GYAANI!"
    ],
    "scene": {
-    "type": "end"
+    "type": "end",
+    "clip": 18932756,
+    "start": 0
    }
   }
  ],
@@ -224,5 +251,39 @@
    "#HindiFacts",
    "#Shorts"
   ]
- }
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "clips": [
+  {
+   "id": 36019216,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/majestic-shark-gliding-through-aquarium-waters-36019216/"
+  },
+  {
+   "id": 30982748,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/majestic-sharks-swimming-in-blue-ocean-depths-30982748/"
+  },
+  {
+   "id": 12210147,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/sharks-in-aquarium-12210147/"
+  },
+  {
+   "id": 28451683,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/nurse-shark-28451683/"
+  },
+  {
+   "id": 37904129,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/majestic-shark-swimming-in-deep-ocean-waters-37904129/"
+  },
+  {
+   "id": 18932756,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/shark-tour-drone-footage-18932756/"
+  }
+ ]
 }

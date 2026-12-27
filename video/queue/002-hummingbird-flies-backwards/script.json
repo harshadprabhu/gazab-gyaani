@@ -29,7 +29,7 @@
    70
   ]
  },
- "credit_line": "",
+ "credit_line": "Videos: Pexels (free license)",
  "images": [],
  "sources": [
   {
@@ -47,7 +47,7 @@
    ],
    "scene": {
     "type": "text",
-    "y": 730,
+    "y": 670,
     "lines": [
      {
       "text": "ONLY ONE BIRD",
@@ -62,6 +62,12 @@
       "at": 0.6,
       "dy": 200
      }
+    ],
+    "clip": 11850198,
+    "start": 0,
+    "zoom": [
+     1.0,
+     1.1
     ]
    }
   },
@@ -73,7 +79,7 @@
    ],
    "scene": {
     "type": "text",
-    "y": 730,
+    "y": 670,
     "lines": [
      {
       "text": "HUMMINGBIRD",
@@ -88,6 +94,12 @@
       "at": 0.5,
       "dy": 190
      }
+    ],
+    "clip": 32022386,
+    "start": 2,
+    "zoom": [
+     1.0,
+     1.12
     ]
    }
   },
@@ -99,7 +111,7 @@
    ],
    "scene": {
     "type": "text",
-    "y": 610,
+    "y": 550,
     "lines": [
      {
       "text": "HOVER",
@@ -122,6 +134,16 @@
       "at": 0.7,
       "dy": 340
      }
+    ],
+    "clip": 18761877,
+    "start": 5,
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.45,
+     0.85
     ]
    }
   },
@@ -137,7 +159,18 @@
     "count_secs": 1.6,
     "y": 700,
     "top": "WINGBEATS IN ONE MINUTE",
-    "label": "UP TO, WHILE HOVERING"
+    "label": "UP TO, WHILE HOVERING",
+    "clip": 11850198,
+    "start": 4,
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "focus": [
+     0.45,
+     0.3
+    ],
+    "clip_dim": 0.35
    }
   },
   {
@@ -151,7 +184,10 @@
     "value": "2.5%",
     "y": 700,
     "top": "HEART SIZE",
-    "label": "OF BODY WEIGHT"
+    "label": "OF BODY WEIGHT",
+    "clip": 40983515,
+    "start": 3,
+    "clip_dim": 0.45
    }
   },
   {
@@ -174,7 +210,10 @@
      "BIG HEART"
     ],
     "title": "BIG HEART!",
-    "title_at": 0.4
+    "title_at": 0.4,
+    "clip": 40983516,
+    "start": 2,
+    "clip_dim": 0.3
    }
   },
   {
@@ -185,7 +224,7 @@
    ],
    "scene": {
     "type": "text",
-    "y": 610,
+    "y": 550,
     "lines": [
      {
       "text": "NEVER GO BACK?",
@@ -207,6 +246,12 @@
       "at": 0.75,
       "dy": 370
      }
+    ],
+    "clip": 13479593,
+    "start": 1,
+    "zoom": [
+     1.0,
+     1.1
     ]
    }
   },
@@ -217,7 +262,9 @@
     "follow GAZAB GYAANI!"
    ],
    "scene": {
-    "type": "end"
+    "type": "end",
+    "clip": 32022386,
+    "start": 8
    }
   }
  ],
@@ -249,5 +296,39 @@
    "#HindiFacts",
    "#Shorts"
   ]
- }
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "clips": [
+  {
+   "id": 11850198,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/close-up-of-hummingbird-flying-to-bird-feeder-11850198/"
+  },
+  {
+   "id": 32022386,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/vibrant-hummingbirds-in-lush-greenery-32022386/"
+  },
+  {
+   "id": 18761877,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/a-hummingbird-is-feeding-from-a-red-feeder-18761877/"
+  },
+  {
+   "id": 40983515,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/hummingbirds-feeding-at-vibrant-red-feeder-40983515/"
+  },
+  {
+   "id": 40983516,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/hummingbird-feeding-in-lush-jungle-setting-40983516/"
+  },
+  {
+   "id": 13479593,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/close-up-of-hummingbird-13479593/"
+  }
+ ]
 }

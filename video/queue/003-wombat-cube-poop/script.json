@@ -29,7 +29,7 @@
    255
   ]
  },
- "credit_line": "",
+ "credit_line": "Videos: Pexels (free license)",
  "images": [],
  "sources": [
   {
@@ -47,7 +47,7 @@
    ],
    "scene": {
     "type": "text",
-    "y": 730,
+    "y": 670,
     "lines": [
      {
       "text": "CUBE",
@@ -62,6 +62,12 @@
       "at": 0.7,
       "dy": 220
      }
+    ],
+    "clip": 20616586,
+    "start": 0,
+    "zoom": [
+     1.0,
+     1.1
     ]
    }
   },
@@ -73,7 +79,7 @@
    ],
    "scene": {
     "type": "text",
-    "y": 730,
+    "y": 670,
     "lines": [
      {
       "text": "WOMBAT",
@@ -88,6 +94,12 @@
       "at": 0.5,
       "dy": 220
      }
+    ],
+    "clip": 20616586,
+    "start": 6,
+    "zoom": [
+     1.1,
+     1.2
     ]
    }
   },
@@ -105,7 +117,11 @@
     "count_secs": 1.2,
     "y": 700,
     "top": "CUBES FORM IN THE LAST",
-    "label": "OF THE INTESTINE"
+    "label": "OF THE INTESTINE",
+    "clip": 20616586,
+    "start": 2,
+    "blur": 12,
+    "clip_dim": 0.45
    }
   },
   {
@@ -134,7 +150,11 @@
       "value": "SOFT",
       "note": "stretches more"
      }
-    ]
+    ],
+    "clip": 20616586,
+    "start": 8,
+    "blur": 12,
+    "clip_dim": 0.45
    }
   },
   {
@@ -145,7 +165,7 @@
    ],
    "scene": {
     "type": "text",
-    "y": 650,
+    "y": 590,
     "lines": [
      {
       "text": "POOP =",
@@ -167,6 +187,12 @@
       "at": 0.6,
       "dy": 330
      }
+    ],
+    "clip": 20616586,
+    "start": 4,
+    "zoom": [
+     1.0,
+     1.15
     ]
    }
   },
@@ -178,7 +204,7 @@
    ],
    "scene": {
     "type": "text",
-    "y": 730,
+    "y": 670,
     "lines": [
      {
       "text": "NATURE'S",
@@ -193,7 +219,11 @@
       "at": 0.45,
       "dy": 190
      }
-    ]
+    ],
+    "clip": 20616586,
+    "start": 9,
+    "blur": 8,
+    "clip_dim": 0.3
    }
   },
   {
@@ -203,7 +233,9 @@
     "follow GAZAB GYAANI!"
    ],
    "scene": {
-    "type": "end"
+    "type": "end",
+    "clip": 20616586,
+    "start": 3
    }
   }
  ],
@@ -235,5 +267,14 @@
    "#HindiFacts",
    "#Shorts"
   ]
- }
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "clips": [
+  {
+   "id": 20616586,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/a-wombat-is-walking-on-the-side-of-the-road-20616586/"
+  }
+ ]
 }

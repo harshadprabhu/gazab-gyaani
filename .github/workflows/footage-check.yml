@@ -9,7 +9,12 @@ on:
     inputs:
       ids:
         description: "Pexels video ids, comma separated"
-        required: true
+        required: false
+        default: ""
+      queries:
+        description: "Search words, separated by |; the first 8 portrait results of each are previewed"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -24,8 +29,20 @@ jobs:
       - name: Download and preview
         env:
           IDS: ${{ inputs.ids }}
+          QUERIES: ${{ inputs.queries }}
         run: |
           mkdir -p prev clips
+          if [ -n "$QUERIES" ]; then
+            echo "$QUERIES" | tr '|' '\n' | while read -r q; do
+              [ -z "$q" ] && continue
+              slug=$(echo "$q" | tr -cs 'a-zA-Z0-9' '-' | sed 's/-$//')
+              curl -sL -A "Mozilla/5.0" "https://www.pexels.com/search/videos/$(echo "$q" | sed 's/ /%20/g')/?orientation=portrait" -o "s.html" || true
+              found=$(grep -oE '/video/[a-z0-9-]*-[0-9]{5,9}/' s.html | grep -oE '[0-9]{5,9}/$' | tr -d '/' | awk '!x[$0]++' | head -8 | paste -sd, -)
+              echo "$q: $found" | tee -a prev/queries.txt
+              echo "$found" >> found.txt
+            done
+            IDS="$IDS,$(paste -sd, found.txt)"
+          fi
           echo "[" > prev/info.json; first=1
           for id in $(echo "$IDS" | tr ',' ' '); do
             case "$id" in (*[!0-9]*|'') echo "skip $id"; continue;; esac

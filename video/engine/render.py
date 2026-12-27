@@ -232,6 +232,7 @@ def clip_layer(c, k, sc, t, p):
         fr = fr.transform((W, H), Image.EXTENT, (x0, y0, x0 + cw, y0 + ch), Image.BILINEAR)
     if sc.get("blur"): fr = fr.filter(ImageFilter.GaussianBlur(sc["blur"]))
     fr = fr.convert("RGBA"); fr.alpha_composite(SHADE)
+    if sc.get("clip_dim"): fr.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(255 * sc["clip_dim"]))))
     c.alpha_composite(fr)
 _sh = np.zeros((H, W, 4), np.uint8)
 _ys = np.arange(H, dtype=np.float32)
