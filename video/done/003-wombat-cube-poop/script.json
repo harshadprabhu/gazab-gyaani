@@ -1,0 +1,301 @@
+{
+ "slug": "wombat-cube-poop",
+ "topic": "Wombats make cube-shaped poo; the cubes form in the last part of the intestine, where the gut wall has stiff and flexible regions; wombats use them to mark territory",
+ "voice": {
+  "sid": 6,
+  "speed": 1.0,
+  "gap_ms": 450,
+  "max_inner_gap": 0.3
+ },
+ "theme": {
+  "bg_top": [
+   52,
+   34,
+   18
+  ],
+  "bg_bottom": [
+   14,
+   8,
+   4
+  ],
+  "accent": [
+   255,
+   190,
+   80
+  ],
+  "accent2": [
+   120,
+   200,
+   255
+  ]
+ },
+ "credit_line": "Videos: Pexels (free license)",
+ "images": [],
+ "sources": [
+  {
+   "name": "University of Tasmania (Dr Scott Carver): Scientists get to the bottom of wombat cubed poo mystery",
+   "url": "https://www.utas.edu.au/about/news-and-stories/articles/2021/1109-scientists-get-to-the-bottom-of-wombat-cubed-poo-mystery"
+  }
+ ],
+ "lines": [
+  {
+   "hi": "ऑस्ट्रेलिया में एक जानवर है, जिसकी पॉटी चौकोर होती है!",
+   "cap": [
+    "There's an animal in Australia",
+    "whose poop is CUBE-shaped!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 670,
+    "lines": [
+     {
+      "text": "CUBE",
+      "size": "huge",
+      "color": "accent",
+      "at": -1
+     },
+     {
+      "text": "SHAPED POOP?!",
+      "size": "mid",
+      "color": "white",
+      "at": 0.7,
+      "dy": 220
+     }
+    ],
+    "clip": 20616586,
+    "start": 0,
+    "zoom": [
+     1.0,
+     1.1
+    ]
+   },
+   "speak_en": "There's an animal in Australia whose poop is Cube-shaped!"
+  },
+  {
+   "hi": "इस जानवर का नाम है वॉम्बैट।",
+   "cap": [
+    "This animal is called",
+    "the WOMBAT."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 670,
+    "lines": [
+     {
+      "text": "WOMBAT",
+      "size": "huge",
+      "color": "accent",
+      "at": 0.3
+     },
+     {
+      "text": "AUSTRALIA",
+      "size": "mid",
+      "color": "white",
+      "at": 0.5,
+      "dy": 220
+     }
+    ],
+    "clip": 20616586,
+    "start": 6,
+    "zoom": [
+     1.1,
+     1.2
+    ]
+   },
+   "speak_en": "This animal is called the Wombat."
+  },
+  {
+   "hi": "वैज्ञानिकों ने पता लगाया कि ये क्यूब इनकी आंत के आखिरी हिस्से में बनते हैं, करीब आखिरी सत्रह प्रतिशत में।",
+   "cap": [
+    "Scientists found the cubes form",
+    "in the LAST part of the intestine,",
+    "roughly the final 17%."
+   ],
+   "scene": {
+    "type": "number",
+    "value": 17,
+    "suffix": "%",
+    "count_secs": 1.2,
+    "y": 700,
+    "top": "CUBES FORM IN THE LAST",
+    "label": "OF THE INTESTINE",
+    "clip": 20616586,
+    "start": 2,
+    "blur": 12,
+    "clip_dim": 0.45
+   },
+   "speak_en": "Scientists found the cubes form in the Last part of the intestine, roughly the final seventeen percent."
+  },
+  {
+   "hi": "वहाँ आंत की दीवार कहीं सख़्त है, और कहीं लचीली। इसी से कोने बनते हैं।",
+   "cap": [
+    "There, the gut wall has STIFF parts",
+    "and FLEXIBLE parts.",
+    "That's what makes the corners!"
+   ],
+   "scene": {
+    "type": "compare",
+    "y": 880,
+    "title": "GUT WALL",
+    "sides": [
+     {
+      "label": "STIFF",
+      "icon": "star",
+      "color": "accent",
+      "value": "STIFF",
+      "note": "holds its shape"
+     },
+     {
+      "label": "FLEXIBLE",
+      "icon": "circle",
+      "color": "blue",
+      "value": "SOFT",
+      "note": "stretches more"
+     }
+    ],
+    "clip": 20616586,
+    "start": 8,
+    "blur": 12,
+    "clip_dim": 0.45
+   },
+   "speak_en": "There, the gut wall has Stiff parts and Flexible parts. That's what makes the corners!"
+  },
+  {
+   "hi": "और ये क्यूब बेकार नहीं जाते। वॉम्बैट इनसे अपने इलाके पर निशान लगाते हैं।",
+   "cap": [
+    "And the cubes have a job:",
+    "wombats use them to MARK their territory."
+   ],
+   "scene": {
+    "type": "text",
+    "y": 590,
+    "lines": [
+     {
+      "text": "POOP =",
+      "size": "big",
+      "color": "white",
+      "at": 0.04
+     },
+     {
+      "text": "TERRITORY",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.5,
+      "dy": 190
+     },
+     {
+      "text": "MARKER",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.6,
+      "dy": 330
+     }
+    ],
+    "clip": 20616586,
+    "start": 4,
+    "zoom": [
+     1.0,
+     1.15
+    ]
+   },
+   "speak_en": "And the cubes have a job: wombats use them to Mark their territory."
+  },
+  {
+   "hi": "मतलब, प्रकृति का अपना पैकिंग सिस्टम!",
+   "cap": [
+    "Basically,",
+    "nature's own PACKING system!"
+   ],
+   "scene": {
+    "type": "text",
+    "y": 670,
+    "lines": [
+     {
+      "text": "NATURE'S",
+      "size": "big",
+      "color": "white",
+      "at": 0.04
+     },
+     {
+      "text": "PACKING SYSTEM!",
+      "size": "mid",
+      "color": "accent",
+      "at": 0.45,
+      "dy": 190
+     }
+    ],
+    "clip": 20616586,
+    "start": 9,
+    "blur": 8,
+    "clip_dim": 0.3
+   },
+   "speak_en": "Basically, nature's own Packing system!"
+  },
+  {
+   "hi": "ऐसे ही सच्चे फ़ैक्ट्स के लिए, गज़ब ज्ञानी को फ़ॉलो करें!",
+   "cap": [
+    "SUBSCRIBE to GAZAB GYAANI",
+    "for more true facts!"
+   ],
+   "scene": {
+    "type": "end",
+    "clip": 20616586,
+    "start": 3,
+    "title": "SUBSCRIBE"
+   },
+   "speak_en": "Subscribe to Gazab Gyaani for more true facts!"
+  }
+ ],
+ "cover": {
+  "line": 0,
+  "t": 2.8,
+  "y": 1300,
+  "lines": [
+   {
+    "text": "THIS ANIMAL MAKES",
+    "size": 130
+   },
+   {
+    "text": "CUBE POOP!",
+    "size": 170,
+    "color": "accent"
+   }
+  ]
+ },
+ "post": {
+  "title": "This Animal Makes Cube Poop! 🟫 #Shorts",
+  "description": "Wombats make cube-shaped poo; the cubes form in the last part of the intestine, where the gut wall has stiff and flexible regions; wombats use them to mark territory\n\nSubscribe for a new amazing true fact every day: https://www.youtube.com/@gazabgyani?sub_confirmation=1",
+  "hashtags": [
+   "#GazabGyaani",
+   "#Wombat",
+   "#Animals",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#Shorts",
+   "#AmazingFacts"
+  ]
+ },
+ "style": "real-clips",
+ "caption_y": 1600,
+ "clips": [
+  {
+   "id": 20616586,
+   "source": "pexels",
+   "url": "https://www.pexels.com/video/a-wombat-is-walking-on-the-side-of-the-road-20616586/"
+  }
+ ],
+ "lang": "en",
+ "post_hi": {
+  "title": "Is jaanwar ki potty chaukor hoti hai! 🟫 #Shorts",
+  "description": "Australia ka wombat chaukor potty karta hai. Scientists ne pata lagaya ki ye cube aant ke aakhri hisse mein bante hain. Jaaniye kaise!",
+  "hashtags": [
+   "#GazabGyaani",
+   "#Wombat",
+   "#Animals",
+   "#FunFacts",
+   "#ScienceFacts",
+   "#HindiFacts",
+   "#Shorts"
+  ]
+ }
+}
