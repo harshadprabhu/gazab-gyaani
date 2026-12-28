@@ -26,16 +26,19 @@ def main(script, video, sheet):
         t = re.findall(w + r":\s*([\d.]+)", e)
         if t: bad.append(f"{w[:-6]} at {', '.join(t[:5])} s")
     if not -17 <= loud <= -12: bad.append(f"loudness {loud}")
-    for l in s["lines"]:  # how much of each line is heard, in order of its letters
+    said = [{"id": l["id"] + (f"/{p[0]}{n}" if l.get("say") else ""), "hi": p[1] if l.get("say") else l["hi"]} for l in s["lines"] for n, p in enumerate(l.get("say") or [[None, l["hi"]]])]  # every voice by itself
+    for l in said:  # how much of each line is heard, in order of its letters
         want = norm(l["hi"]); b = difflib.SequenceMatcher(None, heard, want, autojunk=False).get_matching_blocks()
         scores.append((round(sum(x.size for x in b if x.size > 1) / max(1, len(want)), 2), l["id"]))
+    shown = [f"{l['id']}: {k}" for l in s["lines"] for a in ((l.get("scene") or {}).get("cast") or []) for k in a if k.startswith("say")]
+    if shown: bad.append("words shown but never spoken: " + ", ".join(shown))
     if min(scores)[0] < .55:  # the recogniser often skips words when it hears a whole video with music: listen again in short pieces
         import numpy as np
         a = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", video, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout, np.float32)
         bits = [norm(" ".join(x.text for x in m.transcribe(a[k:k + 144000], language="hi", beam_size=1, temperature=0, condition_on_previous_text=False, no_repeat_ngram_size=3)[0])) for k in range(0, len(a), 80000)]
         for n, (x, i) in enumerate(scores):
             if x >= .55: continue
-            want = norm(next(l["hi"] for l in s["lines"] if l["id"] == i))
+            want = norm(next(l["hi"] for l in said if l["id"] == i))
             scores[n] = (max([x] + [round(sum(b.size for b in difflib.SequenceMatcher(None, h, want, autojunk=False).get_matching_blocks() if b.size > 1) / len(want), 2) for h in bits]), i)
     weak = [f"{i} {x}" for x, i in scores if x < .55]
     if weak: bad.append("unclear speech: " + ", ".join(weak))

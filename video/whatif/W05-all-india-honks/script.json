@@ -330,8 +330,8 @@
   },
   {
    "id": "trick",
-   "hi": "अब दिमाग़ लगाओ! दो हॉर्न मतलब दो सौ बीस नहीं, सिर्फ़ एक सौ तेरह!",
-   "cap": "Ab dimaag lagao. | 2 horn matlab 220 nahi, | sirf 113!",
+   "hi": "अब दिमाग़ लगाओ! ये है डेसिबल का जादू! दो हॉर्न मतलब दो सौ बीस नहीं, सिर्फ़ एक सौ तेरह!",
+   "cap": "Ab dimaag lagao! | Ye hai decibel ka jaadu! | 2 horn matlab 220 nahi, | sirf 113!",
    "pops": [
     1.1,
     2.6
@@ -346,9 +346,7 @@
        0,
        0.8
       ],
-      "do": "point",
-      "say": "Decibel ka|jaadu!",
-      "sayAt": 0.6
+      "do": "point"
      }
     ],
     "props": [
@@ -402,7 +400,7 @@
    "say": [
     [
      "scientist",
-     "अब दिमाग़ लगाओ!"
+     "अब दिमाग़ लगाओ! ये है डेसिबल का जादू!"
     ],
     [
      "narrator",
@@ -706,8 +704,8 @@
   },
   {
    "id": "back",
-   "hi": "और पीछे वाले अंकल, अभी भी हॉर्न बजा रहे हैं।",
-   "cap": "Aur peeche waale uncle, | abhi bhi horn baja rahe hain",
+   "hi": "और पीछे वाले अंकल, अभी भी हॉर्न बजा रहे हैं। अरे हटो! पीं पीं पीं!",
+   "cap": "Aur peeche waale uncle, | abhi bhi horn baja rahe hain. | Arre hato! Peep peep peep!",
    "pops": [
     0.9
    ],
@@ -744,9 +742,7 @@
        0.6
       ],
       "do": "bhangra",
-      "angry": true,
-      "say": "PEEP|PEEP PEEP!",
-      "sayAt": 0.3
+      "angry": true
      }
     ],
     "cam": {
@@ -758,7 +754,17 @@
       0
      ]
     }
-   }
+   },
+   "say": [
+    [
+     "narrator",
+     "और पीछे वाले अंकल, अभी भी हॉर्न बजा रहे हैं।"
+    ],
+    [
+     "uncle",
+     "अरे हटो! पीं पीं पीं!"
+    ]
+   ]
   },
   {
    "id": "end",

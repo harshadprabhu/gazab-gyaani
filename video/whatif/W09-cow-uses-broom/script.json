@@ -237,8 +237,8 @@
   },
   {
    "id": "sci",
-   "hi": "वीडियो देखकर वैज्ञानिक सीधे उसके गाँव पहुँच गए।",
-   "cap": "Video dekhkar scientists | seedhe uske gaon | pahunch gaye",
+   "hi": "वीडियो देखकर वैज्ञानिक सीधे उसके गाँव पहुँच गए। एक बार फिर से करो ना, प्लीज़!",
+   "cap": "Video dekhkar scientists | seedhe uske gaon | pahunch gaye. | Ek baar phir se karo na, please!",
    "pops": [],
    "scene": {
     "place": "field",
@@ -267,12 +267,20 @@
        0.5
       ],
       "do": "shock",
-      "face": -40,
-      "say": "Phir se|karo na!",
-      "sayAt": 0.4
+      "face": -40
      }
     ]
-   }
+   },
+   "say": [
+    [
+     "narrator",
+     "वीडियो देखकर वैज्ञानिक सीधे उसके गाँव पहुँच गए।"
+    ],
+    [
+     "scientist",
+     "एक बार फिर से करो ना, प्लीज़!"
+    ]
+   ]
   },
   {
    "id": "expect",

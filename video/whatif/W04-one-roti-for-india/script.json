@@ -429,9 +429,7 @@
        1
       ],
       "do": "sulk",
-      "angry": true,
-      "say": "Ye roti hai|ya naksha?",
-      "sayAt": 0.35
+      "angry": true
      }
     ],
     "props": [
@@ -680,8 +678,8 @@
   },
   {
    "id": "forgot",
-   "hi": "लेकिन रुको! हम एक चीज़ भूल गए। सब्ज़ी किसने बनाई?",
-   "cap": "Lekin ruko! | Hum ek cheez bhool gaye. | Sabzi kisne banaayi?",
+   "hi": "लेकिन रुको! हम एक चीज़ भूल गए। हाय राम! सब्ज़ी किसने बनाई?",
+   "cap": "Lekin ruko! | Hum ek cheez bhool gaye. | Haay Ram! | Sabzi kisne banaayi?",
    "pops": [
     0.2,
     2.0
@@ -719,9 +717,7 @@
        1
       ],
       "do": "shock",
-      "face": 20,
-      "say": "Sabzi?!",
-      "sayAt": 0.65
+      "face": 20
      }
     ],
     "cam": {
@@ -733,7 +729,17 @@
       0
      ]
     }
-   }
+   },
+   "say": [
+    [
+     "narrator",
+     "लेकिन रुको! हम एक चीज़ भूल गए।"
+    ],
+    [
+     "mummy",
+     "हाय राम! सब्ज़ी किसने बनाई?"
+    ]
+   ]
   },
   {
    "id": "one",
@@ -765,9 +771,7 @@
        0.12,
        0.05
       ],
-      "do": "sulk",
-      "say": "Ek aur|garam dena",
-      "sayAt": 0.4
+      "do": "sulk"
      }
     ],
     "cam": {

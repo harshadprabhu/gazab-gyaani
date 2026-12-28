@@ -7,7 +7,7 @@
 Needs the gh command and GH_TOKEN.
 """
 import glob, hashlib, json, os, subprocess, sys, tempfile
-STYLE = 1  # add 1 after changing the voices or the animation code, so that every waiting video is made again
+STYLE = 2  # add 1 after changing the voices or the animation code, so that every waiting video is made again
 TAG = "video-stock"; REPO = os.environ.get("GITHUB_REPOSITORY", "harshadprabhu/gazab-gyaani")
 
 

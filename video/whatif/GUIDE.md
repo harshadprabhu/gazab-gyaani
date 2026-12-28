@@ -40,13 +40,18 @@ Voices: narrator, driver, uncle, mummy, aunty, boy, girl, kid, dada, fufaji, sci
 
 ## A scene (`at`, `when`, `end`, `done` are parts of the line: 0 = start, 1 = end)
 - `place`: town, road, field, stadium, room, sea, sky, space, moon (`"mars": true` for Mars). `time`: day, dusk, night.
-- `cast`: `{"as": "mummy", "at": [x, z], "do": "sulk", "say": "Meter|kharaab hai", "angry": true, "face": 30}`
-  - as: uncle, aunty, mummy, boy, girl, kid, driver, dabbawala, sabziwala, fufaji, dada, dadi, chef, scientist, cop, batsman, sardar, drummer
-  - do: stand, walk, bhangra, clap, nagin, jump, point, shock, sulk, sleep, ride. `then`: `{"at": 0.5, "do": "bhangra"}`
+- `cast`: `{"as": "mummy", "at": [x, z], "do": "talk", "angry": true, "face": 30}`
+  - There are no speech bubbles. Anything a character says goes in `say` of the line, so it is really spoken; that character must be in `cast`,
+    and the camera goes close to whoever is speaking. Every character should speak at least once in a video.
+  - as: uncle, aunty, mummy, boy, girl, kid, driver, dabbawala, sabziwala, fufaji, dada, dadi, chef, scientist (a woman), cop, batsman, sardar, drummer, kisaan, bhai
+  - do: stand, walk, bhangra, clap, nagin, jump, point, shock, sulk (sits on a chair or sofa, else folds arms), sleep, ride, dhol, look, talk, phone, arms, no, yes, tired, cry, cheer, angry, give,
+    show, eat, drink, drive, sit, sitTalk, nod, floor, strut, carry, run, sprint, push, fall, faint, hit, throw, pick, work, water, dig, chop, float, swim,
+    fly, flip, zombie, crawl. `then`: `{"at": 0.5, "do": "bhangra"}`
 - `crowd`: `{"n": 12, "do": "bhangra", "z": -2, "wide": 4}`
 - `props`: `{"is": "auto", "at": [x, y, z], "to": [x, y, z], "size": 1, "move": "bob"}`
   - is: auto, truck, car, cycle, train, tiffin, rocket, lift, tower, minar, roti, tawa, fire, cooker, belan, dhaniya, thela, ball, bat,
-    light, signal, clock, sign, phone, globe, moonball, mars, sun, iss, horse, cow, waves, coin, note, stack, ring, cabin, plane, broom, monkey, thali, quasar, sofa, chair, bed, boat, tent
+    light, signal, clock, sign, phone, globe, moonball, mars, sun, iss, horse, cow, waves, coin, note, stack, ring, cabin, plane, broom, monkey, thali, quasar, sofa, chair, bed, boat, tent,
+    bus, scooter, bike, dog, donkey, crow, fridge, crate, alarm, tree, palm, house, farm, shop, hay, oven, table, mountains
   - move: fall, grow, swell, bob, spin, roll, flip, shake
 - `cam`: `{"shot": "push", "d": 8, "on": [x, y, z]}`; shot: front, low, side, pull, push, orbit, top, close, up
 - `big`: big text, at most two: `{"text": "42 DIN", "at": 0.5}`. `notes`: small text. `confetti`, `shake`: true.

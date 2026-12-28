@@ -10,7 +10,9 @@ ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
 def src(name, url): return {"name": name, "url": url}
 def B(text, at=0, **k): return {"text": text, "at": at, **k}
 def P(what, **k): return {"is": what, **k}
-def C(who, at, do="stand", **k): return {"as": who, "at": at, "do": do, **k}
+def C(who, at, do="stand", **k):
+    if any(x.startswith("say") for x in k): raise ValueError("no speech bubbles: give L the spoken parts instead, [(\"narrator\", ...), (\"mummy\", ...)]")
+    return {"as": who, "at": at, "do": do, **k}
 def cam(shot, d=8, on=None, **k): return {"shot": shot, "d": d, **({"on": on} if on else {}), **k}
 def scene(place, camera, **k): return {"place": place, "cam": camera, **k}
 

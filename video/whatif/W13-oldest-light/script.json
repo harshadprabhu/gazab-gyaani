@@ -258,8 +258,8 @@
   },
   {
    "id": "then",
-   "hi": "जब ये रोशनी निकली, तब ना ज़मीन थी, ना सूरज!",
-   "cap": "Jab ye roshni nikli, | tab na zameen thi, | na suraj!",
+   "hi": "जब ये रोशनी निकली, तब ना ज़मीन थी, ना सूरज! तब तो मैं भी नहीं था!",
+   "cap": "Jab ye roshni nikli, | tab na zameen thi, | na suraj! | Tab toh main bhi nahi tha!",
    "pops": [
     1.2
    ],
@@ -280,9 +280,7 @@
        0,
        0.5
       ],
-      "do": "shock",
-      "say": "Main bhi|nahi tha!",
-      "sayAt": 0.55
+      "do": "shock"
      }
     ],
     "big": [
@@ -292,7 +290,17 @@
       "size": 165
      }
     ]
-   }
+   },
+   "say": [
+    [
+     "narrator",
+     "जब ये रोशनी निकली, तब ना ज़मीन थी, ना सूरज!"
+    ],
+    [
+     "dada",
+     "तब तो मैं भी नहीं था!"
+    ]
+   ]
   },
   {
    "id": "what",

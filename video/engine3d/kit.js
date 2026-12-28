@@ -23,7 +23,9 @@ function cloth(c) {
     g.fillStyle = dk; g.fillRect(0, h - 26, w, 26); g.fillStyle = '#ffc93f'; for (let x = 0; x < 32; x++) { g.beginPath(); g.moveTo(x * 16, h - 4); g.lineTo(x * 16 + 8, h - 22); g.lineTo(x * 16 + 16, h - 4); g.fill(); }
   }) });
 }
+let CAST = null; export const useCast = c => { CAST = c; }; // the rigged actors of cast.js take over once they are loaded
 export function person(o = {}) {
+  if (CAST && !o.plain) return CAST.person(o);
   const { kurta = 0xe8467c, pants = 0xfff3dc, turban = 0xff9d1c, skin = 0, moustache = true, beard = 0, woman = false, helmet = false, glasses = false, belly = 0 } = o;
   const K = cloth(kurta), P = mat(pants), S = mat(SKIN[skin % 4]), g = new T.Group(), body = new T.Group(), J = {};
   g.add(body);
@@ -72,7 +74,8 @@ export function person(o = {}) {
 // the small delays between them are what stops a dancer looking like a robot.
 const wave = (b, d = 0) => Math.sin(b - d), pop = x => Math.pow(Math.abs(Math.sin(x)), .62);
 const JN = ['up', 'head', 'sh1', 'sh-1', 'el1', 'el-1', 'hip1', 'hip-1', 'knee1', 'knee-1'];
-export function dance(p, kind, t, ph = 0) { // flow from one move into the next over about half a beat
+export function dance(p, kind, t, ph = 0) {
+  if (p.rig) return CAST.act(p, kind, t, ph); // flow from one move into the next over about half a beat
   const beats = t * 1.75 + p.seed * 16, u = (beats % 4) / 4, w = u < .16 ? ease(u / .16) : 1;
   if ((kind !== 'bhangra' && kind !== 'clap') || w >= 1) return pose(p, kind, t, ph, 0);
   const all = [...JN.map(j => p.J[j]), p.children[0]]; pose(p, kind, t, ph, -1); const A = all.map(o => [o.position.clone(), o.quaternion.clone()]);
@@ -149,7 +152,7 @@ export function baraat({ helmet = false, old = false, dancers = 8, gap = 1 } = {
   return g;
 }
 export function road(len, w = 6.6, o = {}) {
-  const g = new T.Group(), a = box(w, .2, len, mat(o.color || 0x3b3a46), 0, -.1, len / 2); g.add(a);
+  const g = new T.Group(), a = box(w, .2, len, mat(o.color || 0x5b5968), 0, -.1, len / 2); g.add(a);
   for (const s of [1, -1]) g.add(box(.16, .24, len, mat(0xffc21a), (w / 2 - .1) * s, -.08, len / 2));
   const n = Math.floor(len / 3), d = new T.InstancedMesh(new T.BoxGeometry(.16, .02, 1.4), mat(0xffffff), n), M = new T.Matrix4(); for (let i = 0; i < n; i++) d.setMatrixAt(i, M.setPosition(0, .012, i * 3 + 1)); d.receiveShadow = true; g.add(d);
   if (o.lights !== false) { // marigold strings and bulbs on posts

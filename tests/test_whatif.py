@@ -78,8 +78,9 @@ class Scripts(unittest.TestCase):
     def test_all(self):
         import glob, re
         root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-        stage = open(root + "/video/engine3d/stage.js").read(); voice = open(root + "/video/engine/voice_fun.py").read()
-        props = set(re.findall(r"(?:^  |, |; )(\w+)(?:\(p?\) \{|: p? ?\(?\)? ?=>)", stage[stage.index("const PROPS"):stage.index("// ---------- places")], re.M)); titles = set()
+        stage = open(root + "/video/engine3d/stage.js").read(); sets = open(root + "/video/engine3d/sets.js").read(); cast = open(root + "/video/engine3d/cast.js").read(); voice = open(root + "/video/engine/voice_fun.py").read()
+        props = set(re.findall(r"(?:^  |, |; )(\w+)(?:\(p?\) \{|: p? ?\(?\)? ?=>)", stage[stage.index("const PROPS"):stage.index("// ---------- places")], re.M)) | set(re.findall(r"(?:^  |, )(\w+)(?:\(p?\) \{|: \(\) =>)", sets[sets.index("export const props"):sets.index("const SHOPS")], re.M)); titles = set()
+        people = cast[cast.index("export const WHO"):]; other = dict(re.findall(r"(\w+): '(\w+)'", re.search(r"const VOICE = \{([^}]*)\}", stage).group(1)))
         for f in sorted(glob.glob(root + "/video/whatif/*/script.json")):
             s = json.load(open(f))
             with self.subTest(f):
@@ -92,7 +93,9 @@ class Scripts(unittest.TestCase):
                     if os.path.exists(os.path.dirname(f) + "/scene.js"): continue
                     c = l["scene"]; self.assertIn(f"\n  {c['place']}(s", stage)
                     for p in c.get("props", []): self.assertIn(p["is"], props)
-                    for a in c.get("cast", []): self.assertRegex(stage, r"\b%s: \{ kurta" % a["as"])
+                    for a in c.get("cast", []): self.assertRegex(people, r"\b%s: " % a["as"]); self.assertFalse([k for k in a if k.startswith("say")], "words on screen must be spoken: put them in say")
+                    here = {a["as"] for a in c.get("cast", [])} | {"driver" for p in c.get("props", []) if p["is"] == "auto"}; here |= {other.get(a) for a in here}
+                    for w, *_ in l.get("say", []): self.assertIn(w, here | {"narrator"}, l["id"] + ": this voice is not in the picture")
 
 
 if __name__ == "__main__":

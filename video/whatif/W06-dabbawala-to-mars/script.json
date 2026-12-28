@@ -111,8 +111,8 @@
   },
   {
    "id": "order",
-   "hi": "मार्स से फ़ोन आया। भैया, जल्दी से लंच भेज दो!",
-   "cap": "Mars se phone aaya. | Bhaiya, jaldi se | lunch bhej do!",
+   "hi": "मार्स से फ़ोन आया। भैया, भूख लगी है! जल्दी से लंच भेज दो!",
+   "cap": "Mars se phone aaya. | Bhaiya, bhookh lagi hai! | Jaldi se lunch bhej do!",
    "pops": [],
    "scene": {
     "place": "moon",
@@ -140,9 +140,7 @@
        0,
        0.6
       ],
-      "do": "clap",
-      "say": "Bhookh|lagi hai!",
-      "sayAt": 0.3
+      "do": "clap"
      }
     ],
     "cam": {
@@ -157,7 +155,7 @@
     ],
     [
      "boy",
-     "भैया, जल्दी से लंच भेज दो!"
+     "भैया, भूख लगी है! जल्दी से लंच भेज दो!"
     ]
    ]
   },
@@ -513,9 +511,7 @@
        0,
        1
       ],
-      "do": "shock",
-      "say": "Madam, ghar|kahan gaya?",
-      "sayAt": 0.4
+      "do": "shock"
      }
     ],
     "props": [
@@ -625,11 +621,11 @@
      {
       "is": "phone",
       "at": [
-       0.95,
-       1.5,
-       -0.4
+       0,
+       2.1,
+       -0.8
       ],
-      "face": -15,
+      "face": 0,
       "text": "1 STAR",
       "bg": "#c21f2c",
       "size": 0.75,
@@ -646,6 +642,17 @@
        0.8
       ],
       "do": "sulk",
+      "angry": true
+     },
+     {
+      "as": "boy",
+      "at": [
+       1.0,
+       0,
+       1.0
+      ],
+      "do": "arms",
+      "face": -25,
       "angry": true
      }
     ],

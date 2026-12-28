@@ -166,8 +166,8 @@
   },
   {
    "id": "odd",
-   "hi": "लेकिन कभी आधा घंटा जाम में फँसो, और आगे जाकर देखो, तो वहाँ कुछ भी नहीं होता!",
-   "cap": "Lekin kabhi aadha ghanta | jam mein phaso, | aur aage jaakar dekho, | toh wahan kuchh nahi hota!",
+   "hi": "लेकिन कभी आधा घंटा जाम में फँसो, और आगे जाकर देखो, तो वहाँ कुछ भी नहीं होता! तो जाम था किस बात का?",
+   "cap": "Lekin kabhi aadha ghanta | jam mein phaso, | aur aage jaakar dekho, | toh wahan kuchh nahi hota! | Toh jam tha kis baat ka?",
    "pops": [
     3.0
    ],
@@ -183,9 +183,7 @@
        0,
        1
       ],
-      "do": "shock",
-      "say": "Jam tha|kis baat ka?",
-      "sayAt": 0.6
+      "do": "shock"
      }
     ],
     "cam": {
@@ -199,7 +197,17 @@
       "size": 170
      }
     ]
-   }
+   },
+   "say": [
+    [
+     "narrator",
+     "लेकिन कभी आधा घंटा जाम में फँसो, और आगे जाकर देखो, तो वहाँ कुछ भी नहीं होता!"
+    ],
+    [
+     "uncle",
+     "तो जाम था किस बात का?"
+    ]
+   ]
   },
   {
    "id": "exp",
@@ -421,8 +429,8 @@
   },
   {
    "id": "stop",
-   "hi": "और सबसे पीछे वाला, पूरा रुक गया।",
-   "cap": "Aur sabse peeche waala, | poora ruk gaya",
+   "hi": "और सबसे पीछे वाला, पूरा रुक गया। अरे, मैं ही क्यों?",
+   "cap": "Aur sabse peeche waala, | poora ruk gaya. | Arre, main hi kyun?",
    "pops": [],
    "after": 0.15,
    "scene": {
@@ -447,9 +455,7 @@
        0.6
       ],
       "do": "sulk",
-      "face": -20,
-      "say": "Main hi|kyun?",
-      "sayAt": 0.45
+      "face": -20
      }
     ],
     "cam": {
@@ -461,7 +467,17 @@
       0
      ]
     }
-   }
+   },
+   "say": [
+    [
+     "narrator",
+     "और सबसे पीछे वाला, पूरा रुक गया।"
+    ],
+    [
+     "driver",
+     "अरे, मैं ही क्यों?"
+    ]
+   ]
   },
   {
    "id": "wave",

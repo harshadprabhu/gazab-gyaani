@@ -139,9 +139,7 @@
       ],
       "do": "point",
       "face": -60,
-      "angry": true,
-      "say": "Uth jaa!",
-      "sayEnd": 0.5
+      "angry": true
      },
      {
       "as": "kid",
@@ -151,9 +149,7 @@
        0.35
       ],
       "do": "sleep",
-      "size": 1.35,
-      "say": "Bas 5 minute",
-      "sayAt": 0.55
+      "size": 1.35
      }
     ],
     "cam": {
@@ -183,8 +179,8 @@
   },
   {
    "id": "friend",
-   "hi": "दोस्त को फ़ोन करो। बस पाँच मिनट में पहुँच रहा हूँ!",
-   "cap": "Dost ko phone karo. | 'Bas 5 minute mein | pahunch raha hoon!'",
+   "hi": "दोस्त को फ़ोन करो। रास्ते में हूँ भाई! बस पाँच मिनट!",
+   "cap": "Dost ko phone karo. | Raaste mein hoon bhai! | Bas 5 minute!",
    "pops": [],
    "scene": {
     "place": "room",
@@ -219,9 +215,7 @@
        0.05,
        -0.15
       ],
-      "do": "sulk",
-      "say": "Raaste mein|hoon bhai!",
-      "sayAt": 0.35
+      "do": "sulk"
      }
     ],
     "cam": {
@@ -241,7 +235,7 @@
     ],
     [
      "uncle",
-     "बस पाँच मिनट में पहुँच रहा हूँ!"
+     "रास्ते में हूँ भाई! बस पाँच मिनट!"
     ]
    ]
   },
@@ -710,8 +704,8 @@
   },
   {
    "id": "end",
-   "hi": "अब सच बताओ। आपका पाँच मिनट, असल में कितने मिनट का होता है?",
-   "cap": "Ab sach batao. | Aapka 5 minute, | asal mein kitne minute ka?",
+   "hi": "अब सच बताओ। आपका पाँच मिनट, असल में कितने मिनट का होता है? बस... पाँच मिनट!",
+   "cap": "Ab sach batao. | Aapka 5 minute, | asal mein kitne minute ka? | Bas... 5 minute!",
    "pops": [
     0.3
    ],
@@ -737,9 +731,7 @@
        0.8
       ],
       "do": "stand",
-      "face": -25,
-      "say": "Bas...|5 minute",
-      "sayAt": 0.5
+      "face": -25
      }
     ],
     "cam": {
@@ -763,6 +755,10 @@
     [
      "narrator",
      "अब सच बताओ। आपका पाँच मिनट, असल में कितने मिनट का होता है?"
+    ],
+    [
+     "boy",
+     "बस... पाँच मिनट!"
     ]
    ]
   }
