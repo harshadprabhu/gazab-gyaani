@@ -1,0 +1,580 @@
+{
+ "kind": "whatif",
+ "style": "true",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 1
+ },
+ "title": "Ye Tota Dhoop Dekh Kar 4 Guna Zyada Gaata Hai! 🦜☀️",
+ "approved": false,
+ "sources": [
+  {
+   "name": "Phys.org / Indiana University, 27 December 2026 (PNAS, DOI 10.1073/pnas.2521805123)",
+   "url": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html"
+  }
+ ],
+ "post": {
+  "title": "Ye Tota Dhoop Dekh Kar 4 Guna Zyada Gaata Hai! 🦜☀️ #shorts",
+  "description": "Dhoop nikli, aur tota khush! 🦜☀️\n\nNew Zealand ke pahaadi tote 'kea' khelte waqt ek khaas awaaz nikaalte hain (warble). Nayi study: dhoop mein ye awaaz 4 guna zyada nikli, chaahe wo khel rahe hon ya nahi. Dolphin bhi khel ke alaawa achhe pal mein aisi awaaz nikaalti hai. Lekin chimpanzee sirf khelte waqt hansa.\nSource: Proceedings of the National Academy of Sciences (PNAS), December 2026.\n\nAapka mood kis cheez se banta hai: dhoop ya baarish? 👇",
+  "hashtags": [
+   "#Facts",
+   "#Parrot",
+   "#Animals",
+   "#Nature",
+   "#NewDiscovery",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Ye Tota Dhoop Dekh Kar 4 Guna Zyada Gaata Hai! 🦜☀️ #shorts",
+  "description": "Dhoop nikli, aur tota khush! 🦜☀️\n\nNew Zealand ke pahaadi tote 'kea' khelte waqt ek khaas awaaz nikaalte hain (warble). Nayi study: dhoop mein ye awaaz 4 guna zyada nikli, chaahe wo khel rahe hon ya nahi. Dolphin bhi khel ke alaawa achhe pal mein aisi awaaz nikaalti hai. Lekin chimpanzee sirf khelte waqt hansa.\nSource: Proceedings of the National Academy of Sciences (PNAS), December 2026.\n\nAapka mood kis cheez se banta hai: dhoop ya baarish? 👇",
+  "hashtags": [
+   "#Facts",
+   "#Parrot",
+   "#Animals",
+   "#Nature",
+   "#NewDiscovery",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "एक तोता है, जो धूप देखते ही ख़ुशी से गाने लगता है!",
+   "cap": "Ek tota hai, | jo dhoop dekhte hi | khushi se gaane lagta hai!",
+   "pops": [
+    1.0
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "parrot",
+      "at": [
+       0,
+       0,
+       0.5
+      ],
+      "size": 1.3,
+      "move": "bob"
+     },
+     {
+      "is": "light",
+      "at": [
+       2,
+       4.6,
+       -4
+      ],
+      "size": 1.5
+     }
+    ],
+    "big": [
+     {
+      "text": "KHUSH TOTA!",
+      "at": 0.3,
+      "size": 155
+     }
+    ]
+   }
+  },
+  {
+   "id": "who",
+   "hi": "नाम है केआ। न्यूज़ीलैंड के ठंडे पहाड़ों में रहता है।",
+   "cap": "Naam hai Kea. | New Zealand ke | thande pahaadon mein | rehta hai",
+   "pops": [
+    0.5
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "orbit",
+     "d": 8,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "parrot",
+      "at": [
+       0,
+       0,
+       0.4
+      ],
+      "size": 1.3
+     },
+     {
+      "is": "mountains",
+      "at": [
+       0,
+       0,
+       -26
+      ]
+     }
+    ],
+    "big": [
+     {
+      "text": "KEA",
+      "at": 0.2,
+      "size": 230
+     }
+    ]
+   }
+  },
+  {
+   "id": "sound",
+   "hi": "खेलते वक़्त ये एक ख़ास आवाज़ निकालता है। और सुनकर, दूसरे केआ भी खेलने लगते हैं!",
+   "cap": "Khelte waqt ye | ek khaas awaaz nikaalta hai. | Aur sun kar doosre Kea bhi | khelne lagte hain!",
+   "pops": [],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "pull",
+     "d": 9,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "parrot",
+      "at": [
+       -2.0,
+       0,
+       0.4
+      ],
+      "size": 1,
+      "move": "bob"
+     },
+     {
+      "is": "parrot",
+      "at": [
+       -1.0,
+       0,
+       -0.4
+      ],
+      "size": 1,
+      "move": "bob"
+     },
+     {
+      "is": "parrot",
+      "at": [
+       0.0,
+       0,
+       0.4
+      ],
+      "size": 1,
+      "move": "bob"
+     },
+     {
+      "is": "parrot",
+      "at": [
+       1.0,
+       0,
+       -0.4
+      ],
+      "size": 1,
+      "move": "bob"
+     },
+     {
+      "is": "parrot",
+      "at": [
+       2.0,
+       0,
+       0.4
+      ],
+      "size": 1,
+      "move": "bob"
+     }
+    ]
+   }
+  },
+  {
+   "id": "uncle",
+   "hi": "जैसे मोहल्ले में ढोल बजे। अरे, किसकी शादी है?",
+   "cap": "Jaise mohalle mein | dhol baje. | Arre, | kiski shaadi hai?",
+   "pops": [],
+   "after": 0.15,
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "push",
+     "d": 8.5
+    },
+    "time": "dusk",
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0,
+       0,
+       0.8
+      ],
+      "do": "cheer"
+     }
+    ],
+    "crowd": {
+     "n": 8,
+     "do": "bhangra",
+     "z": -1.2
+    }
+   },
+   "say": [
+    [
+     "narrator",
+     "जैसे मोहल्ले में ढोल बजे।"
+    ],
+    [
+     "uncle",
+     "अरे, किसकी शादी है?"
+    ]
+   ]
+  },
+  {
+   "id": "q",
+   "hi": "अब दिसंबर दो हज़ार छब्बीस की एक स्टडी ने पूछा। क्या ये आवाज़ सिर्फ़ खेल की है?",
+   "cap": "Ab December 2026 ki | ek study ne poochha. | Kya ye awaaz | sirf khel ki hai?",
+   "pops": [],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "push",
+     "d": 8
+    },
+    "props": [
+     {
+      "is": "parrot",
+      "at": [
+       1.1,
+       0,
+       0.4
+      ],
+      "face": -20,
+      "size": 1.2
+     }
+    ],
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       -0.7,
+       0,
+       0.6
+      ],
+      "do": "point",
+      "face": 20
+     }
+    ],
+    "notes": [
+     "PNAS, December 2026"
+    ]
+   }
+  },
+  {
+   "id": "res",
+   "hi": "जवाब, नहीं! धूप में ये आवाज़, चार गुना ज़्यादा निकली। चाहे वो खेल रहे हों, या नहीं।",
+   "cap": "Jawaab, nahi! | Dhoop mein ye awaaz | 4 guna zyada nikli. | Chaahe wo khel rahe hon | ya nahi",
+   "pops": [
+    2.6
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "low",
+     "d": 8,
+     "on": [
+      0,
+      1.8,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "parrot",
+      "at": [
+       0,
+       0,
+       0.5
+      ],
+      "size": 1.6,
+      "move": "bob"
+     },
+     {
+      "is": "sun",
+      "r": 2,
+      "at": [
+       0,
+       7,
+       -18
+      ],
+      "face": true
+     }
+    ],
+    "big": [
+     {
+      "text": "4 GUNA!",
+      "at": 0.4,
+      "size": 210
+     }
+    ],
+    "confetti": true
+   }
+  },
+  {
+   "id": "dol",
+   "hi": "डॉल्फ़िन भी ऐसी ही निकली। खेल के अलावा, अच्छे पलों में भी आवाज़।",
+   "cap": "Dolphin bhi | aisi hi nikli. | Khel ke alaawa | achhe palon mein bhi awaaz",
+   "pops": [
+    0.6
+   ],
+   "scene": {
+    "place": "sea",
+    "cam": {
+     "shot": "pull",
+     "d": 10,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "boat",
+      "at": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       0,
+       0.45,
+       0
+      ],
+      "do": "cheer"
+     }
+    ],
+    "big": [
+     {
+      "text": "DOLPHIN BHI!",
+      "at": 0.2,
+      "size": 145
+     }
+    ]
+   }
+  },
+  {
+   "id": "chimp",
+   "hi": "लेकिन चिंपैंज़ी? वो सिर्फ़ खेलते वक़्त हँसा। बाक़ी टाइम, सीरियस!",
+   "cap": "Lekin chimpanzee? | Wo sirf khelte waqt hansa. | Baaki time, | serious!",
+   "pops": [
+    3.0
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5
+    },
+    "props": [
+     {
+      "is": "sofa",
+      "at": [
+       0,
+       0,
+       -0.5
+      ]
+     },
+     {
+      "is": "monkey",
+      "at": [
+       -0.4,
+       0.7,
+       0.1
+      ],
+      "size": 1.2
+     }
+    ],
+    "big": [
+     {
+      "text": "NO HANSI",
+      "at": 0.6,
+      "size": 175,
+      "color": "#ff5a7a"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fufa",
+   "hi": "यानी चिंपैंज़ी, बिल्कुल फूफाजी जैसा। मैं भी हँसता हूँ। साल में एक बार!",
+   "cap": "Yaani chimpanzee | bilkul Fufaji jaisa. | Main bhi hansta hoon. | Saal mein ek baar!",
+   "pops": [],
+   "after": 0.2,
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5
+    },
+    "props": [
+     {
+      "is": "chair",
+      "at": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "fufaji",
+      "at": [
+       0,
+       0.05,
+       0.25
+      ],
+      "do": "sulk",
+      "angry": true
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "यानी चिंपैंज़ी, बिल्कुल फूफाजी जैसा।"
+    ],
+    [
+     "fufaji",
+     "मैं भी हँसता हूँ। साल में एक बार!"
+    ]
+   ]
+  },
+  {
+   "id": "but",
+   "hi": "हाँ, ये पक्का नहीं कि तोता अंदर से क्या महसूस करता है। लेकिन इशारा, ख़ुशी का है।",
+   "cap": "Haan, ye pakka nahi ki | tota andar se | kya mehsoos karta hai. | Lekin ishaara, | khushi ka hai",
+   "pops": [],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "orbit",
+     "d": 8
+    },
+    "props": [
+     {
+      "is": "parrot",
+      "at": [
+       1,
+       0,
+       0.3
+      ],
+      "face": -15,
+      "size": 1.2
+     }
+    ],
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       -0.7,
+       0,
+       0.6
+      ],
+      "do": "talk"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "hi": "अब बताओ। आपका मूड कब बनता है, धूप में या बारिश में?",
+   "cap": "Ab batao. | Aapka mood kab banta hai, | dhoop mein | ya baarish mein?",
+   "pops": [
+    0.2
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "pull",
+     "d": 8.5
+    },
+    "props": [
+     {
+      "is": "parrot",
+      "at": [
+       1.2,
+       0,
+       0.4
+      ],
+      "face": -20,
+      "size": 1.2,
+      "move": "bob"
+     },
+     {
+      "is": "umbrella",
+      "at": [
+       -1.7,
+       0,
+       0.3
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "aunty",
+      "at": [
+       -0.3,
+       0,
+       0.7
+      ],
+      "do": "talk"
+     }
+    ],
+    "big": [
+     {
+      "text": "DHOOP YA BAARISH?",
+      "at": 0.1,
+      "size": 115
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "अब बताओ।"
+    ],
+    [
+     "aunty",
+     "आपका मूड कब बनता है, धूप में या बारिश में?"
+    ]
+   ]
+  }
+ ],
+ "expires": "2027-02-15"
+}

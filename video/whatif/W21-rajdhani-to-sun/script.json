@@ -1,0 +1,684 @@
+{
+ "kind": "whatif",
+ "style": "whatif",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 3
+ },
+ "title": "Rajdhani Se Suraj Tak! Kab Pahunchoge? 🚂☀️😂",
+ "approved": false,
+ "sources": [
+  {
+   "name": "NASA: Sun facts",
+   "url": "https://science.nasa.gov/sun/facts/"
+  },
+  {
+   "name": "NASA: Parker Solar Probe",
+   "url": "https://science.nasa.gov/mission/parker-solar-probe/"
+  }
+ ],
+ "post": {
+  "title": "Rajdhani Se Suraj Tak! Kab Pahunchoge? 🚂☀️😂 #shorts",
+  "description": "Suraj tak train ka ticket, waiting list 1! 🚂☀️😂\n\nHisaab: suraj lagbhag 14.96 crore km door. Rajdhani ki top speed 130 km/h: 11.5 lakh ghante = 131 saal, bina ruke!\nParker Solar Probe suraj ke paas lagbhag 7 lakh km/h tak chala.\nSuraj ki sateh 5,500°C, par uske upar ki hawa (corona) 10 lakh degree se bhi garam!\n\nTrain mein aapki favourite seat kaunsi hai? 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Train",
+   "#Rajdhani",
+   "#Sun",
+   "#Space",
+   "#IndianRailways",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Rajdhani Se Suraj Tak! Kab Pahunchoge? 🚂☀️😂 #shorts",
+  "description": "Suraj tak train ka ticket, waiting list 1! 🚂☀️😂\n\nHisaab: suraj lagbhag 14.96 crore km door. Rajdhani ki top speed 130 km/h: 11.5 lakh ghante = 131 saal, bina ruke!\nParker Solar Probe suraj ke paas lagbhag 7 lakh km/h tak chala.\nSuraj ki sateh 5,500°C, par uske upar ki hawa (corona) 10 lakh degree se bhi garam!\n\nTrain mein aapki favourite seat kaunsi hai? 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Train",
+   "#Rajdhani",
+   "#Sun",
+   "#Space",
+   "#IndianRailways",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "अगर राजधानी एक्सप्रेस सूरज तक जाए, तो आप कब पहुँचोगे?",
+   "cap": "Agar Rajdhani Express | suraj tak jaaye, | toh aap kab pahunchoge?",
+   "pops": [
+    0.2,
+    1.8
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "push",
+     "d": 13,
+     "on": [
+      0,
+      2,
+      -3
+     ]
+    },
+    "props": [
+     {
+      "is": "train",
+      "at": [
+       0,
+       0,
+       3
+      ],
+      "face": 180,
+      "n": 3,
+      "size": 0.6
+     },
+     {
+      "is": "sun",
+      "r": 4,
+      "at": [
+       0,
+       5,
+       -26
+      ],
+      "face": true
+     }
+    ],
+    "earth": false,
+    "big": [
+     {
+      "text": "TRAIN SE",
+      "at": 0.1,
+      "size": 175
+     },
+     {
+      "text": "SURAJ TAK?",
+      "at": 0.5,
+      "size": 165
+     }
+    ]
+   }
+  },
+  {
+   "id": "dist",
+   "hi": "सूरज है, पंद्रह करोड़ किलोमीटर दूर।",
+   "cap": "Suraj hai | 15 crore kilometre door",
+   "pops": [
+    1.0
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "pull",
+     "d": 14,
+     "on": [
+      0,
+      1.5,
+      -2
+     ]
+    },
+    "road": false,
+    "earth": false,
+    "props": [
+     {
+      "is": "sun",
+      "r": 2.6,
+      "at": [
+       2.4,
+       4,
+       -9
+      ]
+     },
+     {
+      "is": "globe",
+      "r": 0.8,
+      "at": [
+       -2,
+       0,
+       0
+      ],
+      "spin": 0.5
+     }
+    ],
+    "big": [
+     {
+      "text": "15 CRORE KM",
+      "at": 0.3,
+      "size": 150
+     }
+    ]
+   }
+  },
+  {
+   "id": "ans",
+   "hi": "राजधानी की टॉप स्पीड एक सौ तीस। तो बिना रुके भी लगेंगे, एक सौ इकतीस साल!",
+   "cap": "Rajdhani ki top speed 130. | Toh bina ruke bhi lagenge | 131 saal!",
+   "pops": [
+    3.2
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "side",
+     "d": 14,
+     "on": [
+      0,
+      2,
+      0
+     ]
+    },
+    "earth": false,
+    "props": [
+     {
+      "is": "train",
+      "at": [
+       0,
+       0,
+       2
+      ],
+      "face": 180,
+      "n": 3,
+      "size": 0.6
+     },
+     {
+      "is": "clock",
+      "at": [
+       0,
+       5.4,
+       -3
+      ],
+      "speed": 25
+     }
+    ],
+    "big": [
+     {
+      "text": "131",
+      "at": 0.6,
+      "count": {
+       "to": 131
+      },
+      "size": 250
+     },
+     {
+      "text": "SAAL",
+      "at": 0.7,
+      "size": 150
+     }
+    ],
+    "notes": [
+     "15 crore km ÷ 130 km/h"
+    ]
+   }
+  },
+  {
+   "id": "wl",
+   "hi": "टिकट कन्फ़र्म हुआ? वेटिंग लिस्ट है। आपके पोते का हो जाएगा!",
+   "cap": "Ticket confirm hua? | Waiting list hai. | Aapke pote ka | ho jaayega!",
+   "pops": [
+    1.4
+   ],
+   "after": 0.2,
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "push",
+     "d": 8
+    },
+    "time": "day",
+    "props": [
+     {
+      "is": "bags",
+      "at": [
+       0,
+       0,
+       -0.4
+      ],
+      "size": 1.2
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -1.1,
+       0,
+       0.6
+      ],
+      "do": "talk",
+      "face": 25
+     },
+     {
+      "as": "boy",
+      "at": [
+       1.1,
+       0,
+       0.6
+      ],
+      "do": "phone",
+      "face": -25
+     }
+    ],
+    "big": [
+     {
+      "text": "WL 1",
+      "at": 0.3,
+      "size": 190,
+      "color": "#ff5a7a"
+     }
+    ]
+   },
+   "say": [
+    [
+     "uncle",
+     "टिकट कन्फ़र्म हुआ?"
+    ],
+    [
+     "boy",
+     "वेटिंग लिस्ट है। आपके पोते का हो जाएगा!"
+    ]
+   ]
+  },
+  {
+   "id": "food",
+   "hi": "रास्ते में खाना भी चाहिए। दिन में तीन बार, एक सौ इकतीस साल। पूरी सब्ज़ी मैंने बाँध दी है!",
+   "cap": "Raaste mein khaana bhi chahiye. | Din mein 3 baar, 131 saal. | Poori sabzi | maine baandh di hai!",
+   "pops": [
+    2.4
+   ],
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "push",
+     "d": 9,
+     "on": [
+      0,
+      2,
+      0
+     ]
+    },
+    "time": "day",
+    "props": [
+     {
+      "is": "tiffin",
+      "at": [
+       1.3,
+       0.0,
+       -0.8
+      ],
+      "size": 1
+     },
+     {
+      "is": "tiffin",
+      "at": [
+       2.2,
+       0.0,
+       -0.8
+      ],
+      "size": 1
+     },
+     {
+      "is": "tiffin",
+      "at": [
+       1.3,
+       1.05,
+       -0.8
+      ],
+      "size": 1
+     },
+     {
+      "is": "tiffin",
+      "at": [
+       2.2,
+       1.05,
+       -0.8
+      ],
+      "size": 1
+     },
+     {
+      "is": "tiffin",
+      "at": [
+       1.3,
+       2.1,
+       -0.8
+      ],
+      "size": 1
+     },
+     {
+      "is": "tiffin",
+      "at": [
+       2.2,
+       2.1,
+       -0.8
+      ],
+      "size": 1
+     },
+     {
+      "is": "tiffin",
+      "at": [
+       1.3,
+       3.1500000000000004,
+       -0.8
+      ],
+      "size": 1
+     },
+     {
+      "is": "tiffin",
+      "at": [
+       2.2,
+       3.1500000000000004,
+       -0.8
+      ],
+      "size": 1
+     }
+    ],
+    "cast": [
+     {
+      "as": "aunty",
+      "at": [
+       -0.7,
+       0,
+       0.7
+      ],
+      "do": "show"
+     }
+    ],
+    "big": [
+     {
+      "text": "1.4 LAKH THALI",
+      "at": 0.45,
+      "size": 135,
+      "end": 0.75
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "रास्ते में खाना भी चाहिए। दिन में तीन बार, एक सौ इकतीस साल।"
+    ],
+    [
+     "aunty",
+     "पूरी सब्ज़ी मैंने बाँध दी है!"
+    ]
+   ]
+  },
+  {
+   "id": "hot",
+   "hi": "अब सबसे गरम दिक्कत। सूरज की सतह, साढ़े पाँच हज़ार डिग्री!",
+   "cap": "Ab sabse garam dikkat. | Suraj ki sateh | 5,500 degree!",
+   "pops": [
+    2.4
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "push",
+     "d": 12,
+     "on": [
+      0,
+      3,
+      -4
+     ]
+    },
+    "road": false,
+    "earth": false,
+    "props": [
+     {
+      "is": "sun",
+      "r": 3,
+      "at": [
+       0,
+       5.6,
+       -10
+      ],
+      "face": true
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0,
+       0.9,
+       -1.6
+      ],
+      "do": "shock",
+      "size": 1.3
+     }
+    ],
+    "big": [
+     {
+      "text": "5,500°C",
+      "at": 0.55,
+      "size": 205,
+      "color": "#ff5a7a"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ac",
+   "hi": "भैया, एसी तेज़ करो!",
+   "cap": "Bhaiya, | AC tez karo!",
+   "pops": [],
+   "after": 0.2,
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "push",
+     "d": 7
+    },
+    "helmets": false,
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0,
+       0,
+       0.5
+      ],
+      "do": "angry"
+     }
+    ]
+   },
+   "say": [
+    [
+     "uncle",
+     "भैया, एसी तेज़ करो!"
+    ]
+   ]
+  },
+  {
+   "id": "twist",
+   "hi": "और अब दिमाग़ हिलाने वाली बात। सूरज के ऊपर की हवा, उसकी सतह से भी सैकड़ों गुना गरम है!",
+   "cap": "Aur ab dimaag hilaane waali baat. | Suraj ke upar ki hawa | uski sateh se bhi | saikdon guna garam hai!",
+   "pops": [
+    4.2
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "orbit",
+     "d": 13,
+     "on": [
+      0,
+      3,
+      -4
+     ]
+    },
+    "road": false,
+    "earth": false,
+    "props": [
+     {
+      "is": "sun",
+      "r": 3.4,
+      "at": [
+       0,
+       3.6,
+       -8
+      ]
+     }
+    ],
+    "big": [
+     {
+      "text": "10 LAKH °C!",
+      "at": 0.55,
+      "size": 165
+     }
+    ],
+    "notes": [
+     "Corona: 10 lakh degree se zyada (NASA)"
+    ]
+   }
+  },
+  {
+   "id": "sci",
+   "hi": "ऐसा क्यों? हम भी अभी ढूँढ रहे हैं!",
+   "cap": "Aisa kyun? | Hum bhi abhi | dhoondh rahe hain!",
+   "pops": [],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "push",
+     "d": 7.5
+    },
+    "road": false,
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       0,
+       0,
+       0.5
+      ],
+      "do": "tired"
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "ऐसा क्यों?"
+    ],
+    [
+     "scientist",
+     "हम भी अभी ढूँढ रहे हैं!"
+    ]
+   ]
+  },
+  {
+   "id": "probe",
+   "hi": "नासा का एक यान सूरज के पास जा चुका है। रफ़्तार, सात लाख किलोमीटर हर घंटा!",
+   "cap": "NASA ka ek yaan | suraj ke paas jaa chuka hai. | Raftaar, 7 lakh kilometre | har ghanta!",
+   "pops": [
+    3.4
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "front",
+     "d": 12,
+     "on": [
+      0,
+      2.4,
+      -3
+     ]
+    },
+    "road": false,
+    "earth": false,
+    "props": [
+     {
+      "is": "sun",
+      "r": 3,
+      "at": [
+       2.6,
+       5,
+       -14
+      ]
+     },
+     {
+      "is": "sat",
+      "at": [
+       -3.4,
+       1,
+       0
+      ],
+      "to": [
+       2.4,
+       3.8,
+       -6
+      ],
+      "size": 0.7
+     }
+    ],
+    "big": [
+     {
+      "text": "7 LAKH KM/H",
+      "at": 0.6,
+      "size": 145
+     }
+    ],
+    "notes": [
+     "Parker Solar Probe"
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "hi": "अब बताओ। एक सौ इकतीस साल का सफ़र, आपकी बग़ल में कौन बैठेगा?",
+   "cap": "Ab batao. | 131 saal ka safar, | aapki bagal mein | kaun baithega?",
+   "pops": [
+    0.2
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "pull",
+     "d": 9
+    },
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0,
+       0,
+       0.7
+      ],
+      "do": "talk"
+     }
+    ],
+    "crowd": {
+     "n": 8,
+     "do": "bhangra",
+     "z": -1.4
+    },
+    "big": [
+     {
+      "text": "TAG KARO!",
+      "at": 0.1,
+      "size": 180
+     }
+    ],
+    "confetti": true
+   },
+   "say": [
+    [
+     "narrator",
+     "अब बताओ।"
+    ],
+    [
+     "uncle",
+     "एक सौ इकतीस साल का सफ़र, आपकी बग़ल में कौन बैठेगा?"
+    ]
+   ]
+  }
+ ]
+}

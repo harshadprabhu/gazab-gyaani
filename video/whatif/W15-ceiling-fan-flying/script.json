@@ -1,0 +1,793 @@
+{
+ "kind": "whatif",
+ "style": "whatif",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 1
+ },
+ "title": "Pankhe Se Udna Hai? Kitne Pankhe Lagenge? 🌀😂",
+ "approved": false,
+ "sources": [
+  {
+   "name": "NASA Glenn: propeller thrust (momentum theory)",
+   "url": "https://www.grc.nasa.gov/www/k-12/airplane/propth.html"
+  }
+ ],
+ "post": {
+  "title": "Pankhe Se Udna Hai? Kitne Pankhe Lagenge? 🌀😂 #shorts",
+  "description": "Ek pankhe se nahi udoge. Toh kitne chahiye? 🌀😂\n\nHisaab: 70 kilo ka insaan, 1.2 metre chauda pankha, hawa 1.2 kg per cubic metre. Sabse achhe haal mein bhi hawa mein tikne ke liye lagbhag 10,900 watt chahiye. Ghar ka pankha: 75 watt. 10,900 ÷ 75 = 145 pankhe.\nAsli mein isse bhi zyada lagega, kyunki pankhe ka apna wazan bhi hota hai!\n⚠️ Ghar par try mat karna.\n\nAapka pankha 5 number par kaisi awaaz karta hai? 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Pankha",
+   "#Science",
+   "#Physics",
+   "#Helicopter",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Pankhe Se Udna Hai? Kitne Pankhe Lagenge? 🌀😂 #shorts",
+  "description": "Ek pankhe se nahi udoge. Toh kitne chahiye? 🌀😂\n\nHisaab: 70 kilo ka insaan, 1.2 metre chauda pankha, hawa 1.2 kg per cubic metre. Sabse achhe haal mein bhi hawa mein tikne ke liye lagbhag 10,900 watt chahiye. Ghar ka pankha: 75 watt. 10,900 ÷ 75 = 145 pankhe.\nAsli mein isse bhi zyada lagega, kyunki pankhe ka apna wazan bhi hota hai!\n⚠️ Ghar par try mat karna.\n\nAapka pankha 5 number par kaisi awaaz karta hai? 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Pankha",
+   "#Science",
+   "#Physics",
+   "#Helicopter",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "अगर घर का पंखा पकड़कर उड़ना हो, तो कितने पंखे लगेंगे?",
+   "cap": "Agar ghar ka pankha | pakad kar udna ho, | toh kitne pankhe lagenge?",
+   "pops": [
+    0.2,
+    1.8
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 8,
+     "on": [
+      0,
+      1.8,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "fan",
+      "at": [
+       0,
+       2.5,
+       0.6
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       0,
+       0.5,
+       0.6
+      ],
+      "do": "cheer"
+     }
+    ],
+    "big": [
+     {
+      "text": "PANKHE SE",
+      "at": 0.1,
+      "size": 175
+     },
+     {
+      "text": "UDAAN?",
+      "at": 0.5,
+      "size": 185
+     }
+    ]
+   }
+  },
+  {
+   "id": "mummy",
+   "hi": "पहले मम्मी से पूछ लेते हैं। मम्मी, मैं उड़ने जा रहा हूँ! पहले पंखा साफ़ कर!",
+   "cap": "Pehle Mummy se | poochh lete hain. | Mummy, main udne | jaa raha hoon! | Pehle pankha saaf kar!",
+   "pops": [],
+   "after": 0.2,
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 8
+    },
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       -1,
+       0,
+       0.6
+      ],
+      "do": "cheer",
+      "face": 25
+     },
+     {
+      "as": "mummy",
+      "at": [
+       1.1,
+       0,
+       0.5
+      ],
+      "do": "arms",
+      "face": -25,
+      "angry": true
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "पहले मम्मी से पूछ लेते हैं।"
+    ],
+    [
+     "boy",
+     "मम्मी, मैं उड़ने जा रहा हूँ!"
+    ],
+    [
+     "mummy",
+     "पहले पंखा साफ़ कर!"
+    ]
+   ]
+  },
+  {
+   "id": "raaz",
+   "hi": "एक राज़ सुनो। पंखा हवा नीचे फेंकता है, तो हवा भी पंखे को ऊपर धक्का देती है।",
+   "cap": "Ek raaz suno. | Pankha hawa neeche phenkta hai, | toh hawa bhi pankhe ko | upar dhakka deti hai",
+   "pops": [
+    3.2
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "low",
+     "d": 8,
+     "on": [
+      0,
+      2.4,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "fan",
+      "at": [
+       0,
+       3,
+       0
+      ],
+      "size": 1.5,
+      "move": "bob"
+     },
+     {
+      "is": "note",
+      "at": [
+       -1,
+       2.4,
+       0.4
+      ],
+      "to": [
+       -1.2,
+       0.2,
+       0.6
+      ]
+     },
+     {
+      "is": "note",
+      "at": [
+       1,
+       2.4,
+       0.4
+      ],
+      "to": [
+       1.2,
+       0.2,
+       0.6
+      ]
+     }
+    ],
+    "big": [
+     {
+      "text": "UPAR DHAKKA!",
+      "at": 0.65,
+      "size": 150
+     }
+    ]
+   }
+  },
+  {
+   "id": "heli",
+   "hi": "हेलिकॉप्टर भी यही करता है। तो हिसाब लगाते हैं।",
+   "cap": "Helicopter bhi | yahi karta hai. | Toh hisaab lagaate hain",
+   "pops": [
+    0.3
+   ],
+   "scene": {
+    "place": "sky",
+    "cam": {
+     "shot": "orbit",
+     "d": 9,
+     "on": [
+      0,
+      2.2,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "fan",
+      "at": [
+       0,
+       3.1,
+       0
+      ],
+      "size": 1.4,
+      "speed": 25
+     }
+    ],
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       0,
+       1,
+       0
+      ],
+      "do": "float"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one",
+   "hi": "घर का एक पंखा, पचहत्तर वॉट का होता है।",
+   "cap": "Ghar ka ek pankha | 75 watt ka hota hai",
+   "pops": [
+    1.3
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5,
+     "on": [
+      0,
+      1.8,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "fan",
+      "at": [
+       0,
+       2.7,
+       0.2
+      ],
+      "size": 1.2
+     }
+    ],
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       0,
+       0,
+       0.5
+      ],
+      "do": "point"
+     }
+    ],
+    "big": [
+     {
+      "text": "75 WATT",
+      "at": 0.5,
+      "size": 185
+     }
+    ],
+    "notes": [
+     "Aam pankha, lagbhag"
+    ]
+   }
+  },
+  {
+   "id": "need",
+   "hi": "और सत्तर किलो के इंसान को हवा में रोकने के लिए चाहिए, लगभग ग्यारह हज़ार वॉट!",
+   "cap": "Aur 70 kilo ke insaan ko | hawa mein rokne ke liye chahiye | lagbhag 11,000 watt!",
+   "pops": [
+    3.4
+   ],
+   "scene": {
+    "place": "sky",
+    "cam": {
+     "shot": "pull",
+     "d": 9,
+     "on": [
+      0,
+      1.8,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "fan",
+      "at": [
+       0,
+       2.6,
+       0.3
+      ],
+      "speed": 30
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0,
+       0.4,
+       0.3
+      ],
+      "do": "shock"
+     }
+    ],
+    "big": [
+     {
+      "text": "11,000",
+      "at": 0.6,
+      "count": {
+       "to": 11000
+      },
+      "size": 215
+     },
+     {
+      "text": "WATT",
+      "at": 0.7,
+      "size": 140
+     }
+    ],
+    "notes": [
+     "1.2 metre chauda pankha, sabse achha haal"
+    ]
+   }
+  },
+  {
+   "id": "ans",
+   "hi": "यानी एक सौ पैंतालीस पंखों की ताक़त!",
+   "cap": "Yaani 145 pankhon | ki taaqat!",
+   "pops": [
+    0.9
+   ],
+   "scene": {
+    "place": "sky",
+    "cam": {
+     "shot": "pull",
+     "d": 14,
+     "on": [
+      0,
+      3,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "fan",
+      "at": [
+       -4,
+       0.6,
+       -2
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "fan",
+      "at": [
+       -2,
+       0.6,
+       -2
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "fan",
+      "at": [
+       0,
+       0.6,
+       -2
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "fan",
+      "at": [
+       2,
+       0.6,
+       -2
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "fan",
+      "at": [
+       4,
+       0.6,
+       -2
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "fan",
+      "at": [
+       -4,
+       1.9,
+       -2
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "fan",
+      "at": [
+       -2,
+       1.9,
+       -2
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "fan",
+      "at": [
+       0,
+       1.9,
+       -2
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "fan",
+      "at": [
+       2,
+       1.9,
+       -2
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "fan",
+      "at": [
+       4,
+       1.9,
+       -2
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "fan",
+      "at": [
+       -4,
+       3.2,
+       -2
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "fan",
+      "at": [
+       -2,
+       3.2,
+       -2
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "fan",
+      "at": [
+       0,
+       3.2,
+       -2
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "fan",
+      "at": [
+       2,
+       3.2,
+       -2
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "fan",
+      "at": [
+       4,
+       3.2,
+       -2
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "fan",
+      "at": [
+       -4,
+       4.5,
+       -2
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "fan",
+      "at": [
+       -2,
+       4.5,
+       -2
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "fan",
+      "at": [
+       0,
+       4.5,
+       -2
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "fan",
+      "at": [
+       2,
+       4.5,
+       -2
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "fan",
+      "at": [
+       4,
+       4.5,
+       -2
+      ],
+      "size": 0.7
+     }
+    ],
+    "big": [
+     {
+      "text": "145 PANKHE!",
+      "at": 0.3,
+      "size": 165
+     }
+    ],
+    "confetti": true
+   }
+  },
+  {
+   "id": "bill",
+   "hi": "बिजली का बिल देखकर पापा बोलेंगे। बेटा, बस से चला जा!",
+   "cap": "Bijli ka bill dekh kar | Papa bolenge, | beta, bus se chala jaa!",
+   "pops": [],
+   "after": 0.25,
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5
+    },
+    "props": [
+     {
+      "is": "phone",
+      "at": [
+       1.1,
+       1.4,
+       -0.4
+      ],
+      "face": -15,
+      "text": "BILL",
+      "bg": "#c21f2c",
+      "size": 0.75
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -0.6,
+       0,
+       0.7
+      ],
+      "do": "phone",
+      "face": 15
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "बिजली का बिल देखकर पापा बोलेंगे।"
+    ],
+    [
+     "uncle",
+     "बेटा, बस से चला जा!"
+    ]
+   ]
+  },
+  {
+   "id": "spin",
+   "hi": "और असली दिक्कत अभी बाक़ी है। पंखा एक तरफ़ घूमेगा, तो आप दूसरी तरफ़ घूमोगे!",
+   "cap": "Aur asli dikkat | abhi baaki hai. | Pankha ek taraf ghoomega, | toh aap doosri taraf ghoomoge!",
+   "pops": [
+    3.4
+   ],
+   "scene": {
+    "place": "sky",
+    "cam": {
+     "shot": "front",
+     "d": 8,
+     "on": [
+      0,
+      1.7,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "fan",
+      "at": [
+       0,
+       2.7,
+       0
+      ],
+      "speed": 18
+     }
+    ],
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       0,
+       0.5,
+       0
+      ],
+      "do": "shock"
+     }
+    ],
+    "big": [
+     {
+      "text": "GOL GOL!",
+      "at": 0.6,
+      "size": 185,
+      "color": "#ff5a7a"
+     }
+    ]
+   }
+  },
+  {
+   "id": "tail",
+   "hi": "इसीलिए हेलिकॉप्टर की पूँछ पर भी, एक छोटा पंखा होता है।",
+   "cap": "Isiliye helicopter ki | poonchh par bhi | ek chhota pankha hota hai",
+   "pops": [],
+   "scene": {
+    "place": "sky",
+    "cam": {
+     "shot": "side",
+     "d": 9,
+     "on": [
+      0,
+      1.8,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "fan",
+      "at": [
+       -0.8,
+       2.7,
+       0
+      ],
+      "size": 1.3,
+      "speed": 22
+     },
+     {
+      "is": "fan",
+      "at": [
+       2.2,
+       1.7,
+       0
+      ],
+      "size": 0.45,
+      "speed": 30
+     }
+    ],
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       -0.8,
+       0.5,
+       0
+      ],
+      "do": "show"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "hi": "अब बताओ। आपका पंखा, पाँच नंबर पर कैसी आवाज़ करता है?",
+   "cap": "Ab batao. | Aapka pankha 5 number par | kaisi awaaz karta hai?",
+   "pops": [
+    0.2
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "fan",
+      "at": [
+       0,
+       3,
+       -0.3
+      ],
+      "move": "shake"
+     }
+    ],
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       0,
+       0,
+       0.7
+      ],
+      "do": "point"
+     }
+    ],
+    "big": [
+     {
+      "text": "KHAT KHAT!",
+      "at": 0.1,
+      "size": 165
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "अब बताओ।"
+    ],
+    [
+     "boy",
+     "आपका पंखा, पाँच नंबर पर कैसी आवाज़ करता है?"
+    ]
+   ]
+  }
+ ]
+}

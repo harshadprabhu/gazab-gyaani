@@ -1,0 +1,840 @@
+{
+ "kind": "whatif",
+ "style": "whatif",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 3
+ },
+ "title": "Poore India Ki Chai Ek Cup Mein! Kitna Bada Cup? ☕😱",
+ "approved": false,
+ "sources": [
+  {
+   "name": "Drishti IAS: India's tea industry (840 g per person, 80% used at home)",
+   "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-tea-industry-1"
+  },
+  {
+   "name": "Tea Board of India",
+   "url": "https://www.teaboard.gov.in/pdf/Consumption_Website.pdf"
+  }
+ ],
+ "post": {
+  "title": "Poore India Ki Chai Ek Cup Mein! Kitna Bada Cup? ☕😱 #shorts",
+  "description": "Poore desh ki ek din ki chai, sirf ek cup mein! ☕😱\n\nHisaab: India saal mein lagbhag 114.5 crore kilo chai patti peeta hai (2021) = roz 31 lakh kilo. Ek cup mein 2 gram patti aur 100 ml chai maani: roz lagbhag 157 crore cup = 15.7 crore litre. Itna hi lamba aur chauda cup = 58 metre, yaani 19 floor!\n\nChai mein biscuit doob jaaye toh aap kya karte ho? 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Chai",
+   "#ChaiLover",
+   "#India",
+   "#Maths",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Poore India Ki Chai Ek Cup Mein! Kitna Bada Cup? ☕😱 #shorts",
+  "description": "Poore desh ki ek din ki chai, sirf ek cup mein! ☕😱\n\nHisaab: India saal mein lagbhag 114.5 crore kilo chai patti peeta hai (2021) = roz 31 lakh kilo. Ek cup mein 2 gram patti aur 100 ml chai maani: roz lagbhag 157 crore cup = 15.7 crore litre. Itna hi lamba aur chauda cup = 58 metre, yaani 19 floor!\n\nChai mein biscuit doob jaaye toh aap kya karte ho? 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Chai",
+   "#ChaiLover",
+   "#India",
+   "#Maths",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "अगर पूरे इंडिया की एक दिन की चाय, एक ही कप में डाल दें, तो कप कितना बड़ा होगा?",
+   "cap": "Agar poore India ki | ek din ki chai | ek hi cup mein daal dein, | toh cup kitna bada hoga?",
+   "pops": [
+    0.2,
+    2.8
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "low",
+     "d": 12,
+     "on": [
+      0,
+      3,
+      -2
+     ]
+    },
+    "props": [
+     {
+      "is": "cup",
+      "at": [
+       0,
+       0,
+       -5
+      ],
+      "size": 2.5
+     }
+    ],
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -1.4,
+       0,
+       1.4
+      ],
+      "do": "shock"
+     },
+     {
+      "as": "uncle",
+      "at": [
+       1.4,
+       0,
+       1.4
+      ],
+      "do": "cheer"
+     }
+    ],
+    "big": [
+     {
+      "text": "1 CUP CHAI",
+      "at": 0.1,
+      "size": 175
+     },
+     {
+      "text": "POORA INDIA!",
+      "at": 0.55,
+      "size": 140
+     }
+    ]
+   }
+  },
+  {
+   "id": "start",
+   "hi": "शुरू करते हैं पापा से। बस आधा कप देना! ये आपका पाँचवाँ आधा कप है!",
+   "cap": "Shuru karte hain Papa se. | Bas aadha cup dena! | Ye aapka paanchwa | aadha cup hai!",
+   "pops": [],
+   "after": 0.2,
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 8
+    },
+    "props": [
+     {
+      "is": "sofa",
+      "at": [
+       -0.6,
+       0,
+       -0.5
+      ]
+     },
+     {
+      "is": "cup",
+      "at": [
+       0.3,
+       0,
+       1.3
+      ],
+      "size": 0.4
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -0.9,
+       0.05,
+       0.05
+      ],
+      "do": "sulk"
+     },
+     {
+      "as": "mummy",
+      "at": [
+       1.3,
+       0,
+       0.5
+      ],
+      "do": "arms",
+      "face": -30,
+      "angry": true
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "शुरू करते हैं पापा से।"
+    ],
+    [
+     "uncle",
+     "बस आधा कप देना!"
+    ],
+    [
+     "mummy",
+     "ये आपका पाँचवाँ आधा कप है!"
+    ]
+   ]
+  },
+  {
+   "id": "patti",
+   "hi": "इंडिया रोज़, इकतीस लाख किलो चाय पत्ती पी जाता है।",
+   "cap": "India roz | 31 lakh kilo | chai patti pee jaata hai",
+   "pops": [
+    1.3
+   ],
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "push",
+     "d": 9
+    },
+    "time": "day",
+    "props": [
+     {
+      "is": "truck",
+      "at": [
+       0.3,
+       0,
+       -14
+      ],
+      "to": [
+       0.3,
+       0,
+       -4
+      ],
+      "text": "CHAI PATTI",
+      "color": 3116860
+     }
+    ],
+    "big": [
+     {
+      "text": "31 LAKH KILO",
+      "at": 0.35,
+      "size": 145
+     }
+    ],
+    "notes": [
+     "2021 ka saal bhar ka aankda ÷ 365"
+    ]
+   }
+  },
+  {
+   "id": "cups",
+   "hi": "यानी लगभग एक सौ सत्तावन करोड़ कप!",
+   "cap": "Yaani lagbhag | 157 crore cup!",
+   "pops": [
+    1.3
+   ],
+   "scene": {
+    "place": "stadium",
+    "cam": {
+     "shot": "pull",
+     "d": 13,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "cup",
+      "at": [
+       -3.0,
+       0,
+       1.0
+      ],
+      "size": 0.65
+     },
+     {
+      "is": "cup",
+      "at": [
+       -1.5,
+       0,
+       1.0
+      ],
+      "size": 0.65
+     },
+     {
+      "is": "cup",
+      "at": [
+       0.0,
+       0,
+       1.0
+      ],
+      "size": 0.65
+     },
+     {
+      "is": "cup",
+      "at": [
+       1.5,
+       0,
+       1.0
+      ],
+      "size": 0.65
+     },
+     {
+      "is": "cup",
+      "at": [
+       3.0,
+       0,
+       1.0
+      ],
+      "size": 0.65
+     },
+     {
+      "is": "cup",
+      "at": [
+       -3.0,
+       0,
+       -0.5
+      ],
+      "size": 0.65
+     },
+     {
+      "is": "cup",
+      "at": [
+       -1.5,
+       0,
+       -0.5
+      ],
+      "size": 0.65
+     },
+     {
+      "is": "cup",
+      "at": [
+       0.0,
+       0,
+       -0.5
+      ],
+      "size": 0.65
+     },
+     {
+      "is": "cup",
+      "at": [
+       1.5,
+       0,
+       -0.5
+      ],
+      "size": 0.65
+     },
+     {
+      "is": "cup",
+      "at": [
+       3.0,
+       0,
+       -0.5
+      ],
+      "size": 0.65
+     },
+     {
+      "is": "cup",
+      "at": [
+       -3.0,
+       0,
+       -2.0
+      ],
+      "size": 0.65
+     },
+     {
+      "is": "cup",
+      "at": [
+       -1.5,
+       0,
+       -2.0
+      ],
+      "size": 0.65
+     },
+     {
+      "is": "cup",
+      "at": [
+       0.0,
+       0,
+       -2.0
+      ],
+      "size": 0.65
+     },
+     {
+      "is": "cup",
+      "at": [
+       1.5,
+       0,
+       -2.0
+      ],
+      "size": 0.65
+     },
+     {
+      "is": "cup",
+      "at": [
+       3.0,
+       0,
+       -2.0
+      ],
+      "size": 0.65
+     },
+     {
+      "is": "cup",
+      "at": [
+       -3.0,
+       0,
+       -3.5
+      ],
+      "size": 0.65
+     },
+     {
+      "is": "cup",
+      "at": [
+       -1.5,
+       0,
+       -3.5
+      ],
+      "size": 0.65
+     },
+     {
+      "is": "cup",
+      "at": [
+       0.0,
+       0,
+       -3.5
+      ],
+      "size": 0.65
+     },
+     {
+      "is": "cup",
+      "at": [
+       1.5,
+       0,
+       -3.5
+      ],
+      "size": 0.65
+     },
+     {
+      "is": "cup",
+      "at": [
+       3.0,
+       0,
+       -3.5
+      ],
+      "size": 0.65
+     }
+    ],
+    "big": [
+     {
+      "text": "157 CRORE CUP",
+      "at": 0.35,
+      "size": 135
+     }
+    ],
+    "notes": [
+     "1 cup = 2 gram patti, 100 ml maana"
+    ]
+   }
+  },
+  {
+   "id": "big",
+   "hi": "अब सब एक में डालो। कप बनेगा, अट्ठावन मीटर ऊँचा!",
+   "cap": "Ab sab ek mein daalo. | Cup banega | 58 metre ooncha!",
+   "pops": [
+    2.0
+   ],
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "low",
+     "d": 15,
+     "on": [
+      0,
+      5,
+      -4
+     ]
+    },
+    "time": "day",
+    "props": [
+     {
+      "is": "cup",
+      "at": [
+       0,
+       0,
+       -12
+      ],
+      "size": 6.5,
+      "move": "grow"
+     }
+    ],
+    "big": [
+     {
+      "text": "58 METRE",
+      "at": 0.5,
+      "size": 185
+     }
+    ]
+   }
+  },
+  {
+   "id": "floor",
+   "hi": "यानी उन्नीस मंज़िल की बिल्डिंग, जिसमें चाय भरी है।",
+   "cap": "Yaani 19 manzil ki building | jisme chai bhari hai",
+   "pops": [
+    1.0
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "pull",
+     "d": 16,
+     "on": [
+      0,
+      4.5,
+      -4
+     ]
+    },
+    "props": [
+     {
+      "is": "cup",
+      "at": [
+       -2.7,
+       0,
+       -6
+      ],
+      "size": 3.6
+     },
+     {
+      "is": "tower",
+      "at": [
+       3.2,
+       0,
+       -6
+      ],
+      "h": 5.6
+     }
+    ],
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       0,
+       0,
+       2
+      ],
+      "do": "shock"
+     }
+    ],
+    "big": [
+     {
+      "text": "19 FLOOR!",
+      "at": 0.3,
+      "size": 185
+     }
+    ]
+   }
+  },
+  {
+   "id": "sugar",
+   "hi": "पहली दिक्कत, चीनी। डेढ़ करोड़ किलो चीनी? डॉक्टर ने मना किया है!",
+   "cap": "Pehli dikkat, cheeni. | Dedh crore kilo cheeni? | Doctor ne mana kiya hai!",
+   "pops": [
+    0.2
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5
+    },
+    "props": [
+     {
+      "is": "cup",
+      "at": [
+       1.2,
+       0,
+       -0.6
+      ],
+      "size": 1.1
+     }
+    ],
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -0.5,
+       0,
+       0.7
+      ],
+      "do": "shock"
+     }
+    ],
+    "big": [
+     {
+      "text": "DIKKAT #1",
+      "at": 0.05,
+      "size": 155,
+      "end": 0.4
+     }
+    ],
+    "notes": [
+     "Har cup mein 10 gram cheeni"
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "पहली दिक्कत, चीनी।"
+    ],
+    [
+     "mummy",
+     "डेढ़ करोड़ किलो चीनी? डॉक्टर ने मना किया है!"
+    ]
+   ]
+  },
+  {
+   "id": "blow",
+   "hi": "दूसरी दिक्कत। इतनी बड़ी चाय जल्दी ठंडी नहीं होगी। फूँक मारो सब! एक साथ!",
+   "cap": "Doosri dikkat. | Itni badi chai | jaldi thandi nahi hogi. | Phoonk maaro sab! | Ek saath!",
+   "pops": [
+    3.4
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "push",
+     "d": 11,
+     "on": [
+      0,
+      2,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "cup",
+      "at": [
+       0,
+       0,
+       -4
+      ],
+      "size": 3.2
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0,
+       0,
+       1.6
+      ],
+      "do": "cheer"
+     }
+    ],
+    "crowd": {
+     "n": 14,
+     "do": "point",
+     "z": -0.5
+    },
+    "big": [
+     {
+      "text": "PHOOOO!",
+      "at": 0.7,
+      "size": 190
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "दूसरी दिक्कत। इतनी बड़ी चाय जल्दी ठंडी नहीं होगी।"
+    ],
+    [
+     "uncle",
+     "फूँक मारो सब! एक साथ!"
+    ]
+   ]
+  },
+  {
+   "id": "bis",
+   "hi": "और सबसे बड़ा हादसा। बिस्कुट डूब गया!",
+   "cap": "Aur sabse bada haadsa. | Biscuit doob gaya!",
+   "pops": [
+    1.8
+   ],
+   "after": 0.2,
+   "scene": {
+    "place": "sea",
+    "cam": {
+     "shot": "push",
+     "d": 9,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "biscuit",
+      "at": [
+       0,
+       1.6,
+       -1
+      ],
+      "to": [
+       0,
+       -1.6,
+       -1
+      ],
+      "size": 2.2
+     }
+    ],
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       -1.4,
+       0.3,
+       0.9
+      ],
+      "do": "shock"
+     }
+    ],
+    "big": [
+     {
+      "text": "RIP BISCUIT",
+      "at": 0.6,
+      "size": 155,
+      "color": "#ff5a7a"
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "और सबसे बड़ा हादसा।"
+    ],
+    [
+     "boy",
+     "बिस्कुट डूब गया!"
+    ]
+   ]
+  },
+  {
+   "id": "pool",
+   "hi": "मज़ाक़ छोड़ो। इतनी चाय से, रोज़ बासठ ओलंपिक स्विमिंग पूल भर जाएँ!",
+   "cap": "Mazaak chhodo. | Itni chai se roz | 62 Olympic swimming pool | bhar jaayein!",
+   "pops": [
+    2.6
+   ],
+   "scene": {
+    "place": "sea",
+    "cam": {
+     "shot": "orbit",
+     "d": 10,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "boat",
+      "at": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0,
+       0.45,
+       0
+      ],
+      "do": "sit"
+     }
+    ],
+    "big": [
+     {
+      "text": "62 POOL!",
+      "at": 0.6,
+      "size": 190
+     }
+    ],
+    "notes": [
+     "1 Olympic pool = 25 lakh litre"
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "hi": "अब सच बताओ। चाय के बिना, आपका दिन शुरू होता है?",
+   "cap": "Ab sach batao. | Chai ke bina | aapka din shuru hota hai?",
+   "pops": [
+    0.2
+   ],
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "pull",
+     "d": 9
+    },
+    "time": "day",
+    "props": [
+     {
+      "is": "thela",
+      "at": [
+       0,
+       0,
+       -1.4
+      ]
+     },
+     {
+      "is": "cup",
+      "at": [
+       1.7,
+       0,
+       0.9
+      ],
+      "size": 0.5
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -0.4,
+       0,
+       0.8
+      ],
+      "do": "talk"
+     }
+    ],
+    "big": [
+     {
+      "text": "HAAN YA NAHI?",
+      "at": 0.15,
+      "size": 140
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "अब सच बताओ।"
+    ],
+    [
+     "uncle",
+     "चाय के बिना, आपका दिन शुरू होता है?"
+    ]
+   ]
+  }
+ ]
+}

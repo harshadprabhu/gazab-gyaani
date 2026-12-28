@@ -1,0 +1,693 @@
+{
+ "kind": "whatif",
+ "style": "true",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 2
+ },
+ "title": "India Ka Apna GPS Wapas Aa Gaya! NavIC 🛰️🇮🇳",
+ "approved": false,
+ "sources": [
+  {
+   "name": "ISRO: Achievements of Department of Space 2026",
+   "url": "https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html"
+  },
+  {
+   "name": "ISRO: Satellite Navigation Services",
+   "url": "https://www.isro.gov.in/SatelliteNavigationServices.html"
+  }
+ ],
+ "post": {
+  "title": "India Ka Apna GPS Wapas Aa Gaya! NavIC 🛰️🇮🇳 #shorts",
+  "description": "Raasta bataane wala desi system wapas! 🛰️🇮🇳\n\nNavIC = India ka apna navigation system. NVS-03 satellite 30 October 2026 ko chhoda gaya aur 3 December 2026 se kaam kar raha hai. Ab phir se 4 satellite kaam kar rahe hain, aur jagah pata karne ke liye kam se kam 4 hi chahiye.\nPahunch: poora India aur seema se 1,500 km aage tak. Nishaana: 20 metre se behtar.\nSource: ISRO.\n\nMap ne aapko sabse galat kahan pahunchaya? 👇",
+  "hashtags": [
+   "#Facts",
+   "#ISRO",
+   "#NavIC",
+   "#India",
+   "#Space",
+   "#GPS",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "India Ka Apna GPS Wapas Aa Gaya! NavIC 🛰️🇮🇳 #shorts",
+  "description": "Raasta bataane wala desi system wapas! 🛰️🇮🇳\n\nNavIC = India ka apna navigation system. NVS-03 satellite 30 October 2026 ko chhoda gaya aur 3 December 2026 se kaam kar raha hai. Ab phir se 4 satellite kaam kar rahe hain, aur jagah pata karne ke liye kam se kam 4 hi chahiye.\nPahunch: poora India aur seema se 1,500 km aage tak. Nishaana: 20 metre se behtar.\nSource: ISRO.\n\nMap ne aapko sabse galat kahan pahunchaya? 👇",
+  "hashtags": [
+   "#Facts",
+   "#ISRO",
+   "#NavIC",
+   "#India",
+   "#Space",
+   "#GPS",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "क्या आपको पता है, रास्ता बताने वाला इंडिया का अपना सिस्टम, वापस आ गया है?",
+   "cap": "Kya aapko pata hai, | raasta bataane waala | India ka apna system | waapas aa gaya hai?",
+   "pops": [
+    0.4,
+    2.8
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "push",
+     "d": 12,
+     "on": [
+      0,
+      2,
+      -2
+     ]
+    },
+    "road": false,
+    "earth": false,
+    "props": [
+     {
+      "is": "globe",
+      "r": 2.6,
+      "at": [
+       0,
+       0.2,
+       -3
+      ],
+      "spin": 0.4
+     },
+     {
+      "is": "sat",
+      "at": [
+       -3,
+       3.6,
+       -1
+      ],
+      "to": [
+       3,
+       4,
+       -2
+      ],
+      "size": 0.7
+     }
+    ],
+    "big": [
+     {
+      "text": "DESI GPS",
+      "at": 0.15,
+      "size": 185
+     },
+     {
+      "text": "WAAPAS!",
+      "at": 0.6,
+      "size": 165
+     }
+    ]
+   }
+  },
+  {
+   "id": "name",
+   "hi": "नाम है नाविक। और इसे इसरो ने बनाया है।",
+   "cap": "Naam hai NavIC. | Aur ise ISRO ne | banaya hai",
+   "pops": [
+    0.5
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "orbit",
+     "d": 8,
+     "on": [
+      0,
+      1.8,
+      0
+     ]
+    },
+    "road": false,
+    "props": [
+     {
+      "is": "sat",
+      "at": [
+       0.9,
+       2.7,
+       -0.6
+      ],
+      "size": 0.6
+     }
+    ],
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       -0.5,
+       0,
+       0.5
+      ],
+      "do": "show"
+     }
+    ],
+    "big": [
+     {
+      "text": "NavIC",
+      "at": 0.2,
+      "size": 220
+     }
+    ]
+   }
+  },
+  {
+   "id": "lost",
+   "hi": "पहले समझो, फ़ोन को रास्ता कैसे पता चलता है। फ़ोन को भी नहीं पता भैया, मुझसे पूछो!",
+   "cap": "Pehle samjho, phone ko | raasta kaise pata chalta hai. | Phone ko bhi nahi pata bhaiya, | mujhse poochho!",
+   "pops": [],
+   "after": 0.15,
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "push",
+     "d": 8
+    },
+    "time": "day",
+    "props": [
+     {
+      "is": "auto",
+      "at": [
+       -1.2,
+       0,
+       -1
+      ],
+      "driver": false
+     }
+    ],
+    "cast": [
+     {
+      "as": "driver",
+      "at": [
+       0.7,
+       0,
+       0.7
+      ],
+      "do": "talk"
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "पहले समझो, फ़ोन को रास्ता कैसे पता चलता है।"
+    ],
+    [
+     "driver",
+     "फ़ोन को भी नहीं पता भैया, मुझसे पूछो!"
+    ]
+   ]
+  },
+  {
+   "id": "sat",
+   "hi": "ऊपर घूमते सैटेलाइट, हर पल टाइम भेजते हैं। सिग्नल को आने में जितनी देर, सैटेलाइट उतना दूर!",
+   "cap": "Upar ghoomte satellite | har pal time bhejte hain. | Signal ko aane mein jitni der, | satellite utna door!",
+   "pops": [
+    4.0
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "pull",
+     "d": 13,
+     "on": [
+      0,
+      1.8,
+      -2
+     ]
+    },
+    "road": false,
+    "earth": false,
+    "props": [
+     {
+      "is": "globe",
+      "r": 2,
+      "at": [
+       0,
+       -0.6,
+       -2
+      ],
+      "spin": 0.4
+     },
+     {
+      "is": "sat",
+      "at": [
+       0,
+       5,
+       -3
+      ],
+      "size": 0.8
+     },
+     {
+      "is": "light",
+      "at": [
+       0,
+       4.4,
+       -2.6
+      ],
+      "to": [
+       0,
+       1.6,
+       -0.6
+      ],
+      "size": 0.4
+     }
+    ],
+    "big": [
+     {
+      "text": "TIME = DOORI",
+      "at": 0.6,
+      "size": 145
+     }
+    ]
+   }
+  },
+  {
+   "id": "four",
+   "hi": "और सही जगह बताने के लिए, कम से कम चार सैटेलाइट चाहिए।",
+   "cap": "Aur sahi jagah bataane ke liye | kam se kam | 4 satellite chahiye",
+   "pops": [
+    2.0
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "orbit",
+     "d": 13,
+     "on": [
+      0,
+      2,
+      -2
+     ]
+    },
+    "road": false,
+    "earth": false,
+    "props": [
+     {
+      "is": "globe",
+      "r": 1.8,
+      "at": [
+       0,
+       0.2,
+       -2
+      ],
+      "spin": 0.4
+     },
+     {
+      "is": "sat",
+      "at": [
+       -3,
+       3.4,
+       -2
+      ],
+      "size": 0.45
+     },
+     {
+      "is": "sat",
+      "at": [
+       -1.1,
+       4.5,
+       -2
+      ],
+      "size": 0.45
+     },
+     {
+      "is": "sat",
+      "at": [
+       1.1,
+       4.5,
+       -2
+      ],
+      "size": 0.45
+     },
+     {
+      "is": "sat",
+      "at": [
+       3,
+       3.4,
+       -2
+      ],
+      "size": 0.45
+     }
+    ],
+    "big": [
+     {
+      "text": "4 CHAHIYE",
+      "at": 0.5,
+      "size": 180
+     }
+    ]
+   }
+  },
+  {
+   "id": "gone",
+   "hi": "लेकिन दो हज़ार छब्बीस में, नाविक के पास सिर्फ़ तीन बचे थे। तो हम कहाँ हैं?",
+   "cap": "Lekin 2026 mein NavIC ke paas | sirf 3 bache the. | Toh hum | kahan hain?",
+   "pops": [
+    1.8
+   ],
+   "after": 0.2,
+   "scene": {
+    "place": "road",
+    "cam": {
+     "shot": "push",
+     "d": 8.5
+    },
+    "time": "dusk",
+    "props": [
+     {
+      "is": "auto",
+      "at": [
+       -1.2,
+       0,
+       -1
+      ],
+      "driver": false
+     }
+    ],
+    "cast": [
+     {
+      "as": "driver",
+      "at": [
+       0.7,
+       0,
+       0.7
+      ],
+      "do": "shock"
+     }
+    ],
+    "big": [
+     {
+      "text": "SIRF 3!",
+      "at": 0.3,
+      "size": 205,
+      "color": "#ff5a7a"
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "लेकिन दो हज़ार छब्बीस में, नाविक के पास सिर्फ़ तीन बचे थे।"
+    ],
+    [
+     "driver",
+     "तो हम कहाँ हैं?"
+    ]
+   ]
+  },
+  {
+   "id": "launch",
+   "hi": "फिर तीस अक्टूबर को, इसरो ने एक नया सैटेलाइट छोड़ा।",
+   "cap": "Phir 30 October ko | ISRO ne ek naya | satellite chhoda",
+   "pops": [
+    1.4
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "low",
+     "d": 13,
+     "on": [
+      0,
+      3.4,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "rocket",
+      "at": [
+       0,
+       0,
+       -4
+      ],
+      "to": [
+       0,
+       11,
+       -4
+      ]
+     }
+    ],
+    "big": [
+     {
+      "text": "NVS-03",
+      "at": 0.4,
+      "size": 195
+     }
+    ],
+    "shake": true,
+    "notes": [
+     "GSLV-F18, 30 October 2026"
+    ]
+   }
+  },
+  {
+   "id": "back",
+   "hi": "और तीन दिसंबर दो हज़ार छब्बीस से, चारों काम पर हैं!",
+   "cap": "Aur 3 December 2026 se | chaaron kaam par hain!",
+   "pops": [
+    1.8
+   ],
+   "scene": {
+    "place": "stadium",
+    "cam": {
+     "shot": "low",
+     "d": 9,
+     "on": [
+      0,
+      2.2,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "sat",
+      "at": [
+       -1.8,
+       3.2,
+       -2
+      ],
+      "size": 0.28
+     },
+     {
+      "is": "sat",
+      "at": [
+       -0.6000000000000001,
+       3.7,
+       -2
+      ],
+      "size": 0.28
+     },
+     {
+      "is": "sat",
+      "at": [
+       0.5999999999999999,
+       3.2,
+       -2
+      ],
+      "size": 0.28
+     },
+     {
+      "is": "sat",
+      "at": [
+       1.7999999999999996,
+       3.7,
+       -2
+      ],
+      "size": 0.28
+     }
+    ],
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       0,
+       0,
+       0.5
+      ],
+      "do": "cheer"
+     }
+    ],
+    "crowd": {
+     "n": 10,
+     "do": "bhangra",
+     "z": -1.5
+    },
+    "big": [
+     {
+      "text": "4 / 4",
+      "at": 0.45,
+      "size": 230,
+      "color": "#7CFC5a"
+     }
+    ],
+    "confetti": true
+   }
+  },
+  {
+   "id": "range",
+   "hi": "ये पूरे इंडिया में काम करता है, और सीमा से पंद्रह सौ किलोमीटर आगे तक भी।",
+   "cap": "Ye poore India mein | kaam karta hai, | aur seema se 1,500 kilometre | aage tak bhi",
+   "pops": [
+    2.8
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "front",
+     "d": 12,
+     "on": [
+      0,
+      1.6,
+      -1
+     ]
+    },
+    "road": false,
+    "earth": false,
+    "props": [
+     {
+      "is": "globe",
+      "r": 3,
+      "at": [
+       0,
+       0.6,
+       -3
+      ],
+      "spin": 0.15
+     },
+     {
+      "is": "sat",
+      "at": [
+       0,
+       5,
+       -3
+      ],
+      "size": 0.6
+     }
+    ],
+    "big": [
+     {
+      "text": "+1,500 KM",
+      "at": 0.6,
+      "size": 175
+     }
+    ]
+   }
+  },
+  {
+   "id": "joke",
+   "hi": "तो ये बता सकता है, मेरा बेटा कहाँ है? मम्मी, लोकेशन बंद है!",
+   "cap": "Toh ye bata sakta hai, | mera beta kahan hai? | Mummy, | location band hai!",
+   "pops": [],
+   "after": 0.2,
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 8
+    },
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -1,
+       0,
+       0.6
+      ],
+      "do": "phone",
+      "face": 20,
+      "angry": true
+     },
+     {
+      "as": "boy",
+      "at": [
+       1.1,
+       0,
+       0.5
+      ],
+      "do": "shock",
+      "face": -20
+     }
+    ]
+   },
+   "say": [
+    [
+     "mummy",
+     "तो ये बता सकता है, मेरा बेटा कहाँ है?"
+    ],
+    [
+     "boy",
+     "मम्मी, लोकेशन बंद है!"
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "hi": "अब बताओ। मैप ने आपको, सबसे ग़लत कहाँ पहुँचाया?",
+   "cap": "Ab batao. | Map ne aapko | sabse galat | kahan pahunchaya?",
+   "pops": [
+    0.2
+   ],
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "pull",
+     "d": 9
+    },
+    "time": "day",
+    "props": [
+     {
+      "is": "auto",
+      "at": [
+       1.3,
+       0,
+       -0.8
+      ],
+      "driver": false,
+      "face": -15
+     }
+    ],
+    "cast": [
+     {
+      "as": "driver",
+      "at": [
+       -0.5,
+       0,
+       0.7
+      ],
+      "do": "talk"
+     }
+    ],
+    "big": [
+     {
+      "text": "GALAT RAASTA!",
+      "at": 0.1,
+      "size": 140
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "अब बताओ।"
+    ],
+    [
+     "driver",
+     "मैप ने आपको, सबसे ग़लत कहाँ पहुँचाया?"
+    ]
+   ]
+  }
+ ],
+ "expires": "2027-02-28"
+}

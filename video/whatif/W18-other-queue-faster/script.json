@@ -1,0 +1,668 @@
+{
+ "kind": "whatif",
+ "style": "true",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 4
+ },
+ "title": "Doosri Line Hamesha Tez Kyun Chalti Hai? 😤🛒",
+ "approved": false,
+ "sources": [
+  {
+   "name": "Bill Hammack (Engineer Guy), University of Illinois",
+   "url": "https://engineerguy.com/comm/4022.htm"
+  }
+ ],
+ "post": {
+  "title": "Doosri Line Hamesha Tez Kyun Chalti Hai? 😤🛒 #shorts",
+  "description": "Ye aapka veham nahi hai, ye maths hai! 😤🛒\n\nAgar 3 line hain aur sab barabar hain, toh aapki line ke sabse tez hone ka chance sirf 3 mein se 1 hai. 3 mein se 2 baar koi doosri line jeetegi.\nIlaaj: sabki ek hi line, jo saare counter par jaaye. Bank aur airport mein yahi hota hai.\nSource: Prof. Bill Hammack, University of Illinois.\n\nAap line badalte ho ya tike rehte ho? 👇",
+  "hashtags": [
+   "#Facts",
+   "#Maths",
+   "#Queue",
+   "#Psychology",
+   "#Shopping",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Doosri Line Hamesha Tez Kyun Chalti Hai? 😤🛒 #shorts",
+  "description": "Ye aapka veham nahi hai, ye maths hai! 😤🛒\n\nAgar 3 line hain aur sab barabar hain, toh aapki line ke sabse tez hone ka chance sirf 3 mein se 1 hai. 3 mein se 2 baar koi doosri line jeetegi.\nIlaaj: sabki ek hi line, jo saare counter par jaaye. Bank aur airport mein yahi hota hai.\nSource: Prof. Bill Hammack, University of Illinois.\n\nAap line badalte ho ya tike rehte ho? 👇",
+  "hashtags": [
+   "#Facts",
+   "#Maths",
+   "#Queue",
+   "#Psychology",
+   "#Shopping",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "अगर आपको लगता है, दूसरी लाइन हमेशा तेज़ चलती है, तो आप बिल्कुल सही हो!",
+   "cap": "Agar aapko lagta hai | doosri line hamesha | tez chalti hai, | toh aap bilkul sahi ho!",
+   "pops": [
+    0.2,
+    2.8
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 8.5
+    },
+    "props": [
+     {
+      "is": "counter",
+      "at": [
+       0,
+       0,
+       -1.6
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -0.9,
+       0,
+       0.8
+      ],
+      "do": "arms",
+      "angry": true
+     },
+     {
+      "as": "aunty",
+      "at": [
+       1,
+       0,
+       0.6
+      ],
+      "do": "cheer"
+     }
+    ],
+    "big": [
+     {
+      "text": "DOOSRI LINE",
+      "at": 0.1,
+      "size": 155
+     },
+     {
+      "text": "TEZ KYUN?",
+      "at": 0.55,
+      "size": 170
+     }
+    ]
+   }
+  },
+  {
+   "id": "buy",
+   "hi": "फूफाजी ने बस एक ब्रेड ली है। सबसे छोटी लाइन, मेरी है!",
+   "cap": "Fufaji ne bas | 1 bread li hai. | Sabse chhoti line | meri hai!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 8
+    },
+    "props": [
+     {
+      "is": "trolley",
+      "at": [
+       1.1,
+       0,
+       0.5
+      ],
+      "face": 30
+     },
+     {
+      "is": "counter",
+      "at": [
+       0,
+       0,
+       -1.8
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "fufaji",
+      "at": [
+       -0.3,
+       0,
+       0.8
+      ],
+      "do": "strut"
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "फूफाजी ने बस एक ब्रेड ली है।"
+    ],
+    [
+     "fufaji",
+     "सबसे छोटी लाइन, मेरी है!"
+    ]
+   ]
+  },
+  {
+   "id": "stuck",
+   "hi": "और तभी, आगे वाली आंटी। भैया, ये वाला वापस कर दो। और ये भी!",
+   "cap": "Aur tabhi, | aage waali aunty. | Bhaiya, ye waala waapas kar do. | Aur ye bhi!",
+   "pops": [],
+   "after": 0.2,
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5
+    },
+    "props": [
+     {
+      "is": "counter",
+      "at": [
+       0,
+       0,
+       -1.2
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "aunty",
+      "at": [
+       0.3,
+       0,
+       0.5
+      ],
+      "do": "give"
+     },
+     {
+      "as": "fufaji",
+      "at": [
+       -1.3,
+       0,
+       0.7
+      ],
+      "do": "tired",
+      "face": 20
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "और तभी, आगे वाली आंटी।"
+    ],
+    [
+     "aunty",
+     "भैया, ये वाला वापस कर दो। और ये भी!"
+    ]
+   ]
+  },
+  {
+   "id": "change",
+   "hi": "फूफाजी ने लाइन बदली। और पुरानी वाली चल पड़ी!",
+   "cap": "Fufaji ne line badli. | Aur purani waali | chal padi!",
+   "pops": [
+    2.0
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "pull",
+     "d": 9
+    },
+    "props": [
+     {
+      "is": "counter",
+      "at": [
+       -1.7,
+       0,
+       -1.8
+      ]
+     },
+     {
+      "is": "counter",
+      "at": [
+       1.7,
+       0,
+       -1.8
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "fufaji",
+      "at": [
+       1.2,
+       0,
+       0.8
+      ],
+      "do": "shock"
+     },
+     {
+      "as": "aunty",
+      "at": [
+       -1.2,
+       0,
+       0.6
+      ],
+      "do": "walk"
+     },
+     {
+      "as": "mummy",
+      "at": [
+       -1.8,
+       0,
+       0.1
+      ],
+      "do": "walk"
+     }
+    ],
+    "big": [
+     {
+      "text": "HAR BAAR!",
+      "at": 0.6,
+      "size": 180,
+      "color": "#ff5a7a"
+     }
+    ]
+   }
+  },
+  {
+   "id": "math",
+   "hi": "ये बदक़िस्मती नहीं, गणित है। सोचो, तीन लाइनें हैं।",
+   "cap": "Ye badkismati nahi, | ganit hai. | Socho, 3 line hain",
+   "pops": [
+    2.0
+   ],
+   "scene": {
+    "place": "stadium",
+    "cam": {
+     "shot": "front",
+     "d": 11,
+     "on": [
+      0,
+      1.8,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "counter",
+      "at": [
+       -2.6,
+       0,
+       -2
+      ],
+      "size": 0.8
+     },
+     {
+      "is": "counter",
+      "at": [
+       0,
+       0,
+       -2
+      ],
+      "size": 0.8
+     },
+     {
+      "is": "counter",
+      "at": [
+       2.6,
+       0,
+       -2
+      ],
+      "size": 0.8
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -2.6,
+       0,
+       0.2
+      ],
+      "do": "stand"
+     },
+     {
+      "as": "fufaji",
+      "at": [
+       0,
+       0,
+       0.2
+      ],
+      "do": "arms"
+     },
+     {
+      "as": "girl",
+      "at": [
+       2.6,
+       0,
+       0.2
+      ],
+      "do": "stand"
+     }
+    ],
+    "big": [
+     {
+      "text": "3 LINE",
+      "at": 0.6,
+      "size": 195
+     }
+    ]
+   }
+  },
+  {
+   "id": "any",
+   "hi": "देर किसी भी लाइन में हो सकती है। किसी का कार्ड नहीं चला, किसी का दाम नहीं मिला।",
+   "cap": "Der kisi bhi line mein | ho sakti hai. | Kisi ka card nahi chala, | kisi ka daam nahi mila",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "orbit",
+     "d": 8.5
+    },
+    "props": [
+     {
+      "is": "counter",
+      "at": [
+       0,
+       0,
+       -1.5
+      ]
+     },
+     {
+      "is": "phone",
+      "at": [
+       1.4,
+       1.2,
+       0.2
+      ],
+      "face": -20,
+      "text": "FAILED",
+      "bg": "#c21f2c",
+      "size": 0.6
+     }
+    ],
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       -0.6,
+       0,
+       0.7
+      ],
+      "do": "tired"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one",
+   "hi": "तो आपकी लाइन के सबसे तेज़ होने का चांस, तीन में से सिर्फ़ एक!",
+   "cap": "Toh aapki line ke | sabse tez hone ka chance | 3 mein se sirf 1!",
+   "pops": [
+    2.2
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "orbit",
+     "d": 8
+    },
+    "road": false,
+    "helmets": false,
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       0,
+       0,
+       0.5
+      ],
+      "do": "point"
+     }
+    ],
+    "big": [
+     {
+      "text": "1 / 3",
+      "at": 0.55,
+      "size": 250
+     }
+    ]
+   }
+  },
+  {
+   "id": "two",
+   "hi": "और तीन में से दो बार, कोई दूसरी लाइन ही जीतेगी!",
+   "cap": "Aur 3 mein se 2 baar | koi doosri line hi | jeetegi!",
+   "pops": [
+    1.2
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 8
+    },
+    "props": [
+     {
+      "is": "counter",
+      "at": [
+       1.2,
+       0,
+       -1.6
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "aunty",
+      "at": [
+       1.1,
+       0,
+       0.5
+      ],
+      "do": "cheer"
+     },
+     {
+      "as": "fufaji",
+      "at": [
+       -1.1,
+       0,
+       0.7
+      ],
+      "do": "sulk",
+      "face": 25,
+      "angry": true
+     }
+    ],
+    "big": [
+     {
+      "text": "2 / 3",
+      "at": 0.3,
+      "size": 250,
+      "color": "#ff5a7a"
+     }
+    ],
+    "confetti": true
+   }
+  },
+  {
+   "id": "fix",
+   "hi": "इलाज क्या है? सबकी एक ही लाइन, जो सारे काउंटर पर जाए। बैंक और एयरपोर्ट में यही होता है।",
+   "cap": "Ilaaj kya hai? | Sabki ek hi line | jo saare counter par jaaye. | Bank aur airport mein | yahi hota hai",
+   "pops": [
+    1.8
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "orbit",
+     "d": 8.5,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "counter",
+      "at": [
+       0,
+       0,
+       -2.2
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -1.4,
+       0,
+       -0.2
+      ],
+      "do": "stand",
+      "face": 180
+     },
+     {
+      "as": "mummy",
+      "at": [
+       -0.5,
+       0,
+       0.5
+      ],
+      "do": "stand",
+      "face": 180
+     },
+     {
+      "as": "boy",
+      "at": [
+       0.5,
+       0,
+       1
+      ],
+      "do": "stand",
+      "face": 180
+     },
+     {
+      "as": "dada",
+      "at": [
+       1.5,
+       0,
+       1.4
+      ],
+      "do": "look",
+      "face": 160
+     }
+    ],
+    "big": [
+     {
+      "text": "1 LINE",
+      "at": 0.35,
+      "size": 195,
+      "color": "#7CFC5a"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fuf",
+   "hi": "एक ही लाइन? तो मैं आगे कैसे घुसूँगा?",
+   "cap": "1 hi line? | Toh main aage | kaise ghusunga?",
+   "pops": [],
+   "after": 0.2,
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7
+    },
+    "cast": [
+     {
+      "as": "fufaji",
+      "at": [
+       0,
+       0,
+       0.6
+      ],
+      "do": "angry",
+      "angry": true
+     }
+    ]
+   },
+   "say": [
+    [
+     "fufaji",
+     "एक ही लाइन? तो मैं आगे कैसे घुसूँगा?"
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "hi": "अब सच बताओ। आप लाइन बदलते हो, या टिके रहते हो?",
+   "cap": "Ab sach batao. | Aap line badalte ho, | ya tike rehte ho?",
+   "pops": [
+    0.2
+   ],
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "pull",
+     "d": 9
+    },
+    "time": "day",
+    "cast": [
+     {
+      "as": "aunty",
+      "at": [
+       0,
+       0,
+       0.7
+      ],
+      "do": "talk"
+     }
+    ],
+    "crowd": {
+     "n": 8,
+     "do": "stand",
+     "z": -1.6
+    },
+    "big": [
+     {
+      "text": "SACH BATAO!",
+      "at": 0.1,
+      "size": 165
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "अब सच बताओ।"
+    ],
+    [
+     "aunty",
+     "आप लाइन बदलते हो, या टिके रहते हो?"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,803 @@
+{
+ "kind": "whatif",
+ "style": "true",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 4
+ },
+ "title": "Kutta Vs Billi: Mushkil Mein Kaun Madad Maangta Hai? 🐶🐱",
+ "approved": false,
+ "sources": [
+  {
+   "name": "ScienceAlert: dogs and cats, an impossible task",
+   "url": "https://www.sciencealert.com/scientists-gave-dogs-and-cats-an-impossible-task-and-their-reactions-say-it-all"
+  }
+ ],
+ "post": {
+  "title": "Kutta Vs Billi: Mushkil Mein Kaun Madad Maangta Hai? 🐶🐱 #shorts",
+  "description": "133 paltu jaanwar, ek naamumkin kaam! 🐶🐱\n\nUniversity of Naples Federico II ke scientists ne 68 kutton aur 65 billiyon ko pehle khulne wala dabba diya, phir band wala. Dono ne 60 second tak khoob koshish ki. Lekin kutton ne maalik ki taraf jaldi aur zyada der tak dekha.\nSource: Di Lucrezia aur Scandurra, Applied Animal Behaviour Science, 2026.\n\nAap Team Kutta ho ya Team Billi? 👇",
+  "hashtags": [
+   "#Facts",
+   "#Dog",
+   "#Cat",
+   "#Pets",
+   "#Animals",
+   "#NewDiscovery",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Kutta Vs Billi: Mushkil Mein Kaun Madad Maangta Hai? 🐶🐱 #shorts",
+  "description": "133 paltu jaanwar, ek naamumkin kaam! 🐶🐱\n\nUniversity of Naples Federico II ke scientists ne 68 kutton aur 65 billiyon ko pehle khulne wala dabba diya, phir band wala. Dono ne 60 second tak khoob koshish ki. Lekin kutton ne maalik ki taraf jaldi aur zyada der tak dekha.\nSource: Di Lucrezia aur Scandurra, Applied Animal Behaviour Science, 2026.\n\nAap Team Kutta ho ya Team Billi? 👇",
+  "hashtags": [
+   "#Facts",
+   "#Dog",
+   "#Cat",
+   "#Pets",
+   "#Animals",
+   "#NewDiscovery",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "वैज्ञानिकों ने कुत्तों और बिल्लियों को एक ऐसा काम दिया, जो हो ही नहीं सकता था!",
+   "cap": "Scientists ne kutton | aur billiyon ko | ek aisa kaam diya | jo ho hi nahi sakta tha!",
+   "pops": [
+    0.2
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 8,
+     "on": [
+      0,
+      1,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "dog",
+      "at": [
+       -0.8,
+       0,
+       0.4
+      ],
+      "face": 20,
+      "size": 1.5,
+      "move": "bob"
+     },
+     {
+      "is": "cat",
+      "at": [
+       0.85,
+       0,
+       0.4
+      ],
+      "face": -20,
+      "size": 1.4
+     }
+    ],
+    "big": [
+     {
+      "text": "KUTTA VS BILLI",
+      "at": 0.1,
+      "size": 135
+     }
+    ]
+   }
+  },
+  {
+   "id": "who",
+   "hi": "इटली में, अड़सठ कुत्ते, और पैंसठ बिल्लियाँ।",
+   "cap": "Italy mein, | 68 kutte aur | 65 billiyan",
+   "pops": [
+    1.4
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "pull",
+     "d": 10,
+     "on": [
+      0,
+      1,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "dog",
+      "at": [
+       -3,
+       0,
+       1.0
+      ],
+      "face": 15,
+      "size": 1.1
+     },
+     {
+      "is": "dog",
+      "at": [
+       -2,
+       0,
+       1.0
+      ],
+      "face": 15,
+      "size": 1.1
+     },
+     {
+      "is": "dog",
+      "at": [
+       -1,
+       0,
+       1.0
+      ],
+      "face": 15,
+      "size": 1.1
+     },
+     {
+      "is": "dog",
+      "at": [
+       -3,
+       0,
+       -0.19999999999999996
+      ],
+      "face": 15,
+      "size": 1.1
+     },
+     {
+      "is": "dog",
+      "at": [
+       -2,
+       0,
+       -0.19999999999999996
+      ],
+      "face": 15,
+      "size": 1.1
+     },
+     {
+      "is": "dog",
+      "at": [
+       -1,
+       0,
+       -0.19999999999999996
+      ],
+      "face": 15,
+      "size": 1.1
+     },
+     {
+      "is": "dog",
+      "at": [
+       -3,
+       0,
+       -1.4
+      ],
+      "face": 15,
+      "size": 1.1
+     },
+     {
+      "is": "dog",
+      "at": [
+       -2,
+       0,
+       -1.4
+      ],
+      "face": 15,
+      "size": 1.1
+     },
+     {
+      "is": "dog",
+      "at": [
+       -1,
+       0,
+       -1.4
+      ],
+      "face": 15,
+      "size": 1.1
+     },
+     {
+      "is": "cat",
+      "at": [
+       1,
+       0,
+       1.0
+      ],
+      "face": -15,
+      "size": 1
+     },
+     {
+      "is": "cat",
+      "at": [
+       2,
+       0,
+       1.0
+      ],
+      "face": -15,
+      "size": 1
+     },
+     {
+      "is": "cat",
+      "at": [
+       3,
+       0,
+       1.0
+      ],
+      "face": -15,
+      "size": 1
+     },
+     {
+      "is": "cat",
+      "at": [
+       1,
+       0,
+       -0.19999999999999996
+      ],
+      "face": -15,
+      "size": 1
+     },
+     {
+      "is": "cat",
+      "at": [
+       2,
+       0,
+       -0.19999999999999996
+      ],
+      "face": -15,
+      "size": 1
+     },
+     {
+      "is": "cat",
+      "at": [
+       3,
+       0,
+       -0.19999999999999996
+      ],
+      "face": -15,
+      "size": 1
+     },
+     {
+      "is": "cat",
+      "at": [
+       1,
+       0,
+       -1.4
+      ],
+      "face": -15,
+      "size": 1
+     },
+     {
+      "is": "cat",
+      "at": [
+       2,
+       0,
+       -1.4
+      ],
+      "face": -15,
+      "size": 1
+     },
+     {
+      "is": "cat",
+      "at": [
+       3,
+       0,
+       -1.4
+      ],
+      "face": -15,
+      "size": 1
+     }
+    ],
+    "big": [
+     {
+      "text": "68 VS 65",
+      "at": 0.45,
+      "size": 195
+     }
+    ],
+    "notes": [
+     "Applied Animal Behaviour Science, 2026"
+    ]
+   }
+  },
+  {
+   "id": "easy",
+   "hi": "पहले एक डब्बा दिया, जिसके नीचे खाना था। डब्बा हटाओ, खाना खाओ। सब पास!",
+   "cap": "Pehle ek dabba diya | jiske neeche khaana tha. | Dabba hatao, khaana khao. | Sab paas!",
+   "pops": [
+    3.8
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 8.2,
+     "on": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "tiffin",
+      "at": [
+       0,
+       0,
+       0.3
+      ],
+      "size": 0.8
+     },
+     {
+      "is": "dog",
+      "at": [
+       -1.2,
+       0,
+       0.5
+      ],
+      "face": 50,
+      "size": 1.5
+     },
+     {
+      "is": "cat",
+      "at": [
+       1.2,
+       0,
+       0.5
+      ],
+      "face": -50,
+      "size": 1.4
+     }
+    ],
+    "big": [
+     {
+      "text": "SAB PAAS!",
+      "at": 0.75,
+      "size": 175,
+      "color": "#7CFC5a"
+     }
+    ],
+    "confetti": true
+   }
+  },
+  {
+   "id": "lock",
+   "hi": "फिर वही डब्बा, लेकिन इस बार कसकर बंद! अब मज़ा आएगा!",
+   "cap": "Phir wahi dabba, | lekin is baar | kas kar band! | Ab mazaa aayega!",
+   "pops": [
+    2.0
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5
+    },
+    "props": [
+     {
+      "is": "tiffin",
+      "at": [
+       0.9,
+       0,
+       0.5
+      ],
+      "size": 1
+     }
+    ],
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       -0.6,
+       0,
+       0.6
+      ],
+      "do": "point",
+      "face": 20
+     }
+    ],
+    "big": [
+     {
+      "text": "LOCK!",
+      "at": 0.4,
+      "size": 205,
+      "color": "#ff5a7a"
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "फिर वही डब्बा, लेकिन इस बार कसकर बंद!"
+    ],
+    [
+     "scientist",
+     "अब मज़ा आएगा!"
+    ]
+   ]
+  },
+  {
+   "id": "sixty",
+   "hi": "साठ सेकंड तक, दोनों ने पूरी जान लगा दी।",
+   "cap": "60 second tak | dono ne poori jaan | laga di",
+   "pops": [
+    0.3
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "orbit",
+     "d": 7,
+     "on": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "tiffin",
+      "at": [
+       0,
+       0,
+       0.3
+      ],
+      "size": 0.9,
+      "move": "shake"
+     },
+     {
+      "is": "dog",
+      "at": [
+       -1.1,
+       0,
+       0.5
+      ],
+      "face": 60,
+      "size": 1.5,
+      "move": "shake"
+     },
+     {
+      "is": "cat",
+      "at": [
+       1.1,
+       0,
+       0.5
+      ],
+      "face": -60,
+      "size": 1.4,
+      "move": "shake"
+     }
+    ],
+    "big": [
+     {
+      "text": "60 SECOND",
+      "at": 0.1,
+      "size": 175
+     }
+    ]
+   }
+  },
+  {
+   "id": "dog",
+   "hi": "फिर कुत्ते ने सीधा मालिक को देखा। जल्दी, और देर तक। अरे मेरा राजा बेटा! पापा हैं ना!",
+   "cap": "Phir kutte ne seedha | maalik ko dekha. | Jaldi, aur der tak. | Arre mera raja beta! | Papa hain na!",
+   "pops": [
+    2.4
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5
+    },
+    "props": [
+     {
+      "is": "dog",
+      "at": [
+       -0.9,
+       0,
+       0.7
+      ],
+      "face": 60,
+      "size": 1.6,
+      "move": "bob"
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0.9,
+       0,
+       0.5
+      ],
+      "do": "give",
+      "face": -40
+     }
+    ],
+    "big": [
+     {
+      "text": "MADAD KARO!",
+      "at": 0.35,
+      "size": 150,
+      "end": 0.6
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "फिर कुत्ते ने सीधा मालिक को देखा। जल्दी, और देर तक।"
+    ],
+    [
+     "uncle",
+     "अरे मेरा राजा बेटा! पापा हैं ना!"
+    ]
+   ]
+  },
+  {
+   "id": "cat",
+   "hi": "और बिल्ली? उसने कम देखा। पहले ख़ुद ही लगी रही। मेमसाब को मदद नहीं चाहिए!",
+   "cap": "Aur billi? | Usne kam dekha. | Pehle khud hi lagi rahi. | Memsaab ko | madad nahi chahiye!",
+   "pops": [
+    1.4
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5
+    },
+    "props": [
+     {
+      "is": "cat",
+      "at": [
+       -0.9,
+       0,
+       0.8
+      ],
+      "face": 10,
+      "size": 1.6
+     }
+    ],
+    "cast": [
+     {
+      "as": "aunty",
+      "at": [
+       0.9,
+       0,
+       0.5
+      ],
+      "do": "arms",
+      "face": -25
+     }
+    ],
+    "big": [
+     {
+      "text": "KHUD KARUNGI",
+      "at": 0.3,
+      "size": 140,
+      "end": 0.6
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "और बिल्ली? उसने कम देखा। पहले ख़ुद ही लगी रही।"
+    ],
+    [
+     "aunty",
+     "मेमसाब को मदद नहीं चाहिए!"
+    ]
+   ]
+  },
+  {
+   "id": "why",
+   "hi": "वजह शायद पुरानी है। बिल्ली के पुरखे अकेले रहते थे, और कुत्ते इंसानों के साथ ज़्यादा घुले मिले।",
+   "cap": "Wajah shayad purani hai. | Billi ke purkhe | akele rehte the, | aur kutte insaanon ke saath | zyada ghule mile",
+   "pops": [],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "orbit",
+     "d": 9,
+     "on": [
+      0,
+      1,
+      0
+     ]
+    },
+    "time": "dusk",
+    "props": [
+     {
+      "is": "cat",
+      "at": [
+       1.8,
+       0,
+       -0.6
+      ],
+      "face": -10,
+      "size": 1.4
+     },
+     {
+      "is": "dog",
+      "at": [
+       -0.6,
+       0,
+       0.6
+      ],
+      "face": 20,
+      "size": 1.4
+     }
+    ],
+    "cast": [
+     {
+      "as": "kisaan",
+      "at": [
+       -1.7,
+       0,
+       0.3
+      ],
+      "do": "stand",
+      "face": 30
+     }
+    ]
+   }
+  },
+  {
+   "id": "same",
+   "hi": "लेकिन एक बात बराबर थी। टेंशन दोनों को, एक जैसी हुई!",
+   "cap": "Lekin ek baat barabar thi. | Tension dono ko | ek jaisi hui!",
+   "pops": [
+    2.2
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 8.2,
+     "on": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "dog",
+      "at": [
+       -0.8,
+       0,
+       0.6
+      ],
+      "size": 1.5,
+      "move": "shake"
+     },
+     {
+      "is": "cat",
+      "at": [
+       0.8,
+       0,
+       0.6
+      ],
+      "size": 1.4,
+      "move": "shake"
+     }
+    ],
+    "big": [
+     {
+      "text": "TENSION: SAME",
+      "at": 0.5,
+      "size": 140
+     }
+    ]
+   }
+  },
+  {
+   "id": "joke",
+   "hi": "और इंसान? डब्बा ना खुले, तो सीधा एक ही आवाज़। मम्मी! ये खुल नहीं रहा!",
+   "cap": "Aur insaan? | Dabba na khule | toh seedha ek hi awaaz. | Mummy! | Ye khul nahi raha!",
+   "pops": [],
+   "after": 0.2,
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5
+    },
+    "props": [
+     {
+      "is": "tiffin",
+      "at": [
+       0.9,
+       0,
+       0.6
+      ],
+      "size": 1
+     }
+    ],
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       -0.4,
+       0,
+       0.6
+      ],
+      "do": "cry"
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "और इंसान? डब्बा ना खुले, तो सीधा एक ही आवाज़।"
+    ],
+    [
+     "boy",
+     "मम्मी! ये खुल नहीं रहा!"
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "hi": "अब बताओ। आप टीम कुत्ता हो, या टीम बिल्ली?",
+   "cap": "Ab batao. | Aap Team Kutta ho, | ya Team Billi?",
+   "pops": [
+    0.2
+   ],
+   "scene": {
+    "place": "stadium",
+    "cam": {
+     "shot": "low",
+     "d": 8,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "dog",
+      "at": [
+       -1,
+       0,
+       0.6
+      ],
+      "size": 1.7,
+      "move": "bob"
+     },
+     {
+      "is": "cat",
+      "at": [
+       1,
+       0,
+       0.6
+      ],
+      "size": 1.6,
+      "move": "bob"
+     }
+    ],
+    "big": [
+     {
+      "text": "TEAM KAUN?",
+      "at": 0.1,
+      "size": 165
+     }
+    ],
+    "confetti": true
+   }
+  }
+ ],
+ "expires": "2027-02-15"
+}

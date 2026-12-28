@@ -1,0 +1,615 @@
+{
+ "kind": "whatif",
+ "style": "whatif",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 1
+ },
+ "title": "Chaand Par Cricket: Chhakka Kitni Door Jaayega? 🏏🌕",
+ "approved": false,
+ "sources": [
+  {
+   "name": "NASA: Moon facts",
+   "url": "https://science.nasa.gov/moon/facts/"
+  },
+  {
+   "name": "NASA: Alan Shepard, Apollo 14 golf",
+   "url": "https://www.nasa.gov/history/50-years-ago-apollo-14-lands-at-fra-mauro/"
+  }
+ ],
+ "post": {
+  "title": "Chaand Par Cricket: Chhakka Kitni Door Jaayega? 🏏🌕 #shorts",
+  "description": "Zameen par 100 metre ka chhakka, chaand par? 🏏🌕\n\nHisaab: chaand ki gravity 1.62, zameen ki 9.81 m/s² = lagbhag 6 guna kam. Hawa ko bhool jaayein toh wahi shot 6 guna door: 100 metre → 605 metre. Hawa mein rehne ka time: 27 second!\nHawa nahi = na swing, na awaaz.\nSach baat: 1971 mein astronaut Alan Shepard ne chaand par golf khela tha.\n\nChaand par captain kaun hoga? 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Cricket",
+   "#Moon",
+   "#Space",
+   "#Chhakka",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Chaand Par Cricket: Chhakka Kitni Door Jaayega? 🏏🌕 #shorts",
+  "description": "Zameen par 100 metre ka chhakka, chaand par? 🏏🌕\n\nHisaab: chaand ki gravity 1.62, zameen ki 9.81 m/s² = lagbhag 6 guna kam. Hawa ko bhool jaayein toh wahi shot 6 guna door: 100 metre → 605 metre. Hawa mein rehne ka time: 27 second!\nHawa nahi = na swing, na awaaz.\nSach baat: 1971 mein astronaut Alan Shepard ne chaand par golf khela tha.\n\nChaand par captain kaun hoga? 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Cricket",
+   "#Moon",
+   "#Space",
+   "#Chhakka",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "अगर क्रिकेट का मैच चाँद पर हो, तो एक छक्का कितनी दूर जाएगा?",
+   "cap": "Agar cricket ka match | chaand par ho, | toh ek chhakka | kitni door jaayega?",
+   "pops": [
+    0.2,
+    2.0
+   ],
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "push",
+     "d": 9,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "ball",
+      "at": [
+       0.6,
+       1.6,
+       0.6
+      ],
+      "to": [
+       4,
+       8,
+       -12
+      ],
+      "size": 1.4
+     }
+    ],
+    "cast": [
+     {
+      "as": "batsman",
+      "at": [
+       -0.3,
+       0,
+       0.5
+      ],
+      "do": "chop",
+      "face": 20
+     }
+    ],
+    "big": [
+     {
+      "text": "CHAAND PAR",
+      "at": 0.1,
+      "size": 165
+     },
+     {
+      "text": "CRICKET!",
+      "at": 0.5,
+      "size": 185
+     }
+    ]
+   }
+  },
+  {
+   "id": "earth",
+   "hi": "ज़मीन पर, सौ मीटर का छक्का बहुत बड़ा होता है।",
+   "cap": "Zameen par | 100 metre ka chhakka | bahut bada hota hai",
+   "pops": [
+    1.0
+   ],
+   "scene": {
+    "place": "stadium",
+    "cam": {
+     "shot": "low",
+     "d": 9,
+     "on": [
+      0,
+      1.8,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "batsman",
+      "at": [
+       0,
+       0,
+       0.4
+      ],
+      "do": "cheer"
+     }
+    ],
+    "big": [
+     {
+      "text": "100 METRE",
+      "at": 0.3,
+      "size": 180
+     }
+    ],
+    "confetti": true
+   }
+  },
+  {
+   "id": "grav",
+   "hi": "लेकिन चाँद की ग्रैविटी, छह गुना कम है। तो वही शॉट जाएगा, छह सौ मीटर!",
+   "cap": "Lekin chaand ki gravity | 6 guna kam hai. | Toh wahi shot jaayega | 600 metre!",
+   "pops": [
+    3.4
+   ],
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "pull",
+     "d": 13,
+     "on": [
+      0,
+      3,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "ball",
+      "at": [
+       -3,
+       0.6,
+       0
+      ],
+      "to": [
+       4,
+       6.5,
+       -5
+      ],
+      "size": 2
+     }
+    ],
+    "cast": [
+     {
+      "as": "batsman",
+      "at": [
+       -2.4,
+       0,
+       0.4
+      ],
+      "do": "chop",
+      "face": 40
+     }
+    ],
+    "big": [
+     {
+      "text": "600",
+      "at": 0.6,
+      "count": {
+       "to": 600
+      },
+      "size": 240
+     },
+     {
+      "text": "METRE",
+      "at": 0.7,
+      "size": 140
+     }
+    ],
+    "notes": [
+     "Hawa ka asar chhod kar: 605 metre"
+    ]
+   }
+  },
+  {
+   "id": "time",
+   "hi": "और गेंद हवा में रहेगी, सत्ताईस सेकंड!",
+   "cap": "Aur gend upar rahegi | 27 second!",
+   "pops": [
+    1.2
+   ],
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "up",
+     "d": 9,
+     "on": [
+      0,
+      4,
+      -1
+     ]
+    },
+    "props": [
+     {
+      "is": "ball",
+      "at": [
+       0,
+       5,
+       -1
+      ],
+      "size": 2.2,
+      "move": "bob"
+     },
+     {
+      "is": "clock",
+      "at": [
+       2,
+       6,
+       -4
+      ],
+      "speed": 8,
+      "size": 0.8
+     }
+    ],
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       -0.8,
+       0,
+       0.6
+      ],
+      "do": "look"
+     }
+    ],
+    "big": [
+     {
+      "text": "27 SECOND",
+      "at": 0.4,
+      "size": 170
+     }
+    ]
+   }
+  },
+  {
+   "id": "catch",
+   "hi": "फ़ील्डर कैच के नीचे खड़ा है। अभी भी खड़ा है। मम्मी, कैच लेकर आता हूँ!",
+   "cap": "Fielder catch ke neeche khada hai. | Abhi bhi khada hai. | Mummy, catch lekar | aata hoon!",
+   "pops": [],
+   "after": 0.2,
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "push",
+     "d": 8
+    },
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       0,
+       0,
+       0.5
+      ],
+      "do": "phone"
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "फ़ील्डर कैच के नीचे खड़ा है। अभी भी खड़ा है।"
+    ],
+    [
+     "boy",
+     "मम्मी, कैच लेकर आता हूँ!"
+    ]
+   ]
+  },
+  {
+   "id": "swing",
+   "hi": "अब गेंदबाज़ की दिक्कत। चाँद पर हवा नहीं है, तो स्विंग भी नहीं!",
+   "cap": "Ab gendbaaz ki dikkat. | Chaand par hawa nahi hai, | toh swing bhi nahi!",
+   "pops": [
+    3.0
+   ],
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "push",
+     "d": 8
+    },
+    "props": [
+     {
+      "is": "ball",
+      "at": [
+       1,
+       1.6,
+       0.7
+      ],
+      "size": 1.3,
+      "move": "spin"
+     }
+    ],
+    "cast": [
+     {
+      "as": "bhai",
+      "at": [
+       -0.3,
+       0,
+       0.5
+      ],
+      "do": "tired"
+     }
+    ],
+    "big": [
+     {
+      "text": "SWING = 0",
+      "at": 0.6,
+      "size": 175,
+      "color": "#ff5a7a"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sound",
+   "hi": "आवाज़ भी नहीं। तो अपील करो, अंपायर को सुनाई नहीं देगा! हाउज़ैट!",
+   "cap": "Awaaz bhi nahi. | Toh appeal karo, | umpire ko sunai | nahi dega! | Howzat!",
+   "pops": [
+    1.6
+   ],
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "push",
+     "d": 9
+    },
+    "cast": [
+     {
+      "as": "bhai",
+      "at": [
+       -1,
+       0,
+       0.7
+      ],
+      "do": "cheer",
+      "face": 25
+     },
+     {
+      "as": "uncle",
+      "at": [
+       1.2,
+       0,
+       0.2
+      ],
+      "do": "arms",
+      "face": -20
+     }
+    ],
+    "big": [
+     {
+      "text": "AAWAAZ = 0",
+      "at": 0.3,
+      "size": 160
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "आवाज़ भी नहीं। तो अपील करो, अंपायर को सुनाई नहीं देगा!"
+    ],
+    [
+     "boy",
+     "हाउज़ैट!"
+    ]
+   ]
+  },
+  {
+   "id": "jump",
+   "hi": "लेकिन बाउंड्री पर कैच मस्त होगा। फ़ील्डर तीन मीटर ऊँचा कूद जाएगा!",
+   "cap": "Lekin boundary par catch | mast hoga. | Fielder 3 metre ooncha | kood jaayega!",
+   "pops": [
+    2.8
+   ],
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "low",
+     "d": 10,
+     "on": [
+      0,
+      2.6,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "ball",
+      "at": [
+       0.4,
+       4.4,
+       0.2
+      ],
+      "size": 1.4
+     }
+    ],
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       0,
+       1.8,
+       0.2
+      ],
+      "do": "cheer"
+     }
+    ],
+    "big": [
+     {
+      "text": "SUPER CATCH!",
+      "at": 0.55,
+      "size": 145
+     }
+    ],
+    "notes": [
+     "Zameen par 50 cm ki chhalaang = chaand par 3 metre"
+    ],
+    "confetti": true
+   }
+  },
+  {
+   "id": "true",
+   "hi": "और सच बात। उन्नीस सौ इकहत्तर में, एक अंतरिक्ष यात्री चाँद पर गोल्फ़ खेल चुका है!",
+   "cap": "Aur sach baat. | 1971 mein ek astronaut | chaand par golf | khel chuka hai!",
+   "pops": [
+    1.6
+   ],
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "orbit",
+     "d": 9,
+     "on": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "ball",
+      "at": [
+       0.8,
+       0.3,
+       0.8
+      ],
+      "to": [
+       5,
+       4,
+       -9
+      ],
+      "size": 0.6
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0,
+       0,
+       0.5
+      ],
+      "do": "chop"
+     }
+    ],
+    "big": [
+     {
+      "text": "1971",
+      "at": 0.25,
+      "size": 220
+     }
+    ],
+    "notes": [
+     "Alan Shepard, Apollo 14"
+    ]
+   }
+  },
+  {
+   "id": "lost",
+   "hi": "बस एक आख़िरी दिक्कत। जिसने मारा है, वही गेंद लेकर आएगा!",
+   "cap": "Bas ek aakhri dikkat. | Jisne maara hai, | wahi gend | lekar aayega!",
+   "pops": [],
+   "after": 0.2,
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "push",
+     "d": 8
+    },
+    "cast": [
+     {
+      "as": "bhai",
+      "at": [
+       -0.9,
+       0,
+       0.7
+      ],
+      "do": "point",
+      "face": 30,
+      "angry": true
+     },
+     {
+      "as": "uncle",
+      "at": [
+       1.1,
+       0,
+       0.4
+      ],
+      "do": "shock",
+      "face": -20
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "बस एक आख़िरी दिक्कत।"
+    ],
+    [
+     "boy",
+     "जिसने मारा है, वही गेंद लेकर आएगा!"
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "hi": "बताओ, चाँद की टीम का कप्तान कौन होगा?",
+   "cap": "Batao, chaand ki team ka | captain kaun hoga?",
+   "pops": [
+    0.2
+   ],
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "pull",
+     "d": 9
+    },
+    "cast": [
+     {
+      "as": "batsman",
+      "at": [
+       0,
+       0,
+       0.6
+      ],
+      "do": "point"
+     }
+    ],
+    "crowd": {
+     "n": 8,
+     "do": "bhangra",
+     "z": -1.4
+    },
+    "big": [
+     {
+      "text": "CAPTAIN KAUN?",
+      "at": 0.1,
+      "size": 145
+     }
+    ],
+    "confetti": true
+   },
+   "say": [
+    [
+     "boy",
+     "बताओ, चाँद की टीम का कप्तान कौन होगा?"
+    ]
+   ]
+  }
+ ]
+}
