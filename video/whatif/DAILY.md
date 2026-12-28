@@ -13,6 +13,6 @@ Goal: 10 new scripts a day while 5 are posted, so the stock grows by about 5 a d
    A batch file writes `approved: false`, so never run an old one again.
 5. **Look at the pictures** with `tools/whatif_stills.sh`, fix anything cut off, hidden or wrong, run the tests, commit, push.
    GitHub then makes the videos.
-6. **Check finished videos** in the draft release `video-stock` that aren't approved yet: length, no black or frozen parts, loudness, speech
+6. **Check finished videos** in the draft release `video-stock` that aren't approved yet, with `tools/check_video.py`: length, no black or frozen parts, loudness, speech
    recognition against the script, a contact sheet. Only a video that passes gets `"approved": true`; the rest get fixed.
 7. Report in a few lines: how many written, approved, in stock, posted, and anything that failed.
