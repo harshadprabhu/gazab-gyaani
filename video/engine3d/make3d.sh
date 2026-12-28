@@ -23,7 +23,7 @@ else python3 "$G/engine/voice.py" "$MODEL" "$S" "$W/v.wav"; fi
 T=$(python3 -c "import json,sys;print(round(json.load(open(sys.argv[1]))[-1][1]+.9,2))" "$W/v.wav.bounds.json"); NF=$(python3 -c "print(int($T*30))"); P=${PARTS:-4}
 for i in $(seq 0 $((P-1))); do node "$E/render.cjs" "$V" "$W/v.wav.bounds.json" "$T" "$NM" "$G/fonts" "$W/p$i.mp4" $((NF*i/P)) $((NF*(i+1)/P)) > "$W/log$i" 2>&1 & echo "file '$W/p$i.mp4'" >> "$W/list"; done; wait
 ffmpeg -y -loglevel error -f concat -safe 0 -i "$W/list" -c copy "$W/video.mp4" || { tail -n4 "$W"/log*; exit 4; }
-GOT=$(ffprobe -v error -count_frames -select_streams v -show_entries stream=nb_read_frames -of csv=p=0 "$W/video.mp4")
+GOT=$(ffprobe -v error -count_frames -select_streams v -show_entries stream=nb_read_frames -of default=nw=1:nk=1 "$W/video.mp4" | head -n1 | tr -cd 0-9)
 [ "$GOT" = "$NF" ] || { echo "STOP: drew $GOT of $NF frames"; tail -n4 "$W"/log*; exit 4; }
 ffmpeg -y -loglevel error -i "$W/v.wav" -ar 48000 "$W/v48.wav"
 python3 "$E/baraat_music.py" "$S" "$W/v.wav.bounds.json" "$T" "$W/music.wav" "$W/sfx.wav"

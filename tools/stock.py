@@ -1,12 +1,12 @@
 """The stock of finished "what if" videos, kept as files of a draft release (seen only by people who can edit the repository).
-  stock.py open                make the draft release if it isn't there
+  stock.py open                make the draft release if it isn't there, and test it with a tiny file
   stock.py missing [N]         JSON list of up to N folders in video/whatif/ whose video is not in stock (or whose script changed)
   stock.py put FOLDER FILE     check a video and keep it
   stock.py get FOLDER OUT_DIR  fetch it, with its post text and cover; exit code 1 when it is not in stock
   stock.py clean               drop videos that were already uploaded
 Needs the gh command and GH_TOKEN.
 """
-import glob, hashlib, json, os, subprocess, sys
+import glob, hashlib, json, os, subprocess, sys, tempfile
 STYLE = 1  # add 1 after changing the voices or the animation code, so that every waiting video is made again
 TAG = "video-stock"; REPO = os.environ.get("GITHUB_REPOSITORY", "harshadprabhu/gazab-gyaani")
 
@@ -18,7 +18,10 @@ def asset(folder):
     return f"{os.path.basename(folder.rstrip('/'))}.{h.hexdigest()[:8]}.mp4"
 
 
-def run(*a, **k): return subprocess.run(a, check=True, capture_output=True, text=True, **k).stdout
+def run(*a, **k):
+    r = subprocess.run(a, capture_output=True, text=True, **k)
+    if r.returncode: sys.exit(f"STOP: {' '.join(a[:5])}: {r.stderr.strip()[-400:]} {r.stdout.strip()[-300:]}")
+    return r.stdout
 
 
 def release():
@@ -35,6 +38,10 @@ def assets():
     return out
 
 
+def upload(name, path):
+    return json.loads(run("gh", "api", "-X", "POST", f"https://uploads.github.com/repos/{REPO}/releases/{release()['id']}/assets?name={name}", "-H", "Content-Type: video/mp4", "--input", path))["id"]
+
+
 def drop(i): run("gh", "api", "-X", "DELETE", f"repos/{REPO}/releases/assets/{i}")
 
 
@@ -45,13 +52,18 @@ def missing(have, root="video/whatif"):
 def main(cmd, *a):
     if cmd == "open":
         if not release(): run("gh", "api", f"repos/{REPO}/releases", "-f", f"tag_name={TAG}", "-f", "name=Videos in stock (not posted)", "-f", "body=Finished videos waiting for their turn. Only people who can edit this repository see this page.", "-F", "draft=true")
+        with tempfile.TemporaryDirectory() as t:  # find out now, not after an hour of work, whether keeping and fetching a file works
+            open(t + "/a", "wb").write(b"test\x00\xff"); i = upload(f"test-{os.getpid()}.mp4", t + "/a")
+            got = subprocess.run(["gh", "api", "-H", "Accept: application/octet-stream", f"repos/{REPO}/releases/assets/{i}"], capture_output=True).stdout; drop(i)
+            if got != b"test\x00\xff": sys.exit(f"STOP: the test file came back wrong ({len(got)} bytes)")
+        print("The stock works")
     elif cmd == "missing":
         print(json.dumps(missing(assets())[:int(a[0]) if a else 20]))
     elif cmd == "put":
         d, f = a; i = json.loads(run("ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type,width,height", "-of", "json", f)); sec = float(i["format"]["duration"])
         if not 20 <= sec <= 175 or {s["codec_type"] for s in i["streams"]} != {"video", "audio"}: sys.exit(f"STOP: bad video ({sec:.0f} s)")
         n = asset(d); base = n.rsplit(".", 2)[0]; tmp = os.path.join(os.path.dirname(os.path.abspath(f)), n); os.replace(f, tmp)
-        run("gh", "api", "-X", "POST", f"https://uploads.github.com/repos/{REPO}/releases/{release()['id']}/assets?name={n}", "-H", "Content-Type: video/mp4", "--input", tmp)
+        upload(n, tmp)
         for k, v in assets().items():
             if k != n and k.rsplit(".", 2)[0] == base: drop(v)
         print("In stock:", n)

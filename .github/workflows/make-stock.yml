@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
   push:
     branches: ["main", "claude/**"]
-    paths: ["video/whatif/**", "video/engine3d/**", "video/engine/voice_fun.py", ".github/workflows/make-stock.yml"]
+    paths: ["video/whatif/**", "video/engine3d/**", "video/engine/voice_fun.py", "tools/stock.py", "!video/whatif/*.md", ".github/workflows/make-stock.yml"]
 
 permissions:
   contents: write
@@ -39,7 +39,7 @@ jobs:
     timeout-minutes: 150
     strategy:
       fail-fast: false
-      max-parallel: 5
+      max-parallel: 12
       matrix:
         name: ${{ fromJSON(needs.list.outputs.names) }}
     steps:
