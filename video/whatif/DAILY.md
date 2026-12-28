@@ -2,6 +2,9 @@
 
 Goal: 10 new scripts a day while 5 are posted, so the stock grows by about 5 a day.
 
+**The owner's rule: only new videos are posted. A video that is already posted is never changed, deleted, corrected or posted again,
+not even as a better copy. Mistakes are fixed in the next videos.**
+
 1. **Look at what exists.** Folder names in `video/whatif/`, `video/done/` and `video/queue/`. Never repeat an idea, a joke or an ending.
 2. **Find topics.** About 3 from new research or safe current events (space, animals, weather records, sport numbers, festivals, inventions)
    and 7 that never get old. No politics, religion, crime, deaths, disasters, medical advice, or jokes about real private people.
