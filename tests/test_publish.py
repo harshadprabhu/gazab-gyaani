@@ -23,7 +23,7 @@ class Publish(unittest.TestCase):
         self.up = mock.patch.object(igpost, "upload", return_value="c").start()
         self.pub = mock.patch.object(igpost, "ig_publish", return_value=("1", None)).start()
         self.fb = mock.patch.object(igpost, "fb_reel", return_value={"url": "u", "kind": "reel"}).start()
-        mock.patch.dict(os.environ, {"AUTO_PUBLISH": "true", "RUNNER_TEMP": self.tmp.name}).start()
+        mock.patch.dict(os.environ, {"AUTO_PUBLISH": "true", "RUNNER_TEMP": self.tmp.name, "SLOT": "2026-12-28T19:30"}).start()
 
     def tearDown(self):
         mock.patch.stopall(); os.chdir(self.old); self.tmp.cleanup()
@@ -44,6 +44,17 @@ class Publish(unittest.TestCase):
     def test_short_everywhere_long_youtube_only_and_never_twice(self):
         self.run_auto(); self.run_auto()
         self.assertEqual((self.yt.call_count, self.pub.call_count, self.fb.call_count), (2, 1, 1))
+
+    def test_one_new_video_per_slot_and_none_without(self):
+        with mock.patch.dict(os.environ, {"SLOT": ""}): self.run_auto()
+        self.yt.assert_not_called()
+        self.run_auto()
+        self.assertEqual(self.yt.call_count, 1); self.assertEqual(self.record()["slot"], "2026-12-28T19:30")
+
+    def test_missing_platform_is_finished_without_a_slot(self):
+        self.fb.side_effect = urllib.error.URLError("down"); self.run_auto(); self.fb.side_effect = None
+        with mock.patch.dict(os.environ, {"SLOT": ""}): self.run_auto()
+        self.assertEqual((self.yt.call_count, self.pub.call_count, self.fb.call_count), (1, 1, 2))
 
     def test_crash_on_facebook_keeps_instagram_record(self):
         self.fb.side_effect = urllib.error.URLError("down")

@@ -157,6 +157,10 @@ def main(argv):
                 has_copy = os.path.exists(os.path.join("ready", "ready", f"{n}.mp4"))
                 if os.path.exists(os.path.join(f, "uploaded.json")) and (has_copy or wanted(f) == ("youtube",)):
                     names.append(n)
+        # one new video per time slot, oldest upload first; a video that is only missing on some platform is finished at any time
+        started = [n for n in names if os.path.exists(os.path.join(folder(n), "published.json"))]
+        fresh = sorted((n for n in names if n not in started), key=lambda n: json.load(open(os.path.join(folder(n), "uploaded.json"))).get("uploaded_at_utc", ""))
+        names = started + (fresh[:1] if os.environ.get("SLOT") else [])
         if not names:
             print("Auto mode: no new videos waiting.")
             return
@@ -184,6 +188,8 @@ def main(argv):
         video = os.path.join("ready", "ready", f"{name}.mp4")
         os.environ["GG_VIDEO_URL"] = f"https://raw.githubusercontent.com/{REPO}/ready-videos/ready/{name}.mp4"
         out = dict(done)
+        if os.environ.get("SLOT") and not done:
+            out["slot"] = os.environ["SLOT"]
         tmp = os.path.join(os.environ.get("RUNNER_TEMP", "/tmp"), f"{name}-cap.txt")
         for key in wanted(f):
             if settled(done, key):

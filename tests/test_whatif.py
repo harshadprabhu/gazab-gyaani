@@ -16,15 +16,37 @@ class WhatIf(unittest.TestCase):
         with tempfile.TemporaryDirectory() as r:
             self.make(r, "W01", approved="yes"); self.assertEqual(P.next_folder(r), "")
 
-    def test_five_a_day_three_hours_apart(self):
+    def test_five_a_day_and_three_waiting(self):
         with tempfile.TemporaryDirectory() as r:
-            for i, h in enumerate((1, 4, 7, 10)):
+            def up(i, h, public=True):
                 os.makedirs(f"{r}/done/{i}"); json.dump({"uploaded_at_utc": f"2026-12-28T{h:02}:00"}, open(f"{r}/done/{i}/uploaded.json", "w"))
-            self.assertFalse(P.due(r, datetime.datetime(2026, 12, 28, 12))); self.assertTrue(P.due(r, datetime.datetime(2026, 12, 28, 13)))
-            os.makedirs(r + "/done/5"); json.dump({"uploaded_at_utc": "2026-12-28T13:00"}, open(r + "/done/5/uploaded.json", "w"))
-            self.assertFalse(P.due(r, datetime.datetime(2026, 12, 28, 20))); self.assertTrue(P.due(r, datetime.datetime(2026, 12, 29, 1, 30)))
+                if public: open(f"{r}/done/{i}/published.json", "w").write("{}")
+            now = datetime.datetime(2026, 12, 28, 12); up(1, 1, False); up(2, 2, False); self.assertTrue(P.due(r, now)); up(3, 3, False); self.assertFalse(P.due(r, now))
+            for i in (1, 2, 3): open(f"{r}/done/{i}/published.json", "w").write("{}")
+            self.assertTrue(P.due(r, now)); up(4, 4); up(5, 5); self.assertFalse(P.due(r, now)); self.assertTrue(P.due(r, datetime.datetime(2026, 12, 29, 1, 30)))
+
+    def test_styles_take_turns(self):
+        with tempfile.TemporaryDirectory() as r:
+            for n, st in (("W1", "whatif"), ("W2", "whatif"), ("W3", "true")):
+                os.makedirs(f"{r}/whatif/{n}"); json.dump({"approved": True, "style": st}, open(f"{r}/whatif/{n}/script.json", "w"))
+            self.assertTrue(P.next_folder(r + "/whatif").endswith("W1"))
+            os.makedirs(r + "/done/W0"); json.dump({"style": "whatif"}, open(r + "/done/W0/script.json", "w")); json.dump({"uploaded_at_utc": "2026"}, open(r + "/done/W0/uploaded.json", "w"))
+            self.assertTrue(P.next_folder(r + "/whatif").endswith("W3"))
 
 
+class Slots(unittest.TestCase):
+    def test_slots(self):
+        import slots as L
+        t = lambda h, m=0: datetime.datetime(2026, 12, 28, h, m)  # UTC; India is 5:30 ahead
+        self.assertEqual(L.pick(t(13), set()), ("2026-12-28T17:30", 0))              # 18:30: the 17:30 one is an hour late, post now
+        self.assertEqual(L.pick(t(13), {"2026-12-28T17:30"}), ("2026-12-28T19:30", 3600))
+        self.assertIsNone(L.pick(t(19), set()))                                       # 00:30 at night: nothing
+        self.assertIsNone(L.pick(t(3, 30), {"2026-12-28T09:00"}))                     # used, and 13:00 is too far away
+        day, taken = [], set()
+        for k in range(24 * 6):
+            r = L.pick(t(0) + datetime.timedelta(minutes=10 * k), taken)
+            if r and r[0].startswith("2026-12-28") and r[1] == 0: taken.add(r[0]); day.append(r[0])
+        self.assertEqual(len(day), 5)
 
 
 class Stock(unittest.TestCase):

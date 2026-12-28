@@ -1,5 +1,6 @@
 {
  "kind": "whatif",
+ "style": "true",
  "lang": "hi",
  "voice": {
   "engine": "fun",

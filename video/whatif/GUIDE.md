@@ -4,7 +4,8 @@ One video = one folder here with one `script.json`. No code is needed: GitHub ma
 the music and the text on screen from it. Copy the newest folder and change it.
 
 `Daily video` takes the first folder (by name) with `"approved": true`, makes it and uploads it: up to 5 a day,
-at least 3 hours apart. `Make videos for stock` makes every video here ahead of time, approved or not, and keeps it in the draft release
+and `Publish job` makes them public at 5 fixed times a day (`tools/slots.py`), on all three platforms together.
+True stories carry `"style": "true"`; the two kinds take turns. `Make videos for stock` makes every video here ahead of time, approved or not, and keeps it in the draft release
 "Videos in stock" (Releases page; only people who can edit the repository see it). Watch it there, then approve it.
 A changed script is made again. To have one video made again without changing it, raise `"take"` in its `voice`.
 
