@@ -35,20 +35,18 @@ jobs:
       - name: Cache voice model
         uses: actions/cache@v4
         with:
-          path: ~/.cache/gg/supertonic3
-          key: supertonic3-only-int8-2026-05-11
+          path: ~/.cache/gg
+          key: voices-fun-v3
       - name: Install tools
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
-          python -m pip install --quiet "sherpa-onnx==2.0.4" soundfile numpy
-          mkdir -p ~/.cache/gg/node3d && cd ~/.cache/gg/node3d && npm init -y >/dev/null
-          npm i --silent three@0.188.0 world-atlas@2 playwright && npx playwright install --with-deps chromium >/dev/null
+          bash video/engine3d/install.sh
       - name: Make the video
         env:
           FOLDER: ${{ inputs.folder }}
         run: |
           NAME=$(basename "${FOLDER:-$(ls -d video/whatif/*/ | sort | tail -1)}")
-          [ -f "video/whatif/$NAME/scene.js" ] || { echo "::error::video/whatif/$NAME not found"; exit 1; }
+          [ -f "video/whatif/$NAME/script.json" ] || { echo "::error::video/whatif/$NAME not found"; exit 1; }
           bash video/engine3d/make3d.sh "video/whatif/$NAME" out
       - uses: actions/upload-artifact@v4
         with:

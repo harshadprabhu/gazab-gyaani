@@ -107,6 +107,3 @@ export const scenes = {
     return { scene: s, big: [{ text: 'SURAJ TAK?', at: .75, y: 300, size: 190 }, { text: '? ? ? SAAL', at: 1.6, y: 505, size: 160, color: '#fff', pulse: true }], notes: [{ text: 'Doori: 15 crore km. Jawaab comment mein likho', at: 1.7, size: 42, y: 1560 }], update(t, d) { b.update(t); b.position.z = t; look(cam, [lerp(2.6, -1.8, t / d), 3.5, -10 + t * .8], [0, 7.4, 30], 56); } };
   }
 };
-export function after(c, t, total) { // small Subscribe button near the end, then the channel handle
-  const a = clamp((t - (total - 3.1)) * 4) * clamp((total - t) * 8); if (a <= 0) return; c.save(); c.globalAlpha = a; c.translate(540, 1740); const k = 1 + .05 * Math.sin(t * 9); c.scale(k, k); c.fillStyle = '#e8112d'; c.beginPath(); c.roundRect(-190, -48, 380, 96, 48); c.fill(); c.fillStyle = '#fff'; c.font = '46px PoppinsX'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('SUBSCRIBE', 0, 4); c.restore();
-}

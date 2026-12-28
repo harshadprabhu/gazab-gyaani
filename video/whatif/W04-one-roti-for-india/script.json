@@ -1,0 +1,844 @@
+{
+ "kind": "whatif",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 3
+ },
+ "title": "Poore India Ke Liye Ek Hi Roti Banaye Toh? 🫓😂",
+ "approved": false,
+ "sources": [
+  {
+   "name": "UNFPA: India population",
+   "url": "https://www.unfpa.org/data/world-population/IN"
+  },
+  {
+   "name": "NASA Glenn: speed of sound",
+   "url": "https://www.grc.nasa.gov/www/k-12/airplane/sound.html"
+  }
+ ],
+ "post": {
+  "title": "Poore India Ke Liye Ek Hi Roti Banaye Toh? 🫓😂 #shorts",
+  "description": "146 crore log, roti sirf EK! 🫓😂\n\nHisaab: ek normal roti = 18 cm chaudi, 30 gram aata. 146 crore rotiyon ka area jodo = 6.9 km chaudi ek roti. Aata = 4.4 crore kilo.\nPalatne ke liye kinare ko 1 second mein 10.8 km jaana padega!\n\nAb batao: ek samosa banaye toh kitna bada hoga? 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Roti",
+   "#IndianFood",
+   "#Maths",
+   "#Mummy",
+   "#Funny",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Poore India Ke Liye Ek Hi Roti Banaye Toh? 🫓😂 #shorts",
+  "description": "146 crore log, roti sirf EK! 🫓😂\n\nHisaab: ek normal roti = 18 cm chaudi, 30 gram aata. 146 crore rotiyon ka area jodo = 6.9 km chaudi ek roti. Aata = 4.4 crore kilo.\nPalatne ke liye kinare ko 1 second mein 10.8 km jaana padega!\n\nAb batao: ek samosa banaye toh kitna bada hoga? 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Roti",
+   "#IndianFood",
+   "#Maths",
+   "#Mummy",
+   "#Funny",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "अगर पूरे इंडिया के लिए, सिर्फ़ एक रोटी बनाएँ, तो कितनी बड़ी होगी?",
+   "cap": "Agar poore India ke liye | sirf EK roti banaayein, | toh kitni badi hogi?",
+   "pops": [
+    0.1,
+    1.0
+   ],
+   "scene": {
+    "place": "field",
+    "props": [
+     {
+      "is": "roti",
+      "r": 6,
+      "thick": 0.3,
+      "at": [
+       0,
+       4.5,
+       -9
+      ],
+      "move": "swell",
+      "done": 0.7
+     }
+    ],
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -0.9,
+       0,
+       0.6
+      ],
+      "do": "shock",
+      "face": 20
+     },
+     {
+      "as": "chef",
+      "at": [
+       1,
+       0,
+       0.6
+      ],
+      "do": "clap",
+      "face": -20
+     }
+    ],
+    "cam": {
+     "shot": "front",
+     "d": 10,
+     "on": [
+      0,
+      2.6,
+      -1
+     ]
+    },
+    "big": [
+     {
+      "text": "SIRF 1",
+      "at": 0.05
+     },
+     {
+      "text": "ROTI?",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "ppl",
+   "hi": "खाने वाले हैं, एक सौ छियालीस करोड़ लोग।",
+   "cap": "Khaane waale hain, | 146 crore log",
+   "pops": [
+    0.9
+   ],
+   "scene": {
+    "place": "stadium",
+    "crowd": {
+     "n": 30,
+     "do": "clap",
+     "z": 1,
+     "wide": 6
+    },
+    "cam": {
+     "shot": "pull",
+     "d": 14,
+     "on": [
+      0,
+      1.6,
+      -2
+     ]
+    },
+    "big": [
+     {
+      "text": "146 CRORE",
+      "at": 0.3,
+      "size": 195
+     },
+     {
+      "text": "BHOOKHE LOG",
+      "at": 0.55,
+      "size": 120
+     }
+    ]
+   }
+  },
+  {
+   "id": "size",
+   "hi": "सबकी एक एक रोटी जोड़ो, तो बनेगी, सात किलोमीटर चौड़ी रोटी!",
+   "cap": "Sabki ek ek roti jodo, | toh banegi 7 kilometre | chaudi roti!",
+   "pops": [
+    1.9
+   ],
+   "scene": {
+    "place": "sky",
+    "props": [
+     {
+      "is": "roti",
+      "r": 7,
+      "thick": 0.35,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "move": "spin",
+      "speed": 0.25
+     },
+     {
+      "is": "tower",
+      "at": [
+       1.5,
+       0.15,
+       -1
+      ],
+      "h": 1.4,
+      "w": 0.4
+     },
+     {
+      "is": "tower",
+      "at": [
+       2.4,
+       0.15,
+       -1.4
+      ],
+      "h": 1,
+      "w": 0.4
+     },
+     {
+      "is": "tower",
+      "at": [
+       0.7,
+       0.15,
+       -1.8
+      ],
+      "h": 0.8,
+      "w": 0.35
+     }
+    ],
+    "cam": {
+     "shot": "orbit",
+     "d": 15,
+     "on": [
+      0,
+      0,
+      0
+     ]
+    },
+    "big": [
+     {
+      "text": "7 KM",
+      "at": 0.5,
+      "count": {
+       "to": 7,
+       "post": " KM"
+      },
+      "size": 230
+     },
+     {
+      "text": "CHAUDI ROTI",
+      "at": 0.7,
+      "size": 110
+     }
+    ],
+    "notes": [
+     "Ek roti = 18 cm, 30 gram aata. Pakka hisaab: 6.9 km"
+    ]
+   }
+  },
+  {
+   "id": "atta",
+   "hi": "आटा लगेगा, चार करोड़ चालीस लाख किलो!",
+   "cap": "Aata lagega, | 4 crore 40 lakh kilo!",
+   "pops": [
+    0.9
+   ],
+   "scene": {
+    "place": "road",
+    "time": "day",
+    "props": [
+     {
+      "is": "truck",
+      "at": [
+       0,
+       0,
+       -3
+      ],
+      "to": [
+       0,
+       0,
+       3
+      ],
+      "text": "AATA",
+      "ease": false
+     },
+     {
+      "is": "truck",
+      "at": [
+       0,
+       0,
+       -10
+      ],
+      "to": [
+       0,
+       0,
+       -4
+      ],
+      "text": "AATA",
+      "ease": false
+     },
+     {
+      "is": "truck",
+      "at": [
+       0,
+       0,
+       -17
+      ],
+      "to": [
+       0,
+       0,
+       -11
+      ],
+      "text": "AATA",
+      "ease": false
+     },
+     {
+      "is": "truck",
+      "at": [
+       0,
+       0,
+       -24
+      ],
+      "to": [
+       0,
+       0,
+       -18
+      ],
+      "text": "AATA",
+      "ease": false
+     },
+     {
+      "is": "truck",
+      "at": [
+       0,
+       0,
+       -31
+      ],
+      "to": [
+       0,
+       0,
+       -25
+      ],
+      "text": "AATA",
+      "ease": false
+     }
+    ],
+    "cam": {
+     "shot": "side",
+     "d": 9,
+     "on": [
+      0,
+      1.6,
+      -3
+     ]
+    },
+    "big": [
+     {
+      "text": "4.4 CRORE",
+      "at": 0.35,
+      "size": 190
+     },
+     {
+      "text": "KILO AATA",
+      "at": 0.55,
+      "size": 130
+     }
+    ]
+   }
+  },
+  {
+   "id": "belan",
+   "hi": "पहली दिक्कत। इतना बड़ा बेलन कौन घुमाएगा?",
+   "cap": "Pehli dikkat. | Itna bada belan | kaun ghumaayega?",
+   "pops": [
+    0.3
+   ],
+   "scene": {
+    "place": "field",
+    "props": [
+     {
+      "is": "roti",
+      "r": 5,
+      "thick": 0.25,
+      "at": [
+       0,
+       0.12,
+       -1
+      ]
+     },
+     {
+      "is": "belan",
+      "len": 7,
+      "size": 1.1,
+      "at": [
+       0,
+       0.42,
+       1.4
+      ],
+      "to": [
+       0,
+       0.42,
+       -3.5
+      ],
+      "move": "roll",
+      "speed": -6
+     }
+    ],
+    "crowd": {
+     "n": 8,
+     "do": "bhangra",
+     "z": -6.5,
+     "wide": 8
+    },
+    "cam": {
+     "shot": "pull",
+     "d": 11,
+     "on": [
+      0,
+      1.1,
+      -1.5
+     ]
+    },
+    "big": [
+     {
+      "text": "DIKKAT #1",
+      "at": 0.05,
+      "size": 150
+     }
+    ]
+   }
+  },
+  {
+   "id": "gol",
+   "hi": "ऊपर से मम्मी बोलेगी। ये रोटी है या नक्शा?",
+   "cap": "Upar se Mummy bolegi, | ye roti hai ya naksha?",
+   "pops": [
+    0.8
+   ],
+   "after": 0.25,
+   "scene": {
+    "place": "room",
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       0.2,
+       0,
+       1
+      ],
+      "do": "sulk",
+      "angry": true,
+      "say": "Ye roti hai|ya naksha?",
+      "sayAt": 0.35
+     }
+    ],
+    "props": [
+     {
+      "is": "tawa",
+      "at": [
+       -1.8,
+       0.9,
+       0.4
+      ],
+      "r": 0.8
+     },
+     {
+      "is": "roti",
+      "r": 0.7,
+      "at": [
+       -1.8,
+       1.0,
+       0.4
+      ]
+     }
+    ],
+    "cam": {
+     "shot": "close",
+     "d": 3.8,
+     "on": [
+      0,
+      1.5,
+      0.6
+     ]
+    }
+   },
+   "say": [
+    [
+     "narrator",
+     "ऊपर से मम्मी बोलेगी।"
+    ],
+    [
+     "mummy",
+     "ये रोटी है या नक्शा?"
+    ]
+   ]
+  },
+  {
+   "id": "flip",
+   "hi": "दूसरी दिक्कत। इसे पलटेंगे कैसे?",
+   "cap": "Doosri dikkat. | Ise paltenge kaise?",
+   "pops": [
+    1.0
+   ],
+   "scene": {
+    "place": "field",
+    "props": [
+     {
+      "is": "tawa",
+      "r": 2.4,
+      "at": [
+       0,
+       0.6,
+       -1.5
+      ],
+      "face": 150
+     },
+     {
+      "is": "fire",
+      "r": 1.6,
+      "at": [
+       0,
+       0.05,
+       -1.5
+      ]
+     },
+     {
+      "is": "roti",
+      "r": 2.1,
+      "at": [
+       0,
+       0.8,
+       -1.5
+      ],
+      "move": "flip",
+      "high": 3.2
+     }
+    ],
+    "cast": [
+     {
+      "as": "chef",
+      "at": [
+       2.9,
+       0,
+       1
+      ],
+      "do": "point",
+      "face": -60
+     }
+    ],
+    "cam": {
+     "shot": "low",
+     "d": 9.5,
+     "on": [
+      0,
+      1.9,
+      -1
+     ]
+    },
+    "big": [
+     {
+      "text": "PALTO!",
+      "at": 0.45,
+      "size": 210
+     }
+    ]
+   }
+  },
+  {
+   "id": "speed",
+   "hi": "एक सेकंड में पलटी, तो किनारा, आवाज़ से तीस गुना तेज़ जाएगा!",
+   "cap": "1 second mein palti, | toh kinaara aawaaz se | 30 guna tez jaayega!",
+   "pops": [
+    2.0
+   ],
+   "scene": {
+    "place": "sky",
+    "props": [
+     {
+      "is": "roti",
+      "r": 5,
+      "thick": 0.3,
+      "at": [
+       0,
+       -1,
+       0
+      ],
+      "move": "flip",
+      "high": 2
+     },
+     {
+      "is": "waves",
+      "at": [
+       0,
+       1,
+       0
+      ],
+      "r": 9
+     }
+    ],
+    "cam": {
+     "shot": "front",
+     "d": 14,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "big": [
+     {
+      "text": "30x AAWAAZ SE",
+      "at": 0.5,
+      "size": 145
+     },
+     {
+      "text": "10.8 KM / SECOND",
+      "at": 0.7,
+      "size": 100
+     }
+    ],
+    "shake": true
+   }
+  },
+  {
+   "id": "boom",
+   "hi": "और फिर, रोटी नहीं, धमाका होगा!",
+   "cap": "Aur phir, | roti nahi, dhamaaka hoga!",
+   "pops": [
+    1.1
+   ],
+   "scene": {
+    "place": "field",
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -1.3,
+       0,
+       1
+      ],
+      "do": "shock"
+     },
+     {
+      "as": "chef",
+      "at": [
+       1.3,
+       0,
+       1
+      ],
+      "do": "shock"
+     },
+     {
+      "as": "uncle",
+      "at": [
+       0,
+       0,
+       0.2
+      ],
+      "do": "jump"
+     }
+    ],
+    "props": [
+     {
+      "is": "waves",
+      "at": [
+       0,
+       1.5,
+       -3
+      ],
+      "r": 9,
+      "color": "0xff5a2a"
+     },
+     {
+      "is": "fire",
+      "r": 2,
+      "at": [
+       0,
+       0.05,
+       -3
+      ],
+      "size": 2
+     }
+    ],
+    "cam": {
+     "shot": "orbit",
+     "d": 7.5
+    },
+    "big": [
+     {
+      "text": "DHAMAAKA!",
+      "at": 0.5,
+      "size": 195,
+      "color": "#ff5a2a"
+     }
+    ],
+    "confetti": true,
+    "shake": true
+   }
+  },
+  {
+   "id": "forgot",
+   "hi": "लेकिन रुको! हम एक चीज़ भूल गए। सब्ज़ी किसने बनाई?",
+   "cap": "Lekin ruko! | Hum ek cheez bhool gaye. | Sabzi kisne banaayi?",
+   "pops": [
+    0.2,
+    2.0
+   ],
+   "after": 0.2,
+   "scene": {
+    "place": "town",
+    "time": "day",
+    "props": [
+     {
+      "is": "thela",
+      "at": [
+       1.2,
+       0,
+       -0.3
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "sabziwala",
+      "at": [
+       2.9,
+       0,
+       -0.3
+      ],
+      "do": "stand",
+      "face": -60
+     },
+     {
+      "as": "mummy",
+      "at": [
+       -1.1,
+       0,
+       1
+      ],
+      "do": "shock",
+      "face": 20,
+      "say": "Sabzi?!",
+      "sayAt": 0.65
+     }
+    ],
+    "cam": {
+     "shot": "push",
+     "d": 8,
+     "on": [
+      0.4,
+      1.4,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "id": "one",
+   "hi": "और फूफाजी बोलेंगे। एक और गरम रोटी देना!",
+   "cap": "Aur Fufaji bolenge, | ek aur garam roti dena!",
+   "pops": [
+    0.2
+   ],
+   "after": 0.15,
+   "scene": {
+    "place": "room",
+    "wall": "0x8ac6d1",
+    "props": [
+     {
+      "is": "chair",
+      "at": [
+       0,
+       0,
+       -0.1
+      ],
+      "size": 1.1
+     }
+    ],
+    "cast": [
+     {
+      "as": "fufaji",
+      "at": [
+       0,
+       0.12,
+       0.05
+      ],
+      "do": "sulk",
+      "say": "Ek aur|garam dena",
+      "sayAt": 0.4
+     }
+    ],
+    "cam": {
+     "shot": "close",
+     "d": 3.8,
+     "on": [
+      0,
+      1.4,
+      0.3
+     ]
+    },
+    "big": [
+     {
+      "text": "FUFAJI!",
+      "at": 0.1,
+      "size": 190
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "और फूफाजी बोलेंगे।"
+    ],
+    [
+     "fufaji",
+     "एक और गरम रोटी देना!"
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "hi": "अब बताओ। पूरे इंडिया का एक समोसा बनाएँ, तो कितना बड़ा होगा?",
+   "cap": "Ab batao. | Poore India ka ek samosa | banaayein, toh kitna bada?",
+   "pops": [
+    0.8
+   ],
+   "scene": {
+    "place": "field",
+    "crowd": {
+     "n": 12,
+     "do": "bhangra",
+     "z": 0
+    },
+    "cast": [
+     {
+      "as": "chef",
+      "at": [
+       0,
+       0,
+       2
+      ],
+      "do": "clap"
+     }
+    ],
+    "cam": {
+     "shot": "pull",
+     "d": 10
+    },
+    "big": [
+     {
+      "text": "1 SAMOSA?",
+      "at": 0.25,
+      "size": 185
+     },
+     {
+      "text": "? ? ? KM",
+      "at": 0.6
+     }
+    ],
+    "confetti": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,815 @@
+{
+ "kind": "whatif",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 1
+ },
+ "title": "Poora India Ek Saath Horn Bajaye Toh? 📢😂",
+ "approved": false,
+ "sources": [
+  {
+   "name": "PIB data: registered vehicles in India",
+   "url": "https://productgrowth.in/numbers/registered-vehicles-india/"
+  },
+  {
+   "name": "BBC Science Focus: loudest sound",
+   "url": "https://www.sciencefocus.com/science/whats-the-loudest-a-sound-can-be"
+  },
+  {
+   "name": "Guinness World Records: loudest possible sustained sound in air",
+   "url": "https://www.guinnessworldrecords.com/world-records/102095-loudest-possible-sustained-sound-in-air"
+  }
+ ],
+ "post": {
+  "title": "Poora India Ek Saath Horn Bajaye Toh? 📢😂 #shorts",
+  "description": "39 crore gaadiyan, ek hi horn! 📢😂\n\nHisaab: 1 horn = lagbhag 110 dB. 39 crore horn ek hi jagah = 110 + 86 = 196 dB. Hawa mein aam aawaaz ki limit lagbhag 194 dB hai. Uske baad wo shock wave ban jaati hai.\n(Saari gaadiyan ek hi jagah maani hain.)\n\nAapke sheher mein sabse zyada horn kahan bajta hai? 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Horn",
+   "#Traffic",
+   "#India",
+   "#Science",
+   "#Funny",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Poora India Ek Saath Horn Bajaye Toh? 📢😂 #shorts",
+  "description": "39 crore gaadiyan, ek hi horn! 📢😂\n\nHisaab: 1 horn = lagbhag 110 dB. 39 crore horn ek hi jagah = 110 + 86 = 196 dB. Hawa mein aam aawaaz ki limit lagbhag 194 dB hai. Uske baad wo shock wave ban jaati hai.\n(Saari gaadiyan ek hi jagah maani hain.)\n\nAapke sheher mein sabse zyada horn kahan bajta hai? 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Horn",
+   "#Traffic",
+   "#India",
+   "#Science",
+   "#Funny",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "अगर इंडिया की सारी गाड़ियाँ, एक साथ हॉर्न बजाएँ, तो क्या होगा?",
+   "cap": "Agar India ki saari gaadiyaan | ek saath horn bajaayein, | toh kya hoga?",
+   "pops": [
+    0.1,
+    1.5
+   ],
+   "scene": {
+    "place": "town",
+    "time": "day",
+    "props": [
+     {
+      "is": "truck",
+      "at": [
+       -1.6,
+       0,
+       -5
+      ]
+     },
+     {
+      "is": "auto",
+      "at": [
+       1.3,
+       0,
+       -1.4
+      ]
+     },
+     {
+      "is": "car",
+      "at": [
+       -1.5,
+       0,
+       1
+      ],
+      "color": "0x2f7de1"
+     },
+     {
+      "is": "car",
+      "at": [
+       1.6,
+       0,
+       -7
+      ]
+     },
+     {
+      "is": "waves",
+      "at": [
+       0,
+       1.5,
+       0
+      ],
+      "r": 6
+     }
+    ],
+    "cam": {
+     "shot": "low",
+     "d": 9,
+     "on": [
+      0,
+      1.6,
+      -1
+     ]
+    },
+    "big": [
+     {
+      "text": "SAB EK SAATH",
+      "at": 0.1,
+      "size": 150
+     },
+     {
+      "text": "PEEEEP!",
+      "at": 0.5,
+      "size": 190
+     }
+    ],
+    "shake": true
+   }
+  },
+  {
+   "id": "count",
+   "hi": "इंडिया में हैं, लगभग उनतालीस करोड़ गाड़ियाँ।",
+   "cap": "India mein hain, | lagbhag 39 crore gaadiyaan",
+   "pops": [
+    1.0
+   ],
+   "scene": {
+    "place": "road",
+    "time": "day",
+    "props": [
+     {
+      "is": "car",
+      "at": [
+       1.6,
+       0,
+       4.0
+      ],
+      "color": "0xe8467c"
+     },
+     {
+      "is": "auto",
+      "at": [
+       -1.6,
+       0,
+       0.3999999999999999
+      ]
+     },
+     {
+      "is": "truck",
+      "at": [
+       1.6,
+       0,
+       -3.2
+      ]
+     },
+     {
+      "is": "car",
+      "at": [
+       -1.6,
+       0,
+       -6.800000000000001
+      ],
+      "color": "0xe8467c"
+     },
+     {
+      "is": "car",
+      "at": [
+       1.6,
+       0,
+       -10.4
+      ],
+      "color": "0x2f7de1"
+     },
+     {
+      "is": "auto",
+      "at": [
+       -1.6,
+       0,
+       -14.0
+      ]
+     },
+     {
+      "is": "truck",
+      "at": [
+       1.6,
+       0,
+       -17.6
+      ]
+     },
+     {
+      "is": "car",
+      "at": [
+       -1.6,
+       0,
+       -21.2
+      ],
+      "color": "0x2f7de1"
+     },
+     {
+      "is": "car",
+      "at": [
+       1.6,
+       0,
+       -24.8
+      ],
+      "color": "0xffc31f"
+     },
+     {
+      "is": "auto",
+      "at": [
+       -1.6,
+       0,
+       -28.4
+      ]
+     },
+     {
+      "is": "truck",
+      "at": [
+       1.6,
+       0,
+       -32.0
+      ]
+     },
+     {
+      "is": "car",
+      "at": [
+       -1.6,
+       0,
+       -35.6
+      ],
+      "color": "0xffc31f"
+     }
+    ],
+    "cam": {
+     "shot": "pull",
+     "d": 14,
+     "on": [
+      0,
+      1,
+      -6
+     ]
+    },
+    "big": [
+     {
+      "text": "39 CRORE",
+      "at": 0.35,
+      "size": 205
+     },
+     {
+      "text": "GAADIYAAN",
+      "at": 0.55,
+      "size": 130
+     }
+    ]
+   }
+  },
+  {
+   "id": "one",
+   "hi": "एक हॉर्न होता है, एक सौ दस डेसिबल का।",
+   "cap": "1 horn hota hai, | 110 decibel ka",
+   "pops": [
+    0.8
+   ],
+   "scene": {
+    "place": "town",
+    "time": "day",
+    "props": [
+     {
+      "is": "car",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "color": "0x2f7de1"
+     },
+     {
+      "is": "waves",
+      "at": [
+       0,
+       1,
+       1.6
+      ],
+      "r": 3
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       1.9,
+       0,
+       1.6
+      ],
+      "do": "shock",
+      "face": -30
+     }
+    ],
+    "cam": {
+     "shot": "orbit",
+     "d": 7.5
+    },
+    "big": [
+     {
+      "text": "1 HORN",
+      "at": 0.1
+     },
+     {
+      "text": "110 DECIBEL",
+      "at": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "id": "trick",
+   "hi": "अब दिमाग़ लगाओ! दो हॉर्न मतलब दो सौ बीस नहीं, सिर्फ़ एक सौ तेरह!",
+   "cap": "Ab dimaag lagao. | 2 horn matlab 220 nahi, | sirf 113!",
+   "pops": [
+    1.1,
+    2.6
+   ],
+   "scene": {
+    "place": "room",
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       0,
+       0,
+       0.8
+      ],
+      "do": "point",
+      "say": "Decibel ka|jaadu!",
+      "sayAt": 0.6
+     }
+    ],
+    "props": [
+     {
+      "is": "sign",
+      "at": [
+       -1.35,
+       0,
+       -1.6
+      ],
+      "text": "110+110",
+      "w": 2.3,
+      "size": 0.9
+     },
+     {
+      "is": "sign",
+      "at": [
+       1.35,
+       0,
+       -1.6
+      ],
+      "text": "= 113 dB",
+      "w": 2.3,
+      "size": 0.9
+     }
+    ],
+    "cam": {
+     "shot": "push",
+     "d": 7.5,
+     "on": [
+      0,
+      1.8,
+      0
+     ]
+    },
+    "big": [
+     {
+      "text": "220?",
+      "at": 0.3,
+      "end": 0.68,
+      "color": "#ff5a7a"
+     },
+     {
+      "text": "113!",
+      "at": 0.7,
+      "y": 300,
+      "size": 230
+     }
+    ]
+   },
+   "say": [
+    [
+     "scientist",
+     "अब दिमाग़ लगाओ!"
+    ],
+    [
+     "narrator",
+     "दो हॉर्न मतलब दो सौ बीस नहीं, सिर्फ़ एक सौ तेरह!"
+    ]
+   ]
+  },
+  {
+   "id": "sum",
+   "hi": "तो उनतालीस करोड़ हॉर्न, एक ही जगह बजे, तो एक सौ छियानवे डेसिबल!",
+   "cap": "Toh 39 crore horn | ek hi jagah baje, | toh 196 decibel!",
+   "pops": [
+    2.2
+   ],
+   "scene": {
+    "place": "stadium",
+    "props": [
+     {
+      "is": "truck",
+      "at": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "is": "auto",
+      "at": [
+       -2.8,
+       0,
+       1
+      ]
+     },
+     {
+      "is": "car",
+      "at": [
+       2.8,
+       0,
+       1
+      ]
+     },
+     {
+      "is": "waves",
+      "at": [
+       0,
+       1.6,
+       0
+      ],
+      "r": 12
+     }
+    ],
+    "cam": {
+     "shot": "orbit",
+     "d": 11,
+     "on": [
+      0,
+      1.8,
+      0
+     ]
+    },
+    "big": [
+     {
+      "text": "196 dB",
+      "at": 0.42,
+      "count": {
+       "to": 196,
+       "post": " dB"
+      },
+      "size": 230
+     }
+    ],
+    "shake": true
+   }
+  },
+  {
+   "id": "limit",
+   "hi": "लेकिन हवा में आवाज़ की लिमिट ही, लगभग एक सौ चौरानवे है!",
+   "cap": "Lekin hawa mein aawaaz ki limit hi | lagbhag 194 hai!",
+   "pops": [
+    1.4
+   ],
+   "scene": {
+    "place": "sky",
+    "props": [
+     {
+      "is": "sign",
+      "at": [
+       0,
+       -2,
+       0
+      ],
+      "text": "LIMIT 194",
+      "w": 5,
+      "hgt": 1.6,
+      "bg": "#c21f2c",
+      "move": "shake"
+     }
+    ],
+    "cam": {
+     "shot": "push",
+     "d": 10,
+     "on": [
+      0,
+      0.8,
+      0
+     ]
+    },
+    "big": [
+     {
+      "text": "196 > 194",
+      "at": 0.5,
+      "size": 190
+     }
+    ]
+   }
+  },
+  {
+   "id": "wave",
+   "hi": "उसके बाद आवाज़, आवाज़ नहीं रहती। झटका बन जाती है!",
+   "cap": "Uske baad aawaaz, | aawaaz nahi rehti. | Jhatka ban jaati hai!",
+   "pops": [
+    1.9
+   ],
+   "scene": {
+    "place": "town",
+    "time": "day",
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -1.2,
+       0,
+       0
+      ],
+      "do": "jump",
+      "to": [
+       -3,
+       2.6,
+       -6
+      ],
+      "when": 0.5
+     },
+     {
+      "as": "aunty",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "do": "jump",
+      "to": [
+       0,
+       4,
+       -8
+      ],
+      "when": 0.5
+     },
+     {
+      "as": "driver",
+      "at": [
+       1.2,
+       0,
+       0
+      ],
+      "do": "jump",
+      "to": [
+       3,
+       3.2,
+       -6
+      ],
+      "when": 0.5
+     }
+    ],
+    "props": [
+     {
+      "is": "waves",
+      "at": [
+       0,
+       1,
+       3
+      ],
+      "r": 9,
+      "color": "0xff5a2a"
+     }
+    ],
+    "cam": {
+     "shot": "low",
+     "d": 9,
+     "on": [
+      0,
+      2,
+      -1
+     ]
+    },
+    "big": [
+     {
+      "text": "SHOCK WAVE!",
+      "at": 0.55,
+      "size": 175,
+      "color": "#ff5a2a"
+     }
+    ],
+    "shake": true
+   }
+  },
+  {
+   "id": "quiet",
+   "hi": "और उसके बाद?",
+   "cap": "Aur uske baad?",
+   "pops": [],
+   "mute": true,
+   "after": 1.0,
+   "scene": {
+    "place": "town",
+    "time": "dusk",
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0,
+       0,
+       1
+      ],
+      "do": "stand"
+     }
+    ],
+    "cam": {
+     "shot": "close",
+     "d": 3.8,
+     "on": [
+      0,
+      1.5,
+      0.8
+     ]
+    },
+    "big": [
+     {
+      "text": ". . .",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "signal",
+   "hi": "सिग्नल फिर भी लाल है!",
+   "cap": "Signal phir bhi | laal hai!",
+   "pops": [
+    0.7
+   ],
+   "after": 0.2,
+   "scene": {
+    "place": "town",
+    "time": "day",
+    "props": [
+     {
+      "is": "signal",
+      "at": [
+       1.3,
+       0,
+       -1
+      ],
+      "on": "red"
+     },
+     {
+      "is": "auto",
+      "at": [
+       -1.2,
+       0,
+       -1.5
+      ]
+     },
+     {
+      "is": "car",
+      "at": [
+       -1.2,
+       0,
+       -5
+      ],
+      "color": "0xffc31f"
+     }
+    ],
+    "cam": {
+     "shot": "push",
+     "d": 10,
+     "on": [
+      0.2,
+      2.4,
+      0
+     ]
+    },
+    "big": [
+     {
+      "text": "LAAL!",
+      "at": 0.35,
+      "size": 230,
+      "color": "#ff3b3b"
+     }
+    ]
+   }
+  },
+  {
+   "id": "back",
+   "hi": "और पीछे वाले अंकल, अभी भी हॉर्न बजा रहे हैं।",
+   "cap": "Aur peeche waale uncle, | abhi bhi horn baja rahe hain",
+   "pops": [
+    0.9
+   ],
+   "scene": {
+    "place": "town",
+    "time": "day",
+    "props": [
+     {
+      "is": "car",
+      "at": [
+       0,
+       0,
+       -1
+      ],
+      "color": "0xe8467c",
+      "move": "shake"
+     },
+     {
+      "is": "waves",
+      "at": [
+       0,
+       1,
+       0.8
+      ],
+      "r": 3
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -1.8,
+       0,
+       0.6
+      ],
+      "do": "bhangra",
+      "angry": true,
+      "say": "PEEP|PEEP PEEP!",
+      "sayAt": 0.3
+     }
+    ],
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      -0.4,
+      1.4,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "id": "end",
+   "hi": "अब सच बताओ। ग्रीन होने के कितने सेकंड पहले, आप हॉर्न बजाते हो?",
+   "cap": "Ab sach batao. | Green hone ke | kitne second pehle | aap horn bajaate ho?",
+   "pops": [
+    0.3
+   ],
+   "scene": {
+    "place": "town",
+    "time": "night",
+    "props": [
+     {
+      "is": "signal",
+      "at": [
+       1.4,
+       0,
+       -1.5
+      ],
+      "on": "yellow"
+     },
+     {
+      "is": "auto",
+      "at": [
+       -1,
+       0,
+       -0.5
+      ],
+      "face": 10
+     }
+    ],
+    "cam": {
+     "shot": "orbit",
+     "d": 10,
+     "on": [
+      0.2,
+      2,
+      -0.4
+     ]
+    },
+    "big": [
+     {
+      "text": "SACH BATAO!",
+      "at": 0.1,
+      "size": 165
+     },
+     {
+      "text": "? SECOND",
+      "at": 0.5
+     }
+    ]
+   }
+  }
+ ]
+}

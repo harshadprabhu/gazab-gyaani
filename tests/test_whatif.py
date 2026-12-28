@@ -25,5 +25,29 @@ class WhatIf(unittest.TestCase):
             self.assertFalse(P.due(r, datetime.datetime(2026, 12, 28, 20))); self.assertTrue(P.due(r, datetime.datetime(2026, 12, 29, 1, 30)))
 
 
+
+
+class Scripts(unittest.TestCase):
+    """Every what-if script must be complete, so a bad one is found before the daily job takes it."""
+    def test_all(self):
+        import glob, re
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        stage = open(root + "/video/engine3d/stage.js").read(); voice = open(root + "/video/engine/voice_fun.py").read()
+        props = set(re.findall(r"(?:^  |, |; )(\w+)(?:\(p?\) \{|: p? ?\(?\)? ?=>)", stage[stage.index("const PROPS"):stage.index("// ---------- places")], re.M)); titles = set()
+        for f in sorted(glob.glob(root + "/video/whatif/*/script.json")):
+            s = json.load(open(f))
+            with self.subTest(f):
+                self.assertEqual(s.get("kind"), "whatif"); self.assertIsInstance(s.get("approved"), bool)
+                self.assertLessEqual(len(s["post"]["title"]), 100); self.assertNotIn(s["title"], titles); titles.add(s["title"])
+                for l in s["lines"]:
+                    self.assertTrue(l["hi"] and l["cap"])
+                    self.assertNotRegex(l["hi"], r"[0-9A-Za-z]")
+                    for who, *_ in l.get("say", []): self.assertIn(f'"{who}": (', voice)
+                    if os.path.exists(os.path.dirname(f) + "/scene.js"): continue
+                    c = l["scene"]; self.assertIn(f"\n  {c['place']}(s", stage)
+                    for p in c.get("props", []): self.assertIn(p["is"], props)
+                    for a in c.get("cast", []): self.assertRegex(stage, r"\b%s: \{ kurta" % a["as"])
+
+
 if __name__ == "__main__":
     unittest.main()

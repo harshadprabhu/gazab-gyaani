@@ -1,0 +1,83 @@
+# Expressive voices for the "what if" comedies: a storyteller plus a different voice for each character.
+# Chatterbox Multilingual v3 (MIT licence, runs without a graphics card). Each voice starts from a short clip:
+# made here with Supertonic, or a real person's own clip in VOICE_DIR/<name>.wav (never kept in this public repo).
+# Every line is heard back with speech recognition; a badly spoken one is said again, and the best try is kept.
+# usage: voice_fun.py SUPERTONIC_DIR CHATTERBOX_DIR WHISPER_DIR script.json out.wav [part parts]
+import difflib, json, os, re, sys, tempfile, unicodedata
+import numpy as np, soundfile as sf, librosa, torch
+ST, CB, WH, SJ, OUT = sys.argv[1:6]; PART, PARTS = (int(sys.argv[6]), int(sys.argv[7])) if len(sys.argv) > 7 else (0, 1)
+S = json.load(open(SJ)); SR = 24000; V = S.get("voice", {}); GAP = float(V.get("gap_ms", 240)) / 1000
+# who: (Supertonic speaker, how expressive, pitch change in semitones)
+WHO = {"narrator": (7, .75, 0), "driver": (8, .9, 0), "uncle": (6, .9, 0), "mummy": (1, .95, 0), "aunty": (3, .9, 0), "boy": (5, .85, 1.5), "kid": (3, .9, 3.5), "dada": (9, .8, -1), "fufaji": (6, 1.0, -1.5), "scientist": (7, .8, 1), "girl": (4, .85, 1)}
+PROMPT = {"m": "अरे वाह! ये तो कमाल हो गया! सुनो सुनो, आज मैं तुम्हें एक मज़ेदार बात बताता हूँ। क्या तुमने कभी सोचा है, ऐसा भी हो सकता है?", "f": "अरे वाह! ये तो कमाल हो गया! सुनो सुनो, आज मैं तुम्हें एक मज़ेदार बात बताती हूँ। क्या तुमने कभी सोचा है, ऐसा भी हो सकता है?"}
+
+
+def parts(line):  # "say": [["mummy", "धनिया लाए?"], ...] or just "hi" for the storyteller
+    return [(p + [None])[:3] for p in line["say"]] if line.get("say") else [["narrator", line["hi"], line.get("feel")]]
+
+
+def plain(s):
+    s = "".join(c for c in unicodedata.normalize("NFD", s) if c != "\u093c")
+    return re.sub(r"[^\u0900-\u0963\u0966-\u096fa-z0-9]", "", s.lower().replace("ँ", "ं"))
+
+
+def tidy(x):  # trim the silence, shorten long pauses, same loudness for every voice
+    x = np.asarray(x, np.float32); e = librosa.feature.rms(y=x, frame_length=960, hop_length=240)[0]; v = np.where(e > e.max() * .035)[0]
+    x = x[max(0, v[0] - 3) * 240:(v[-1] + 9) * 240]; keep = []; run = 0
+    for i in range(0, len(x), 240):
+        q = x[i:i + 240]; run = run + 1 if np.sqrt(np.mean(q ** 2)) < e.max() * .02 else 0
+        if run < 24: keep.append(q)
+    x = np.concatenate(keep); x = x * (.11 / (np.sqrt(np.mean(x ** 2)) + 1e-6)); x = np.tanh(x * 1.1) / 1.1
+    f = int(.012 * SR); x[:f] *= np.linspace(0, 1, f); x[-f * 3:] *= np.linspace(1, 0, f * 3); return x
+
+
+def main():
+    torch.set_num_threads(max(1, (os.cpu_count() or 4) // PARTS)); load = torch.load; torch.load = lambda *a, **k: load(*a, **{**k, "map_location": "cpu"})
+    import sherpa_onnx
+    from faster_whisper import WhisperModel
+    from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+    m = ChatterboxMultilingualTTS.from_local(CB, torch.device("cpu")); ear = WhisperModel(WH, device="cpu", compute_type="int8", cpu_threads=2); st = ST.rstrip("/") + "/"; tmp = tempfile.mkdtemp()
+    tts = sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(supertonic=sherpa_onnx.OfflineTtsSupertonicModelConfig(duration_predictor=st + "duration_predictor.int8.onnx", text_encoder=st + "text_encoder.int8.onnx", vector_estimator=st + "vector_estimator.int8.onnx", vocoder=st + "vocoder.int8.onnx", tts_json=st + "tts.json", unicode_indexer=st + "unicode_indexer.bin", voice_style=st + "voice.bin"), num_threads=2)))
+
+    def simple(text, sid, speed=1.05):
+        g = sherpa_onnx.GenerationConfig(); g.sid = sid; g.num_steps = 16; g.speed = speed; g.extra["lang"] = "hi"; a = tts.generate(text, g)
+        return librosa.resample(np.array(a.samples, np.float32), orig_sr=a.sample_rate, target_sr=SR)
+
+    def clip(who):
+        own = os.path.join(os.environ.get("VOICE_DIR", "/nonexistent"), who + ".wav")
+        if os.path.exists(own): return own
+        p = f"{tmp}/{who}.wav"
+        if not os.path.exists(p): sid = WHO[who][0]; sf.write(p, simple(PROMPT["f" if sid < 5 else "m"], sid), SR)
+        return p
+
+    def score(x, text):
+        s, _ = ear.transcribe(librosa.resample(x, orig_sr=SR, target_sr=16000), language="hi", beam_size=2, condition_on_previous_text=False)
+        return difflib.SequenceMatcher(None, plain(text), plain(" ".join(a.text for a in s))).ratio()
+    todo = [(i, j, p) for i, l in enumerate(S["lines"]) for j, p in enumerate(parts(l))]
+    for i, j, (who, text, feel) in todo[PART::PARTS]:
+        sid, ex, semis = WHO[who]; best = (-1, None); ex = feel or ex
+        for k in range(3):
+            torch.manual_seed(100 * i + 10 * j + k)
+            x = tidy(m.generate(text, language_id="hi", audio_prompt_path=clip(who), exaggeration=max(.5, ex - .15 * k), cfg_weight=.4, temperature=.75)[0].numpy()); sec = len(x) / SR
+            q = score(x, text) - max(0, sec - len(text) * .115 - .8) * .3
+            if q > best[0]: best = (q, x)
+            if q > .8: break
+        if best[0] < .5: best = (best[0], tidy(simple(text, sid, 1.1)))  # still unclear: the plain voice says it
+        x = best[1]
+        if semis: x = librosa.effects.pitch_shift(x, sr=SR, n_steps=semis)
+        np.save(f"{OUT}.{i}.{j}.npy", x); print(f"line {i + 1}.{j + 1} {who} {len(x) / SR:.1f}s clear {best[0]:.2f} tries {k + 1}", flush=True)
+
+
+def join():
+    out, B, t = [], [], 0.; n = len(S["lines"])
+    for i, l in enumerate(S["lines"]):
+        a = t; P = parts(l)
+        for j in range(len(P)):
+            x = np.load(f"{OUT}.{i}.{j}.npy"); out.append(x); t += len(x) / SR
+            if j < len(P) - 1: z = np.zeros(int(.1 * SR), np.float32); out.append(z); t += len(z) / SR
+        B.append([t0 := round(a, 3), round(t, 3)]); z = np.zeros(int(SR * ((GAP if i < n - 1 else .6) + float(l.get("after", 0)))), np.float32); out.append(z); t += len(z) / SR
+    sf.write(OUT, np.concatenate(out), SR); json.dump(B, open(OUT + ".bounds.json", "w")); print("voice seconds", round(t, 2), "lines", n)
+
+
+if __name__ == "__main__":
+    join() if PART < 0 else main()

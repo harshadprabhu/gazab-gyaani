@@ -1,0 +1,769 @@
+{
+ "kind": "whatif",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 2
+ },
+ "title": "Zindagi Bhar Ke 'Bas 5 Minute' Jodo Toh Kitna? ⏰😂",
+ "approved": false,
+ "sources": [],
+ "post": {
+  "title": "Zindagi Bhar Ke 'Bas 5 Minute' Jodo Toh Kitna? ⏰😂 #shorts",
+  "description": "\"Bas 5 minute\" bolne waale dost ko bhejo 😂⏰\n\nHisaab: din mein 4 baar × aadha ghanta (asli 5 minute) = roz 2 ghante. 60 saal mein = 5 poore saal.\nDin mein 4 baar aur aadha ghanta humara andaza hai.\n\nAapka '5 minute' asal mein kitne minute ka hota hai? Sach likho 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#5Minute",
+   "#Mummy",
+   "#Relatable",
+   "#Maths",
+   "#Funny",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Zindagi Bhar Ke 'Bas 5 Minute' Jodo Toh Kitna? ⏰😂 #shorts",
+  "description": "\"Bas 5 minute\" bolne waale dost ko bhejo 😂⏰\n\nHisaab: din mein 4 baar × aadha ghanta (asli 5 minute) = roz 2 ghante. 60 saal mein = 5 poore saal.\nDin mein 4 baar aur aadha ghanta humara andaza hai.\n\nAapka '5 minute' asal mein kitne minute ka hota hai? Sach likho 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#5Minute",
+   "#Mummy",
+   "#Relatable",
+   "#Maths",
+   "#Funny",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "ज़िंदगी भर के सारे, बस पाँच मिनट, जोड़ दो, तो कितना टाइम बनेगा?",
+   "cap": "Zindagi bhar ke saare | 'bas 5 minute' jod do, | toh kitna time banega?",
+   "pops": [
+    0.1,
+    0.9
+   ],
+   "scene": {
+    "place": "space",
+    "road": false,
+    "props": [
+     {
+      "is": "clock",
+      "at": [
+       -2,
+       2.6,
+       -1
+      ],
+      "speed": 9
+     },
+     {
+      "is": "clock",
+      "at": [
+       2,
+       3.6,
+       -3
+      ],
+      "speed": 6
+     },
+     {
+      "is": "clock",
+      "at": [
+       1.2,
+       0.6,
+       -2
+      ],
+      "speed": 12
+     },
+     {
+      "is": "clock",
+      "at": [
+       -1.6,
+       0.2,
+       -5
+      ],
+      "speed": 8
+     }
+    ],
+    "cam": {
+     "shot": "orbit",
+     "d": 9,
+     "on": [
+      0,
+      2,
+      -1
+     ]
+    },
+    "big": [
+     {
+      "text": "BAS",
+      "at": 0.05
+     },
+     {
+      "text": "5 MINUTE",
+      "at": 0.25,
+      "size": 190
+     }
+    ]
+   }
+  },
+  {
+   "id": "mum",
+   "hi": "सुबह मम्मी उठाती है। उठ जा, देर हो रही है! बस पाँच मिनट, मम्मी!",
+   "cap": "Subah Mummy uthaati hai. | Uth jaa, der ho rahi hai! | Bas 5 minute, Mummy!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "props": [
+     {
+      "is": "bed",
+      "at": [
+       -0.9,
+       0,
+       -0.4
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       1.9,
+       0,
+       0.4
+      ],
+      "do": "point",
+      "face": -60,
+      "angry": true,
+      "say": "Uth jaa!",
+      "sayEnd": 0.5
+     },
+     {
+      "as": "kid",
+      "at": [
+       -0.9,
+       0.66,
+       0.35
+      ],
+      "do": "sleep",
+      "size": 1.35,
+      "say": "Bas 5 minute",
+      "sayAt": 0.55
+     }
+    ],
+    "cam": {
+     "shot": "push",
+     "d": 7.5,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    }
+   },
+   "say": [
+    [
+     "narrator",
+     "सुबह मम्मी उठाती है।"
+    ],
+    [
+     "mummy",
+     "उठ जा, देर हो रही है!"
+    ],
+    [
+     "kid",
+     "बस पाँच मिनट, मम्मी!"
+    ]
+   ]
+  },
+  {
+   "id": "friend",
+   "hi": "दोस्त को फ़ोन करो। बस पाँच मिनट में पहुँच रहा हूँ!",
+   "cap": "Dost ko phone karo. | 'Bas 5 minute mein | pahunch raha hoon!'",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "wall": "0x8ac6d1",
+    "props": [
+     {
+      "is": "sofa",
+      "at": [
+       0,
+       0,
+       -0.7
+      ]
+     },
+     {
+      "is": "phone",
+      "at": [
+       2.1,
+       1.7,
+       0.4
+      ],
+      "face": -20,
+      "text": "DOST",
+      "size": 0.7,
+      "move": "shake"
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0,
+       0.05,
+       -0.15
+      ],
+      "do": "sulk",
+      "say": "Raaste mein|hoon bhai!",
+      "sayAt": 0.35
+     }
+    ],
+    "cam": {
+     "shot": "push",
+     "d": 6.5,
+     "on": [
+      0.5,
+      1.4,
+      0
+     ]
+    }
+   },
+   "say": [
+    [
+     "narrator",
+     "दोस्त को फ़ोन करो।"
+    ],
+    [
+     "uncle",
+     "बस पाँच मिनट में पहुँच रहा हूँ!"
+    ]
+   ]
+  },
+  {
+   "id": "bath",
+   "hi": "जो कि अभी नहाने भी नहीं गया।",
+   "cap": "Jo ki abhi | nahaane bhi nahi gaya",
+   "pops": [
+    0.7
+   ],
+   "after": 0.2,
+   "scene": {
+    "place": "room",
+    "wall": "0x8ac6d1",
+    "props": [
+     {
+      "is": "sofa",
+      "at": [
+       0,
+       0,
+       -0.7
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0,
+       0.05,
+       -0.15
+      ],
+      "do": "sulk",
+      "then": {
+       "at": 0.5,
+       "do": "bhangra"
+      }
+     }
+    ],
+    "cam": {
+     "shot": "close",
+     "d": 3.8,
+     "on": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    "big": [
+     {
+      "text": "JHOOTH!",
+      "at": 0.4,
+      "size": 210,
+      "color": "#ff5a7a"
+     }
+    ]
+   }
+  },
+  {
+   "id": "real",
+   "hi": "असली हिसाब ये है। इंडिया का पाँच मिनट, यानी आधा घंटा।",
+   "cap": "Asli hisaab ye hai. | India ka 5 minute, | yaani aadha ghanta",
+   "pops": [
+    1.0,
+    1.9
+   ],
+   "scene": {
+    "place": "town",
+    "time": "day",
+    "props": [
+     {
+      "is": "clock",
+      "at": [
+       0,
+       2.7,
+       -3
+      ],
+      "speed": 14,
+      "size": 1.1
+     }
+    ],
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       0,
+       0,
+       1.4
+      ],
+      "do": "point"
+     }
+    ],
+    "cam": {
+     "shot": "front",
+     "d": 8,
+     "on": [
+      0,
+      1.9,
+      0
+     ]
+    },
+    "big": [
+     {
+      "text": "5 MIN",
+      "at": 0.35
+     },
+     {
+      "text": "= 30 MIN",
+      "at": 0.6
+     }
+    ],
+    "notes": [
+     "Humara andaza (aapka shayad isse bhi lamba!)"
+    ]
+   }
+  },
+  {
+   "id": "day",
+   "hi": "दिन में चार बार बोला, तो रोज़ के दो घंटे गए।",
+   "cap": "Din mein 4 baar bola, | toh roz ke 2 ghante gaye",
+   "pops": [
+    1.2
+   ],
+   "scene": {
+    "place": "room",
+    "wall": "0xe07a9a",
+    "props": [
+     {
+      "is": "clock",
+      "at": [
+       -1.8,
+       2.3,
+       -1.5
+      ],
+      "size": 0.45,
+      "move": "grow",
+      "when": 0.0,
+      "speed": 8
+     },
+     {
+      "is": "clock",
+      "at": [
+       -0.6000000000000001,
+       2.3,
+       -1.5
+      ],
+      "size": 0.45,
+      "move": "grow",
+      "when": 0.12,
+      "speed": 8
+     },
+     {
+      "is": "clock",
+      "at": [
+       0.5999999999999999,
+       2.3,
+       -1.5
+      ],
+      "size": 0.45,
+      "move": "grow",
+      "when": 0.24,
+      "speed": 8
+     },
+     {
+      "is": "clock",
+      "at": [
+       1.7999999999999996,
+       2.3,
+       -1.5
+      ],
+      "size": 0.45,
+      "move": "grow",
+      "when": 0.36,
+      "speed": 8
+     }
+    ],
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       0,
+       0,
+       1
+      ],
+      "do": "shock"
+     }
+    ],
+    "cam": {
+     "shot": "front",
+     "d": 7,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "big": [
+     {
+      "text": "4 × 30 MIN",
+      "at": 0.15,
+      "size": 140
+     },
+     {
+      "text": "= 2 GHANTE",
+      "at": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "life",
+   "hi": "और साठ साल में? पूरे पाँच साल!",
+   "cap": "Aur 60 saal mein? | Poore 5 saal!",
+   "pops": [
+    1.2
+   ],
+   "after": 0.35,
+   "scene": {
+    "place": "space",
+    "road": false,
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       -1.6,
+       0,
+       0
+      ],
+      "do": "jump"
+     },
+     {
+      "as": "dada",
+      "at": [
+       1.4,
+       0,
+       0
+      ],
+      "do": "shock"
+     }
+    ],
+    "helmets": false,
+    "props": [
+     {
+      "is": "clock",
+      "at": [
+       0,
+       2.6,
+       -3
+      ],
+      "speed": 30,
+      "size": 1.2
+     }
+    ],
+    "cam": {
+     "shot": "pull",
+     "d": 9
+    },
+    "big": [
+     {
+      "text": "5 SAAL!",
+      "at": 0.55,
+      "size": 240
+     }
+    ],
+    "confetti": true
+   }
+  },
+  {
+   "id": "twist",
+   "hi": "यानी बस पाँच मिनट, असल में बस पाँच साल है!",
+   "cap": "Yaani 'bas 5 minute', | asal mein | 'bas 5 SAAL' hai!",
+   "pops": [
+    1.3
+   ],
+   "scene": {
+    "place": "town",
+    "time": "dusk",
+    "crowd": {
+     "n": 8,
+     "do": "bhangra",
+     "z": -1
+    },
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       0,
+       0,
+       1.6
+      ],
+      "do": "bhangra"
+     }
+    ],
+    "cam": {
+     "shot": "low",
+     "d": 8
+    },
+    "big": [
+     {
+      "text": "5 MINUTE",
+      "at": 0.05,
+      "end": 0.5
+     },
+     {
+      "text": "5 SAAL",
+      "at": 0.55,
+      "y": 300,
+      "size": 230,
+      "color": "#ff5a7a"
+     }
+    ],
+    "confetti": true
+   }
+  },
+  {
+   "id": "india",
+   "hi": "अब सोचो। एक सौ चालीस करोड़ लोग, दिन में एक बार, सिर्फ़ पाँच मिनट लेट हो जाएँ।",
+   "cap": "Ab socho. 140 crore log, | din mein ek baar, | sirf 5 minute late ho jaayein",
+   "pops": [
+    1.0
+   ],
+   "scene": {
+    "place": "field",
+    "crowd": {
+     "n": 36,
+     "do": "clap",
+     "z": 0,
+     "wide": 6
+    },
+    "cam": {
+     "shot": "pull",
+     "d": 17,
+     "on": [
+      0,
+      1.4,
+      -3
+     ]
+    },
+    "big": [
+     {
+      "text": "140 CRORE",
+      "at": 0.25,
+      "size": 170
+     },
+     {
+      "text": "× 5 MINUTE",
+      "at": 0.6,
+      "size": 130
+     }
+    ]
+   }
+  },
+  {
+   "id": "cal",
+   "hi": "तो एक ही दिन में, तेरह हज़ार साल बर्बाद!",
+   "cap": "Toh ek hi din mein, | 13 hazaar saal barbaad!",
+   "pops": [
+    1.0
+   ],
+   "scene": {
+    "place": "stadium",
+    "props": [
+     {
+      "is": "clock",
+      "at": [
+       0.6,
+       2.7,
+       -4
+      ],
+      "speed": 40,
+      "size": 1.5
+     }
+    ],
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       0,
+       0,
+       1.6
+      ],
+      "do": "shock"
+     }
+    ],
+    "cam": {
+     "shot": "orbit",
+     "d": 9,
+     "on": [
+      0,
+      2.4,
+      -1
+     ]
+    },
+    "big": [
+     {
+      "text": "13,300 SAAL",
+      "at": 0.35,
+      "count": {
+       "to": 13300,
+       "post": " SAAL"
+      },
+      "size": 190
+     }
+    ],
+    "shake": true
+   }
+  },
+  {
+   "id": "wait",
+   "hi": "इतना टाइम पहले तो, आख़िरी हिम युग चल रहा था!",
+   "cap": "Itna time pehle toh, | aakhri him yug chal raha tha!",
+   "pops": [],
+   "scene": {
+    "place": "field",
+    "props": [
+     {
+      "is": "minar",
+      "at": [
+       -3.4,
+       0,
+       -9
+      ]
+     },
+     {
+      "is": "tower",
+      "at": [
+       3.4,
+       0,
+       -12
+      ],
+      "h": 13,
+      "move": "grow",
+      "when": 0.35
+     },
+     {
+      "is": "cow",
+      "at": [
+       1.6,
+       0,
+       0.4
+      ],
+      "face": -50
+     }
+    ],
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       -0.7,
+       0,
+       1.2
+      ],
+      "do": "point"
+     }
+    ],
+    "cam": {
+     "shot": "pull",
+     "d": 11,
+     "on": [
+      0,
+      2.2,
+      -2
+     ]
+    }
+   }
+  },
+  {
+   "id": "end",
+   "hi": "अब सच बताओ। आपका पाँच मिनट, असल में कितने मिनट का होता है?",
+   "cap": "Ab sach batao. | Aapka 5 minute, | asal mein kitne minute ka?",
+   "pops": [
+    0.3
+   ],
+   "scene": {
+    "place": "room",
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -1.1,
+       0,
+       0.8
+      ],
+      "do": "sulk",
+      "angry": true,
+      "face": 25
+     },
+     {
+      "as": "boy",
+      "at": [
+       1.1,
+       0,
+       0.8
+      ],
+      "do": "stand",
+      "face": -25,
+      "say": "Bas...|5 minute",
+      "sayAt": 0.5
+     }
+    ],
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      0,
+      1.5,
+      0.4
+     ]
+    },
+    "big": [
+     {
+      "text": "SACH BATAO!",
+      "at": 0.1,
+      "size": 165
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "अब सच बताओ। आपका पाँच मिनट, असल में कितने मिनट का होता है?"
+    ]
+   ]
+  }
+ ]
+}

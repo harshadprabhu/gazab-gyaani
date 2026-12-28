@@ -16,6 +16,17 @@ def brass(f, d):
     y = sum(np.sin(k * ph) / k ** (1.15 + .5 * np.exp(-x / .05)) for k in range(1, 11)); return y * np.minimum(1, x / .018) * np.minimum(1, (d - x) / .05)
 sc = {'S': 293.66, 'r': 329.63, 'g': 349.23, 'G': 369.99, 'm': 392., 'P': 440., 'd': 493.88, 'n': 523.25, 'N': 587.33}
 tune = [("P", 1), ("P", .5), ("d", .5), ("n", 1), ("d", 1), ("P", .5), ("m", .5), ("G", 1), ("m", .5), ("P", .5), ("r", 1), ("G", .5), ("G", .5), ("m", .5), ("G", .5), ("r", 1), ("S", 1), ("P", .5), ("P", .5), ("N", 1), ("d", .5), ("P", .5), ("m", 1), ("G", .5), ("r", .5), ("S", 1)]
+M = S.get("music", {}); K = int(M.get("tune", 0)); KEY = 2 ** ([0, 3, -2, 5, 1][K % 5] / 12)
+if K:  # comedy tunes: written here, picked by script.json "music": {"tune": 1..4}
+    tune = [None,
+        [("S", .5), ("m", .5), ("P", 1), ("m", .5), ("P", .5), ("d", 1), ("P", .5), ("m", .5), ("G", .5), ("m", .5), ("r", 2), ("S", .5), ("r", .5), ("G", 1), ("m", .5), ("G", .5), ("r", 1), ("S", .5), ("S", .5), ("P", .5), ("P", .5), ("S", 2)],
+        [("P", .5), ("P", .5), ("m", .5), ("P", .5), ("n", 1), ("P", 1), ("m", .5), ("g", .5), ("m", .5), ("P", .5), ("g", 1), ("S", 1), ("g", .5), ("m", .5), ("P", 1), ("n", .5), ("P", .5), ("m", 1), ("g", .5), ("r", .5), ("S", 1), ("S", 2)],
+        [("N", .5), ("d", .5), ("P", .5), ("d", .5), ("P", 1), ("G", 1), ("P", .5), ("G", .5), ("r", .5), ("G", .5), ("S", 2), ("r", .5), ("G", .5), ("P", 1), ("d", .5), ("N", .5), ("d", 1), ("P", .5), ("G", .5), ("r", 1), ("S", 2)],
+        [("S", .5), ("S", .5), ("G", .5), ("P", .5), ("N", 1), ("P", 1), ("d", .5), ("P", .5), ("m", .5), ("G", .5), ("m", 2), ("r", .5), ("r", .5), ("m", .5), ("d", .5), ("P", 1), ("G", 1), ("m", .5), ("G", .5), ("r", .5), ("P", .5), ("S", 2)]][(K - 1) % 4 + 1]
+    def brass(f, d):  # plucked string or whistle instead of the wedding band
+        x = ax(d)
+        if K % 2: return sum(np.sin(2 * np.pi * f * k * x * (1 + .0004 * k * k)) / k * np.exp(-x * (3 + 1.6 * k)) for k in range(1, 9)) * 1.9 * np.minimum(1, x / .004)
+        v = 1 + .008 * np.sin(2 * np.pi * 5.5 * x) * np.minimum(1, x / .12); ph = 2 * np.pi * np.cumsum(2 * f * v) / SR; return (np.sin(ph) + .18 * np.sin(2 * ph)) * 1.3 * np.minimum(1, x / .03) * np.minimum(1, (d - x) / .05)
 t = 0; bar = 0
 while t < T:  # swung chaal: DHA . na na | na DHA . na
     for k, h in enumerate(["D", "t", "t", "D", "t", "D", "t", "t"]):
@@ -27,7 +38,7 @@ while t < T:  # swung chaal: DHA . na na | na DHA . na
     t += 4 * beat; bar += 1
 u = 0; i = 0
 while u < T:
-    n, d = tune[i % len(tune)]; i += 1; x = brass(sc[n], d * beat * .94); add(out, x, u, .13); add(out, brass(sc[n] / 2, d * beat * .94), u, .08); u += d * beat
+    n, d = tune[i % len(tune)]; i += 1; x = brass(sc[n] * KEY, d * beat * .94); add(out, x, u, .13); add(out, brass(sc[n] * KEY / 2, d * beat * .94), u, .08); u += d * beat
 fx = np.zeros(N)
 def whoosh(): x = ax(.42); n = rng.standard_normal(len(x)); return np.convolve(n, np.ones(14) / 14, 'same') * np.sin(np.pi * x / .42) ** 2
 def pop(): x = ax(.14); return np.sin(2 * np.pi * (260 + 520 * x / .14) * x) * np.exp(-x / .045)

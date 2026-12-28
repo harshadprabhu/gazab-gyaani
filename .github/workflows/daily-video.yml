@@ -64,15 +64,13 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libfribidi0 libraqm0 >/dev/null
           python -m pip install --quiet "sherpa-onnx==2.0.4" soundfile numpy pillow
-          if [ -f "${{ steps.pick.outputs.next }}/scene.js" ]; then
-            mkdir -p ~/node3d && cd ~/node3d && npm init -y >/dev/null && npm i --silent three@0.188.0 world-atlas@2 playwright && npx playwright install --with-deps chromium >/dev/null
-          fi
+          if [[ "${{ steps.pick.outputs.next }}" == video/whatif/* ]]; then bash video/engine3d/install.sh; fi
       - name: Cache voice model
         if: steps.pick.outputs.next != ''
         uses: actions/cache@v4
         with:
           path: ~/.cache/gg
-          key: supertonic3-int8-2026-05-11
+          key: voices-${{ startsWith(steps.pick.outputs.next, 'video/whatif/') && 'fun-v3' || 'supertonic3-int8-2026-05-11' }}
       - name: Make the video
         id: make
         if: steps.pick.outputs.next != ''
@@ -83,8 +81,8 @@ jobs:
           # A Short is made twice from the same fact and clips: Hindi (Instagram and Facebook) and
           # English (YouTube, so its automatic dubbing reaches about 20 languages). A long video is English only.
           export CLIPS_DIR="$PWD/clips"
-          if [ -f "${{ steps.pick.outputs.next }}/scene.js" ]; then   # 3D "what if": the same video goes to all three
-            NODE_MODULES="$HOME/node3d/node_modules" bash video/engine3d/make3d.sh "${{ steps.pick.outputs.next }}" out && cp -r out out_hi
+          if [[ "${{ steps.pick.outputs.next }}" == video/whatif/* ]]; then   # 3D "what if": the same video goes to all three
+            bash video/engine3d/make3d.sh "${{ steps.pick.outputs.next }}" out && cp -r out out_hi
           elif [ "${{ steps.pick.outputs.done }}" = "video/done_long" ]; then
             VOICE_LANG=en bash video/make.sh "${{ steps.pick.outputs.next }}" out
           else

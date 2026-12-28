@@ -1,0 +1,37 @@
+# How to write a "what if" video
+
+One video = one folder here with one `script.json`. No code is needed: GitHub makes the voices, the 3D animation,
+the music and the text on screen from it. Copy the newest folder and change it.
+
+`Daily video` takes the first folder (by name) with `"approved": true`, makes it and uploads it: up to 5 a day,
+at least 3 hours apart. `What-if video (3D)` makes one for checking and posts nothing.
+
+## The story (10 to 13 lines, 40 to 60 seconds)
+1. Hook in the first 2 seconds: an impossible question from everyday Indian life. Ordinary thing + absurd size.
+2. Simple sums, one number per line. Real numbers, with a link in `sources`; our own guesses say so in `notes`.
+3. "Pehli dikkat": it goes wrong. Then again, worse. The joke comes from real people: Mummy, Fufaji, auto driver.
+4. A twist: the thing everybody forgot.
+5. End on a new question that people can answer in the comments.
+
+Never: a copied script or idea (search YouTube first), jokes about religion, caste, politics, looks or real living people,
+and no numbers without a source or a sum. Two videos in a row should not use the same places or the same joke.
+
+## A line
+`id`, `hi` (what is said, in Hindi letters, numbers as words), `cap` (the same in Hinglish, pieces split by `|`),
+`pops` (seconds of the pop sounds), `after` (extra silence for a joke), `mute` (music stops), `scene`.
+For several voices use `say`: `[["narrator","भैया बोलेंगे।"],["driver","मीटर ख़राब है!"]]`.
+Voices: narrator, driver, uncle, mummy, aunty, boy, girl, kid, dada, fufaji, scientist.
+
+## A scene (`at`, `when`, `end`, `done` are parts of the line: 0 = start, 1 = end)
+- `place`: town, road, field, stadium, room, sea, sky, space, moon (`"mars": true` for Mars). `time`: day, dusk, night.
+- `cast`: `{"as": "mummy", "at": [x, z], "do": "sulk", "say": "Meter|kharaab hai", "angry": true, "face": 30}`
+  - as: uncle, aunty, mummy, boy, girl, kid, driver, dabbawala, sabziwala, fufaji, dada, dadi, chef, scientist, cop, batsman, sardar, drummer
+  - do: stand, walk, bhangra, clap, nagin, jump, point, shock, sulk, sleep, ride. `then`: `{"at": 0.5, "do": "bhangra"}`
+- `crowd`: `{"n": 12, "do": "bhangra", "z": -2, "wide": 4}`
+- `props`: `{"is": "auto", "at": [x, y, z], "to": [x, y, z], "size": 1, "move": "bob"}`
+  - is: auto, truck, car, cycle, train, tiffin, rocket, lift, tower, minar, roti, tawa, fire, cooker, belan, dhaniya, thela, ball, bat,
+    light, signal, clock, sign, phone, globe, moonball, mars, sun, iss, horse, cow, waves, coin, note, stack, sofa, chair, bed, boat, tent
+  - move: fall, grow, swell, bob, spin, roll, flip, shake
+- `cam`: `{"shot": "push", "d": 8, "on": [x, y, z]}`; shot: front, low, side, pull, push, orbit, top, close, up
+- `big`: big text, at most two: `{"text": "42 DIN", "at": 0.5}`. `notes`: small text. `confetti`, `shake`: true.
+- `music`: `{"tune": 1}` to 4.

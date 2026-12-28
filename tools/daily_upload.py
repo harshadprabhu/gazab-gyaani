@@ -16,7 +16,8 @@ PRIVACY = "private"  # do not change: going public is Harshad's call per video
 def cartoon(folder):
     """The 3D "what if" videos are plain cartoons. YouTube asks for its altered-content mark only on content
     that seems realistic (support.google.com/youtube/answer/14328491), so they don't carry it."""
-    return os.path.exists(os.path.join(folder, "scene.js"))
+    p = os.path.join(folder, "script.json")
+    return os.path.exists(p) and json.load(open(p)).get("kind") == "whatif"
 
 
 def token():

@@ -94,7 +94,7 @@ def yt_public(video_id, s, cap):
             "snippet": {"title": cap["youtube_title"], "description": cap["youtube_description"],
                         "tags": [t.lstrip("#") for t in p.get("hashtags", [])], "categoryId": "27",
                         "defaultLanguage": lang, "defaultAudioLanguage": lang},
-            "status": {"privacyStatus": "public", "embeddable": True, "publicStatsViewable": True, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": not os.path.exists(os.path.join(folder(name), "scene.js"))}}
+            "status": {"privacyStatus": "public", "embeddable": True, "publicStatsViewable": True, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": s.get("kind") != "whatif"}}
     rq = urllib.request.Request("https://www.googleapis.com/youtube/v3/videos?part=snippet,status",
                                 data=json.dumps(body).encode(), method="PUT",
                                 headers={"Authorization": f"Bearer {at}", "Content-Type": "application/json"})

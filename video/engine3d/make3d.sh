@@ -10,7 +10,16 @@ if [ ! -f "$MODEL/vocoder.int8.onnx" ]; then  # same voice model as video/make.s
 fi
 [ -d "$NM/three" ] || (mkdir -p "$(dirname "$NM")" && cd "$(dirname "$NM")" && npm init -y >/dev/null && npm i --silent three@0.188.0 world-atlas@2)
 W="$(mktemp -d)"; trap 'rm -rf "$W"' EXIT; S="$V/script.json"
-python3 "$G/engine/voice.py" "$MODEL" "$S" "$W/v.wav"
+if python3 -c "import json,sys;sys.exit(json.load(open(sys.argv[1])).get('voice',{}).get('engine')!='fun')" "$S"; then  # expressive voices, one per character
+  CB="$HOME/.cache/gg/chatterbox-v3"; WH="$HOME/.cache/gg/whisper-small"; H=https://huggingface.co; mkdir -p "$CB" "$WH"
+  get() { [ -s "$2" ] || { curl -sfL --retry 6 --retry-delay 20 --retry-all-errors -o "$2.part" "$H/$1" && mv "$2.part" "$2"; }; }
+  for f in ve.pt s3gen.pt grapheme_mtl_merged_expanded_v1.json conds.pt Cangjie5_TC.json; do get "ResembleAI/chatterbox/resolve/main/$f" "$CB/$f"; done
+  get ResembleAI/chatterbox/resolve/main/t3_mtl23ls_v3.safetensors "$CB/t3_mtl23ls_v2.safetensors"  # the library looks for the old file name
+  for f in config.json model.bin tokenizer.json vocabulary.txt; do get "Systran/faster-whisper-small/resolve/main/$f" "$WH/$f"; done
+  VP="${VOICE_PYTHON:-python3}"; pids=(); for i in 0 1; do "$VP" "$G/engine/voice_fun.py" "$MODEL" "$CB" "$WH" "$S" "$W/v.wav" $i 2 > "$W/voice$i" 2>&1 & pids+=($!); done
+  for p in "${pids[@]}"; do wait "$p" || { tail -n15 "$W"/voice?; exit 4; }; done; grep -h "^line" "$W"/voice? | sort -V
+  "$VP" "$G/engine/voice_fun.py" "$MODEL" "$CB" "$WH" "$S" "$W/v.wav" -1 0
+else python3 "$G/engine/voice.py" "$MODEL" "$S" "$W/v.wav"; fi
 T=$(python3 -c "import json,sys;print(round(json.load(open(sys.argv[1]))[-1][1]+.9,2))" "$W/v.wav.bounds.json"); NF=$(python3 -c "print(int($T*30))"); P=${PARTS:-4}
 for i in $(seq 0 $((P-1))); do node "$E/render.cjs" "$V" "$W/v.wav.bounds.json" "$T" "$NM" "$G/fonts" "$W/p$i.mp4" $((NF*i/P)) $((NF*(i+1)/P)) > "$W/log$i" 2>&1 & echo "file '$W/p$i.mp4'" >> "$W/list"; done; wait
 ffmpeg -y -loglevel error -f concat -safe 0 -i "$W/list" -c copy "$W/video.mp4" || { tail -n4 "$W"/log*; exit 4; }

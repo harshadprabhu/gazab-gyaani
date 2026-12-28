@@ -8,7 +8,7 @@ import datetime, glob, json, os, sys
 def next_folder(root="video/whatif"):
     for d in sorted(glob.glob(root + "/*/")):
         p = d + "script.json"
-        if os.path.exists(p) and os.path.exists(d + "scene.js") and json.load(open(p)).get("approved") is True:
+        if os.path.exists(p) and json.load(open(p)).get("approved") is True:
             return d.rstrip("/")
     return ""
 

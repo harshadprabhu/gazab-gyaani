@@ -22,6 +22,10 @@ function overlay(k, t, sc) {
     text(tx, W / 2, b.y || 330, b.size || 170, 'Anton', b.color || '#ffc21a', { s, a: clamp(p * 3) });
   }
   for (const b of sc.notes || []) if (tl >= (b.at || 0) && tl <= (b.end ?? 1e9)) text(b.text, W / 2, b.y || 1640, b.size || 34, 'Poppins', 'rgba(255,255,255,.92)', { a: clamp((tl - (b.at || 0)) * 5) });
+  for (const b of sc.bubbles || []) { // speech bubble over someone's head
+    if (tl < b.at || tl > b.end) continue; const v = b.where(), L2 = b.text.split('|').map(s => s.trim()), z = 46; c.save(); c.font = `${z}px PoppinsX`; const w = Math.max(...L2.map(s => c.measureText(s).width)) + 56, h = L2.length * 56 + 34, x = clamp((v.x + 1) / 2 * W, w / 2 + 24, W - w / 2 - 24), y = clamp((1 - v.y) / 2 * H - h / 2 - 34, 640, 1290), q = back((tl - b.at) / .22);
+    c.translate(x, y + h / 2); c.scale(q, q); c.translate(0, -h / 2); c.shadowColor = 'rgba(0,0,0,.4)'; c.shadowBlur = 16; c.fillStyle = '#fff'; c.beginPath(); c.roundRect(-w / 2, -h / 2, w, h, 30); c.fill(); c.shadowColor = 'transparent'; const tx = clamp((v.x + 1) / 2 * W - x, -w / 2 + 40, w / 2 - 40); c.beginPath(); c.moveTo(tx - 18, h / 2 - 2); c.lineTo(tx, h / 2 + 30); c.lineTo(tx + 18, h / 2 - 2); c.fill(); c.fillStyle = '#240a2e'; c.textAlign = 'center'; c.textBaseline = 'middle'; L2.forEach((s, i) => c.fillText(s, 0, -h / 2 + 46 + i * 56)); c.restore();
+  }
   // captions: pieces between | timed by their length
   const P = L.cap.split('|').map(s => s.trim()), n = P.reduce((a, s) => a + s.length + 3, 0), [a, b] = VB[k]; let u = a;
   for (const s of P) { const d = (s.length + 3) / n * (b - a); if (t >= u - .04 && (t < u + d - .04 || (s === P[P.length - 1] && t < b + .25))) text(s, W / 2, 1420, 76, 'PoppinsX', '#fff', { s: lerp(.8, 1, back((t - u + .04) / .16)) }); u += d; }
@@ -34,17 +38,20 @@ function pose(k, sc, t) { // one 3D picture: scene, then camera extras (hand-hel
   cam.rotateX(Math.sin(t * 1.7) * .004 + Math.sin(t * 3.1) * .002); cam.rotateZ(Math.sin(t * 1.3 + 1) * .009); if (sh) { cam.position.x += Math.sin(t * 71) * sh; cam.position.y += Math.sin(t * 57 + 1) * sh; }
   cam.updateProjectionMatrix(); R.render(sc.scene, cam);
 }
+function subscribe(t) { // small Subscribe button in the last seconds
+  const a = clamp((t - (D.total - 3.1)) * 4) * clamp((D.total - t) * 8); if (a <= 0) return; c.save(); c.globalAlpha = a; c.translate(540, 1740); const k = 1 + .05 * Math.sin(t * 9); c.scale(k, k); c.fillStyle = '#e8112d'; c.beginPath(); c.roundRect(-190, -48, 380, 96, 48); c.fill(); c.fillStyle = '#fff'; c.font = '46px PoppinsX'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('SUBSCRIBE', 0, 4); c.restore();
+}
 const built = {}; let mod;
-function get(k) { const id = S.lines[k].id; if (!built[id]) { for (const x in built) { built[x].scene.traverse(o => { o.geometry?.dispose(); }); delete built[x]; } built[id] = mod.scenes[id]({ dur: ST[k + 1] - ST[k], cam, voice: VB[k][0] - ST[k] }); } return built[id]; }
+function get(k) { const id = S.lines[k].id; if (!built[id]) { for (const x in built) { built[x].scene.traverse(o => { o.geometry?.dispose(); }); delete built[x]; } built[id] = (mod.scenes ? x => mod.scenes[id](x) : x => mod.makeScene(S.lines[k], x))({ dur: ST[k + 1] - ST[k], cam, voice: VB[k][0] - ST[k] }); } return built[id]; }
 window.renderAt = (t, quality = .93) => {
   let k = 0; while (k < S.lines.length - 1 && t >= ST[k + 1]) k++; const sc = get(k), tl = t - ST[k], dur = ST[k + 1] - ST[k];
   // motion blur: the frame is the average of D.sub moments inside half a frame's time
   for (let i = 0; i < D.sub; i++) { pose(k, sc, Math.min(t + i / D.sub * .5 / FPS, ST[k + 1] - .001)); c.globalAlpha = 1 / (i + 1); c.drawImage(gl, 0, 0, W, H); }
-  c.globalAlpha = 1; bloom(); overlay(k, t, sc); if (mod.after) mod.after(c, t, D.total);
+  c.globalAlpha = 1; bloom(); overlay(k, t, sc); subscribe(t);
   return out.toDataURL('image/jpeg', quality);
 };
 window.renderFrame = i => window.renderAt(i / FPS);
 (async () => {
   for (const [n, f] of [['Anton', 'Anton.ttf'], ['PoppinsX', 'Poppins-ExtraBold.ttf'], ['Poppins', 'Poppins-SemiBold.ttf']]) { const x = new FontFace(n, `url(/fonts/${f})`); await x.load(); document.fonts.add(x); }
-  await loadLand('/npm/world-atlas/land-110m.json'); mod = await import('/video/scene.js'); window.READY = true;
+  await loadLand('/npm/world-atlas/land-110m.json'); mod = await import(D.custom ? '/video/scene.js' : '/engine/stage.js'); window.READY = true;
 })().catch(e => { window.FAILED = String(e.stack || e); });
