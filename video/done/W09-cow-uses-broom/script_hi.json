@@ -1,0 +1,580 @@
+{
+ "kind": "whatif",
+ "style": "true",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 1
+ },
+ "title": "Is Gaay Ne Scientists Ko Galat Saabit Kar Diya! 🐄🧹",
+ "approved": true,
+ "sources": [
+  {
+   "name": "Current Biology 2026: Flexible use of a multi-purpose tool by a cow (via Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Veronika_(cow)"
+  },
+  {
+   "name": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smart-news/a-cow-named-veronika-can-scratch-her-back-with-a-broom-watch-the-video-that-scientists-are-calling-the-first-documented-evidence-of-cattle-using-tools-180988033/"
+  }
+ ],
+ "post": {
+  "title": "Is Gaay Ne Scientists Ko Galat Saabit Kar Diya! 🐄🧹 #shorts",
+  "description": "Veronika, Austria ki ek paaltu gaay, jhaadu utha kar khud ko khujaati hai. Aur jhaadu ke dono taraf ka alag istemaal karti hai! 🐄🧹\n\nScientists ke hisaab se kisi gaay ke auzaar istemaal karne ka ye pehla darj kiya hua maamla hai.\nSource: Osuna-Mascaró aur Auersperg, Current Biology, January 2026.\n\nAapke ghar mein sabse hoshiyaar kaun hai: aap ya aapka pet? 👇",
+  "hashtags": [
+   "#Facts",
+   "#Cow",
+   "#Animals",
+   "#Science",
+   "#NewDiscovery",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Is Gaay Ne Scientists Ko Galat Saabit Kar Diya! 🐄🧹 #shorts",
+  "description": "Veronika, Austria ki ek paaltu gaay, jhaadu utha kar khud ko khujaati hai. Aur jhaadu ke dono taraf ka alag istemaal karti hai! 🐄🧹\n\nScientists ke hisaab se kisi gaay ke auzaar istemaal karne ka ye pehla darj kiya hua maamla hai.\nSource: Osuna-Mascaró aur Auersperg, Current Biology, January 2026.\n\nAapke ghar mein sabse hoshiyaar kaun hai: aap ya aapka pet? 👇",
+  "hashtags": [
+   "#Facts",
+   "#Cow",
+   "#Animals",
+   "#Science",
+   "#NewDiscovery",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "अगर आपको लगता है, गाय सिर्फ़ घास खाती है, तो आपके लिए एक ख़बर है!",
+   "cap": "Agar aapko lagta hai | gaay sirf ghaas khaati hai, | toh ek khabar hai!",
+   "pops": [
+    0.2
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "cow",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": 30,
+      "size": 1.3
+     }
+    ],
+    "big": [
+     {
+      "text": "SIRF GHAAS?",
+      "at": 0.1,
+      "size": 165
+     }
+    ]
+   }
+  },
+  {
+   "id": "who",
+   "hi": "ये है वेरोनिका। ऑस्ट्रिया की एक पालतू गाय, उम्र तेरह साल।",
+   "cap": "Ye hai Veronika. | Austria ki paaltu gaay, | umar 13 saal",
+   "pops": [
+    0.2
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "orbit",
+     "d": 7,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "cow",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": -20,
+      "size": 1.3
+     }
+    ],
+    "cast": [
+     {
+      "as": "chef",
+      "at": [
+       -1.9,
+       0,
+       -0.3
+      ],
+      "do": "clap",
+      "face": 30
+     }
+    ],
+    "big": [
+     {
+      "text": "VERONIKA",
+      "at": 0.1,
+      "size": 185
+     },
+     {
+      "text": "13 SAAL",
+      "at": 0.6,
+      "size": 130
+     }
+    ]
+   }
+  },
+  {
+   "id": "itch",
+   "hi": "इसे खुजली हुई। हाथ तो हैं नहीं। तो इसने क्या किया?",
+   "cap": "Ise khujli hui. | Haath toh hain nahi. | Toh isne kya kiya?",
+   "pops": [
+    0.2
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "close",
+     "d": 6,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "cow",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": 40,
+      "size": 1.3,
+      "move": "shake"
+     }
+    ],
+    "big": [
+     {
+      "text": "KHUJLI!",
+      "at": 0.1,
+      "size": 205
+     }
+    ]
+   }
+  },
+  {
+   "id": "broom",
+   "hi": "इसने मुँह से झाड़ू उठाया, और अपनी पीठ खुजा ली!",
+   "cap": "Isne munh se jhaadu uthaya, | aur apni peeth khuja li!",
+   "pops": [
+    1.0
+   ],
+   "after": 0.2,
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "side",
+     "d": 7,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "cow",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": 60,
+      "size": 1.3
+     },
+     {
+      "is": "broom",
+      "at": [
+       0.2,
+       2.3,
+       0.1
+      ],
+      "face": 60,
+      "tilt": -60,
+      "move": "bob"
+     }
+    ],
+    "big": [
+     {
+      "text": "JHAADU!",
+      "at": 0.3,
+      "size": 205
+     }
+    ],
+    "confetti": true
+   }
+  },
+  {
+   "id": "sci",
+   "hi": "वीडियो देखकर वैज्ञानिक सीधे उसके गाँव पहुँच गए। एक बार फिर से करो ना, प्लीज़!",
+   "cap": "Video dekhkar scientists | seedhe uske gaon | pahunch gaye. | Ek baar phir se karo na, please!",
+   "pops": [],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "pull",
+     "d": 9
+    },
+    "props": [
+     {
+      "is": "cow",
+      "at": [
+       -1.2,
+       0,
+       -0.5
+      ],
+      "face": 35,
+      "size": 1.2
+     }
+    ],
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       1.5,
+       0,
+       0.5
+      ],
+      "do": "shock",
+      "face": -40
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "वीडियो देखकर वैज्ञानिक सीधे उसके गाँव पहुँच गए।"
+    ],
+    [
+     "scientist",
+     "एक बार फिर से करो ना, प्लीज़!"
+    ]
+   ]
+  },
+  {
+   "id": "expect",
+   "hi": "उन्हें लगा, गाय है, बस ब्रश वाला हिस्सा ही रगड़ेगी।",
+   "cap": "Unhein laga gaay hai, | bas brush waala hissa | hi ragdegi",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5,
+     "on": [
+      0,
+      1.7,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       -1,
+       0,
+       0.6
+      ],
+      "do": "sulk",
+      "face": 20
+     }
+    ],
+    "props": [
+     {
+      "is": "broom",
+      "at": [
+       1.1,
+       0.2,
+       0.4
+      ],
+      "size": 1.2
+     }
+    ],
+    "big": [
+     {
+      "text": "BRUSH",
+      "at": 0.4,
+      "size": 170
+     }
+    ]
+   }
+  },
+  {
+   "id": "twist",
+   "hi": "लेकिन वेरोनिका ने झाड़ू पलट दिया!",
+   "cap": "Lekin Veronika ne | jhaadu palat diya!",
+   "pops": [
+    1.2
+   ],
+   "after": 0.15,
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "push",
+     "d": 6.5,
+     "on": [
+      0,
+      1.7,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "cow",
+      "at": [
+       -0.7,
+       0,
+       -1.4
+      ],
+      "face": 40,
+      "size": 1
+     },
+     {
+      "is": "broom",
+      "at": [
+       0.95,
+       0.6,
+       0.4
+      ],
+      "size": 1.3,
+      "move": "flip",
+      "high": 0.8
+     }
+    ],
+    "big": [
+     {
+      "text": "PALAT DIYA!",
+      "at": 0.5,
+      "size": 170,
+      "color": "#ff5a7a"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why",
+   "hi": "क्यों? पीठ की मोटी चमड़ी के लिए, सख़्त ब्रश। और पेट की नरम चमड़ी के लिए, चिकना डंडा!",
+   "cap": "Kyun? Peeth ki moti chamdi | ke liye sakht brush. | Aur pet ki naram chamdi ke liye | chikna danda!",
+   "pops": [
+    1.0,
+    3.0
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "orbit",
+     "d": 8,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "cow",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": 50,
+      "size": 1.35
+     },
+     {
+      "is": "broom",
+      "at": [
+       0.2,
+       2.35,
+       0.1
+      ],
+      "face": 60,
+      "tilt": -60,
+      "move": "bob"
+     }
+    ],
+    "big": [
+     {
+      "text": "PEETH = BRUSH",
+      "at": 0.15,
+      "size": 140
+     },
+     {
+      "text": "PET = DANDA",
+      "at": 0.6,
+      "size": 135
+     }
+    ],
+    "notes": [
+     "Source: Current Biology, January 2026"
+    ]
+   }
+  },
+  {
+   "id": "first",
+   "hi": "वैज्ञानिकों के हिसाब से, गाय के औज़ार चलाने का, ये पहला पक्का मामला है।",
+   "cap": "Scientists ke hisaab se | gaay ke auzaar chalaane ka | ye pehla pakka maamla hai",
+   "pops": [
+    1.8
+   ],
+   "scene": {
+    "place": "stadium",
+    "cam": {
+     "shot": "pull",
+     "d": 12,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "cow",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "size": 1.6
+     }
+    ],
+    "big": [
+     {
+      "text": "PEHLI BAAR!",
+      "at": 0.5,
+      "size": 175
+     }
+    ],
+    "confetti": true
+   }
+  },
+  {
+   "id": "but",
+   "hi": "हाँ, वैज्ञानिक कहते हैं, वेरोनिका कोई जीनियस नहीं है। उसे बस आराम से जीने का मौक़ा मिला।",
+   "cap": "Haan, scientists kehte hain | Veronika koi genius nahi. | Use bas aaram se jeene ka | mauka mila",
+   "pops": [],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "orbit",
+     "d": 8,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "time": "dusk",
+    "props": [
+     {
+      "is": "cow",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": 20,
+      "size": 1.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "mum",
+   "hi": "और ये ख़बर सुनते ही, हर मम्मी बोलेगी। देख! गाय भी झाड़ू लगा लेती है!",
+   "cap": "Aur ye khabar sunte hi | har Mummy bolegi, | dekh! Gaay bhi | jhaadu laga leti hai!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7
+    },
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -0.9,
+       0,
+       0.7
+      ],
+      "do": "point",
+      "face": 40,
+      "angry": true
+     },
+     {
+      "as": "boy",
+      "at": [
+       1,
+       0,
+       0.7
+      ],
+      "do": "shock",
+      "face": -35
+     }
+    ],
+    "props": [
+     {
+      "is": "broom",
+      "at": [
+       0,
+       0.1,
+       -1
+      ],
+      "size": 1.1
+     }
+    ],
+    "big": [
+     {
+      "text": "BEIZZATI!",
+      "at": 0.75,
+      "size": 170,
+      "color": "#ff5a7a"
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "और ये ख़बर सुनते ही, हर मम्मी बोलेगी।"
+    ],
+    [
+     "mummy",
+     "देख! गाय भी झाड़ू लगा लेती है!"
+    ]
+   ]
+  }
+ ]
+}
