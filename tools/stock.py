@@ -1,0 +1,71 @@
+"""The stock of finished "what if" videos, kept as files of a draft release (seen only by people who can edit the repository).
+  stock.py open                make the draft release if it isn't there
+  stock.py missing [N]         JSON list of up to N folders in video/whatif/ whose video is not in stock (or whose script changed)
+  stock.py put FOLDER FILE     check a video and keep it
+  stock.py get FOLDER OUT_DIR  fetch it, with its post text and cover; exit code 1 when it is not in stock
+  stock.py clean               drop videos that were already uploaded
+Needs the gh command and GH_TOKEN.
+"""
+import glob, hashlib, json, os, subprocess, sys
+STYLE = 1  # add 1 after changing the voices or the animation code, so that every waiting video is made again
+TAG = "video-stock"; REPO = os.environ.get("GITHUB_REPOSITORY", "harshadprabhu/gazab-gyaani")
+
+
+def asset(folder):
+    """File name in stock: it changes when what is seen or heard changes, so an old version is never posted."""
+    s = json.load(open(folder + "/script.json")); h = hashlib.sha256(json.dumps([STYLE, s["lines"], s.get("voice"), s.get("music")], sort_keys=True, ensure_ascii=False).encode())
+    if os.path.exists(folder + "/scene.js"): h.update(open(folder + "/scene.js", "rb").read())
+    return f"{os.path.basename(folder.rstrip('/'))}.{h.hexdigest()[:8]}.mp4"
+
+
+def run(*a, **k): return subprocess.run(a, check=True, capture_output=True, text=True, **k).stdout
+
+
+def release():
+    r = [x for x in json.loads(run("gh", "api", f"repos/{REPO}/releases?per_page=100")) if x["tag_name"] == TAG]
+    return r[0] if r else None
+
+
+def assets():
+    r = release(); out = {}; page = 1
+    while r:
+        a = json.loads(run("gh", "api", f"repos/{REPO}/releases/{r['id']}/assets?per_page=100&page={page}")); page += 1
+        out.update({x["name"]: x["id"] for x in a if x["state"] == "uploaded"})
+        if len(a) < 100: break
+    return out
+
+
+def drop(i): run("gh", "api", "-X", "DELETE", f"repos/{REPO}/releases/assets/{i}")
+
+
+def missing(have, root="video/whatif"):
+    return [os.path.basename(d) for d in sorted(os.path.dirname(p) for p in glob.glob(root + "/*/script.json")) if asset(d) not in have]
+
+
+def main(cmd, *a):
+    if cmd == "open":
+        if not release(): run("gh", "api", f"repos/{REPO}/releases", "-f", f"tag_name={TAG}", "-f", "name=Videos in stock (not posted)", "-f", "body=Finished videos waiting for their turn. Only people who can edit this repository see this page.", "-F", "draft=true")
+    elif cmd == "missing":
+        print(json.dumps(missing(assets())[:int(a[0]) if a else 20]))
+    elif cmd == "put":
+        d, f = a; i = json.loads(run("ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type,width,height", "-of", "json", f)); sec = float(i["format"]["duration"])
+        if not 20 <= sec <= 175 or {s["codec_type"] for s in i["streams"]} != {"video", "audio"}: sys.exit(f"STOP: bad video ({sec:.0f} s)")
+        n = asset(d); base = n.rsplit(".", 2)[0]; tmp = os.path.join(os.path.dirname(os.path.abspath(f)), n); os.replace(f, tmp)
+        run("gh", "api", "-X", "POST", f"https://uploads.github.com/repos/{REPO}/releases/{release()['id']}/assets?name={n}", "-H", "Content-Type: video/mp4", "--input", tmp)
+        for k, v in assets().items():
+            if k != n and k.rsplit(".", 2)[0] == base: drop(v)
+        print("In stock:", n)
+    elif cmd == "get":
+        d, out = a; i = assets().get(asset(d))
+        if not i: sys.exit(1)
+        os.makedirs(out, exist_ok=True)
+        with open(out + "/video.mp4", "wb") as f: subprocess.run(["gh", "api", "-H", "Accept: application/octet-stream", f"repos/{REPO}/releases/assets/{i}"], check=True, stdout=f)
+        open(out + "/script.resolved.json", "w").write(open(d + "/script.json").read()); open(out + "/post.txt", "w").write(run(sys.executable, "video/engine/post_text.py", d + "/script.json"))
+        run("ffmpeg", "-y", "-loglevel", "error", "-ss", "1", "-i", out + "/video.mp4", "-frames:v", "1", "-q:v", "2", out + "/cover.jpg"); print("From stock:", asset(d))
+    elif cmd == "clean":
+        for k, v in assets().items():
+            if glob.glob(f"video/done*/{glob.escape(k.rsplit('.', 2)[0])}/"): drop(v); print("Used:", k)
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:])

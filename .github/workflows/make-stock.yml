@@ -1,0 +1,68 @@
+name: Make videos for stock
+
+# Makes the "what if" videos in video/whatif/ ahead of time, several at once, and keeps them in the draft release
+# "video-stock". Only people who can edit this repository can see a draft release. This never posts anything:
+# the Daily video job takes approved videos from the stock, up to 5 a day.
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches: ["main", "claude/**"]
+    paths: ["video/whatif/**", "video/engine3d/**", "video/engine/voice_fun.py", ".github/workflows/make-stock.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: make-stock
+  cancel-in-progress: false
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      names: ${{ steps.l.outputs.names }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -I tools/stock.py open
+          NAMES=$(python3 -I tools/stock.py missing 20); echo "To make: $NAMES"; echo "names=$NAMES" >> "$GITHUB_OUTPUT"
+  make:
+    needs: list
+    if: needs.list.outputs.names != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        name: ${{ fromJSON(needs.list.outputs.names) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Cache voice models
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/gg
+          key: voices-fun-v3
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          bash video/engine3d/install.sh
+      - name: Make the video and keep it in stock
+        env:
+          NAME: ${{ matrix.name }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          bash video/engine3d/make3d.sh "video/whatif/$NAME" out
+          python3 -I tools/stock.py put "video/whatif/$NAME" out/video.mp4

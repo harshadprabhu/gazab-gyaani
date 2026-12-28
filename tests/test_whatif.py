@@ -27,6 +27,16 @@ class WhatIf(unittest.TestCase):
 
 
 
+class Stock(unittest.TestCase):
+    def test_changed_script_is_made_again(self):
+        import stock as K
+        with tempfile.TemporaryDirectory() as r:
+            os.makedirs(r + "/A"); s = {"lines": [{"hi": "x"}], "approved": False}; w = lambda: json.dump(s, open(r + "/A/script.json", "w"))
+            w(); n = K.asset(r + "/A"); self.assertEqual(K.missing({}, r), ["A"]); self.assertEqual(K.missing({n: 1}, r), [])
+            s["approved"] = True; w(); self.assertEqual(K.missing({n: 1}, r), [])  # approving keeps the finished video
+            s["lines"][0]["hi"] = "y"; w(); self.assertEqual(K.missing({n: 1}, r), ["A"])
+
+
 class Scripts(unittest.TestCase):
     """Every what-if script must be complete, so a bad one is found before the daily job takes it."""
     def test_all(self):

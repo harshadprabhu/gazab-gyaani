@@ -7,8 +7,8 @@ import difflib, json, os, re, sys, tempfile, unicodedata
 import numpy as np, soundfile as sf, librosa, torch
 ST, CB, WH, SJ, OUT = sys.argv[1:6]; PART, PARTS = (int(sys.argv[6]), int(sys.argv[7])) if len(sys.argv) > 7 else (0, 1)
 S = json.load(open(SJ)); SR = 24000; V = S.get("voice", {}); GAP = float(V.get("gap_ms", 240)) / 1000
-# who: (Supertonic speaker, how expressive, pitch change in semitones)
-WHO = {"narrator": (7, .75, 0), "driver": (8, .9, 0), "uncle": (6, .9, 0), "mummy": (1, .95, 0), "aunty": (3, .9, 0), "boy": (5, .85, 1.5), "kid": (3, .9, 3.5), "dada": (9, .8, -1), "fufaji": (6, 1.0, -1.5), "scientist": (7, .8, 1), "girl": (4, .85, 1)}
+# who: (Supertonic speaker, how expressive, how much younger (+) or older (-) the starting clip is made, in semitones)
+WHO = {"narrator": (7, .75, 0), "driver": (8, .9, 0), "uncle": (6, .9, 0), "mummy": (1, .95, 0), "aunty": (3, .9, 0), "boy": (7, .65, 1.5), "kid": (3, .9, 3.5), "dada": (9, .8, -1), "fufaji": (6, 1.0, -1.5), "scientist": (7, .8, 1), "girl": (4, .85, 1)}
 PROMPT = {"m": "अरे वाह! ये तो कमाल हो गया! सुनो सुनो, आज मैं तुम्हें एक मज़ेदार बात बताता हूँ। क्या तुमने कभी सोचा है, ऐसा भी हो सकता है?", "f": "अरे वाह! ये तो कमाल हो गया! सुनो सुनो, आज मैं तुम्हें एक मज़ेदार बात बताती हूँ। क्या तुमने कभी सोचा है, ऐसा भी हो सकता है?"}
 
 
@@ -47,7 +47,7 @@ def main():
         own = os.path.join(os.environ.get("VOICE_DIR", "/nonexistent"), who + ".wav")
         if os.path.exists(own): return own
         p = f"{tmp}/{who}.wav"
-        if not os.path.exists(p): sid = WHO[who][0]; sf.write(p, simple(PROMPT["f" if sid < 5 else "m"], sid), SR)
+        if not os.path.exists(p): sid = WHO[who][0]; sf.write(p, simple(PROMPT["f" if sid < 5 else "m"], sid, 1.05 / 2 ** (WHO[who][2] / 12)), round(SR * 2 ** (WHO[who][2] / 12)))  # a younger or older starting clip; the finished voice is never bent
         return p
 
     def score(x, text):
@@ -55,7 +55,7 @@ def main():
         return difflib.SequenceMatcher(None, plain(text), plain(" ".join(a.text for a in s))).ratio()
     todo = [(i, j, p) for i, l in enumerate(S["lines"]) for j, p in enumerate(parts(l))]
     for i, j, (who, text, feel) in todo[PART::PARTS]:
-        sid, ex, semis = WHO[who]; best = (-1, None); ex = feel or ex
+        sid, ex, _ = WHO[who]; best = (-1, None); ex = feel or ex
         for k in range(3):
             torch.manual_seed(100 * i + 10 * j + k)
             x = tidy(m.generate(text, language_id="hi", audio_prompt_path=clip(who), exaggeration=max(.5, ex - .15 * k), cfg_weight=.4, temperature=.75)[0].numpy()); sec = len(x) / SR
@@ -64,7 +64,6 @@ def main():
             if q > .8: break
         if best[0] < .5: best = (best[0], tidy(simple(text, sid, 1.1)))  # still unclear: the plain voice says it
         x = best[1]
-        if semis: x = librosa.effects.pitch_shift(x, sr=SR, n_steps=semis)
         np.save(f"{OUT}.{i}.{j}.npy", x); print(f"line {i + 1}.{j + 1} {who} {len(x) / SR:.1f}s clear {best[0]:.2f} tries {k + 1}", flush=True)
 
 

@@ -55,25 +55,34 @@ jobs:
           if [ -z "$NEXT" ]; then echo "::warning::Nothing to make: $QD has no (approved) videos."; echo "next=" >> "$GITHUB_OUTPUT"; exit 0; fi
           echo "next=$NEXT" >> "$GITHUB_OUTPUT"; echo "done=$DONE" >> "$GITHUB_OUTPUT"; echo "Next: $NEXT"
           echo "left=$(find $QD -mindepth 1 -maxdepth 1 -type d | wc -l)" >> "$GITHUB_OUTPUT"
+      - name: Take it from the stock when it is already made
+        id: stock
+        if: steps.pick.outputs.next != '' && startsWith(steps.pick.outputs.next, 'video/whatif/')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NEXT: ${{ steps.pick.outputs.next }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          if python3 -I tools/stock.py get "$NEXT" out; then cp -r out out_hi; echo "ready=yes" >> "$GITHUB_OUTPUT"; else rm -rf out; echo "Not in stock: it is made now"; fi
       - uses: actions/setup-python@v5
         if: steps.pick.outputs.next != ''
         with:
           python-version: "3.12"
       - name: Install tools
-        if: steps.pick.outputs.next != ''
+        if: steps.pick.outputs.next != '' && steps.stock.outputs.ready != 'yes'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libfribidi0 libraqm0 >/dev/null
           python -m pip install --quiet "sherpa-onnx==2.0.4" soundfile numpy pillow
           if [[ "${{ steps.pick.outputs.next }}" == video/whatif/* ]]; then bash video/engine3d/install.sh; fi
       - name: Cache voice model
-        if: steps.pick.outputs.next != ''
+        if: steps.pick.outputs.next != '' && steps.stock.outputs.ready != 'yes'
         uses: actions/cache@v4
         with:
           path: ~/.cache/gg
           key: voices-${{ startsWith(steps.pick.outputs.next, 'video/whatif/') && 'fun-v3' || 'supertonic3-int8-2026-05-11' }}
       - name: Make the video
         id: make
-        if: steps.pick.outputs.next != ''
+        if: steps.pick.outputs.next != '' && steps.stock.outputs.ready != 'yes'
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
@@ -146,6 +155,7 @@ jobs:
           cd ready && git checkout -q --orphan fresh && git add -A && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Ready: $NAME"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:ready-videos
       - name: Move it to done and save
+        id: save
         # runs whenever the upload worked, so an uploaded video can never stay in the queue
         if: ${{ !cancelled() && steps.upload.outcome == 'success' }}
         run: |
@@ -168,3 +178,9 @@ jobs:
           if [ "${{ steps.copy.outcome }}" = "failure" ]; then echo "::warning::$NAME has no Instagram/Facebook copy: saving it failed"; fi
           for i in 1 2 3 4 5; do git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" pull -q --rebase && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 5)); done
           echo "::error::Could not save to the repository"; exit 1
+      - name: Drop it from the stock
+        if: ${{ !cancelled() && steps.stock.outputs.ready == 'yes' && steps.save.outcome == 'success' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -I tools/stock.py clean

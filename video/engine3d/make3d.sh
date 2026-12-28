@@ -16,8 +16,8 @@ if python3 -c "import json,sys;sys.exit(json.load(open(sys.argv[1])).get('voice'
   for f in ve.pt s3gen.pt grapheme_mtl_merged_expanded_v1.json conds.pt Cangjie5_TC.json; do get "ResembleAI/chatterbox/resolve/main/$f" "$CB/$f"; done
   get ResembleAI/chatterbox/resolve/main/t3_mtl23ls_v3.safetensors "$CB/t3_mtl23ls_v2.safetensors"  # the library looks for the old file name
   for f in config.json model.bin tokenizer.json vocabulary.txt; do get "Systran/faster-whisper-small/resolve/main/$f" "$WH/$f"; done
-  VP="${VOICE_PYTHON:-python3}"; pids=(); for i in 0 1; do "$VP" "$G/engine/voice_fun.py" "$MODEL" "$CB" "$WH" "$S" "$W/v.wav" $i 2 > "$W/voice$i" 2>&1 & pids+=($!); done
-  for p in "${pids[@]}"; do wait "$p" || { tail -n15 "$W"/voice?; exit 4; }; done; grep -h "^line" "$W"/voice? | sort -V
+  VP="${VOICE_PYTHON:-python3}"  # one at a time: the voice model needs about 5 GB of memory
+  "$VP" "$G/engine/voice_fun.py" "$MODEL" "$CB" "$WH" "$S" "$W/v.wav" 0 1 > "$W/voice" 2>&1 || { tail -n15 "$W/voice"; exit 4; }; grep "^line" "$W/voice"
   "$VP" "$G/engine/voice_fun.py" "$MODEL" "$CB" "$WH" "$S" "$W/v.wav" -1 0
 else python3 "$G/engine/voice.py" "$MODEL" "$S" "$W/v.wav"; fi
 T=$(python3 -c "import json,sys;print(round(json.load(open(sys.argv[1]))[-1][1]+.9,2))" "$W/v.wav.bounds.json"); NF=$(python3 -c "print(int($T*30))"); P=${PARTS:-4}
