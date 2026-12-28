@@ -20,7 +20,7 @@ def main(script, video, sheet):
     look = ThreadPoolExecutor(1).submit(ff, "-threads", "2", "-i", video, "-vf", "scale=270:-1,blackdetect=d=0.3:pix_th=0.05,freezedetect=n=0.0005:d=1.5", "-af", "silencedetect=n=-45dB:d=2.2,ebur128", "-f", "null", "-")
     from faster_whisper import WhisperModel
     m = WhisperModel(os.environ.get("WHISPER", os.path.expanduser("~/.cache/gg/whisper-small")), device="cpu", compute_type="int8", cpu_threads=2)
-    heard = norm(" ".join(x.text for x in m.transcribe(video, language="hi", beam_size=1, vad_filter=True)[0])); scores = []
+    heard = norm(" ".join(x.text for x in m.transcribe(video, language="hi", beam_size=1, vad_filter=True, temperature=0, condition_on_previous_text=False, no_repeat_ngram_size=3)[0])); scores = []
     e = look.result(); loud = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", e)[-1])
     for w in ("black_start", "freeze_start", "silence_start"):
         t = re.findall(w + r":\s*([\d.]+)", e)
