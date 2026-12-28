@@ -12,3 +12,11 @@ The hourly **Publish job** makes finished videos public while the repository var
 - `fonts/`: Anton, Poppins, Baloo 2, Noto Sans Devanagari (SIL Open Font License, texts beside them).
 - Rule: words on screen must say what the voice is saying at that moment.
 - To test without uploading: Actions > Daily video > Run workflow (dry run is on by default).
+
+## 3D "what if" videos
+
+Each video is a folder in `video/whatif/`: `script.json` (the words, one line per scene, with captions in `cap`)
+and `scene.js` (what each scene shows). The people, horse, road, Earth and Moon come from `video/engine3d/kit.js`.
+`video/engine3d/make3d.sh video/whatif/<NAME> OUT_DIR` makes the video. The "What-if video (3D)" job does the same on
+GitHub and keeps the result on the run's page. Nothing here uploads or posts.
+Map outlines: Natural Earth (public domain).

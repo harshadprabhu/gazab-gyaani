@@ -37,7 +37,7 @@ lines = [l["speak_en"] if LANG == "en" else l["hi"] for l in S["lines"]]
 for i, l in enumerate(lines):
     a, sr = gen(l); a = squeeze(a, sr); a = a / (np.abs(a).max() + 1e-6) * 0.9
     f = int(0.008 * sr); a[:f] *= np.linspace(0, 1, f); a[-f:] *= np.linspace(1, 0, f)
-    gap = np.zeros(int(sr * (GAP if i < len(lines) - 1 else 0.6)), np.float32)
+    gap = np.zeros(int(sr * ((GAP if i < len(lines) - 1 else 0.6) + float(S["lines"][i].get("after", 0)))), np.float32)  # "after": extra silence for a joke
     bounds.append([t, t + len(a) / sr]); t += (len(a) + len(gap)) / sr; chunks += [a, gap]
 sf.write(out, np.concatenate(chunks), sr); json.dump(bounds, open(out + '.bounds.json', 'w'))
 print("voice seconds", round(t, 2), "lines", len(lines))

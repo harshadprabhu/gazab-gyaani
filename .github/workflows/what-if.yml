@@ -1,0 +1,57 @@
+name: What-if video (3D)
+
+# Makes one 3D "what if" Short from a folder in video/whatif/ and keeps it as a download on the run's page
+# for 7 days. It never uploads or posts anything and uses no secrets.
+on:
+  workflow_dispatch:
+    inputs:
+      folder:
+        description: "Folder name in video/whatif (empty = the last one)"
+        required: false
+        default: ""
+  push:
+    branches: ["claude/**"]
+    paths: ["video/whatif/**", "video/engine3d/**", ".github/workflows/what-if.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: what-if-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Cache voice model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/gg/supertonic3
+          key: supertonic3-only-int8-2026-05-11
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          python -m pip install --quiet "sherpa-onnx==2.0.4" soundfile numpy
+          mkdir -p ~/.cache/gg/node3d && cd ~/.cache/gg/node3d && npm init -y >/dev/null
+          npm i --silent three@0.188.0 world-atlas@2 playwright && npx playwright install --with-deps chromium >/dev/null
+      - name: Make the video
+        env:
+          FOLDER: ${{ inputs.folder }}
+        run: |
+          NAME=$(basename "${FOLDER:-$(ls -d video/whatif/*/ | sort | tail -1)}")
+          [ -f "video/whatif/$NAME/scene.js" ] || { echo "::error::video/whatif/$NAME not found"; exit 1; }
+          bash video/engine3d/make3d.sh "video/whatif/$NAME" out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: what-if-video
+          path: out/video.mp4
+          retention-days: 7

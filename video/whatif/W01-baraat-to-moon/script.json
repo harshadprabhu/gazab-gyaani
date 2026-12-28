@@ -1,0 +1,138 @@
+{
+ "lang": "hi",
+ "voice": {
+  "sid": 6,
+  "speed": 1.12,
+  "gap_ms": 260,
+  "max_inner_gap": 0.22
+ },
+ "title": "Agar Baraat Naachte Naachte Chaand Tak Jaaye Toh? 🌙",
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "अगर एक इंडियन बारात नाचते नाचते चाँद तक जाए, तो कितना टाइम लगेगा?",
+   "cap": "Agar ek Indian baraat | naachte naachte | chaand tak jaaye, | toh kitna time lagega?",
+   "pops": [
+    0.5
+   ]
+  },
+  {
+   "id": "speed",
+   "hi": "चलो हिसाब लगाते हैं। मान लो बारात एक किलोमीटर जाने में दो घंटे लगाती है।",
+   "cap": "Chalo hisaab lagate hain. | Maan lo baraat | 1 kilometre jaane mein | 2 ghante lagati hai",
+   "pops": [
+    1.35,
+    2.45
+   ]
+  },
+  {
+   "id": "nagin",
+   "hi": "क्योंकि हर दस कदम पर नागिन डांस तो होगा ही।",
+   "cap": "Kyunki har 10 kadam par | naagin dance toh hoga hi",
+   "pops": [
+    1.05
+   ]
+  },
+  {
+   "id": "road",
+   "hi": "अब पृथ्वी से चाँद तक एक सीधी सड़क बना दो। दूरी, तीन लाख चौरासी हज़ार किलोमीटर।",
+   "cap": "Ab Earth se chaand tak | ek seedhi sadak bana do. | Doori: 3 lakh | 84 hazaar kilometre",
+   "pops": [
+    2.05
+   ]
+  },
+  {
+   "id": "space",
+   "hi": "आठ दिन बाद बारात सौ किलोमीटर ऊपर होगी। यानी स्पेस शुरू!",
+   "cap": "8 din baad baraat | 100 kilometre upar hogi. | Yaani space shuru!",
+   "pops": [
+    0.1
+   ]
+  },
+  {
+   "id": "noair",
+   "hi": "लेकिन पहली प्रॉब्लम। स्पेस में हवा नहीं है, तो आवाज़ भी नहीं।",
+   "cap": "Lekin pehli problem. | Space mein hawa nahi, | toh aawaaz bhi nahi",
+   "pops": [
+    1.15,
+    2.1
+   ]
+  },
+  {
+   "id": "silent",
+   "hi": "ढोल बजेगा, पर सुनाई कुछ नहीं देगा।",
+   "cap": "Dhol bajega, | par sunai kuch nahi dega",
+   "after": 1.5,
+   "mute": true
+  },
+  {
+   "id": "iss",
+   "hi": "तैंतीस दिन में हम स्पेस स्टेशन जितनी ऊँचाई पर पहुँचेंगे। और फूफाजी यहीं नाराज़ हो जाएँगे।",
+   "cap": "33 din mein hum | space station jitni | oonchai par pahunchenge. | Aur fufaji yahin | naaraaz ho jaayenge",
+   "pops": [
+    0.1,
+    3.15
+   ]
+  },
+  {
+   "id": "food",
+   "hi": "अब खाने का हिसाब। सौ बाराती, दिन में तीन बार। चाँद तक लगेंगी छियानवे लाख प्लेटें।",
+   "cap": "Ab khaane ka hisaab. | 100 baraati, | din mein 3 baar. | Chaand tak lagengi | 96 lakh platein",
+   "pops": [
+    2.75
+   ]
+  },
+  {
+   "id": "time",
+   "hi": "और कुल टाइम? बिना रुके, सत्तासी साल और आठ महीने।",
+   "cap": "Aur kul time? | Bina ruke, | 87 saal aur 8 mahine",
+   "pops": [
+    1.0,
+    2.2
+   ]
+  },
+  {
+   "id": "old",
+   "hi": "दूल्हा निकला था अट्ठाईस साल का। पहुँचेगा एक सौ पंद्रह साल का।",
+   "cap": "Dulha nikla tha | 28 saal ka. | Pahunchega | 115 saal ka",
+   "pops": [
+    1.6
+   ]
+  },
+  {
+   "id": "away",
+   "hi": "और रुको! चाँद हर साल करीब चार सेंटीमीटर दूर जा रहा है। यानी तब तक वो तीन मीटर और दूर जा चुका होगा।",
+   "cap": "Aur ruko! Chaand har saal | kareeb 4 centimetre | door ja raha hai. | Yaani tab tak woh | 3 metre aur door | ja chuka hoga",
+   "pops": [
+    3.7
+   ]
+  },
+  {
+   "id": "onemore",
+   "hi": "मतलब? एक गाना और!",
+   "cap": "Matlab? | Ek gaana aur!",
+   "after": 0.9,
+   "pops": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "id": "moon",
+   "hi": "लेकिन चाँद पर मज़ा आएगा। वहाँ ग्रेविटी छह गुना कम है। तो वही ठुमका, छह गुना ऊँचा!",
+   "cap": "Lekin chaand par mazaa aayega. | Wahan gravity | 6 guna kam hai. | Toh wahi thumka, | 6 guna ooncha!",
+   "pops": [
+    2.75
+   ]
+  },
+  {
+   "id": "end",
+   "hi": "अब बताओ। अगर यही बारात सूरज तक जाए, तो कितने साल लगेंगे?",
+   "cap": "Ab batao. | Agar yahi baraat | suraj tak jaaye, | toh kitne saal lagenge?",
+   "pops": [
+    0.75,
+    1.6
+   ]
+  }
+ ]
+}
