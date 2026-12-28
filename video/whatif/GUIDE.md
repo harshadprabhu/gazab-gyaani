@@ -15,6 +15,19 @@ A changed script is made again. To have one video made again without changing it
 4. A twist: the thing everybody forgot.
 5. End on a new question that people can answer in the comments.
 
+## The other kind: a true story ("bad news" videos, 45 to 60 seconds)
+Built on one real experiment or event that proves an everyday habit wrong. Mix these with the impossible questions.
+1. Speak to the viewer's habit, then "aapke liye ek buri khabar hai!"
+2. The rule everybody believes, and why it sounds right.
+3. "Lekin": something odd that people noticed.
+4. The experiment: which country, how many people or cars. Real names and numbers only.
+5. The result, one big number, old way against new way on screen.
+6. "Kyun?" One simple reason, shown close up.
+7. "Haan, ...": when it is not true. Never leave this out.
+8. A last line that turns it back on the viewer, as a joke.
+Read the study itself, not a website about it. Famous stories are often unproven (the airport that made people walk to their
+bags is one): leave those out. Put the source on screen in `notes` with the result, and its link in `sources`.
+
 Never: a copied script or idea (search YouTube first), jokes about religion, caste, politics, looks or real living people,
 and no numbers without a source or a sum. Two videos in a row should not use the same places or the same joke.
 
@@ -32,7 +45,7 @@ Voices: narrator, driver, uncle, mummy, aunty, boy, girl, kid, dada, fufaji, sci
 - `crowd`: `{"n": 12, "do": "bhangra", "z": -2, "wide": 4}`
 - `props`: `{"is": "auto", "at": [x, y, z], "to": [x, y, z], "size": 1, "move": "bob"}`
   - is: auto, truck, car, cycle, train, tiffin, rocket, lift, tower, minar, roti, tawa, fire, cooker, belan, dhaniya, thela, ball, bat,
-    light, signal, clock, sign, phone, globe, moonball, mars, sun, iss, horse, cow, waves, coin, note, stack, sofa, chair, bed, boat, tent
+    light, signal, clock, sign, phone, globe, moonball, mars, sun, iss, horse, cow, waves, coin, note, stack, ring, cabin, plane, sofa, chair, bed, boat, tent
   - move: fall, grow, swell, bob, spin, roll, flip, shake
 - `cam`: `{"shot": "push", "d": 8, "on": [x, y, z]}`; shot: front, low, side, pull, push, orbit, top, close, up
 - `big`: big text, at most two: `{"text": "42 DIN", "at": 0.5}`. `notes`: small text. `confetti`, `shake`: true.

@@ -1,0 +1,688 @@
+{
+ "kind": "whatif",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 2
+ },
+ "title": "Bina Wajah Traffic Jam Kaise Lagta Hai? 🚗😱",
+ "approved": false,
+ "sources": [
+  {
+   "name": "Sugiyama et al. 2008, New Journal of Physics: Traffic jams without bottlenecks",
+   "url": "https://iopscience.iop.org/article/10.1088/1367-2630/10/3/033001"
+  }
+ ],
+ "post": {
+  "title": "Bina Wajah Traffic Jam Kaise Lagta Hai? 🚗😱 #shorts",
+  "description": "Na signal, na gaddha, na accident. Phir bhi jam! 😱🚗\n\nJapan ke scientists ne gol raaste par 22 gaadiyan chalayi. Bina kisi rukaawat ke apne aap jam lag gaya, aur wo peeche ki taraf kareeb 20 km/h se badhta raha.\nSource: Sugiyama aur team, New Journal of Physics (2008).\n\nAap sabse lambe jam mein kitni der phase the? 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Traffic",
+   "#TrafficJam",
+   "#Science",
+   "#Facts",
+   "#Japan",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Bina Wajah Traffic Jam Kaise Lagta Hai? 🚗😱 #shorts",
+  "description": "Na signal, na gaddha, na accident. Phir bhi jam! 😱🚗\n\nJapan ke scientists ne gol raaste par 22 gaadiyan chalayi. Bina kisi rukaawat ke apne aap jam lag gaya, aur wo peeche ki taraf kareeb 20 km/h se badhta raha.\nSource: Sugiyama aur team, New Journal of Physics (2008).\n\nAap sabse lambe jam mein kitni der phase the? 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Traffic",
+   "#TrafficJam",
+   "#Science",
+   "#Facts",
+   "#Japan",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "अगर आप ट्रैफ़िक में, आगे वाली गाड़ी से चिपककर चलते हो, तो आपके लिए एक बुरी ख़बर है!",
+   "cap": "Agar aap traffic mein | aage waali gaadi se | chipak kar chalte ho, | toh ek buri khabar hai!",
+   "pops": [
+    0.1,
+    2.7
+   ],
+   "scene": {
+    "place": "town",
+    "time": "day",
+    "props": [
+     {
+      "is": "car",
+      "at": [
+       0.9,
+       0,
+       -2.2
+      ],
+      "color": "0x2f7de1"
+     },
+     {
+      "is": "auto",
+      "at": [
+       0.9,
+       0,
+       1.0
+      ]
+     },
+     {
+      "is": "car",
+      "at": [
+       -1.1,
+       0,
+       -5
+      ],
+      "color": "0xffc31f"
+     },
+     {
+      "is": "truck",
+      "at": [
+       0.9,
+       0,
+       -7
+      ]
+     }
+    ],
+    "cam": {
+     "shot": "orbit",
+     "d": 11,
+     "on": [
+      0.4,
+      1.3,
+      -1
+     ]
+    },
+    "big": [
+     {
+      "text": "CHIPAK KE?",
+      "at": 0.05,
+      "end": 0.62,
+      "size": 165
+     },
+     {
+      "text": "BURI KHABAR!",
+      "at": 0.64,
+      "y": 300,
+      "size": 165,
+      "color": "#ff5a7a"
+     }
+    ]
+   }
+  },
+  {
+   "id": "rule",
+   "hi": "हमें लगता है, जाम का कारण होता है, सिग्नल, गड्ढा, या किसी की बारात।",
+   "cap": "Humein lagta hai, | jam ka kaaran hota hai | signal, gaddha, | ya kisi ki baraat",
+   "pops": [
+    0.3
+   ],
+   "scene": {
+    "place": "town",
+    "time": "night",
+    "props": [
+     {
+      "is": "signal",
+      "at": [
+       1.5,
+       0,
+       -0.5
+      ],
+      "on": "red"
+     }
+    ],
+    "crowd": {
+     "n": 8,
+     "do": "bhangra",
+     "z": -1.5,
+     "wide": 3
+    },
+    "cam": {
+     "shot": "pull",
+     "d": 10,
+     "on": [
+      0.2,
+      1.9,
+      -1
+     ]
+    },
+    "big": [
+     {
+      "text": "JAM KYUN?",
+      "at": 0.1,
+      "size": 170
+     }
+    ]
+   }
+  },
+  {
+   "id": "odd",
+   "hi": "लेकिन कभी आधा घंटा जाम में फँसो, और आगे जाकर देखो, तो वहाँ कुछ भी नहीं होता!",
+   "cap": "Lekin kabhi aadha ghanta | jam mein phaso, | aur aage jaakar dekho, | toh wahan kuchh nahi hota!",
+   "pops": [
+    3.0
+   ],
+   "after": 0.15,
+   "scene": {
+    "place": "road",
+    "time": "day",
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0,
+       0,
+       1
+      ],
+      "do": "shock",
+      "say": "Jam tha|kis baat ka?",
+      "sayAt": 0.6
+     }
+    ],
+    "cam": {
+     "shot": "pull",
+     "d": 9
+    },
+    "big": [
+     {
+      "text": "KUCHH NAHI!",
+      "at": 0.68,
+      "size": 170
+     }
+    ]
+   }
+  },
+  {
+   "id": "exp",
+   "hi": "जापान के वैज्ञानिकों ने, गोल रास्ते पर बाईस गाड़ियाँ चला दीं।",
+   "cap": "Japan ke scientists ne | gol raaste par | 22 gaadiyan chala di",
+   "pops": [
+    1.4
+   ],
+   "scene": {
+    "place": "field",
+    "props": [
+     {
+      "is": "ring",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "r": 4.6
+     }
+    ],
+    "cam": {
+     "shot": "orbit",
+     "d": 19,
+     "on": [
+      0,
+      0,
+      0
+     ]
+    },
+    "big": [
+     {
+      "text": "22 GAADIYAN",
+      "at": 0.45,
+      "size": 165
+     },
+     {
+      "text": "JAPAN",
+      "at": 0.1,
+      "size": 110,
+      "y": 495
+     }
+    ]
+   }
+  },
+  {
+   "id": "free",
+   "hi": "ना सिग्नल, ना गड्ढा, ना बारात। बस बोला, सब तीस की स्पीड से चलते रहो।",
+   "cap": "Na signal, na gaddha, na baraat. | Bas bola, sab 30 ki speed se | chalte raho",
+   "pops": [
+    0.3,
+    2.4
+   ],
+   "scene": {
+    "place": "field",
+    "props": [
+     {
+      "is": "ring",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "r": 4.6
+     }
+    ],
+    "cam": {
+     "shot": "top",
+     "d": 19,
+     "on": [
+      0,
+      0,
+      0
+     ]
+    },
+    "big": [
+     {
+      "text": "RUKAAWAT = 0",
+      "at": 0.1,
+      "size": 155
+     },
+     {
+      "text": "30 KM/H",
+      "at": 0.6,
+      "size": 140
+     }
+    ]
+   }
+  },
+  {
+   "id": "jam",
+   "hi": "और थोड़ी ही देर में, अपने आप जाम लग गया!",
+   "cap": "Aur thodi hi der mein, | apne aap | jam lag gaya!",
+   "pops": [
+    1.7
+   ],
+   "after": 0.4,
+   "scene": {
+    "place": "field",
+    "props": [
+     {
+      "is": "ring",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "r": 4.6,
+      "jam": true,
+      "from": 0.1
+     }
+    ],
+    "cam": {
+     "shot": "top",
+     "d": 19,
+     "on": [
+      0,
+      0,
+      0
+     ]
+    },
+    "big": [
+     {
+      "text": "JAM!",
+      "at": 0.55,
+      "size": 250,
+      "color": "#ff3b3b"
+     }
+    ],
+    "notes": [
+     "Source: Sugiyama et al., New Journal of Physics, 2008"
+    ]
+   }
+  },
+  {
+   "id": "why",
+   "hi": "क्यों? एक ने हल्का सा ब्रेक मारा। पीछे वाले ने थोड़ा ज़्यादा। उसके पीछे वाले ने, और ज़्यादा!",
+   "cap": "Kyun? | Ek ne halka sa brake maara. | Peeche waale ne thoda zyada. | Uske peeche, aur zyada!",
+   "pops": [
+    1.0,
+    2.3,
+    3.9
+   ],
+   "scene": {
+    "place": "road",
+    "time": "day",
+    "props": [
+     {
+      "is": "car",
+      "at": [
+       -1.2,
+       0,
+       3.4
+      ],
+      "face": 0,
+      "color": "0x2f7de1"
+     },
+     {
+      "is": "car",
+      "at": [
+       -0.2,
+       0,
+       -0.6
+      ],
+      "color": "0xffc31f"
+     },
+     {
+      "is": "car",
+      "at": [
+       0.8,
+       0,
+       -4.4
+      ],
+      "color": "0xff8a1f"
+     },
+     {
+      "is": "car",
+      "at": [
+       1.7,
+       0,
+       -8
+      ],
+      "color": "0xff3b3b",
+      "move": "shake"
+     }
+    ],
+    "cam": {
+     "shot": "front",
+     "d": 12,
+     "on": [
+      0,
+      1,
+      -1
+     ]
+    },
+    "big": [
+     {
+      "text": "BRAKE",
+      "at": 0.2,
+      "size": 120,
+      "end": 0.42
+     },
+     {
+      "text": "BRAKE!",
+      "at": 0.42,
+      "y": 310,
+      "size": 165,
+      "end": 0.7
+     },
+     {
+      "text": "BRAKE!!",
+      "at": 0.7,
+      "y": 320,
+      "size": 225,
+      "color": "#ff3b3b"
+     }
+    ]
+   }
+  },
+  {
+   "id": "stop",
+   "hi": "और सबसे पीछे वाला, पूरा रुक गया।",
+   "cap": "Aur sabse peeche waala, | poora ruk gaya",
+   "pops": [],
+   "after": 0.15,
+   "scene": {
+    "place": "road",
+    "time": "day",
+    "props": [
+     {
+      "is": "auto",
+      "at": [
+       0,
+       0,
+       -0.6
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "driver",
+      "at": [
+       1.7,
+       0,
+       0.6
+      ],
+      "do": "sulk",
+      "face": -20,
+      "say": "Main hi|kyun?",
+      "sayAt": 0.45
+     }
+    ],
+    "cam": {
+     "shot": "push",
+     "d": 8,
+     "on": [
+      0.4,
+      1.4,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "id": "wave",
+   "hi": "और ये जाम पीछे की तरफ़ भागता है, करीब बीस की स्पीड से। असली हाईवे जैसा!",
+   "cap": "Aur ye jam peeche ki taraf | bhaagta hai, kareeb 20 ki speed se. | Asli highway jaisa!",
+   "pops": [
+    0.4,
+    2.2
+   ],
+   "scene": {
+    "place": "field",
+    "props": [
+     {
+      "is": "ring",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "r": 4.6,
+      "jam": true,
+      "from": -1
+     }
+    ],
+    "cam": {
+     "shot": "orbit",
+     "d": 18,
+     "on": [
+      0,
+      0,
+      0
+     ]
+    },
+    "big": [
+     {
+      "text": "PEECHE BHAAGE",
+      "at": 0.1,
+      "size": 145
+     },
+     {
+      "text": "20 KM/H",
+      "at": 0.5,
+      "size": 170
+     }
+    ]
+   }
+  },
+  {
+   "id": "but",
+   "hi": "हाँ, सड़क पर गाड़ियाँ कम हों, तो ऐसा जाम नहीं लगता।",
+   "cap": "Haan, sadak par | gaadiyan kam hon, | toh aisa jam nahi lagta",
+   "pops": [
+    1.0
+   ],
+   "scene": {
+    "place": "field",
+    "props": [
+     {
+      "is": "ring",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "r": 4.6,
+      "n": 8
+     }
+    ],
+    "cam": {
+     "shot": "top",
+     "d": 19,
+     "on": [
+      0,
+      0,
+      0
+     ]
+    },
+    "big": [
+     {
+      "text": "KAM GAADI",
+      "at": 0.3,
+      "size": 165
+     },
+     {
+      "text": "NO JAM",
+      "at": 0.6,
+      "size": 150,
+      "color": "#7be04a"
+     }
+    ]
+   }
+  },
+  {
+   "id": "horn",
+   "hi": "और पीछे से हॉर्न बजाने से क्या होता है? अरे, चलो ना भाई! कुछ नहीं होता!",
+   "cap": "Aur peeche se horn bajaane se | kya hota hai? | Arre, chalo na bhai! | Kuchh nahi hota!",
+   "pops": [],
+   "scene": {
+    "place": "town",
+    "time": "day",
+    "props": [
+     {
+      "is": "car",
+      "at": [
+       0.8,
+       0,
+       -1
+      ],
+      "color": "0xe8467c",
+      "move": "shake"
+     },
+     {
+      "is": "waves",
+      "at": [
+       0.8,
+       1,
+       0.8
+      ],
+      "r": 2.5
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -1.1,
+       0,
+       0.7
+      ],
+      "do": "bhangra",
+      "angry": true
+     }
+    ],
+    "cam": {
+     "shot": "push",
+     "d": 8,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "big": [
+     {
+      "text": "KUCHH NAHI!",
+      "at": 0.75,
+      "size": 165
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "और पीछे से हॉर्न बजाने से क्या होता है?"
+    ],
+    [
+     "uncle",
+     "अरे, चलो ना भाई!"
+    ],
+    [
+     "narrator",
+     "कुछ नहीं होता!"
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "hi": "तो अगली बार जाम में फँसो, तो आगे वाले को मत कोसो। हो सकता है, पहला ब्रेक आपने ही मारा हो!",
+   "cap": "Toh agli baar jam mein phaso, | toh aage waale ko mat koso. | Ho sakta hai pehla brake | aapne hi maara ho!",
+   "pops": [
+    3.6
+   ],
+   "scene": {
+    "place": "town",
+    "time": "dusk",
+    "props": [
+     {
+      "is": "car",
+      "at": [
+       -1,
+       0,
+       -1.6
+      ],
+      "color": "0x2f7de1"
+     },
+     {
+      "is": "auto",
+      "at": [
+       1.1,
+       0,
+       -2.4
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       0,
+       0,
+       1.3
+      ],
+      "do": "sulk",
+      "then": {
+       "at": 0.7,
+       "do": "shock"
+      }
+     }
+    ],
+    "cam": {
+     "shot": "pull",
+     "d": 9
+    },
+    "big": [
+     {
+      "text": "AAPNE?!",
+      "at": 0.72,
+      "size": 215,
+      "color": "#ff5a7a"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,581 @@
+{
+ "kind": "whatif",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 4
+ },
+ "title": "Plane Mein Pehle Peeche Waale Chadhein? Galat! ✈️😱",
+ "approved": false,
+ "sources": [
+  {
+   "name": "Steffen & Hotchkiss: Experimental test of airplane boarding methods",
+   "url": "https://arxiv.org/abs/1108.5211"
+  }
+ ],
+ "post": {
+  "title": "Plane Mein Pehle Peeche Waale Chadhein? Galat! ✈️😱 #shorts",
+  "description": "Peeche ki seat waale pehle? Sabse slow tareekon mein se ek! ✈️😱\n\n72 yaatri, nakli plane, asli bag. Peeche se aage: 6 min 11 sec. Bina kisi order ke: 4 min 44 sec. Sabse tez tareeka: 3 min 36 sec.\nSource: Steffen aur Hotchkiss, Experimental test of airplane boarding methods.\n\nPlane rukte hi khade hone waale dost ko tag karo 😂👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Flight",
+   "#Airport",
+   "#Travel",
+   "#Science",
+   "#Facts",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Plane Mein Pehle Peeche Waale Chadhein? Galat! ✈️😱 #shorts",
+  "description": "Peeche ki seat waale pehle? Sabse slow tareekon mein se ek! ✈️😱\n\n72 yaatri, nakli plane, asli bag. Peeche se aage: 6 min 11 sec. Bina kisi order ke: 4 min 44 sec. Sabse tez tareeka: 3 min 36 sec.\nSource: Steffen aur Hotchkiss, Experimental test of airplane boarding methods.\n\nPlane rukte hi khade hone waale dost ko tag karo 😂👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Flight",
+   "#Airport",
+   "#Travel",
+   "#Science",
+   "#Facts",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "अगर आप फ़्लाइट में, सबसे पहले चढ़ने के लिए भागते हो, तो आपके लिए एक बुरी ख़बर है!",
+   "cap": "Agar aap flight mein | sabse pehle chadhne ke liye | bhaagte ho, | toh ek buri khabar hai!",
+   "pops": [
+    0.1,
+    2.6
+   ],
+   "scene": {
+    "place": "road",
+    "time": "day",
+    "props": [
+     {
+      "is": "plane",
+      "at": [
+       0,
+       0,
+       -7
+      ],
+      "size": 1.5
+     }
+    ],
+    "crowd": {
+     "n": 9,
+     "do": "jump",
+     "z": 1,
+     "wide": 3
+    },
+    "cam": {
+     "shot": "orbit",
+     "d": 12,
+     "on": [
+      0,
+      1.8,
+      -1
+     ]
+    },
+    "big": [
+     {
+      "text": "PEHLE MAIN!",
+      "at": 0.05,
+      "end": 0.62,
+      "size": 165
+     },
+     {
+      "text": "BURI KHABAR!",
+      "at": 0.64,
+      "y": 300,
+      "size": 165,
+      "color": "#ff5a7a"
+     }
+    ]
+   }
+  },
+  {
+   "id": "rule",
+   "hi": "एयरपोर्ट का एक नियम सबको सही लगता है। पीछे की सीट वाले, पहले आइए!",
+   "cap": "Airport ka ek niyam | sabko sahi lagta hai. | Peeche ki seat waale, | pehle aaiye!",
+   "pops": [],
+   "scene": {
+    "place": "road",
+    "time": "day",
+    "props": [
+     {
+      "is": "plane",
+      "at": [
+       -0.4,
+       0,
+       -7
+      ],
+      "size": 1.4
+     },
+     {
+      "is": "sign",
+      "at": [
+       -1.1,
+       0,
+       -1
+      ],
+      "text": "PEECHE WAALE PEHLE",
+      "w": 2.6
+     }
+    ],
+    "cast": [
+     {
+      "as": "girl",
+      "at": [
+       1.1,
+       0,
+       0.6
+      ],
+      "do": "point",
+      "face": -15
+     }
+    ],
+    "cam": {
+     "shot": "push",
+     "d": 9,
+     "on": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   },
+   "say": [
+    [
+     "narrator",
+     "एयरपोर्ट का एक नियम सबको सही लगता है।"
+    ],
+    [
+     "girl",
+     "पीछे की सीट वाले, पहले आइए!"
+    ]
+   ]
+  },
+  {
+   "id": "sure",
+   "hi": "सुनने में एकदम सही। कोई किसी का रास्ता नहीं रोकेगा।",
+   "cap": "Sunne mein ekdum sahi. | Koi kisi ka raasta | nahi rokega",
+   "pops": [
+    0.2
+   ],
+   "scene": {
+    "place": "sky",
+    "props": [
+     {
+      "is": "cabin",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "fill": "back",
+      "upto": 0.35
+     }
+    ],
+    "cam": {
+     "shot": "top",
+     "d": 13,
+     "on": [
+      0,
+      0,
+      0
+     ]
+    },
+    "big": [
+     {
+      "text": "LOGICAL?",
+      "at": 0.1,
+      "size": 170
+     }
+    ]
+   }
+  },
+  {
+   "id": "exp",
+   "hi": "तो अमेरिका में इसे टेस्ट किया गया। नकली प्लेन, बहत्तर यात्री, और असली बैग!",
+   "cap": "Toh America mein | ise test kiya gaya. | Nakli plane, 72 yaatri, | aur asli bag!",
+   "pops": [
+    2.2
+   ],
+   "scene": {
+    "place": "stadium",
+    "props": [
+     {
+      "is": "plane",
+      "at": [
+       0,
+       0,
+       -6
+      ],
+      "size": 1.3
+     }
+    ],
+    "crowd": {
+     "n": 24,
+     "do": "clap",
+     "z": 1.5,
+     "wide": 6
+    },
+    "cam": {
+     "shot": "pull",
+     "d": 14,
+     "on": [
+      0,
+      1.6,
+      -1
+     ]
+    },
+    "big": [
+     {
+      "text": "72 YAATRI",
+      "at": 0.5,
+      "size": 185
+     }
+    ]
+   }
+  },
+  {
+   "id": "back",
+   "hi": "पीछे वाले पहले? छह मिनट ग्यारह सेकंड।",
+   "cap": "Peeche waale pehle? | 6 minute 11 second",
+   "pops": [
+    1.4
+   ],
+   "scene": {
+    "place": "sky",
+    "props": [
+     {
+      "is": "cabin",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "fill": "back"
+     }
+    ],
+    "cam": {
+     "shot": "top",
+     "d": 13,
+     "on": [
+      0,
+      0,
+      0
+     ]
+    },
+    "big": [
+     {
+      "text": "6 MIN 11 SEC",
+      "at": 0.45,
+      "size": 165,
+      "color": "#ff5a7a"
+     }
+    ],
+    "notes": [
+     "Source: Steffen & Hotchkiss, boarding experiment"
+    ]
+   }
+  },
+  {
+   "id": "any",
+   "hi": "फिर बोला, सीट वही रहेगी, लेकिन जिसको जब चढ़ना है, चढ़ो!",
+   "cap": "Phir bola, seat wahi rahegi, | lekin jisko jab chadhna hai, | chadho!",
+   "pops": [
+    2.4
+   ],
+   "scene": {
+    "place": "road",
+    "time": "day",
+    "props": [
+     {
+      "is": "plane",
+      "at": [
+       0,
+       0,
+       -7
+      ],
+      "size": 1.4
+     }
+    ],
+    "crowd": {
+     "n": 12,
+     "do": "bhangra",
+     "z": 0.6
+    },
+    "cam": {
+     "shot": "low",
+     "d": 10,
+     "on": [
+      0,
+      1.7,
+      -1
+     ]
+    },
+    "big": [
+     {
+      "text": "CHADHO!",
+      "at": 0.6,
+      "size": 205
+     }
+    ]
+   }
+  },
+  {
+   "id": "win",
+   "hi": "चार मिनट चवालीस सेकंड! बिना नियम वाले जीत गए!",
+   "cap": "4 minute 44 second! | Bina niyam waale jeet gaye!",
+   "pops": [
+    0.4,
+    2.0
+   ],
+   "after": 0.2,
+   "scene": {
+    "place": "sky",
+    "props": [
+     {
+      "is": "cabin",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "fill": "any"
+     }
+    ],
+    "cam": {
+     "shot": "top",
+     "d": 13,
+     "on": [
+      0,
+      0,
+      0
+     ]
+    },
+    "big": [
+     {
+      "text": "4 MIN 44 SEC",
+      "at": 0.1,
+      "size": 165,
+      "color": "#7be04a"
+     },
+     {
+      "text": "JEET GAYE!",
+      "at": 0.55,
+      "size": 135
+     }
+    ],
+    "confetti": true,
+    "notes": [
+     "Source: Steffen & Hotchkiss, boarding experiment"
+    ]
+   }
+  },
+  {
+   "id": "why",
+   "hi": "क्यों? क्योंकि पीछे वाले, सब एक ही जगह बैग रखने लगते हैं। एक रखता है, बाकी सब खड़े होकर देखते हैं।",
+   "cap": "Kyun? Kyunki peeche waale | sab ek hi jagah | bag rakhne lagte hain. | Ek rakhta hai, baaki dekhte hain",
+   "pops": [
+    1.6,
+    3.4
+   ],
+   "scene": {
+    "place": "sky",
+    "props": [
+     {
+      "is": "cabin",
+      "at": [
+       0,
+       0,
+       1
+      ],
+      "fill": "back",
+      "upto": 0.3
+     }
+    ],
+    "cam": {
+     "shot": "pull",
+     "d": 10,
+     "on": [
+      0,
+      0.6,
+      -1
+     ]
+    },
+    "big": [
+     {
+      "text": "1 BAG",
+      "at": 0.35,
+      "size": 170
+     },
+     {
+      "text": "9 DARSHAK",
+      "at": 0.7,
+      "size": 150
+     }
+    ]
+   }
+  },
+  {
+   "id": "bag",
+   "hi": "एक मिनट भैया, बैग अंदर नहीं जा रहा!",
+   "cap": "Ek minute bhaiya, | bag andar nahi jaa raha!",
+   "pops": [],
+   "after": 0.2,
+   "scene": {
+    "place": "room",
+    "wall": "0xb8c7de",
+    "props": [
+     {
+      "is": "sign",
+      "at": [
+       -0.1,
+       0.9,
+       -1.2
+      ],
+      "text": "BAG YAHAN",
+      "w": 3
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0,
+       0,
+       0.6
+      ],
+      "do": "lamp",
+      "angry": true
+     }
+    ],
+    "cam": {
+     "shot": "close",
+     "d": 5.4,
+     "on": [
+      0,
+      1.9,
+      0.4
+     ]
+    }
+   },
+   "say": [
+    [
+     "uncle",
+     "एक मिनट भैया, बैग अंदर नहीं जा रहा!"
+    ]
+   ]
+  },
+  {
+   "id": "best",
+   "hi": "सबसे तेज़ तरीका? पहले खिड़की वाले, वो भी एक रो छोड़कर। सिर्फ़ तीन मिनट छत्तीस सेकंड!",
+   "cap": "Sabse tez tareeka? | Pehle khidki waale, | wo bhi ek row chhod kar. | Sirf 3 minute 36 second!",
+   "pops": [
+    3.3
+   ],
+   "scene": {
+    "place": "sky",
+    "props": [
+     {
+      "is": "cabin",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "fill": "window"
+     }
+    ],
+    "cam": {
+     "shot": "top",
+     "d": 13,
+     "on": [
+      0,
+      0,
+      0
+     ]
+    },
+    "big": [
+     {
+      "text": "3 MIN 36 SEC",
+      "at": 0.7,
+      "size": 165
+     }
+    ]
+   }
+  },
+  {
+   "id": "but",
+   "hi": "हाँ, ये टेस्ट छोटे से नकली प्लेन में हुआ था। असली फ़्लाइट में टाइम ज़्यादा लगेगा।",
+   "cap": "Haan, ye test chhote se | nakli plane mein hua tha. | Asli flight mein | time zyada lagega",
+   "pops": [],
+   "scene": {
+    "place": "sky",
+    "props": [
+     {
+      "is": "plane",
+      "at": [
+       -3,
+       -1,
+       -3
+      ],
+      "to": [
+       2,
+       1,
+       -3
+      ],
+      "face": 60,
+      "size": 1.2
+     }
+    ],
+    "cam": {
+     "shot": "front",
+     "d": 12,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "id": "end",
+   "hi": "और जो लोग प्लेन रुकते ही खड़े हो जाते हैं, उनसे एक सवाल। दरवाज़ा खुला है क्या?",
+   "cap": "Aur jo log plane rukte hi | khade ho jaate hain, | unse ek sawaal. | Darwaaza khula hai kya?",
+   "pops": [
+    2.8
+   ],
+   "scene": {
+    "place": "room",
+    "wall": "0xb8c7de",
+    "crowd": {
+     "n": 9,
+     "do": "stand",
+     "z": 0,
+     "wide": 3
+    },
+    "cam": {
+     "shot": "pull",
+     "d": 9
+    },
+    "big": [
+     {
+      "text": "DARWAAZA?",
+      "at": 0.65,
+      "size": 185
+     }
+    ]
+   }
+  }
+ ]
+}
