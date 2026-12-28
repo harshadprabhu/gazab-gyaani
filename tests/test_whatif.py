@@ -1,4 +1,5 @@
-import datetime, json, os, sys, tempfile, unittest
+import datetime, glob, json, os, sys, tempfile, unittest
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "tools"))
 import pick_whatif as P
 
@@ -35,6 +36,15 @@ class WhatIf(unittest.TestCase):
             for n, e in (("W4", "2999-01-01"), ("W5", "2020-01-01")):  # news goes first; old news never goes
                 os.makedirs(f"{r}/whatif/{n}"); json.dump({"approved": True, "style": "true", "expires": e}, open(f"{r}/whatif/{n}/script.json", "w"))
             self.assertTrue(P.next_folder(r + "/whatif").endswith("W4"))
+
+
+class AfterMaking(unittest.TestCase):
+    def test_every_video_gets_its_post_text(self):  # these steps run after an hour of work, so a mistake here is expensive
+        import publish_all, subprocess
+        for f in glob.glob(os.path.join(ROOT, "video", "whatif", "*", "script.json")) + glob.glob(os.path.join(ROOT, "video", "queue", "001*", "script.json")):
+            t = subprocess.run([sys.executable, os.path.join(ROOT, "video", "engine", "post_text.py"), f], capture_output=True, text=True)
+            self.assertEqual(t.returncode, 0, f + t.stderr); self.assertIn("Sources:", t.stdout)
+            c = publish_all.captions(json.load(open(f))); self.assertTrue(all(c.values()), f); self.assertLessEqual(len(c["instagram"]), 2200, f)
 
 
 class Slots(unittest.TestCase):

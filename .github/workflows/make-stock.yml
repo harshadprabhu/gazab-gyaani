@@ -66,3 +66,11 @@ jobs:
         run: |
           bash video/engine3d/make3d.sh "video/whatif/$NAME" out
           python3 -I tools/stock.py put "video/whatif/$NAME" out/video.mp4
+      - name: Keep the work if a last step failed
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: failed-${{ matrix.name }}
+          path: out/
+          retention-days: 2
+          if-no-files-found: ignore
