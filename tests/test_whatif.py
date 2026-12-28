@@ -16,10 +16,13 @@ class WhatIf(unittest.TestCase):
         with tempfile.TemporaryDirectory() as r:
             self.make(r, "W01", approved="yes"); self.assertEqual(P.next_folder(r), "")
 
-    def test_one_a_day(self):
+    def test_five_a_day_three_hours_apart(self):
         with tempfile.TemporaryDirectory() as r:
-            os.makedirs(r + "/done/a"); json.dump({"uploaded_at_utc": "2026-12-28T08:00"}, open(r + "/done/a/uploaded.json", "w"))
-            self.assertFalse(P.due(r, datetime.datetime(2026, 12, 28, 13))); self.assertTrue(P.due(r, datetime.datetime(2026, 12, 29, 7, 40)))
+            for i, h in enumerate((1, 4, 7, 10)):
+                os.makedirs(f"{r}/done/{i}"); json.dump({"uploaded_at_utc": f"2026-12-28T{h:02}:00"}, open(f"{r}/done/{i}/uploaded.json", "w"))
+            self.assertFalse(P.due(r, datetime.datetime(2026, 12, 28, 12))); self.assertTrue(P.due(r, datetime.datetime(2026, 12, 28, 13)))
+            os.makedirs(r + "/done/5"); json.dump({"uploaded_at_utc": "2026-12-28T13:00"}, open(r + "/done/5/uploaded.json", "w"))
+            self.assertFalse(P.due(r, datetime.datetime(2026, 12, 28, 20))); self.assertTrue(P.due(r, datetime.datetime(2026, 12, 29, 1, 30)))
 
 
 if __name__ == "__main__":

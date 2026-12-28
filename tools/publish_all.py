@@ -88,13 +88,13 @@ def yt_token():
 def yt_public(video_id, s, cap):
     at = yt_token()
     p = s["post"]
-    lang = "en" if s.get("post_hi") else "hi"  # with a separate Hindi copy, the YouTube upload is the English one
+    lang = s.get("lang") or ("en" if s.get("post_hi") else "hi")  # with a separate Hindi copy, the YouTube upload is the English one
     # an update resets any status setting left out: without "embeddable" YouTube blocks link previews and embeds
     body = {"id": video_id,
             "snippet": {"title": cap["youtube_title"], "description": cap["youtube_description"],
                         "tags": [t.lstrip("#") for t in p.get("hashtags", [])], "categoryId": "27",
                         "defaultLanguage": lang, "defaultAudioLanguage": lang},
-            "status": {"privacyStatus": "public", "embeddable": True, "publicStatsViewable": True, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
+            "status": {"privacyStatus": "public", "embeddable": True, "publicStatsViewable": True, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": not os.path.exists(os.path.join(folder(name), "scene.js"))}}
     rq = urllib.request.Request("https://www.googleapis.com/youtube/v3/videos?part=snippet,status",
                                 data=json.dumps(body).encode(), method="PUT",
                                 headers={"Authorization": f"Bearer {at}", "Content-Type": "application/json"})

@@ -13,6 +13,12 @@ import json, os, sys, urllib.parse, urllib.request
 PRIVACY = "private"  # do not change: going public is Harshad's call per video
 
 
+def cartoon(folder):
+    """The 3D "what if" videos are plain cartoons. YouTube asks for its altered-content mark only on content
+    that seems realistic (support.google.com/youtube/answer/14328491), so they don't carry it."""
+    return os.path.exists(os.path.join(folder, "scene.js"))
+
+
 def token():
     data = urllib.parse.urlencode({
         "client_id": os.environ["GG_YT_CLIENT_ID"], "client_secret": os.environ["GG_YT_CLIENT_SECRET"],
@@ -36,7 +42,7 @@ def main():
     meta = {"snippet": {"title": p["title"][:100], "description": desc[:4900],
                         "tags": [t.lstrip("#") for t in p.get("hashtags", [])], "categoryId": "27",
                         "defaultLanguage": s.get("lang", "hi"), "defaultAudioLanguage": s.get("lang", "hi")},
-            "status": {"privacyStatus": PRIVACY, "embeddable": True, "publicStatsViewable": True, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
+            "status": {"privacyStatus": PRIVACY, "embeddable": True, "publicStatsViewable": True, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": not cartoon(q)}}
     assert meta["status"]["privacyStatus"] == "private" and "publishAt" not in meta["status"]
     at = token(); video = os.path.join(out, "video.mp4"); size = os.path.getsize(video)
     rq = urllib.request.Request(
