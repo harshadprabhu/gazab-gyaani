@@ -1,0 +1,721 @@
+{
+ "kind": "whatif",
+ "style": "whatif",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200,
+  "take": 2
+ },
+ "music": {
+  "tune": 2
+ },
+ "title": "Dabbawala Mars Par Lunch Pahunchaye Toh? 🚲🔴😂",
+ "approved": true,
+ "sources": [
+  {
+   "name": "NASA: Mars facts",
+   "url": "https://science.nasa.gov/mars/facts/"
+  },
+  {
+   "name": "Britannica: Jahangir (ruled 1605 to 1627)",
+   "url": "https://www.britannica.com/biography/Jahangir"
+  }
+ ],
+ "post": {
+  "title": "Dabbawala Mars Par Lunch Pahunchaye Toh? 🚲🔴😂 #shorts",
+  "description": "Lunch time par nikla tha, 418 saal baad pahuncha 😂🚲\n\nHisaab: Mars jab sabse paas hota hai, lagbhag 5.5 crore km door. 15 km/h ki cycle = 418 saal, bina ruke.\nYaani 1608 mein nikla dabba aaj pahunchta. Tab Jahangir baadshah tha!\n\nAapka dabba khulta toh kya nikalta? 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Dabbawala",
+   "#Mumbai",
+   "#Mars",
+   "#Space",
+   "#Funny",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Dabbawala Mars Par Lunch Pahunchaye Toh? 🚲🔴😂 #shorts",
+  "description": "Lunch time par nikla tha, 418 saal baad pahuncha 😂🚲\n\nHisaab: Mars jab sabse paas hota hai, lagbhag 5.5 crore km door. 15 km/h ki cycle = 418 saal, bina ruke.\nYaani 1608 mein nikla dabba aaj pahunchta. Tab Jahangir baadshah tha!\n\nAapka dabba khulta toh kya nikalta? 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Dabbawala",
+   "#Mumbai",
+   "#Mars",
+   "#Space",
+   "#Funny",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "अगर मुंबई का डब्बावाला, मार्स पर लंच पहुँचाए, तो कब पहुँचेगा?",
+   "cap": "Agar Mumbai ka dabbawala | Mars par lunch pahunchaaye, | toh kab pahunchega?",
+   "pops": [
+    0.1,
+    1.0
+   ],
+   "scene": {
+    "place": "space",
+    "props": [
+     {
+      "is": "cycle",
+      "at": [
+       0,
+       0,
+       2
+      ],
+      "to": [
+       0,
+       0,
+       -5
+      ],
+      "face": 180,
+      "speed": 12,
+      "space": true
+     },
+     {
+      "is": "mars",
+      "r": 7,
+      "at": [
+       0,
+       9,
+       -42
+      ]
+     }
+    ],
+    "cam": {
+     "shot": "up",
+     "d": 8.5,
+     "on": [
+      0,
+      3.2,
+      -5
+     ]
+    },
+    "big": [
+     {
+      "text": "DABBA",
+      "at": 0.1
+     },
+     {
+      "text": "MARS TAK?",
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "order",
+   "hi": "मार्स से फ़ोन आया। भैया, भूख लगी है! जल्दी से लंच भेज दो!",
+   "cap": "Mars se phone aaya. | Bhaiya, bhookh lagi hai! | Jaldi se lunch bhej do!",
+   "pops": [],
+   "scene": {
+    "place": "moon",
+    "mars": true,
+    "props": [
+     {
+      "is": "phone",
+      "at": [
+       1.0,
+       1.5,
+       -0.8
+      ],
+      "face": -20,
+      "text": "MARS",
+      "size": 0.75,
+      "move": "shake",
+      "bg": "#c2410c"
+     }
+    ],
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       -0.7,
+       0,
+       0.6
+      ],
+      "do": "clap"
+     }
+    ],
+    "cam": {
+     "shot": "push",
+     "d": 7
+    }
+   },
+   "say": [
+    [
+     "narrator",
+     "मार्स से फ़ोन आया।"
+    ],
+    [
+     "boy",
+     "भैया, भूख लगी है! जल्दी से लंच भेज दो!"
+    ]
+   ]
+  },
+  {
+   "id": "dist",
+   "hi": "दूरी? सबसे पास हो, तब भी साढ़े पाँच करोड़ किलोमीटर!",
+   "cap": "Doori? Sabse paas ho, | tab bhi 5.5 crore kilometre!",
+   "pops": [
+    1.7
+   ],
+   "scene": {
+    "place": "space",
+    "road": false,
+    "earth": false,
+    "props": [
+     {
+      "is": "globe",
+      "r": 1.9,
+      "at": [
+       -1.7,
+       -0.9,
+       0
+      ],
+      "spin": 0.4
+     },
+     {
+      "is": "mars",
+      "r": 1.1,
+      "at": [
+       2.0,
+       3.6,
+       -1
+      ]
+     }
+    ],
+    "cam": {
+     "shot": "front",
+     "d": 14,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "big": [
+     {
+      "text": "5.5 CRORE KM",
+      "at": 0.5,
+      "size": 160
+     }
+    ]
+   }
+  },
+  {
+   "id": "cycle",
+   "hi": "साइकिल की स्पीड, पंद्रह किलोमीटर हर घंटा।",
+   "cap": "Cycle ki speed, | 15 kilometre har ghanta",
+   "pops": [
+    0.9
+   ],
+   "scene": {
+    "place": "town",
+    "time": "day",
+    "props": [
+     {
+      "is": "cycle",
+      "at": [
+       0,
+       0,
+       -7
+      ],
+      "to": [
+       0,
+       0,
+       2.4
+      ],
+      "speed": 9
+     }
+    ],
+    "cam": {
+     "shot": "low",
+     "d": 7.5
+    },
+    "big": [
+     {
+      "text": "15 KM/H",
+      "at": 0.4,
+      "size": 205
+     }
+    ]
+   }
+  },
+  {
+   "id": "years",
+   "hi": "तो लंच पहुँचेगा, चार सौ अठारह साल बाद!",
+   "cap": "Toh lunch pahunchega, | 418 saal baad!",
+   "pops": [
+    1.1
+   ],
+   "after": 0.2,
+   "scene": {
+    "place": "space",
+    "props": [
+     {
+      "is": "cycle",
+      "at": [
+       0,
+       0,
+       -6
+      ],
+      "to": [
+       0,
+       0,
+       1.6
+      ],
+      "speed": 11,
+      "space": true
+     }
+    ],
+    "cam": {
+     "shot": "pull",
+     "d": 9
+    },
+    "big": [
+     {
+      "text": "418 SAAL",
+      "at": 0.25,
+      "count": {
+       "to": 418,
+       "post": " SAAL"
+      },
+      "size": 220
+     }
+    ],
+    "confetti": true
+   }
+  },
+  {
+   "id": "king",
+   "hi": "यानी जहाँगीर के ज़माने में निकलता, तो आज पहुँचता!",
+   "cap": "Yaani Jahangir ke zamaane mein nikalta, | toh aaj pahunchta!",
+   "pops": [
+    0.5
+   ],
+   "scene": {
+    "place": "field",
+    "props": [
+     {
+      "is": "horse",
+      "at": [
+       -1.7,
+       0,
+       -0.6
+      ],
+      "face": 40
+     },
+     {
+      "is": "cycle",
+      "at": [
+       1.1,
+       0,
+       -6
+      ],
+      "to": [
+       1.1,
+       0,
+       2.4
+      ],
+      "speed": 9
+     },
+     {
+      "is": "tent",
+      "at": [
+       -3,
+       0,
+       -6
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "sardar",
+      "at": [
+       -0.5,
+       0,
+       0.8
+      ],
+      "do": "clap",
+      "color": "0xf2b632"
+     }
+    ],
+    "cam": {
+     "shot": "front",
+     "d": 8.5
+    },
+    "big": [
+     {
+      "text": "SAAL 1608",
+      "at": 0.2,
+      "size": 170
+     }
+    ]
+   }
+  },
+  {
+   "id": "sabzi",
+   "hi": "पहली दिक्कत। चार सौ साल पुराना धनिया!",
+   "cap": "Pehli dikkat. | 400 saal puraana dhaniya!",
+   "pops": [
+    0.3,
+    1.3
+   ],
+   "scene": {
+    "place": "moon",
+    "mars": true,
+    "props": [
+     {
+      "is": "tiffin",
+      "at": [
+       0,
+       0,
+       1
+      ],
+      "size": 1.5,
+      "move": "shake"
+     },
+     {
+      "is": "dhaniya",
+      "at": [
+       0,
+       1.75,
+       1
+      ],
+      "size": 1.1
+     }
+    ],
+    "cast": [
+     {
+      "as": "girl",
+      "at": [
+       -1.9,
+       0,
+       0.4
+      ],
+      "do": "shock",
+      "face": 40
+     },
+     {
+      "as": "boy",
+      "at": [
+       1.9,
+       0,
+       0.4
+      ],
+      "do": "shock",
+      "face": -40
+     }
+    ],
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      0,
+      1.6,
+      0.6
+     ]
+    },
+    "big": [
+     {
+      "text": "DIKKAT #1",
+      "at": 0.05,
+      "size": 150
+     },
+     {
+      "text": "BADBOO!",
+      "at": 0.55,
+      "color": "#7be04a"
+     }
+    ]
+   }
+  },
+  {
+   "id": "move",
+   "hi": "दूसरी दिक्कत। मार्स रुकता ही नहीं, वो सूरज के चक्कर लगाता रहता है!",
+   "cap": "Doosri dikkat. | Mars rukta hi nahi, | wo suraj ke chakkar lagaata hai!",
+   "pops": [
+    1.6
+   ],
+   "scene": {
+    "place": "space",
+    "road": false,
+    "earth": false,
+    "props": [
+     {
+      "is": "sun",
+      "r": 2.2,
+      "at": [
+       0,
+       1.5,
+       -3
+      ],
+      "face": true
+     },
+     {
+      "is": "mars",
+      "r": 0.9,
+      "at": [
+       -2.6,
+       1.6,
+       1.2
+      ],
+      "to": [
+       5,
+       1.6,
+       1.2
+      ],
+      "ease": false
+     }
+    ],
+    "cam": {
+     "shot": "front",
+     "d": 13,
+     "on": [
+      0,
+      1.6,
+      -1
+     ]
+    },
+    "big": [
+     {
+      "text": "BHAAG GAYA!",
+      "at": 0.55,
+      "size": 175
+     }
+    ]
+   }
+  },
+  {
+   "id": "addr",
+   "hi": "यानी पते पर पहुँचे, और घर ही ग़ायब! मैडम, घर कहाँ गया?",
+   "cap": "Yaani pate par pahunche, | aur ghar hi gaayab! | Madam, ghar kahan gaya?",
+   "pops": [
+    0.9
+   ],
+   "after": 0.15,
+   "scene": {
+    "place": "space",
+    "cast": [
+     {
+      "as": "dabbawala",
+      "at": [
+       0,
+       0,
+       1
+      ],
+      "do": "shock"
+     }
+    ],
+    "props": [
+     {
+      "is": "tiffin",
+      "at": [
+       1.2,
+       0,
+       1.2
+      ],
+      "size": 0.7
+     }
+    ],
+    "cam": {
+     "shot": "orbit",
+     "d": 6.5
+    }
+   },
+   "say": [
+    [
+     "narrator",
+     "यानी पते पर पहुँचे, और घर ही ग़ायब!"
+    ],
+    [
+     "driver",
+     "मैडम, घर कहाँ गया?"
+    ]
+   ]
+  },
+  {
+   "id": "rocket",
+   "hi": "चलो, रॉकेट से भेजते हैं। तब भी लगेंगे, लगभग सात महीने!",
+   "cap": "Chalo rocket se bhejte hain. | Tab bhi lagenge | lagbhag 7 mahine!",
+   "pops": [
+    2.2
+   ],
+   "scene": {
+    "place": "field",
+    "props": [
+     {
+      "is": "rocket",
+      "at": [
+       0,
+       0.6,
+       -3
+      ],
+      "to": [
+       0,
+       16,
+       -3
+      ],
+      "when": 0.55
+     },
+     {
+      "is": "tiffin",
+      "at": [
+       1.8,
+       0,
+       0.6
+      ],
+      "size": 0.7
+     }
+    ],
+    "cast": [
+     {
+      "as": "dabbawala",
+      "at": [
+       -1.6,
+       0,
+       0.8
+      ],
+      "do": "point",
+      "face": 20
+     }
+    ],
+    "cam": {
+     "shot": "low",
+     "d": 10,
+     "on": [
+      0,
+      3,
+      -1
+     ]
+    },
+    "big": [
+     {
+      "text": "7 MAHINE",
+      "at": 0.7,
+      "size": 200
+     }
+    ],
+    "shake": true
+   }
+  },
+  {
+   "id": "star",
+   "hi": "और डिलीवरी के बाद, मैसेज आएगा। खाना ठंडा था। एक स्टार!",
+   "cap": "Aur delivery ke baad | message aayega. | Khaana thanda tha, 1 star!",
+   "pops": [
+    1.2
+   ],
+   "after": 0.15,
+   "scene": {
+    "place": "moon",
+    "mars": true,
+    "props": [
+     {
+      "is": "phone",
+      "at": [
+       0,
+       2.1,
+       -0.8
+      ],
+      "face": 0,
+      "text": "1 STAR",
+      "bg": "#c21f2c",
+      "size": 0.75,
+      "move": "grow",
+      "when": 0.4
+     }
+    ],
+    "cast": [
+     {
+      "as": "dabbawala",
+      "at": [
+       -0.9,
+       0,
+       0.8
+      ],
+      "do": "sulk",
+      "angry": true
+     },
+     {
+      "as": "boy",
+      "at": [
+       1.0,
+       0,
+       1.0
+      ],
+      "do": "arms",
+      "face": -25,
+      "angry": true
+     }
+    ],
+    "cam": {
+     "shot": "push",
+     "d": 6.5
+    }
+   },
+   "say": [
+    [
+     "narrator",
+     "और डिलीवरी के बाद, मैसेज आएगा।"
+    ],
+    [
+     "boy",
+     "खाना ठंडा था। एक स्टार!"
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "hi": "अब बताओ। चार सौ साल बाद डब्बा खुले, तो आप क्या खाना चाहोगे?",
+   "cap": "Ab batao. | 400 saal baad dabba khule, | toh aap kya khaana chaahoge?",
+   "pops": [
+    0.6
+   ],
+   "scene": {
+    "place": "space",
+    "props": [
+     {
+      "is": "tiffin",
+      "at": [
+       0,
+       0,
+       0.8
+      ],
+      "size": 1.6,
+      "move": "bob"
+     }
+    ],
+    "crowd": {
+     "n": 8,
+     "do": "bhangra",
+     "z": -1.5
+    },
+    "cam": {
+     "shot": "pull",
+     "d": 9
+    },
+    "big": [
+     {
+      "text": "DABBE MEIN?",
+      "at": 0.2,
+      "size": 170
+     },
+     {
+      "text": "? ? ?",
+      "at": 0.55
+     }
+    ],
+    "confetti": true
+   }
+  }
+ ],
+ "expires": "2026-12-31"
+}
