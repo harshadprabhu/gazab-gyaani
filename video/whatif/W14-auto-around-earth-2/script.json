@@ -9,7 +9,7 @@
  "music": {
   "tune": 1
  },
- "title": "Auto Se Poori Duniya Ghoome Toh Meter Kitna Aayega? 🛺😂 (naya)",
+ "title": "Auto Se Duniya Ka Chakkar! Meter Kitna Aayega? 🛺🌍",
  "approved": false,
  "sources": [
   {
@@ -22,7 +22,7 @@
   }
  ],
  "post": {
-  "title": "Auto Se Poori Duniya Ghoome Toh Meter Kitna Aayega? 🛺😂 #shorts",
+  "title": "Auto Se Duniya Ka Chakkar! Meter Kitna Aayega? 🛺🌍 #shorts",
   "description": "Bhaiya, poori duniya chaloge? Meter se! 😂🛺\n\nHisaab: Earth ka gola 40,075 km × ₹11 per km = lagbhag ₹4,40,000 (Delhi ka meter rate).\n40 km/h se bina ruke: 42 din.\n\nAb batao: chaand tak ka meter kitna aayega? (3,84,400 km) Comment mein likho 👇",
   "hashtags": [
    "#WhatIf",
@@ -36,7 +36,7 @@
   ]
  },
  "post_hi": {
-  "title": "Auto Se Poori Duniya Ghoome Toh Meter Kitna Aayega? 🛺😂 #shorts",
+  "title": "Auto Se Duniya Ka Chakkar! Meter Kitna Aayega? 🛺🌍 #shorts",
   "description": "Bhaiya, poori duniya chaloge? Meter se! 😂🛺\n\nHisaab: Earth ka gola 40,075 km × ₹11 per km = lagbhag ₹4,40,000 (Delhi ka meter rate).\n40 km/h se bina ruke: 42 din.\n\nAb batao: chaand tak ka meter kitna aayega? (3,84,400 km) Comment mein likho 👇",
   "hashtags": [
    "#WhatIf",
@@ -732,5 +732,6 @@
     ]
    }
   }
- ]
+ ],
+ "expires": "2027-01-05"
 }
