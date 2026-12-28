@@ -1,11 +1,11 @@
 """When videos go public: at most one per time slot, 5 slots a day (India time).
   slots.py wait   finds the next free slot, waits for it, and prints slot=<name>; prints slot= when there is nothing to do
-GitHub starts scheduled jobs late, so a run that starts up to 2.5 hours early waits, and one up to 90 minutes late posts at once.
+GitHub starts scheduled jobs late, so a run that starts up to 5 hours early waits, and one up to 90 minutes late posts at once.
 The times: guides for India agree on 6 to 10 PM; morning and lunch cover the other two. Change them when our own numbers say so.
 """
 import datetime as D, glob, json, os, sys, time
 SLOTS = ("09:00", "13:00", "17:30", "19:30", "21:30"); IST = D.timedelta(hours=5, minutes=30)
-EARLY, LATE = D.timedelta(minutes=150), D.timedelta(minutes=90)
+EARLY, LATE = D.timedelta(minutes=300), D.timedelta(minutes=90)
 
 
 def used(root="video"):

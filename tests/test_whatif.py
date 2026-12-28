@@ -54,7 +54,7 @@ class Slots(unittest.TestCase):
         self.assertEqual(L.pick(t(13), set()), ("2026-12-28T17:30", 0))              # 18:30: the 17:30 one is an hour late, post now
         self.assertEqual(L.pick(t(13), {"2026-12-28T17:30"}), ("2026-12-28T19:30", 3600))
         self.assertIsNone(L.pick(t(19), set()))                                       # 00:30 at night: nothing
-        self.assertIsNone(L.pick(t(3, 30), {"2026-12-28T09:00"}))                     # used, and 13:00 is too far away
+        self.assertIsNone(L.pick(t(2), {"2026-12-28T09:00"}))                         # 07:30, used, and 13:00 is too far away
         day, taken = [], set()
         for k in range(24 * 6):
             r = L.pick(t(0) + datetime.timedelta(minutes=10 * k), taken)

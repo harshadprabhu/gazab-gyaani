@@ -5,7 +5,7 @@ name: Publish job
 #
 # Two ways to run:
 # - auto: one video per time slot, 5 slots a day (tools/slots.py), all three platforms together. A run may start
-#   early and wait for its slot, because GitHub starts scheduled runs late. It publishes only if Harshad has set
+#   early and wait for its slot, because GitHub starts scheduled runs late; after posting it starts the next run itself. It publishes only if Harshad has set
 #   the repository variable AUTO_PUBLISH to true (Settings > Secrets and variables > Actions >
 #   Variables). With it unset or anything else, auto does nothing.
 # - publish: by hand for named videos, with approved = true after Harshad's yes.
@@ -38,6 +38,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # to start the next run, see the last step
 
 concurrency:
   group: ${{ (inputs.mode || 'auto') == 'auto' && 'publish-job' || 'publish-by-hand' }}
@@ -46,7 +47,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 345
     env:
       MODE: ${{ inputs.mode || 'auto' }}
     steps:
@@ -106,3 +107,12 @@ jobs:
             for i in 1 2 3 4 5; do git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" pull -q --rebase && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 5)); done
             echo "::error::Could not save published.json. Turn AUTO_PUBLISH off until it is saved."; exit 1
           fi
+      - name: Prepare the next video and wait for the next slot
+        # the timer alone skips hours at a time; it only has to get the first run of a day going
+        if: ${{ steps.slot.outputs.slot != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run daily-video.yml -R "$GITHUB_REPOSITORY" --ref main -f dry_run=false -f kind=whatif -f auto=true
+          sleep 240   # time for that upload
+          gh workflow run publish.yml -R "$GITHUB_REPOSITORY" --ref main -f mode=auto
