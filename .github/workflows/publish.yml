@@ -59,6 +59,7 @@ jobs:
         if: ${{ env.MODE == 'auto' }}
         env:
           AUTO_PUBLISH: ${{ vars.AUTO_PUBLISH }}
+          GH_TOKEN: ${{ github.token }}
         run: python3 -I tools/slots.py wait >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4   # again: things may have changed while it waited
         with:
@@ -107,12 +108,12 @@ jobs:
             for i in 1 2 3 4 5; do git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" pull -q --rebase && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 5)); done
             echo "::error::Could not save published.json. Turn AUTO_PUBLISH off until it is saved."; exit 1
           fi
-      - name: Prepare the next video and wait for the next slot
+      - name: Start the run that waits for the next slot
         # the timer alone skips hours at a time; it only has to get the first run of a day going
-        if: ${{ steps.slot.outputs.slot != '' }}
+        if: ${{ !cancelled() && steps.slot.outputs.slot != '' }}
         env:
           GH_TOKEN: ${{ github.token }}
+          SLOT: ${{ steps.slot.outputs.slot }}
         run: |
-          gh workflow run daily-video.yml -R "$GITHUB_REPOSITORY" --ref main -f dry_run=false -f kind=whatif -f auto=true
-          sleep 240   # time for that upload
+          grep -rqs "$SLOT" video/done*/*/published.json || { echo "::warning::Nothing was posted at $SLOT"; sleep 1200; }   # then the same slot is tried again while it isn't over 90 minutes late
           gh workflow run publish.yml -R "$GITHUB_REPOSITORY" --ref main -f mode=auto

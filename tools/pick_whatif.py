@@ -1,8 +1,9 @@
 """Choose the next "what if" or true-story video for the Daily video job.
   pick_whatif.py next   prints a folder in video/whatif/ whose script.json says "approved": true; the two styles take turns
-  pick_whatif.py due    exit code 1 when 5 were uploaded in the last 24 hours, or 3 already wait to go public
+  pick_whatif.py due    exit code 1 when 5 were uploaded since YouTube's daily quota was reset (midnight in California),
+                        or 3 already wait to go public. How many go public a day is set in slots.py.
 """
-import datetime, glob, json, os, sys
+import datetime, glob, json, os, sys, zoneinfo
 
 
 def style(s):
@@ -28,10 +29,11 @@ def next_folder(root="video/whatif"):
 
 
 def due(root="video", now=None, a_day=5, ahead=3):
-    now = now or datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None); recent = waiting = 0
+    now = now or datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None); recent = waiting = 0; pt = zoneinfo.ZoneInfo("America/Los_Angeles")
+    day = lambda t: t.replace(tzinfo=datetime.timezone.utc).astimezone(pt).date()
     for f in glob.glob(root + "/done*/*/uploaded.json"):
         t = json.load(open(f)).get("uploaded_at_utc"); waiting += not os.path.exists(os.path.dirname(f) + "/published.json")
-        recent += bool(t) and (now - datetime.datetime.fromisoformat(t).replace(tzinfo=None)).total_seconds() < 86400
+        recent += bool(t) and day(datetime.datetime.fromisoformat(t).replace(tzinfo=None)) == day(now)
     return recent < a_day and waiting < ahead
 
 

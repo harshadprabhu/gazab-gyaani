@@ -24,7 +24,8 @@ class WhatIf(unittest.TestCase):
                 if public: open(f"{r}/done/{i}/published.json", "w").write("{}")
             now = datetime.datetime(2026, 12, 28, 12); up(1, 1, False); up(2, 2, False); self.assertTrue(P.due(r, now)); up(3, 3, False); self.assertFalse(P.due(r, now))
             for i in (1, 2, 3): open(f"{r}/done/{i}/published.json", "w").write("{}")
-            self.assertTrue(P.due(r, now)); up(4, 4); up(5, 5); self.assertFalse(P.due(r, now)); self.assertTrue(P.due(r, datetime.datetime(2026, 12, 29, 1, 30)))
+            self.assertTrue(P.due(r, now)); up(4, 4); up(5, 5)
+            self.assertFalse(P.due(r, datetime.datetime(2026, 12, 28, 7, 59))); self.assertTrue(P.due(r, datetime.datetime(2026, 12, 28, 8, 1)))  # the quota is new at 08:00 UTC in winter
 
     def test_styles_take_turns(self):
         with tempfile.TemporaryDirectory() as r:

@@ -53,7 +53,7 @@ jobs:
         run: |
           QD=video/whatif; DONE=video/done
           case "${{ inputs.kind }}" in fact) QD=video/queue;; long) QD=video/queue_long; DONE=video/done_long;; esac
-          if { [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.auto }}" = "true" ]; } && ! python3 -I tools/pick_whatif.py due; then echo "Not yet: 5 went up in the last 24 hours, or 3 are waiting to go public."; echo "next=" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if { [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.auto }}" = "true" ]; } && ! python3 -I tools/pick_whatif.py due; then echo "Not yet: 5 went up since the last YouTube quota reset, or 3 are waiting to go public."; echo "next=" >> "$GITHUB_OUTPUT"; exit 0; fi
           if [ $QD = video/whatif ]; then NEXT=$(python3 -I tools/pick_whatif.py next); else NEXT=$(find $QD -mindepth 1 -maxdepth 1 -type d 2>/dev/null | sort | head -1); fi
           if [ "${{ inputs.dry_run }}" = "true" ] && [ -n "${{ inputs.folder }}" ] && [ -d "$QD/${{ inputs.folder }}" ]; then NEXT="$QD/${{ inputs.folder }}"; fi
           if [ -z "$NEXT" ]; then echo "::warning::Nothing to make: $QD has no (approved) videos."; echo "next=" >> "$GITHUB_OUTPUT"; exit 0; fi
