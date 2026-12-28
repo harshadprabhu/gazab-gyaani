@@ -3,7 +3,8 @@
  "lang": "hi",
  "voice": {
   "engine": "fun",
-  "gap_ms": 200
+  "gap_ms": 200,
+  "take": 2
  },
  "music": {
   "tune": 2

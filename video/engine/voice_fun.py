@@ -8,7 +8,7 @@ import numpy as np, soundfile as sf, librosa, torch
 ST, CB, WH, SJ, OUT = sys.argv[1:6]; PART, PARTS = (int(sys.argv[6]), int(sys.argv[7])) if len(sys.argv) > 7 else (0, 1)
 S = json.load(open(SJ)); SR = 24000; V = S.get("voice", {}); GAP = float(V.get("gap_ms", 240)) / 1000
 # who: (Supertonic speaker, how expressive, how much younger (+) or older (-) the starting clip is made, in semitones)
-WHO = {"narrator": (7, .75, 0), "driver": (8, .9, 0), "uncle": (6, .9, 0), "mummy": (1, .95, 0), "aunty": (3, .9, 0), "boy": (7, .65, 1.5), "kid": (3, .9, 3.5), "dada": (9, .8, -1), "fufaji": (6, 1.0, -1.5), "scientist": (7, .8, 1), "girl": (4, .85, 1)}
+WHO = {"narrator": (7, .75, 0), "driver": (8, .9, 0), "uncle": (6, .9, 0), "mummy": (1, .95, 0), "aunty": (3, .9, 0), "boy": (8, .65, 2), "kid": (3, .9, 3.5), "dada": (9, .8, -1), "fufaji": (6, 1.0, -1.5), "scientist": (7, .8, 1), "girl": (4, .85, 1)}
 PROMPT = {"m": "अरे वाह! ये तो कमाल हो गया! सुनो सुनो, आज मैं तुम्हें एक मज़ेदार बात बताता हूँ। क्या तुमने कभी सोचा है, ऐसा भी हो सकता है?", "f": "अरे वाह! ये तो कमाल हो गया! सुनो सुनो, आज मैं तुम्हें एक मज़ेदार बात बताती हूँ। क्या तुमने कभी सोचा है, ऐसा भी हो सकता है?"}
 
 

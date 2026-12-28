@@ -6,7 +6,7 @@ the music and the text on screen from it. Copy the newest folder and change it.
 `Daily video` takes the first folder (by name) with `"approved": true`, makes it and uploads it: up to 5 a day,
 at least 3 hours apart. `Make videos for stock` makes every video here ahead of time, approved or not, and keeps it in the draft release
 "Videos in stock" (Releases page; only people who can edit the repository see it). Watch it there, then approve it.
-A changed script is made again.
+A changed script is made again. To have one video made again without changing it, raise `"take"` in its `voice`.
 
 ## The story (10 to 13 lines, 40 to 60 seconds)
 1. Hook in the first 2 seconds: an impossible question from everyday Indian life. Ordinary thing + absurd size.
