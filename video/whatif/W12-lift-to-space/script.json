@@ -1,0 +1,663 @@
+{
+ "kind": "whatif",
+ "style": "whatif",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 4
+ },
+ "title": "Space Tak Lift, Aur Bachche Ne Saare Button Daba Diye! 🛗😂",
+ "approved": false,
+ "sources": [
+  {
+   "name": "NASA: what is microgravity (gravity in orbit)",
+   "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/"
+  }
+ ],
+ "post": {
+  "title": "Space Tak Lift, Aur Bachche Ne Saare Button Daba Diye! 🛗😂 #shorts",
+  "description": "33,333 floor. Aur ek bachcha. 🛗😂\n\nHisaab: 100 km ÷ 3 metre = 33,333 floor. Har floor par 10 second ruke = 3 din 20 ghante, chalne ka time alag!\nLift ki speed 10 metre har second maani hai: bina ruke 2 ghante 47 minute.\n100 km upar bhi gravity zameen ki 97% hoti hai.\n\nAapne bachpan mein saare button dabaye the? Sach batao 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Lift",
+   "#Elevator",
+   "#Space",
+   "#Bachpan",
+   "#Maths",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Space Tak Lift, Aur Bachche Ne Saare Button Daba Diye! 🛗😂 #shorts",
+  "description": "33,333 floor. Aur ek bachcha. 🛗😂\n\nHisaab: 100 km ÷ 3 metre = 33,333 floor. Har floor par 10 second ruke = 3 din 20 ghante, chalne ka time alag!\nLift ki speed 10 metre har second maani hai: bina ruke 2 ghante 47 minute.\n100 km upar bhi gravity zameen ki 97% hoti hai.\n\nAapne bachpan mein saare button dabaye the? Sach batao 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Lift",
+   "#Elevator",
+   "#Space",
+   "#Bachpan",
+   "#Maths",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "अगर स्पेस तक लिफ़्ट हो, और एक बच्चा सारे बटन दबा दे, तो क्या होगा?",
+   "cap": "Agar space tak lift ho, | aur ek bachcha | saare button daba de, | toh kya hoga?",
+   "pops": [
+    2.2
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "lift",
+      "at": [
+       0,
+       0,
+       -0.4
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0.55,
+       0.1,
+       0.2
+      ],
+      "do": "jump",
+      "size": 1.15
+     }
+    ],
+    "big": [
+     {
+      "text": "SAARE BUTTON!",
+      "at": 0.5,
+      "size": 150
+     }
+    ]
+   }
+  },
+  {
+   "id": "floor",
+   "hi": "स्पेस शुरू होता है, सौ किलोमीटर ऊपर। यानी तैंतीस हज़ार फ़्लोर!",
+   "cap": "Space shuru hota hai | 100 kilometre upar. | Yaani 33 hazaar floor!",
+   "pops": [
+    2.6
+   ],
+   "scene": {
+    "place": "sky",
+    "cam": {
+     "shot": "orbit",
+     "d": 13,
+     "on": [
+      0,
+      3,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "stack",
+      "of": "floor",
+      "n": 16,
+      "at": [
+       0,
+       -4,
+       0
+      ]
+     }
+    ],
+    "big": [
+     {
+      "text": "33,333",
+      "at": 0.5,
+      "count": {
+       "to": 33333
+      },
+      "size": 220
+     },
+     {
+      "text": "FLOOR",
+      "at": 0.6,
+      "size": 140
+     }
+    ],
+    "notes": [
+     "1 floor = 3 metre maana"
+    ]
+   }
+  },
+  {
+   "id": "fast",
+   "hi": "बिना रुके, तेज़ लिफ़्ट भी पौने तीन घंटे लेगी।",
+   "cap": "Bina ruke, tez lift bhi | paune 3 ghante legi",
+   "pops": [
+    1.3
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "low",
+     "d": 9,
+     "on": [
+      0,
+      1.9,
+      0
+     ]
+    },
+    "road": false,
+    "props": [
+     {
+      "is": "lift",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "move": "shake",
+      "lit": false
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0,
+       0.1,
+       0.3
+      ],
+      "do": "stand"
+     }
+    ],
+    "helmets": false,
+    "big": [
+     {
+      "text": "2 GH 47 MIN",
+      "at": 0.45,
+      "size": 170
+     }
+    ],
+    "notes": [
+     "Speed: 10 metre har second"
+    ]
+   }
+  },
+  {
+   "id": "kid",
+   "hi": "लेकिन फिर आता है, चिंटू। सारे बटन दबा दूँ?",
+   "cap": "Lekin phir aata hai, Chintu. | Saare button daba doon?",
+   "pops": [
+    0.9
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "close",
+     "d": 5.4,
+     "on": [
+      0,
+      1.3,
+      0.3
+     ]
+    },
+    "props": [
+     {
+      "is": "lift",
+      "at": [
+       0,
+       0,
+       -0.6
+      ],
+      "lit": false
+     }
+    ],
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0.2,
+       0.1,
+       0.3
+      ],
+      "do": "point",
+      "size": 1.3
+     }
+    ],
+    "big": [
+     {
+      "text": "CHINTU",
+      "at": 0.2,
+      "size": 205
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "लेकिन फिर आता है, चिंटू।"
+    ],
+    [
+     "kid",
+     "सारे बटन दबा दूँ?"
+    ]
+   ]
+  },
+  {
+   "id": "no",
+   "hi": "नहीं, चिंटू, नहीं!",
+   "cap": "Nahi Chintu, nahi!",
+   "pops": [
+    0.1
+   ],
+   "after": 0.2,
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7
+    },
+    "props": [
+     {
+      "is": "lift",
+      "at": [
+       0,
+       0,
+       -0.5
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "aunty",
+      "at": [
+       -0.6,
+       0.1,
+       0.4
+      ],
+      "do": "shock"
+     },
+     {
+      "as": "kid",
+      "at": [
+       0.6,
+       0.1,
+       0.2
+      ],
+      "do": "jump",
+      "size": 1.2
+     }
+    ],
+    "big": [
+     {
+      "text": "NAHIII!",
+      "at": 0.1,
+      "size": 215,
+      "color": "#ff5a7a"
+     }
+    ],
+    "shake": true
+   },
+   "say": [
+    [
+     "aunty",
+     "नहीं, चिंटू, नहीं!"
+    ]
+   ]
+  },
+  {
+   "id": "stop",
+   "hi": "अब लिफ़्ट हर फ़्लोर पर रुकेगी। दस सेकंड दरवाज़ा खुलेगा, और कोई नहीं होगा।",
+   "cap": "Ab lift har floor par rukegi. | 10 second darwaaza khulega, | aur koi nahi hoga",
+   "pops": [
+    1.0,
+    2.6
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "orbit",
+     "d": 7.5,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "lift",
+      "at": [
+       0,
+       0,
+       -0.4
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -0.5,
+       0.1,
+       0.1
+      ],
+      "do": "sulk"
+     },
+     {
+      "as": "aunty",
+      "at": [
+       0.4,
+       0.1,
+       -0.1
+      ],
+      "do": "sulk"
+     }
+    ],
+    "big": [
+     {
+      "text": "TING!",
+      "at": 0.3,
+      "size": 150,
+      "end": 0.5
+     },
+     {
+      "text": "TING!",
+      "at": 0.55,
+      "size": 190,
+      "y": 310
+     }
+    ]
+   }
+  },
+  {
+   "id": "days",
+   "hi": "यानी सिर्फ़ रुकने में लगेंगे, तीन दिन और बीस घंटे!",
+   "cap": "Yaani sirf rukne mein lagenge | 3 din aur 20 ghante!",
+   "pops": [
+    1.8
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "pull",
+     "d": 10,
+     "on": [
+      0,
+      1.8,
+      0
+     ]
+    },
+    "road": false,
+    "helmets": false,
+    "props": [
+     {
+      "is": "lift",
+      "at": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "is": "clock",
+      "at": [
+       0,
+       4.4,
+       -2
+      ],
+      "speed": 25
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -0.5,
+       0.1,
+       0.1
+      ],
+      "do": "sleep"
+     },
+     {
+      "as": "dada",
+      "at": [
+       0.5,
+       0.1,
+       0.2
+      ],
+      "do": "shock"
+     }
+    ],
+    "big": [
+     {
+      "text": "3 DIN 20 GHANTE",
+      "at": 0.5,
+      "size": 130
+     }
+    ]
+   }
+  },
+  {
+   "id": "fufa",
+   "hi": "और अंदर फँसे फूफाजी बोलेंगे। मुझे तो दूसरे फ़्लोर पर ही जाना था!",
+   "cap": "Aur andar phase Fufaji bolenge, | mujhe toh doosre floor par | hi jaana tha!",
+   "pops": [],
+   "after": 0.2,
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7
+    },
+    "props": [
+     {
+      "is": "lift",
+      "at": [
+       0,
+       0,
+       -0.4
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "fufaji",
+      "at": [
+       0,
+       0.1,
+       0.4
+      ],
+      "do": "sulk"
+     }
+    ],
+    "big": [
+     {
+      "text": "FLOOR #2",
+      "at": 0.6,
+      "size": 175
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "और अंदर फँसे फूफाजी बोलेंगे।"
+    ],
+    [
+     "fufaji",
+     "मुझे तो दूसरे फ़्लोर पर ही जाना था!"
+    ]
+   ]
+  },
+  {
+   "id": "top",
+   "hi": "और ऊपर पहुँचकर एक झटका। आप वहाँ तैरोगे नहीं!",
+   "cap": "Aur upar pahunch kar | ek jhatka. | Aap wahan tairoge nahi!",
+   "pops": [
+    2.2
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "orbit",
+     "d": 8
+    },
+    "road": false,
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       -0.7,
+       0,
+       0.4
+      ],
+      "do": "jump",
+      "size": 1.2
+     },
+     {
+      "as": "uncle",
+      "at": [
+       0.7,
+       0,
+       0.4
+      ],
+      "do": "shock"
+     }
+    ],
+    "big": [
+     {
+      "text": "NO TAIRNA!",
+      "at": 0.6,
+      "size": 170
+     }
+    ]
+   }
+  },
+  {
+   "id": "grav",
+   "hi": "क्योंकि सौ किलोमीटर ऊपर भी, ग्रैविटी सत्तानवे परसेंट होती है। अंतरिक्ष यात्री तैरते हैं, क्योंकि वो धरती के चक्कर में लगातार गिर रहे होते हैं!",
+   "cap": "Kyunki 100 km upar bhi | gravity 97% hoti hai. | Astronaut tairte hain kyunki | wo dharti ke chakkar mein | lagataar gir rahe hote hain!",
+   "pops": [
+    1.6
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "front",
+     "d": 13,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "road": false,
+    "earth": false,
+    "props": [
+     {
+      "is": "globe",
+      "r": 2.4,
+      "at": [
+       0,
+       0.4,
+       -2
+      ],
+      "spin": 0.5
+     },
+     {
+      "is": "iss",
+      "at": [
+       -3,
+       3.6,
+       0
+      ],
+      "to": [
+       3,
+       3.2,
+       0
+      ],
+      "size": 0.6
+     }
+    ],
+    "big": [
+     {
+      "text": "GRAVITY 97%",
+      "at": 0.15,
+      "size": 165
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "hi": "अब सच बताओ। बचपन में सारे बटन, आपने भी दबाए थे ना?",
+   "cap": "Ab sach batao. | Bachpan mein saare button | aapne bhi dabaye the na?",
+   "pops": [
+    0.3
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "pull",
+     "d": 8.5
+    },
+    "props": [
+     {
+      "is": "lift",
+      "at": [
+       0,
+       0,
+       -0.8
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       -0.5,
+       0.1,
+       0.5
+      ],
+      "do": "bhangra",
+      "size": 1.2
+     },
+     {
+      "as": "boy",
+      "at": [
+       0.7,
+       0,
+       0.6
+      ],
+      "do": "shock"
+     }
+    ],
+    "big": [
+     {
+      "text": "SACH BATAO!",
+      "at": 0.1,
+      "size": 165
+     }
+    ]
+   }
+  }
+ ]
+}

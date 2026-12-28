@@ -32,6 +32,9 @@ class WhatIf(unittest.TestCase):
             self.assertTrue(P.next_folder(r + "/whatif").endswith("W1"))
             os.makedirs(r + "/done/W0"); json.dump({"style": "whatif"}, open(r + "/done/W0/script.json", "w")); json.dump({"uploaded_at_utc": "2026"}, open(r + "/done/W0/uploaded.json", "w"))
             self.assertTrue(P.next_folder(r + "/whatif").endswith("W3"))
+            for n, e in (("W4", "2999-01-01"), ("W5", "2020-01-01")):  # news goes first; old news never goes
+                os.makedirs(f"{r}/whatif/{n}"); json.dump({"approved": True, "style": "true", "expires": e}, open(f"{r}/whatif/{n}/script.json", "w"))
+            self.assertTrue(P.next_folder(r + "/whatif").endswith("W4"))
 
 
 class Slots(unittest.TestCase):

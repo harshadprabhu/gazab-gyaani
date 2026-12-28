@@ -1,0 +1,818 @@
+{
+ "kind": "whatif",
+ "style": "whatif",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 3
+ },
+ "title": "India Ka Free Dhaniya Bandh Ho Jaaye Toh? 🌿😂",
+ "approved": false,
+ "sources": [
+  {
+   "name": "Wikipedia: Chandrayaan-3 (cost estimate Rs 615 crore)",
+   "url": "https://en.wikipedia.org/wiki/Chandrayaan-3"
+  },
+  {
+   "name": "World Population Review: households by country",
+   "url": "https://worldpopulationreview.com/country-rankings/number-of-households-by-country"
+  }
+ ],
+ "post": {
+  "title": "India Ka Free Dhaniya Bandh Ho Jaaye Toh? 🌿😂 #shorts",
+  "description": "Do din ka free dhaniya = lagbhag ek Chandrayaan-3! 🌿🚀😂\n\nHisaab: 30 crore ghar × ₹10 ka dhaniya = roz ₹300 crore. Chandrayaan-3 ka andaazan kharch: lagbhag ₹615 crore.\nHar ghar ko roz ₹10 ka free dhaniya milna humara maan liya hua andaza hai.\n\nAap dhaniya free lete ho ya paise dete ho? Sach batao 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Dhaniya",
+   "#Sabziwala",
+   "#Mummy",
+   "#Chandrayaan3",
+   "#Maths",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "India Ka Free Dhaniya Bandh Ho Jaaye Toh? 🌿😂 #shorts",
+  "description": "Do din ka free dhaniya = lagbhag ek Chandrayaan-3! 🌿🚀😂\n\nHisaab: 30 crore ghar × ₹10 ka dhaniya = roz ₹300 crore. Chandrayaan-3 ka andaazan kharch: lagbhag ₹615 crore.\nHar ghar ko roz ₹10 ka free dhaniya milna humara maan liya hua andaza hai.\n\nAap dhaniya free lete ho ya paise dete ho? Sach batao 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Dhaniya",
+   "#Sabziwala",
+   "#Mummy",
+   "#Chandrayaan3",
+   "#Maths",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "अगर पूरे इंडिया का, फ़्री वाला धनिया बंद हो जाए, तो कितने पैसे बचेंगे?",
+   "cap": "Agar poore India ka | FREE waala dhaniya | bandh ho jaaye, | toh kitne paise bachenge?",
+   "pops": [
+    0.2,
+    2.0
+   ],
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "orbit",
+     "d": 8,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "time": "day",
+    "props": [
+     {
+      "is": "dhaniya",
+      "at": [
+       0,
+       0.1,
+       0
+      ],
+      "size": 2.4,
+      "move": "bob"
+     }
+    ],
+    "big": [
+     {
+      "text": "FREE DHANIYA",
+      "at": 0.1,
+      "size": 160
+     },
+     {
+      "text": "BANDH?!",
+      "at": 0.55,
+      "size": 180,
+      "color": "#ff5a7a"
+     }
+    ]
+   }
+  },
+  {
+   "id": "scene",
+   "hi": "भैया, इसमें धनिया डाल देना! अरे मैडम, धनिया महँगा है!",
+   "cap": "Bhaiya, isme | dhaniya daal dena! | Arre madam, | dhaniya mehnga hai!",
+   "pops": [],
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "push",
+     "d": 8.5,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "time": "day",
+    "props": [
+     {
+      "is": "thela",
+      "at": [
+       0.4,
+       0,
+       -0.7
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -1.4,
+       0,
+       0.7
+      ],
+      "do": "point",
+      "face": 50,
+      "angry": true
+     },
+     {
+      "as": "sabziwala",
+      "at": [
+       1.5,
+       0,
+       0.5
+      ],
+      "do": "shock",
+      "face": -40
+     }
+    ]
+   },
+   "say": [
+    [
+     "mummy",
+     "भैया, इसमें धनिया डाल देना!"
+    ],
+    [
+     "uncle",
+     "अरे मैडम, धनिया महँगा है!"
+    ]
+   ]
+  },
+  {
+   "id": "free",
+   "hi": "और फिर भी, धनिया मिलता है। क्योंकि मम्मी से कोई नहीं जीत सकता।",
+   "cap": "Aur phir bhi | dhaniya milta hai. Kyunki | Mummy se koi nahi jeet sakta",
+   "pops": [
+    2.3
+   ],
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "low",
+     "d": 8
+    },
+    "time": "day",
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       0,
+       0,
+       1
+      ],
+      "do": "bhangra"
+     }
+    ],
+    "props": [
+     {
+      "is": "dhaniya",
+      "at": [
+       1.3,
+       0,
+       0.8
+      ],
+      "size": 1.4,
+      "move": "bob"
+     }
+    ],
+    "big": [
+     {
+      "text": "MUMMY WINS",
+      "at": 0.6,
+      "size": 170
+     }
+    ],
+    "confetti": true
+   }
+  },
+  {
+   "id": "one",
+   "hi": "मान लो, एक घर को रोज़, दस रुपये का फ़्री धनिया मिलता है।",
+   "cap": "Maan lo ek ghar ko roz | 10 rupaye ka | free dhaniya milta hai",
+   "pops": [
+    1.6
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5
+    },
+    "cast": [
+     {
+      "as": "aunty",
+      "at": [
+       -0.9,
+       0,
+       0.6
+      ],
+      "do": "clap",
+      "face": 20
+     }
+    ],
+    "props": [
+     {
+      "is": "dhaniya",
+      "at": [
+       1,
+       0.1,
+       0.6
+      ],
+      "size": 1.6
+     }
+    ],
+    "big": [
+     {
+      "text": "₹10",
+      "at": 0.45,
+      "size": 230
+     }
+    ],
+    "notes": [
+     "Humara andaza"
+    ]
+   }
+  },
+  {
+   "id": "all",
+   "hi": "इंडिया में हैं, करीब तीस करोड़ घर।",
+   "cap": "India mein hain | kareeb 30 crore ghar",
+   "pops": [
+    0.7
+   ],
+   "scene": {
+    "place": "sky",
+    "cam": {
+     "shot": "orbit",
+     "d": 13,
+     "on": [
+      0,
+      2,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "tower",
+      "at": [
+       -3,
+       -3,
+       0.0
+      ],
+      "h": 4,
+      "w": 1.5
+     },
+     {
+      "is": "tower",
+      "at": [
+       -1,
+       -3,
+       0.0
+      ],
+      "h": 6,
+      "w": 1.5
+     },
+     {
+      "is": "tower",
+      "at": [
+       1,
+       -3,
+       0.0
+      ],
+      "h": 8,
+      "w": 1.5
+     },
+     {
+      "is": "tower",
+      "at": [
+       3,
+       -3,
+       0.0
+      ],
+      "h": 5,
+      "w": 1.5
+     },
+     {
+      "is": "tower",
+      "at": [
+       -3,
+       -3,
+       -2.4
+      ],
+      "h": 7,
+      "w": 1.5
+     },
+     {
+      "is": "tower",
+      "at": [
+       -1,
+       -3,
+       -2.4
+      ],
+      "h": 4,
+      "w": 1.5
+     },
+     {
+      "is": "tower",
+      "at": [
+       1,
+       -3,
+       -2.4
+      ],
+      "h": 6,
+      "w": 1.5
+     },
+     {
+      "is": "tower",
+      "at": [
+       3,
+       -3,
+       -2.4
+      ],
+      "h": 8,
+      "w": 1.5
+     },
+     {
+      "is": "tower",
+      "at": [
+       -3,
+       -3,
+       -4.8
+      ],
+      "h": 5,
+      "w": 1.5
+     },
+     {
+      "is": "tower",
+      "at": [
+       -1,
+       -3,
+       -4.8
+      ],
+      "h": 7,
+      "w": 1.5
+     },
+     {
+      "is": "tower",
+      "at": [
+       1,
+       -3,
+       -4.8
+      ],
+      "h": 4,
+      "w": 1.5
+     },
+     {
+      "is": "tower",
+      "at": [
+       3,
+       -3,
+       -4.8
+      ],
+      "h": 6,
+      "w": 1.5
+     }
+    ],
+    "big": [
+     {
+      "text": "30 CRORE GHAR",
+      "at": 0.35,
+      "size": 150
+     }
+    ]
+   }
+  },
+  {
+   "id": "day",
+   "hi": "यानी रोज़ का, तीन सौ करोड़ का धनिया, फ़्री!",
+   "cap": "Yaani roz ka | 300 crore ka dhaniya, | free!",
+   "pops": [
+    0.7
+   ],
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "pull",
+     "d": 10,
+     "on": [
+      0,
+      2,
+      0
+     ]
+    },
+    "time": "day",
+    "props": [
+     {
+      "is": "stack",
+      "of": "note",
+      "n": 44,
+      "cols": 3,
+      "at": [
+       0,
+       0,
+       -1.4
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "sabziwala",
+      "at": [
+       -1.3,
+       0,
+       1
+      ],
+      "do": "shock"
+     },
+     {
+      "as": "mummy",
+      "at": [
+       1.3,
+       0,
+       1
+      ],
+      "do": "clap"
+     }
+    ],
+    "big": [
+     {
+      "text": "₹300 CRORE",
+      "at": 0.35,
+      "size": 180
+     },
+     {
+      "text": "HAR ROZ!",
+      "at": 0.7,
+      "size": 140
+     }
+    ]
+   }
+  },
+  {
+   "id": "moon",
+   "hi": "अब सुनो। चंद्रयान तीन का ख़र्चा था, लगभग छह सौ पंद्रह करोड़!",
+   "cap": "Ab suno. | Chandrayaan-3 ka kharcha tha | lagbhag 615 crore!",
+   "pops": [
+    2.3
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "low",
+     "d": 10,
+     "on": [
+      0,
+      3,
+      -1
+     ]
+    },
+    "props": [
+     {
+      "is": "rocket",
+      "at": [
+       0,
+       0.6,
+       -3
+      ],
+      "to": [
+       0,
+       12,
+       -3
+      ],
+      "when": 0.5
+     }
+    ],
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       -1.6,
+       0,
+       0.6
+      ],
+      "do": "clap"
+     }
+    ],
+    "big": [
+     {
+      "text": "₹615 CRORE",
+      "at": 0.6,
+      "size": 175
+     }
+    ],
+    "notes": [
+     "ISRO ka andaazan kharch, 2020"
+    ],
+    "shake": true
+   }
+  },
+  {
+   "id": "two",
+   "hi": "यानी दो दिन के धनिये में, एक चंद्रयान!",
+   "cap": "Yaani 2 din ke dhaniye mein, | 1 Chandrayaan!",
+   "pops": [
+    0.4,
+    1.8
+   ],
+   "after": 0.3,
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "orbit",
+     "d": 8,
+     "on": [
+      0,
+      1.7,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "dhaniya",
+      "at": [
+       -1.2,
+       0,
+       0.3
+      ],
+      "size": 2
+     },
+     {
+      "is": "rocket",
+      "at": [
+       1.3,
+       0,
+       0
+      ],
+      "size": 0.6,
+      "flame": false
+     }
+    ],
+    "big": [
+     {
+      "text": "2 DIN DHANIYA",
+      "at": 0.2,
+      "size": 150
+     },
+     {
+      "text": "= CHANDRAYAAN!",
+      "at": 0.55,
+      "size": 125
+     }
+    ],
+    "confetti": true
+   }
+  },
+  {
+   "id": "year",
+   "hi": "और साल भर का धनिया? पूरे एक सौ अठहत्तर चंद्रयान!",
+   "cap": "Aur saal bhar ka dhaniya? | Poore 178 Chandrayaan!",
+   "pops": [
+    2.0
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "pull",
+     "d": 13,
+     "on": [
+      0,
+      2,
+      -1
+     ]
+    },
+    "road": false,
+    "props": [
+     {
+      "is": "rocket",
+      "at": [
+       -3.0,
+       -1.5,
+       -1
+      ],
+      "size": 0.42,
+      "move": "bob"
+     },
+     {
+      "is": "rocket",
+      "at": [
+       -1.5,
+       -1.5,
+       -1
+      ],
+      "size": 0.42,
+      "move": "bob"
+     },
+     {
+      "is": "rocket",
+      "at": [
+       0.0,
+       -1.5,
+       -1
+      ],
+      "size": 0.42,
+      "move": "bob"
+     },
+     {
+      "is": "rocket",
+      "at": [
+       1.5,
+       -1.5,
+       -1
+      ],
+      "size": 0.42,
+      "move": "bob"
+     },
+     {
+      "is": "rocket",
+      "at": [
+       3.0,
+       -1.5,
+       -1
+      ],
+      "size": 0.42,
+      "move": "bob"
+     },
+     {
+      "is": "rocket",
+      "at": [
+       -3.0,
+       0.8999999999999999,
+       -3
+      ],
+      "size": 0.42,
+      "move": "bob"
+     },
+     {
+      "is": "rocket",
+      "at": [
+       -1.5,
+       0.8999999999999999,
+       -3
+      ],
+      "size": 0.42,
+      "move": "bob"
+     },
+     {
+      "is": "rocket",
+      "at": [
+       0.0,
+       0.8999999999999999,
+       -3
+      ],
+      "size": 0.42,
+      "move": "bob"
+     },
+     {
+      "is": "rocket",
+      "at": [
+       1.5,
+       0.8999999999999999,
+       -3
+      ],
+      "size": 0.42,
+      "move": "bob"
+     },
+     {
+      "is": "rocket",
+      "at": [
+       3.0,
+       0.8999999999999999,
+       -3
+      ],
+      "size": 0.42,
+      "move": "bob"
+     }
+    ],
+    "big": [
+     {
+      "text": "178",
+      "at": 0.5,
+      "size": 260
+     }
+    ]
+   }
+  },
+  {
+   "id": "isro",
+   "hi": "तो इसरो का बजट कम पड़े, तो बस मम्मी को भेज दो। भैया, रॉकेट के साथ धनिया फ़्री है ना?",
+   "cap": "Toh ISRO ka budget kam pade, | toh bas Mummy ko bhej do. | Bhaiya, rocket ke saath | dhaniya free hai na?",
+   "pops": [],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "push",
+     "d": 9,
+     "on": [
+      0,
+      1.7,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "rocket",
+      "at": [
+       1.3,
+       0,
+       -1.6
+      ],
+      "size": 0.7,
+      "flame": false
+     }
+    ],
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -0.9,
+       0,
+       0.8
+      ],
+      "do": "point",
+      "face": 30
+     },
+     {
+      "as": "scientist",
+      "at": [
+       0.9,
+       0,
+       0.8
+      ],
+      "do": "shock",
+      "face": -30
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "तो इसरो का बजट कम पड़े, तो बस मम्मी को भेज दो।"
+    ],
+    [
+     "mummy",
+     "भैया, रॉकेट के साथ धनिया फ़्री है ना?"
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "hi": "अब सच बताओ। धनिया फ़्री लेते हो, या पैसे देते हो?",
+   "cap": "Ab sach batao. | Dhaniya free lete ho | ya paise dete ho?",
+   "pops": [
+    0.3
+   ],
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "pull",
+     "d": 9
+    },
+    "time": "day",
+    "props": [
+     {
+      "is": "thela",
+      "at": [
+       0,
+       0,
+       -1.4
+      ]
+     }
+    ],
+    "crowd": {
+     "n": 6,
+     "do": "clap",
+     "z": 0.8,
+     "wide": 3
+    },
+    "big": [
+     {
+      "text": "SACH BATAO!",
+      "at": 0.1,
+      "size": 165
+     }
+    ]
+   }
+  }
+ ]
+}

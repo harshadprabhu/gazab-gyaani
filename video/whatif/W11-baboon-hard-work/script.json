@@ -1,0 +1,783 @@
+{
+ "kind": "whatif",
+ "style": "true",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 2
+ },
+ "title": "Aasaan Khaana Chhod Kar Mushkil Kaam Chuna! Kaun? 🐒🧠",
+ "approved": false,
+ "sources": [
+  {
+   "name": "PLOS One, December 2026 (ScienceDaily report)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
+  },
+  {
+   "name": "The paper: doi 10.1371/journal.pone.0362752",
+   "url": "https://doi.org/10.1371/journal.pone.0362752"
+  }
+ ],
+ "post": {
+  "title": "Aasaan Khaana Chhod Kar Mushkil Kaam Chuna! Kaun? 🐒🧠 #shorts",
+  "description": "22 baboon, 1,500 sawaal, aur do aise nikle jo aasaan inaam chhod kar mushkil sawaal chunte rahe! 🐒🧠\n\nSource: PLOS One, 9 December 2026 (CNRS Primatology Station, France).\nChhota group tha aur baboon sikhaaye hue the, isliye scientists abhi pakka daava nahi karte.\n\nAapki class ka Mako kaun tha? Tag karo 😂👇",
+  "hashtags": [
+   "#Facts",
+   "#Monkey",
+   "#Animals",
+   "#Study",
+   "#NewDiscovery",
+   "#Exam",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Aasaan Khaana Chhod Kar Mushkil Kaam Chuna! Kaun? 🐒🧠 #shorts",
+  "description": "22 baboon, 1,500 sawaal, aur do aise nikle jo aasaan inaam chhod kar mushkil sawaal chunte rahe! 🐒🧠\n\nSource: PLOS One, 9 December 2026 (CNRS Primatology Station, France).\nChhota group tha aur baboon sikhaaye hue the, isliye scientists abhi pakka daava nahi karte.\n\nAapki class ka Mako kaun tha? Tag karo 😂👇",
+  "hashtags": [
+   "#Facts",
+   "#Monkey",
+   "#Animals",
+   "#Study",
+   "#NewDiscovery",
+   "#Exam",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "अगर फ़्री का खाना मिल रहा हो, तो मुश्किल सवाल कौन हल करेगा? आप तो नहीं!",
+   "cap": "Agar free ka khaana mil raha ho, | toh mushkil sawaal | kaun hal karega? | Aap toh nahi!",
+   "pops": [
+    0.2,
+    1.8
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "thali",
+      "at": [
+       -0.95,
+       0.9,
+       0.6
+      ],
+      "size": 0.9
+     },
+     {
+      "is": "sign",
+      "at": [
+       0.3,
+       0.5,
+       -1.4
+      ],
+      "text": "x² + 7 = ?",
+      "w": 2.2
+     }
+    ],
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       0,
+       0,
+       0.5
+      ],
+      "do": "shock"
+     }
+    ],
+    "big": [
+     {
+      "text": "FREE KHAANA",
+      "at": 0.1,
+      "end": 0.45,
+      "size": 160
+     },
+     {
+      "text": "YA MATHS?",
+      "at": 0.47,
+      "y": 300,
+      "size": 170
+     }
+    ]
+   }
+  },
+  {
+   "id": "study",
+   "hi": "दिसंबर दो हज़ार छब्बीस में, एक नई स्टडी आई। फ़्रांस में, बाईस बबून बंदरों पर।",
+   "cap": "December 2026 mein | ek nayi study aayi. | France mein, | 22 baboon bandaron par",
+   "pops": [
+    2.4
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "pull",
+     "d": 11,
+     "on": [
+      0,
+      1.2,
+      -1
+     ]
+    },
+    "props": [
+     {
+      "is": "monkey",
+      "at": [
+       -2.4,
+       0,
+       0.0
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       -1.2,
+       0,
+       0.0
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       0.0,
+       0,
+       0.0
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       1.1999999999999997,
+       0,
+       0.0
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       2.4,
+       0,
+       0.0
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       -2.4,
+       0,
+       -1.3
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       -1.2,
+       0,
+       -1.3
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       0.0,
+       0,
+       -1.3
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       1.1999999999999997,
+       0,
+       -1.3
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       2.4,
+       0,
+       -1.3
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       -2.4,
+       0,
+       -2.6
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       -1.2,
+       0,
+       -2.6
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       0.0,
+       0,
+       -2.6
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       1.1999999999999997,
+       0,
+       -2.6
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       2.4,
+       0,
+       -2.6
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       -2.4,
+       0,
+       -3.9000000000000004
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       -1.2,
+       0,
+       -3.9000000000000004
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       0.0,
+       0,
+       -3.9000000000000004
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       1.1999999999999997,
+       0,
+       -3.9000000000000004
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       2.4,
+       0,
+       -3.9000000000000004
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       -2.4,
+       0,
+       -5.2
+      ],
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       -1.2,
+       0,
+       -5.2
+      ],
+      "move": "bob"
+     }
+    ],
+    "big": [
+     {
+      "text": "22 BABOON",
+      "at": 0.5,
+      "size": 185
+     }
+    ],
+    "notes": [
+     "PLOS One, 9 December 2026"
+    ]
+   }
+  },
+  {
+   "id": "task",
+   "hi": "टच स्क्रीन पर सही निशान चुनो, और खाना मिलेगा। सब ने पंद्रह सौ बार खेला!",
+   "cap": "Touch screen par | sahi nishaan chuno, | aur khaana milega. | Sab ne 1,500 baar khela!",
+   "pops": [
+    3.4
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "phone",
+      "at": [
+       0.9,
+       1.4,
+       -0.3
+      ],
+      "face": -15,
+      "text": "?",
+      "size": 0.8
+     },
+     {
+      "is": "monkey",
+      "at": [
+       -0.8,
+       0,
+       0.7
+      ],
+      "face": 30,
+      "size": 1.3
+     }
+    ],
+    "big": [
+     {
+      "text": "1,500 BAAR",
+      "at": 0.65,
+      "size": 175
+     }
+    ]
+   }
+  },
+  {
+   "id": "easy",
+   "hi": "सबसे आसान वाले में, हर बार पक्का खाना। तो ज़्यादातर ने वही चुना।",
+   "cap": "Sabse aasaan waale mein | har baar pakka khaana. | Toh zyadatar ne wahi chuna",
+   "pops": [
+    0.6
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "orbit",
+     "d": 7.5,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "monkey",
+      "at": [
+       -0.7,
+       0,
+       0.5
+      ],
+      "face": 20,
+      "size": 1.4,
+      "move": "bob"
+     },
+     {
+      "is": "thali",
+      "at": [
+       0.9,
+       0.9,
+       0.6
+      ],
+      "size": 1.2
+     }
+    ],
+    "big": [
+     {
+      "text": "AASAAN = KHAANA",
+      "at": 0.2,
+      "size": 130
+     }
+    ]
+   }
+  },
+  {
+   "id": "us",
+   "hi": "बिल्कुल हमारी तरह।",
+   "cap": "Bilkul | hamari tarah",
+   "pops": [],
+   "after": 0.25,
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7
+    },
+    "props": [
+     {
+      "is": "sofa",
+      "at": [
+       0,
+       0,
+       -0.5
+      ]
+     },
+     {
+      "is": "monkey",
+      "at": [
+       1.1,
+       0.6,
+       -0.3
+      ],
+      "size": 1
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -0.4,
+       0.05,
+       0.05
+      ],
+      "do": "sulk"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two",
+   "hi": "लेकिन दो बबून अलग निकले। माको और लोमे।",
+   "cap": "Lekin 2 baboon | alag nikle. | Mako aur Lome",
+   "pops": [
+    1.8
+   ],
+   "scene": {
+    "place": "stadium",
+    "cam": {
+     "shot": "low",
+     "d": 8,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "monkey",
+      "at": [
+       -0.9,
+       0,
+       0.4
+      ],
+      "size": 1.7,
+      "move": "bob"
+     },
+     {
+      "is": "monkey",
+      "at": [
+       0.9,
+       0,
+       0.4
+      ],
+      "size": 1.6,
+      "move": "bob"
+     }
+    ],
+    "big": [
+     {
+      "text": "MAKO + LOME",
+      "at": 0.5,
+      "size": 165
+     }
+    ]
+   }
+  },
+  {
+   "id": "hard",
+   "hi": "उनके सामने आसान खाना था। फिर भी, वो मुश्किल सवाल ही चुनते रहे!",
+   "cap": "Unke saamne aasaan khaana tha. | Phir bhi wo mushkil sawaal | hi chunte rahe!",
+   "pops": [
+    2.6
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5,
+     "on": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "monkey",
+      "at": [
+       0,
+       0,
+       0.6
+      ],
+      "size": 1.5
+     },
+     {
+      "is": "sign",
+      "at": [
+       0,
+       -0.1,
+       -1.4
+      ],
+      "text": "MUSHKIL WAALA",
+      "w": 3
+     }
+    ],
+    "big": [
+     {
+      "text": "HARD MODE!",
+      "at": 0.55,
+      "size": 175,
+      "color": "#ff5a7a"
+     }
+    ],
+    "confetti": true
+   }
+  },
+  {
+   "id": "sharma",
+   "hi": "यानी शर्मा जी का लड़का, बंदरों में भी होता है! देख! बंदर भी पढ़ रहा है!",
+   "cap": "Yaani Sharma ji ka ladka | bandaron mein bhi hota hai! | Dekh! Bandar bhi | padh raha hai!",
+   "pops": [
+    1.0
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 8
+    },
+    "props": [
+     {
+      "is": "monkey",
+      "at": [
+       1.3,
+       0,
+       -0.2
+      ],
+      "size": 1.2
+     }
+    ],
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -1.1,
+       0,
+       0.7
+      ],
+      "do": "point",
+      "face": 50,
+      "angry": true
+     },
+     {
+      "as": "boy",
+      "at": [
+       0.2,
+       0,
+       0.8
+      ],
+      "do": "shock"
+     }
+    ],
+    "big": [
+     {
+      "text": "SHARMA JI!",
+      "at": 0.15,
+      "size": 170
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "यानी शर्मा जी का लड़का, बंदरों में भी होता है!"
+    ],
+    [
+     "mummy",
+     "देख! बंदर भी पढ़ रहा है!"
+    ]
+   ]
+  },
+  {
+   "id": "why",
+   "hi": "क्यों? वैज्ञानिकों को लगता है, शायद कुछ को सीखने में ही मज़ा आता है।",
+   "cap": "Kyun? Scientists ko lagta hai, | shayad kuchh ko | seekhne mein hi | mazaa aata hai",
+   "pops": [],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "orbit",
+     "d": 8,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "road": false,
+    "helmets": false,
+    "props": [
+     {
+      "is": "monkey",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "size": 1.6,
+      "move": "bob"
+     },
+     {
+      "is": "light",
+      "at": [
+       1.3,
+       1.6,
+       -0.3
+      ],
+      "size": 0.7,
+      "move": "bob"
+     }
+    ]
+   }
+  },
+  {
+   "id": "but",
+   "hi": "हाँ, ये छोटा सा ग्रुप था, और बबून सिखाए हुए थे। तो अभी पक्का नहीं कह सकते।",
+   "cap": "Haan, ye chhota sa group tha, | aur baboon sikhaaye hue the. | Toh abhi pakka nahi keh sakte",
+   "pops": [],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "orbit",
+     "d": 9
+    },
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       0,
+       0,
+       0.6
+      ],
+      "do": "point"
+     }
+    ],
+    "props": [
+     {
+      "is": "monkey",
+      "at": [
+       -1.4,
+       0,
+       0
+      ]
+     },
+     {
+      "is": "monkey",
+      "at": [
+       1.4,
+       0,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "hi": "अब बताओ। आपकी क्लास में, वो एक माको कौन था?",
+   "cap": "Ab batao. | Aapki class mein | wo ek Mako kaun tha?",
+   "pops": [
+    1.0
+   ],
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "pull",
+     "d": 9
+    },
+    "time": "day",
+    "crowd": {
+     "n": 8,
+     "do": "bhangra",
+     "z": -0.6
+    },
+    "props": [
+     {
+      "is": "monkey",
+      "at": [
+       0,
+       0,
+       1.3
+      ],
+      "size": 1.4,
+      "move": "bob"
+     }
+    ],
+    "big": [
+     {
+      "text": "TAG KARO!",
+      "at": 0.35,
+      "size": 185
+     }
+    ]
+   }
+  }
+ ],
+ "expires": "2027-01-20"
+}

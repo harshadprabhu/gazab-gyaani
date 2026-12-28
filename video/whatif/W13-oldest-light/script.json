@@ -1,0 +1,707 @@
+{
+ "kind": "whatif",
+ "style": "true",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 2
+ },
+ "title": "1,300 Crore Saal Purani Roshni Mili! Zameen Bhi Nahi Bani Thi 🔭😱",
+ "approved": false,
+ "sources": [
+  {
+   "name": "Max Planck Institute for Astronomy (ScienceDaily report, December 2026)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm"
+  }
+ ],
+ "post": {
+  "title": "1,300 Crore Saal Purani Roshni Mili! Zameen Bhi Nahi Bani Thi 🔭😱 #shorts",
+  "description": "Ye roshni tab nikli thi jab na suraj tha, na zameen! 🔭😱\n\nJ1504+6252: ab tak ka sabse door ka quasar. Big Bang ke sirf 63 crore saal baad ka, aur beech mein 36 crore suraj jitna bhaari black hole.\nSource: Max Planck Institute for Astronomy, December 2026 (Euclid aur James Webb telescope).\n\nAgar aap wahan se zameen dekhte, toh kya dikhta? 👇",
+  "hashtags": [
+   "#Facts",
+   "#Space",
+   "#BlackHole",
+   "#JamesWebb",
+   "#Quasar",
+   "#NewDiscovery",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "1,300 Crore Saal Purani Roshni Mili! Zameen Bhi Nahi Bani Thi 🔭😱 #shorts",
+  "description": "Ye roshni tab nikli thi jab na suraj tha, na zameen! 🔭😱\n\nJ1504+6252: ab tak ka sabse door ka quasar. Big Bang ke sirf 63 crore saal baad ka, aur beech mein 36 crore suraj jitna bhaari black hole.\nSource: Max Planck Institute for Astronomy, December 2026 (Euclid aur James Webb telescope).\n\nAgar aap wahan se zameen dekhte, toh kya dikhta? 👇",
+  "hashtags": [
+   "#Facts",
+   "#Space",
+   "#BlackHole",
+   "#JamesWebb",
+   "#Quasar",
+   "#NewDiscovery",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "वैज्ञानिकों ने हाल ही में एक ऐसी रोशनी देखी, जो ज़मीन बनने से भी पहले निकली थी!",
+   "cap": "Scientists ne haal hi mein | ek aisi roshni dekhi | jo zameen banne se bhi | pehle nikli thi!",
+   "pops": [
+    0.2,
+    2.4
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "push",
+     "d": 12,
+     "on": [
+      0,
+      2,
+      -3
+     ]
+    },
+    "road": false,
+    "earth": false,
+    "props": [
+     {
+      "is": "quasar",
+      "at": [
+       0,
+       2,
+       -4
+      ],
+      "size": 1.3
+     }
+    ],
+    "big": [
+     {
+      "text": "ZAMEEN SE",
+      "at": 0.1,
+      "size": 170
+     },
+     {
+      "text": "PURANI ROSHNI!",
+      "at": 0.5,
+      "size": 140
+     }
+    ]
+   }
+  },
+  {
+   "id": "yest",
+   "hi": "पहले एक राज़ सुनो। आप सूरज को अभी वाला नहीं, आठ मिनट पुराना देखते हो।",
+   "cap": "Pehle ek raaz suno. | Aap suraj ko abhi waala nahi, | 8 minute purana dekhte ho",
+   "pops": [
+    3.0
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "low",
+     "d": 9,
+     "on": [
+      0,
+      2.6,
+      -2
+     ]
+    },
+    "time": "dusk",
+    "props": [
+     {
+      "is": "sun",
+      "r": 2.4,
+      "at": [
+       0,
+       5,
+       -16
+      ],
+      "face": true
+     }
+    ],
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       0,
+       0,
+       0.6
+      ],
+      "do": "point"
+     }
+    ],
+    "big": [
+     {
+      "text": "8 MINUTE",
+      "at": 0.6,
+      "size": 185
+     }
+    ]
+   }
+  },
+  {
+   "id": "light",
+   "hi": "क्योंकि रोशनी को भी, आने में टाइम लगता है। ट्रैफ़िक उसे भी मिलता है... मज़ाक़ था!",
+   "cap": "Kyunki roshni ko bhi | aane mein time lagta hai. | Traffic use bhi milta hai... | mazaak tha!",
+   "pops": [],
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "low",
+     "d": 8,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "time": "night",
+    "props": [
+     {
+      "is": "light",
+      "at": [
+       0,
+       0,
+       -6
+      ],
+      "to": [
+       0,
+       0,
+       1
+      ],
+      "size": 1.4
+     },
+     {
+      "is": "signal",
+      "at": [
+       1.6,
+       0,
+       -1.5
+      ],
+      "on": "red"
+     }
+    ]
+   }
+  },
+  {
+   "id": "far",
+   "hi": "अब ये नई चीज़ इतनी दूर है, कि इसकी रोशनी को लगे, करीब तेरह सौ करोड़ साल!",
+   "cap": "Ab ye nayi cheez itni door hai | ki iski roshni ko lage | kareeb 1,300 crore saal!",
+   "pops": [
+    2.9
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "pull",
+     "d": 13,
+     "on": [
+      0,
+      1.5,
+      -1
+     ]
+    },
+    "road": false,
+    "earth": false,
+    "props": [
+     {
+      "is": "quasar",
+      "at": [
+       1.8,
+       4.4,
+       -6
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "globe",
+      "r": 1.5,
+      "at": [
+       -1.4,
+       -0.8,
+       0
+      ],
+      "spin": 0.5
+     },
+     {
+      "is": "light",
+      "at": [
+       1.5,
+       3.2,
+       -4
+      ],
+      "to": [
+       -0.9,
+       0.3,
+       0
+      ],
+      "size": 0.5
+     }
+    ],
+    "big": [
+     {
+      "text": "1,300 CRORE",
+      "at": 0.5,
+      "size": 175
+     },
+     {
+      "text": "SAAL",
+      "at": 0.65,
+      "size": 140
+     }
+    ]
+   }
+  },
+  {
+   "id": "then",
+   "hi": "जब ये रोशनी निकली, तब ना ज़मीन थी, ना सूरज!",
+   "cap": "Jab ye roshni nikli, | tab na zameen thi, | na suraj!",
+   "pops": [
+    1.2
+   ],
+   "after": 0.2,
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "orbit",
+     "d": 8
+    },
+    "road": false,
+    "earth": false,
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       0,
+       0,
+       0.5
+      ],
+      "do": "shock",
+      "say": "Main bhi|nahi tha!",
+      "sayAt": 0.55
+     }
+    ],
+    "big": [
+     {
+      "text": "ZAMEEN = 0",
+      "at": 0.3,
+      "size": 165
+     }
+    ]
+   }
+  },
+  {
+   "id": "what",
+   "hi": "इसका नाम है क्वेज़ार। यानी ऐसा ब्लैक होल, जिसके चारों तरफ़ गैस चमक रही है।",
+   "cap": "Iska naam hai quasar. | Yaani aisa black hole | jiske chaaron taraf | gas chamak rahi hai",
+   "pops": [
+    0.7
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "orbit",
+     "d": 10,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "road": false,
+    "earth": false,
+    "props": [
+     {
+      "is": "quasar",
+      "at": [
+       0,
+       1.6,
+       0
+      ],
+      "size": 1.2
+     }
+    ],
+    "big": [
+     {
+      "text": "QUASAR",
+      "at": 0.15,
+      "size": 200
+     }
+    ]
+   }
+  },
+  {
+   "id": "mass",
+   "hi": "और इसका वज़न? छत्तीस करोड़ सूरज जितना!",
+   "cap": "Aur iska wazan? | 36 crore suraj jitna!",
+   "pops": [
+    1.2
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "pull",
+     "d": 12,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "road": false,
+    "earth": false,
+    "props": [
+     {
+      "is": "quasar",
+      "at": [
+       0,
+       2.6,
+       -3
+      ],
+      "size": 1.3
+     },
+     {
+      "is": "sun",
+      "r": 0.35,
+      "at": [
+       -2.2,
+       -1.6,
+       0
+      ]
+     },
+     {
+      "is": "sun",
+      "r": 0.35,
+      "at": [
+       -1.3000000000000003,
+       -1.6,
+       0
+      ]
+     },
+     {
+      "is": "sun",
+      "r": 0.35,
+      "at": [
+       -0.40000000000000013,
+       -1.6,
+       0
+      ]
+     },
+     {
+      "is": "sun",
+      "r": 0.35,
+      "at": [
+       0.5,
+       -1.6,
+       0
+      ]
+     },
+     {
+      "is": "sun",
+      "r": 0.35,
+      "at": [
+       1.4,
+       -1.6,
+       0
+      ]
+     },
+     {
+      "is": "sun",
+      "r": 0.35,
+      "at": [
+       2.3,
+       -1.6,
+       0
+      ]
+     },
+     {
+      "is": "sun",
+      "r": 0.35,
+      "at": [
+       -2.2,
+       -0.7000000000000001,
+       0
+      ]
+     },
+     {
+      "is": "sun",
+      "r": 0.35,
+      "at": [
+       -1.3000000000000003,
+       -0.7000000000000001,
+       0
+      ]
+     },
+     {
+      "is": "sun",
+      "r": 0.35,
+      "at": [
+       -0.40000000000000013,
+       -0.7000000000000001,
+       0
+      ]
+     },
+     {
+      "is": "sun",
+      "r": 0.35,
+      "at": [
+       0.5,
+       -0.7000000000000001,
+       0
+      ]
+     },
+     {
+      "is": "sun",
+      "r": 0.35,
+      "at": [
+       1.4,
+       -0.7000000000000001,
+       0
+      ]
+     },
+     {
+      "is": "sun",
+      "r": 0.35,
+      "at": [
+       2.3,
+       -0.7000000000000001,
+       0
+      ]
+     }
+    ],
+    "big": [
+     {
+      "text": "36 CRORE",
+      "at": 0.45,
+      "size": 205
+     },
+     {
+      "text": "SURAJ!",
+      "at": 0.65,
+      "size": 150
+     }
+    ],
+    "notes": [
+     "Source: Max Planck Institute for Astronomy, December 2026"
+    ]
+   }
+  },
+  {
+   "id": "prob",
+   "hi": "और यही दिक्कत है। ब्रह्मांड तब सिर्फ़ तिरसठ करोड़ साल का था। यानी एकदम बच्चा!",
+   "cap": "Aur yahi dikkat hai. | Brahmaand tab sirf | 63 crore saal ka tha. | Yaani ekdum bachcha!",
+   "pops": [
+    2.4
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "road": false,
+    "earth": false,
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0,
+       0,
+       0.5
+      ],
+      "do": "jump",
+      "size": 1.4
+     }
+    ],
+    "props": [
+     {
+      "is": "quasar",
+      "at": [
+       2.2,
+       3.6,
+       -5
+      ],
+      "size": 0.6
+     }
+    ],
+    "big": [
+     {
+      "text": "63 CRORE SAAL",
+      "at": 0.4,
+      "size": 145
+     }
+    ]
+   }
+  },
+  {
+   "id": "eat",
+   "hi": "इतनी जल्दी इतना मोटा कैसे हो गया? ज़रूर शादियों में गया होगा!",
+   "cap": "Itni jaldi itna mota | kaise ho gaya? | Zaroor shaadiyon mein | gaya hoga!",
+   "pops": [
+    0.5
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "push",
+     "d": 8
+    },
+    "road": false,
+    "earth": false,
+    "props": [
+     {
+      "is": "quasar",
+      "at": [
+       1.4,
+       2.6,
+       -2
+      ],
+      "size": 0.7
+     },
+     {
+      "is": "thali",
+      "at": [
+       0.9,
+       1,
+       0.6
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -0.9,
+       0,
+       0.6
+      ],
+      "do": "point",
+      "face": 30
+     }
+    ],
+    "big": [
+     {
+      "text": "MOTA KAISE?",
+      "at": 0.15,
+      "size": 165
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "इतनी जल्दी इतना मोटा कैसे हो गया?"
+    ],
+    [
+     "mummy",
+     "ज़रूर शादियों में गया होगा!"
+    ]
+   ]
+  },
+  {
+   "id": "why",
+   "hi": "वैज्ञानिक अभी पक्का नहीं जानते। शायद वो शुरू से ही, बहुत बड़ा पैदा हुआ था।",
+   "cap": "Scientists abhi pakka nahi jaante. | Shayad wo shuru se hi | bahut bada paida hua tha",
+   "pops": [],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "orbit",
+     "d": 9,
+     "on": [
+      0,
+      1.8,
+      0
+     ]
+    },
+    "road": false,
+    "earth": false,
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       -1,
+       0,
+       0.6
+      ],
+      "do": "point",
+      "face": 20
+     }
+    ],
+    "props": [
+     {
+      "is": "quasar",
+      "at": [
+       1.4,
+       2.4,
+       -2
+      ],
+      "size": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "hi": "अब दिमाग़ घुमाओ। अगर वहाँ से कोई अभी ज़मीन की तरफ़ देखे, तो उसे क्या दिखेगा?",
+   "cap": "Ab dimaag ghumao. Agar wahan se | koi abhi zameen ki taraf dekhe, | toh use kya dikhega?",
+   "pops": [
+    2.8
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "pull",
+     "d": 11,
+     "on": [
+      0,
+      1.6,
+      -1
+     ]
+    },
+    "earth": false,
+    "road": false,
+    "props": [
+     {
+      "is": "globe",
+      "r": 1.6,
+      "at": [
+       0,
+       3.2,
+       -5
+      ],
+      "spin": 0.6
+     }
+    ],
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       0,
+       0,
+       0.6
+      ],
+      "do": "shock"
+     }
+    ],
+    "big": [
+     {
+      "text": "KYA DIKHEGA?",
+      "at": 0.6,
+      "size": 155
+     }
+    ]
+   }
+  }
+ ],
+ "expires": "2027-02-15"
+}

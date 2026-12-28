@@ -20,7 +20,10 @@ def last_style(root):
 
 def next_folder(root="video/whatif"):
     ok = [(d.rstrip("/"), json.load(open(d + "script.json"))) for d in sorted(glob.glob(root + "/*/")) if os.path.exists(d + "script.json")]
-    ok = [(d, style(s)) for d, s in ok if s.get("approved") is True]; last = last_style(os.path.dirname(root))
+    today = datetime.date.today().isoformat()
+    ok = [(d, style(s)) for d, s in ok if s.get("approved") is True and s.get("expires", "9") >= today]; last = last_style(os.path.dirname(root))
+    # news goes first, the one that gets old soonest
+    ok.sort(key=lambda x: (json.load(open(x[0] + "/script.json")).get("expires", "9"), x[0]))
     return next((d for d, s in ok if s != last), ok[0][0] if ok else "")
 
 
