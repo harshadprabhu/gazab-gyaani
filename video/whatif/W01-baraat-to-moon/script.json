@@ -134,5 +134,42 @@
     1.6
    ]
   }
- ]
+ ],
+ "approved": false,
+ "sources": [
+  {
+   "name": "NASA: Moon facts (distance, drifting away)",
+   "url": "https://science.nasa.gov/moon/facts/"
+  },
+  {
+   "name": "NASA: Space Station facts (altitude)",
+   "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+  }
+ ],
+ "post": {
+  "title": "Agar Baraat Naachte Naachte Chaand Tak Jaaye Toh? 🌙😂 #shorts",
+  "description": "Dulha 28 saal ka nikla tha. Chaand par pahunchega 115 saal ka! 😂🐴\n\nHisaab: 3,84,400 km ÷ aadha km har ghanta = 7,68,800 ghante = 87 saal 8 mahine.\nBaraat ki speed (2 ghante mein 1 km) humara andaza hai.\n\nAgar yahi baraat suraj tak jaaye (15 crore km), toh kitne saal lagenge? Comment mein batao 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Baraat",
+   "#Moon",
+   "#Space",
+   "#Science",
+   "#IndianWedding",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Agar Baraat Naachte Naachte Chaand Tak Jaaye Toh? 🌙😂 #shorts",
+  "description": "Dulha 28 saal ka nikla tha. Chaand par pahunchega 115 saal ka! 😂🐴\n\nHisaab: 3,84,400 km ÷ aadha km har ghanta = 7,68,800 ghante = 87 saal 8 mahine.\nBaraat ki speed (2 ghante mein 1 km) humara andaza hai.\n\nAgar yahi baraat suraj tak jaaye (15 crore km), toh kitne saal lagenge? Comment mein batao 👇",
+  "hashtags": [
+   "#WhatIf",
+   "#Baraat",
+   "#Moon",
+   "#Space",
+   "#Science",
+   "#IndianWedding",
+   "#GazabGyani"
+  ]
+ }
 }
