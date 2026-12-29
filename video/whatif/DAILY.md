@@ -28,6 +28,7 @@ not even as a better copy. Mistakes are fixed in the next videos.**
    GitHub then makes the videos.
 6. **Check finished videos** in the draft release `video-stock` that aren't approved yet, with `tools/check_video.py`: length, no black or frozen parts, loudness, speech
    recognition against the script, a contact sheet. The `viewer` agent looks at the contact sheet too. Only a video that passes both gets `"approved": true`; the rest get fixed.
+   Before a video is sent to the owner, run `video/engine3d/handles.sh` on the copy: stock files have no names on them yet, and the owner wants to see them.
 7. **One video at a time (the owner's rule, 29 December 2026).** The `manager` agent (`.claude/agents/manager.md`) looks at the real numbers of the last posts and picks the ONE (order: `QUEUE.md`)
    video that goes next. Never have more than one approved video waiting. The others stay unapproved in stock, so we never run out.
    The videos made on 29 December (W07 to W31) have topics others have done too: the owner knows, and they go out only one by one, watched, until our own invented ones are ready.
