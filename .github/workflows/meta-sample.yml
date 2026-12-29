@@ -1,0 +1,33 @@
+name: Sample clips from Meta's video tool (costs money)
+# Only by hand. Makes the clips in tools/muse/samples.json with Muse Video 2 (0.08 dollars a second) and keeps them as a download for 7 days. Posts nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Name of one sample (empty: all)"
+        default: ""
+      max_seconds:
+        description: "Stop when more seconds than this are asked for"
+        default: "15"
+permissions:
+  contents: read
+concurrency: meta-sample
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make the clips
+        env:
+          GG_META_API: ${{ secrets.GG_META_API }}
+          ONLY: ${{ inputs.only }}
+          MAX: ${{ inputs.max_seconds }}
+        run: python3 -I tools/muse/make.py out "$MAX" "$ONLY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: clips
+          path: out
+          retention-days: 7
+          if-no-files-found: ignore
