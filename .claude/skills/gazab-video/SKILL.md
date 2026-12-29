@@ -1,0 +1,74 @@
+---
+name: gazab-video
+description: How every Gazab Gyani video must be made, checked and posted. Read it FIRST whenever a video, script, animation, voice, title, caption, preview or post for this channel is made, changed, checked or sent to the owner, also for a small change.
+---
+# Making a Gazab Gyani video
+
+This page holds the owner's rules and the way of working. Details: `video/whatif/GUIDE.md` (every field of a script), `video/whatif/DAILY.md`
+(the daily job), `video/whatif/QUEUE.md` (what goes next), `.claude/agents/viewer.md` and `manager.md`. If they disagree, this page wins; then correct the other one.
+When the owner gives a new rule or complains, add it here in the same piece of work.
+
+## The owner's rules (only the owner changes these)
+**Idea**
+1. Our own, unique idea. Not a known fact retold, not another channel's idea, lines, scenes or jokes. `tools/unique.py` must find nobody who made it.
+2. Funny and surprising, not a maths class: at most two numbers, no sums on screen. True science decides what happens, every fact checked at its source.
+3. Mixed topics: "what if", strange but true, animals, space, body, food, history. Never the same kind twice in a row.
+4. 45 to 65 seconds. Do not make them shorter.
+
+**Picture**
+5. Real 3D, polished: soft light, full backgrounds, close faces. Nothing that looks drawn, flat, stiff or thrown together.
+6. Smooth, natural movement. Nobody walks on the spot, slides, floats or just stands and explains. Hands do something (`hold`).
+7. **All three names with their logos on the video from the first to the last frame**: YouTube @gazabgyani, Instagram @gazab_gyani, Facebook Gazab Gyani.
+8. **Every video ends with a character asking to follow and subscribe**, with the three buttons.
+   Both 7 and 8 are added by `video/engine3d/handles.sh`. Stock files do not have them yet: that is right, they are added at upload.
+
+**Sound**
+9. Natural, expressive, funny voices, a fitting one for each character (a boy sounds like a boy). Smooth, with no gaps or cut-off words.
+10. Every line shown on screen is spoken, by the character who says it. No speech bubbles, no missing words.
+
+**Posting**
+11. One video at a time, then look at how it did. At most 2 or 3 a day, only at the times in `tools/slots.py`, on all three platforms. Never more than one approved.
+12. A posted video is never deleted, changed or posted again. Mistakes are put right in the next one.
+13. No language is named in the profile, titles or hashtags. "AI" is not advertised, but where a platform's rules ask for a label it is given.
+14. Always keep checked videos in stock, so that we never run out.
+15. Nothing about the owner, no keys and no view counts in this repository, its logs or commit messages: it is public. Profile, settings and logins are changed only by the owner.
+16. Anything that costs money is asked first, with the price.
+
+## The way of working
+1. **Idea**: invent it, run `python3 tools/unique.py` in Hinglish, in Hindi letters and in English, then let the `viewer` agent judge. Only GO is written.
+2. **Script**: a batch file in `tools/batches/` with `tools/whatif_write.py`, `approved: false`, with `"unique"` and `sources`. The viewer judges the finished script too.
+3. **Pictures**: `tools/whatif_stills.sh NAME out.jpg` and really look: anything cut off, hidden, empty, wrong size, wrong light?
+4. **Movement**: `tools/clip.sh NAME 0 5 out.mp4` for every new prop, action or place. A still cannot show bad movement.
+5. **Tests**: `python3 -W ignore -m unittest discover -s tests`. Commit, push; GitHub makes the video (about 2 hours).
+6. **Finished video**: `tools/preview.sh NAME OUT_DIR` fetches it, measures it and adds the names and the ending. Then `tools/check_video.py` (every line heard?), and look at the sheet.
+7. **Send the owner `OUT_DIR/final.mp4`**, never the stock copy: without names and ending it looks wrong to them.
+8. **Approve one**, chosen by the `manager` agent. After its time, check that it is public on all three, with names and ending. Then numbers after 2, 24 and 72 hours.
+
+## Before a video is approved or sent: every point must be yes
+- [ ] Something strange happens in the first second, and the first words are the hook
+- [ ] 45 to 65 seconds without the ending
+- [ ] Names and logos easy to read on every background, not touching the big text
+- [ ] The ending is there: a character asks, three buttons, nothing covers a face
+- [ ] Every caption is spoken, by the right voice; no pause over about 0.35 seconds that is not a joke
+- [ ] Loudness about -14 LUFS, peak under -1 dB, 1080 x 1920, 30 frames a second, no missing, black or frozen frames
+- [ ] Faces visible, nothing cut off at the edges, no character through another or through a thing
+- [ ] Every fact has a source; our own guesses say so
+- [ ] Different kind, place, joke and ending than the last video
+- [ ] Title: the strange thing in the first 40 letters, true. Caption: a joke or question first, one question to answer, "send this to ...". 3 to 5 hashtags
+
+## Mistakes already made (do not repeat)
+| What went wrong | What to do |
+|---|---|
+| Names missing in a post and in previews | They are added only by `handles.sh`; a test checks that both ways to a post use it. Previews: `tools/preview.sh` |
+| Names were thin white text, lost on light walls | Dark band and bold letters: `tools/handles_png.py` |
+| Lines on screen that nobody spoke | What a character says goes in `say`, never only in `big` or `cap` |
+| Buttons over the heads | The camera goes close to whoever speaks; `"gaze": -0.02` in a scene puts that face lower |
+| A few frames missing after a part of the drawing ran out of memory: lips late | Count the frames; draw at most 4 parts at once |
+| "Night" rooms bright, deep sea like the moon, fur like a hedgehog | `"dark": true`; look at the stills beside a real photo |
+| A changed engine did not remake a video in stock | Stock looks only at the script: raise `"take"` in its `voice` |
+| A post on YouTube but not on Instagram and Facebook | Check all three after each time; 0 to 5 views is a delivery problem, not a bad video |
+| Known facts retold: hundreds of the same videos exist | Invent the situation; the fact is only the reason |
+
+## Changing the names or the ending
+Names: `HANDLES` in `video/engine/watermark.py`, then `python3 tools/handles_png.py`. Ending: `tools/batches/outro.py`, `video/engine3d/make3d.sh`, `tools/cut_outro.sh`.
+There are four endings (Fufaji, Mummy, the boy, Dadi); each video gets one of them by its own content. Look at the result on a light and on a dark video.

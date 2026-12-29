@@ -1,9 +1,11 @@
 # How to write a "what if" video
 
+The owner's rules and the checklist are in `.claude/skills/gazab-video/SKILL.md`. Read that first.
+
 One video = one folder here with one `script.json`. No code is needed: GitHub makes the voices, the 3D animation,
 the music and the text on screen from it. Copy the newest folder and change it.
 
-`Daily video` takes the first folder (by name) with `"approved": true`, makes it and uploads it: up to 3 a day,
+`Daily video` takes the first folder (by name) with `"approved": true`, makes it and uploads it, only one approved at a time,
 and `Publish job` makes them public at 3 fixed times a day (`tools/slots.py`), on all three platforms together.
 True stories carry `"style": "true"`; write one only if nobody has told it. `"first": true` puts a script ahead of the others. `Make videos for stock` makes every video here ahead of time, approved or not, and keeps it in the draft release
 "Videos in stock" (Releases page; only people who can edit the repository see it). Watch it there, then approve it.
@@ -21,9 +23,9 @@ Length stays 45 to 65 seconds: the owner wants the watch time.
 ## Our own idea, always
 The situation is invented by us and passes `tools/unique.py` (see `DAILY.md`, step 2). A known fact retold is not enough, even with new pictures.
 
-## The story (10 to 13 lines, 40 to 60 seconds)
-1. Hook in the first 2 seconds: an impossible question from everyday Indian life. Ordinary thing + absurd size.
-2. Simple sums, one number per line. Real numbers, with a link in `sources`; our own guesses say so in `notes`.
+## The story (10 to 13 lines, 45 to 65 seconds)
+1. Hook in the first 2 seconds: something impossible already happening in everyday Indian life.
+2. What it leads to, shown and not counted: at most two numbers in the whole video. Real numbers, with a link in `sources`; our own guesses say so in `notes`.
 3. "Pehli dikkat": it goes wrong. Then again, worse. The joke comes from real people: Mummy, Fufaji, auto driver.
 4. A twist: the thing everybody forgot.
 5. End on a new question that people can answer in the comments.
@@ -77,7 +79,7 @@ Voices: narrator, driver, uncle, mummy, aunty, boy, girl, kid, dada, fufaji, sci
   - is: auto, truck, car, cycle, train, tiffin, rocket, lift, tower, minar, roti, tawa, fire, cooker (`"off": true` no steam, `"crush": true`), belan, dhaniya, thela, ball, bat,
     light, signal, clock, sign, phone, globe, moonball, mars, sun, iss, horse, cow, waves, coin, note, stack, ring, cabin, plane, broom, monkey, thali, quasar, sofa, chair, bed, boat, tent,
     bus, scooter, bike, dog, donkey, crow, fridge, crate, alarm, tree, palm, house, farm, shop, hay, oven, table, mountains, cup, biscuit, fan, trolley, counter, umbrella, sat, cat, parrot, bucket, bags, rain, drop, pony, platypus, stork (`"arrow": true`), pigeon, eel, dish (radio telescope, `"turn": true`),
-    microwave (`"open": 0.5`), flask, microscope, desk, bench, scissors, tongue (`"map": true`), jar (of pickle), aam (mango slices on a cloth, `"boil"`, `"frost"`), kambal (furry blanket), patanga (moth), chulha (hot spring on the sea floor, `"pot": true`), chamgadar (bat), lander (Mars lander), dhool (blowing dust), spear (``ring` is a circle of cars in a jam)
+    microwave (`"open": 0.5`), flask, microscope, desk, bench, scissors, tongue (`"map": true`), jar (of pickle), aam (mango slices on a cloth, `"boil"`, `"frost"`), kambal (furry blanket), patanga (moth), chulha (hot spring on the sea floor, `"pot": true`), chamgadar (bat), lander (Mars lander), dhool (blowing dust), spear (`ring` is a circle of cars in a jam)
   - animals move by themselves; `do`: eat, yes, no, sing, dance, jump, run
   - move: fall, grow, swell, bob, spin, roll, flip, shake
 - `cam`: `{"shot": "push", "d": 8, "on": [x, y, z]}`; shot: front, low, side, pull, push, orbit, top, close, up

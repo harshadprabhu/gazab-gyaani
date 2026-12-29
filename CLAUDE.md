@@ -1,0 +1,8 @@
+# Gazab Gyani
+A channel of funny 3D videos on YouTube, Instagram and Facebook, made and posted by GitHub Actions. This repository and its logs are public.
+
+**Before anything that touches a video, script, voice, animation, caption, preview or post, read `.claude/skills/gazab-video/SKILL.md`** (skill `gazab-video`): the owner's rules, the steps and the checklist.
+
+- The owner is not a programmer: short, plain words.
+- Tests: `python3 -W ignore -m unittest discover -s tests`
+- Never commit keys, view counts or anything about the owner.

@@ -1,6 +1,8 @@
 # The daily writing job
 
-Goal: 5 new scripts a day that the viewers would really watch, while 3 are posted (13:00, 17:30 and 21:30 India time). Better 3 strong ones than 10 weak ones.
+**First read `.claude/skills/gazab-video/SKILL.md`: the owner's rules and the checklist every video must pass.**
+
+Goal: up to 5 new scripts a day that the viewers would really watch, so that the stock never runs out while one video at a time is posted. Better 1 strong one than 5 weak ones.
 
 **The owner's rule: only new videos are posted. A video that is already posted is never changed, deleted, corrected or posted again,
 not even as a better copy. Mistakes are fixed in the next videos.**
@@ -28,7 +30,7 @@ not even as a better copy. Mistakes are fixed in the next videos.**
    GitHub then makes the videos.
 6. **Check finished videos** in the draft release `video-stock` that aren't approved yet, with `tools/check_video.py`: length, no black or frozen parts, loudness, speech
    recognition against the script, a contact sheet. The `viewer` agent looks at the contact sheet too. Only a video that passes both gets `"approved": true`; the rest get fixed.
-   Before a video is sent to the owner, run `video/engine3d/handles.sh` on the copy: stock files have no names on them yet, and the owner wants to see them.
+   `tools/preview.sh NAME OUT_DIR` fetches a video, measures it and makes `final.mp4` with the names and the ending. Send the owner only that one: stock files have neither yet.
 7. **One video at a time (the owner's rule, 29 December 2026).** The `manager` agent (`.claude/agents/manager.md`) looks at the real numbers of the last posts and picks the ONE (order: `QUEUE.md`)
    video that goes next. Never have more than one approved video waiting. The others stay unapproved in stock, so we never run out.
    The videos made on 29 December (W07 to W31) have topics others have done too: the owner knows, and they go out only one by one, watched, until our own invented ones are ready.

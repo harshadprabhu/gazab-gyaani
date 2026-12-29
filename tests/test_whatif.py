@@ -82,6 +82,8 @@ class Names(unittest.TestCase):
         flow = open(".github/workflows/daily-video.yml").read(); stock = open("tools/stock.py").read()
         self.assertIn("handles.sh out/video.mp4", flow); self.assertIn("video/engine3d/handles.sh", stock[stock.index('cmd == "get"'):stock.index('cmd == "clean"')])
         self.assertTrue(os.path.getsize("video/engine/handles.png") > 5000)
+        self.assertIn("handles.sh", open("tools/preview.sh").read())  # also what the owner is shown
+        for f in ("CLAUDE.md", "video/whatif/DAILY.md", "video/whatif/GUIDE.md"): self.assertIn(".claude/skills/gazab-video/SKILL.md", open(f).read())  # everybody is sent to the owner's rules
         for i in range(4): self.assertTrue(os.path.getsize(f"video/outro/{i}.mp4") > 100000)  # the "follow aur subscribe" endings
 
 
