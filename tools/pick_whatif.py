@@ -1,7 +1,7 @@
 """Choose the next "what if" or true-story video for the Daily video job.
   pick_whatif.py next   prints a folder in video/whatif/ whose script.json says "approved": true; two true stories, then one "what if"
-  pick_whatif.py due    exit code 1 when 5 were uploaded since YouTube's daily quota was reset (midnight in California),
-                        or 3 already wait to go public. How many go public a day is set in slots.py.
+  pick_whatif.py due    exit code 1 when 3 were uploaded since YouTube's daily quota was reset (midnight in California),
+                        or one already waits to go public. How many go public a day is set in slots.py.
 """
 import datetime, glob, json, os, sys, zoneinfo
 
@@ -29,7 +29,7 @@ def next_folder(root="video/whatif"):
     return next((d for d, s in ok if style(s) == want), ok[0][0] if ok else "")
 
 
-def due(root="video", now=None, a_day=5, ahead=3):
+def due(root="video", now=None, a_day=3, ahead=1):
     now = now or datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None); recent = waiting = 0; pt = zoneinfo.ZoneInfo("America/Los_Angeles")
     day = lambda t: t.replace(tzinfo=datetime.timezone.utc).astimezone(pt).date()
     for f in glob.glob(root + "/done*/*/uploaded.json"):

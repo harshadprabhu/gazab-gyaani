@@ -4,7 +4,7 @@ name: Publish job
 # Facebook Page, with each caption linking the other two pages.
 #
 # Two ways to run:
-# - auto: one video per time slot, 5 slots a day (tools/slots.py), all three platforms together. A run may start
+# - auto: one video per time slot, 3 slots a day (tools/slots.py), all three platforms together. A run may start
 #   early and wait for its slot, because GitHub starts scheduled runs late; after posting it starts the next run itself. It publishes only if Harshad has set
 #   the repository variable AUTO_PUBLISH to true (Settings > Secrets and variables > Actions >
 #   Variables). With it unset or anything else, auto does nothing.

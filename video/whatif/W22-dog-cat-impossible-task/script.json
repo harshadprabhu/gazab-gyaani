@@ -10,7 +10,7 @@
   "tune": 4
  },
  "title": "Kutta Vs Billi: Mushkil Mein Kaun Madad Maangta Hai? 🐶🐱",
- "approved": true,
+ "approved": false,
  "sources": [
   {
    "name": "ScienceAlert: dogs and cats, an impossible task",
@@ -48,8 +48,8 @@
  "lines": [
   {
    "id": "hook",
-   "hi": "वैज्ञानिकों ने कुत्तों और बिल्लियों को एक ऐसा काम दिया, जो हो ही नहीं सकता था!",
-   "cap": "Scientists ne kutton | aur billiyon ko | ek aisa kaam diya | jo ho hi nahi sakta tha!",
+   "hi": "अंदर खाना है, और डब्बा बंद! कुत्ता क्या करेगा? और बिल्ली क्या करेगी?",
+   "cap": "Andar khaana hai, | aur dabba band! | Kutta kya karega? | Aur billi kya karegi?",
    "pops": [
     0.2
    ],
@@ -68,23 +68,32 @@
      {
       "is": "dog",
       "at": [
-       -0.8,
+       -1.05,
        0,
        0.4
       ],
-      "face": 20,
-      "size": 1.5,
-      "move": "bob"
+      "face": 50,
+      "size": 1.5
      },
      {
       "is": "cat",
       "at": [
-       0.85,
+       1.05,
        0,
        0.4
       ],
-      "face": -20,
+      "face": -50,
       "size": 1.4
+     },
+     {
+      "is": "tiffin",
+      "at": [
+       0,
+       0,
+       0.6
+      ],
+      "size": 0.55,
+      "move": "shake"
      }
     ],
     "big": [
@@ -98,213 +107,55 @@
   },
   {
    "id": "who",
-   "hi": "इटली में, अड़सठ कुत्ते, और पैंसठ बिल्लियाँ।",
-   "cap": "Italy mein, | 68 kutte aur | 65 billiyan",
+   "hi": "इटली के वैज्ञानिकों ने, सच में ये टेस्ट किया।",
+   "cap": "Italy ke scientists ne | sach mein | ye test kiya",
    "pops": [
     1.4
    ],
    "scene": {
-    "place": "field",
+    "place": "room",
     "cam": {
-     "shot": "pull",
-     "d": 10,
-     "on": [
-      0,
-      1,
-      0
-     ]
+     "shot": "push",
+     "d": 8.5
     },
     "props": [
      {
       "is": "dog",
       "at": [
-       -3,
+       -0.95,
        0,
-       1.0
+       0.1
       ],
-      "face": 15,
-      "size": 1.1
-     },
-     {
-      "is": "dog",
-      "at": [
-       -2,
-       0,
-       1.0
-      ],
-      "face": 15,
-      "size": 1.1
-     },
-     {
-      "is": "dog",
-      "at": [
-       -1,
-       0,
-       1.0
-      ],
-      "face": 15,
-      "size": 1.1
-     },
-     {
-      "is": "dog",
-      "at": [
-       -3,
-       0,
-       -0.19999999999999996
-      ],
-      "face": 15,
-      "size": 1.1
-     },
-     {
-      "is": "dog",
-      "at": [
-       -2,
-       0,
-       -0.19999999999999996
-      ],
-      "face": 15,
-      "size": 1.1
-     },
-     {
-      "is": "dog",
-      "at": [
-       -1,
-       0,
-       -0.19999999999999996
-      ],
-      "face": 15,
-      "size": 1.1
-     },
-     {
-      "is": "dog",
-      "at": [
-       -3,
-       0,
-       -1.4
-      ],
-      "face": 15,
-      "size": 1.1
-     },
-     {
-      "is": "dog",
-      "at": [
-       -2,
-       0,
-       -1.4
-      ],
-      "face": 15,
-      "size": 1.1
-     },
-     {
-      "is": "dog",
-      "at": [
-       -1,
-       0,
-       -1.4
-      ],
-      "face": 15,
-      "size": 1.1
+      "face": 25,
+      "size": 1.0
      },
      {
       "is": "cat",
       "at": [
-       1,
+       0.95,
        0,
-       1.0
+       0.1
       ],
-      "face": -15,
-      "size": 1
-     },
-     {
-      "is": "cat",
-      "at": [
-       2,
-       0,
-       1.0
-      ],
-      "face": -15,
-      "size": 1
-     },
-     {
-      "is": "cat",
-      "at": [
-       3,
-       0,
-       1.0
-      ],
-      "face": -15,
-      "size": 1
-     },
-     {
-      "is": "cat",
-      "at": [
-       1,
-       0,
-       -0.19999999999999996
-      ],
-      "face": -15,
-      "size": 1
-     },
-     {
-      "is": "cat",
-      "at": [
-       2,
-       0,
-       -0.19999999999999996
-      ],
-      "face": -15,
-      "size": 1
-     },
-     {
-      "is": "cat",
-      "at": [
-       3,
-       0,
-       -0.19999999999999996
-      ],
-      "face": -15,
-      "size": 1
-     },
-     {
-      "is": "cat",
-      "at": [
-       1,
-       0,
-       -1.4
-      ],
-      "face": -15,
-      "size": 1
-     },
-     {
-      "is": "cat",
-      "at": [
-       2,
-       0,
-       -1.4
-      ],
-      "face": -15,
-      "size": 1
-     },
-     {
-      "is": "cat",
-      "at": [
-       3,
-       0,
-       -1.4
-      ],
-      "face": -15,
-      "size": 1
+      "face": -25,
+      "size": 0.95
      }
     ],
-    "big": [
-     {
-      "text": "68 VS 65",
-      "at": 0.45,
-      "size": 195
-     }
-    ],
+    "big": [],
     "notes": [
      "Applied Animal Behaviour Science, 2026"
+    ],
+    "look": "lab",
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       0,
+       0,
+       0.2
+      ],
+      "do": "show",
+      "hold": "tiffin"
+     }
     ]
    }
   },
@@ -334,26 +185,43 @@
        0,
        0.3
       ],
-      "size": 0.8
+      "to": [
+       0,
+       1.9,
+       0.3
+      ],
+      "when": 0.45,
+      "done": 0.7,
+      "size": 0.55
+     },
+     {
+      "is": "biscuit",
+      "at": [
+       0,
+       0.25,
+       0.3
+      ],
+      "size": 0.7
      },
      {
       "is": "dog",
       "at": [
-       -1.2,
+       -1.15,
        0,
        0.5
       ],
-      "face": 50,
-      "size": 1.5
+      "face": 60,
+      "size": 1.5,
+      "do": "eat"
      },
      {
       "is": "cat",
       "at": [
-       1.2,
+       1.15,
        0,
        0.5
       ],
-      "face": -50,
+      "face": -60,
       "size": 1.4
      }
     ],
@@ -387,9 +255,9 @@
       "at": [
        0.9,
        0,
-       0.5
+       0.6
       ],
-      "size": 1
+      "size": 0.6
      }
     ],
     "cast": [
@@ -426,8 +294,8 @@
   },
   {
    "id": "sixty",
-   "hi": "साठ सेकंड तक, दोनों ने पूरी जान लगा दी।",
-   "cap": "60 second tak | dono ne poori jaan | laga di",
+   "hi": "पूरे एक मिनट, दोनों लगे रहे। डब्बा, टस से मस नहीं!",
+   "cap": "Poore ek minute | dono lage rahe. | Dabba, | tas se mas nahi!",
    "pops": [
     0.3
    ],
@@ -450,45 +318,39 @@
        0,
        0.3
       ],
-      "size": 0.9,
+      "size": 0.6,
       "move": "shake"
      },
      {
       "is": "dog",
       "at": [
-       -1.1,
+       -0.95,
        0,
-       0.5
+       0.4
       ],
-      "face": 60,
+      "face": 75,
       "size": 1.5,
-      "move": "shake"
+      "do": "jump"
      },
      {
       "is": "cat",
       "at": [
-       1.1,
+       0.95,
        0,
-       0.5
+       0.4
       ],
-      "face": -60,
+      "face": -75,
       "size": 1.4,
-      "move": "shake"
+      "do": "no"
      }
     ],
-    "big": [
-     {
-      "text": "60 SECOND",
-      "at": 0.1,
-      "size": 175
-     }
-    ]
+    "big": []
    }
   },
   {
    "id": "dog",
-   "hi": "फिर कुत्ते ने सीधा मालिक को देखा। जल्दी, और देर तक। अरे मेरा राजा बेटा! पापा हैं ना!",
-   "cap": "Phir kutte ne seedha | maalik ko dekha. | Jaldi, aur der tak. | Arre mera raja beta! | Papa hain na!",
+   "hi": "फिर कुत्ते ने, सीधा मालिक को देखा। पापा, खोल दो ना! अरे मेरा राजा बेटा!",
+   "cap": "Phir kutte ne | seedha maalik ko dekha. | Papa, khol do na! | Arre, mera raja beta!",
    "pops": [
     2.4
    ],
@@ -502,25 +364,34 @@
      {
       "is": "dog",
       "at": [
-       -0.9,
+       -0.75,
        0,
-       0.7
+       0.9
       ],
-      "face": 60,
-      "size": 1.6,
-      "move": "bob"
+      "face": 55,
+      "size": 1.3
      }
     ],
     "cast": [
      {
       "as": "uncle",
       "at": [
-       0.9,
+       1,
        0,
-       0.5
+       0.3
       ],
       "do": "give",
-      "face": -40
+      "face": -35
+     },
+     {
+      "as": "boy",
+      "at": [
+       -1.7,
+       0,
+       -0.2
+      ],
+      "do": "show",
+      "face": 35
      }
     ],
     "big": [
@@ -535,11 +406,15 @@
    "say": [
     [
      "narrator",
-     "फिर कुत्ते ने सीधा मालिक को देखा। जल्दी, और देर तक।"
+     "फिर कुत्ते ने, सीधा मालिक को देखा।"
+    ],
+    [
+     "boy",
+     "पापा, खोल दो ना!"
     ],
     [
      "uncle",
-     "अरे मेरा राजा बेटा! पापा हैं ना!"
+     "अरे मेरा राजा बेटा!"
     ]
    ]
   },
@@ -750,8 +625,8 @@
   },
   {
    "id": "end",
-   "hi": "अब बताओ। आप टीम कुत्ता हो, या टीम बिल्ली?",
-   "cap": "Ab batao. | Aap Team Kutta ho, | ya Team Billi?",
+   "hi": "अब बताओ। आप टीम कुत्ता हो, या टीम बिल्ली? और ये किसे भेजोगे?",
+   "cap": "Ab batao. | Aap Team Kutta ho, | ya Team Billi? | Aur ye kise bhejoge?",
    "pops": [
     0.2
    ],
@@ -799,5 +674,6 @@
    }
   }
  ],
- "expires": "2027-02-15"
+ "expires": "2027-02-15",
+ "first": true
 }

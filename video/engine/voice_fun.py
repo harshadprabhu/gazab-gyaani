@@ -6,7 +6,7 @@
 import difflib, json, os, re, sys, tempfile, unicodedata
 import numpy as np, soundfile as sf, librosa, torch
 ST, CB, WH, SJ, OUT = sys.argv[1:6]; PART, PARTS = (int(sys.argv[6]), int(sys.argv[7])) if len(sys.argv) > 7 else (0, 1)
-S = json.load(open(SJ)); SR = 24000; V = S.get("voice", {}); GAP = float(V.get("gap_ms", 240)) / 1000
+S = json.load(open(SJ)); SR = 24000; V = S.get("voice", {}); GAP = min(.09, float(V.get("gap_ms", 90)) / 1000)  # between lines; the voice's own fading end comes on top
 # who: (Supertonic speaker, how expressive, how much younger (+) or older (-) the starting clip is made, in semitones)
 WHO = {"narrator": (7, .75, 0), "driver": (8, .9, 0), "uncle": (6, .9, 0), "mummy": (1, .95, 0), "aunty": (3, .9, 0), "boy": (8, .65, 2), "kid": (3, .9, 3.5), "dada": (9, .8, -1), "fufaji": (6, 1.0, -1.5), "scientist": (2, .8, 0), "girl": (4, .85, 1)}
 PROMPT = {"m": "अरे वाह! ये तो कमाल हो गया! सुनो सुनो, आज मैं तुम्हें एक मज़ेदार बात बताता हूँ। क्या तुमने कभी सोचा है, ऐसा भी हो सकता है?", "f": "अरे वाह! ये तो कमाल हो गया! सुनो सुनो, आज मैं तुम्हें एक मज़ेदार बात बताती हूँ। क्या तुमने कभी सोचा है, ऐसा भी हो सकता है?"}
@@ -21,14 +21,19 @@ def plain(s):
     return re.sub(r"[^\u0900-\u0963\u0966-\u096fa-z0-9]", "", s.lower().replace("ँ", "ं"))
 
 
-def tidy(x):  # trim the silence, shorten long pauses, same loudness for every voice
-    x = np.asarray(x, np.float32); e = librosa.feature.rms(y=x, frame_length=960, hop_length=240)[0]; v = np.where(e > e.max() * .035)[0]
-    x = x[max(0, v[0] - 3) * 240:(v[-1] + 9) * 240]; keep = []; run = 0
-    for i in range(0, len(x), 240):
-        q = x[i:i + 240]; run = run + 1 if np.sqrt(np.mean(q ** 2)) < e.max() * .02 else 0
-        if run < 24: keep.append(q)
-    x = np.concatenate(keep); x = x * (.11 / (np.sqrt(np.mean(x ** 2)) + 1e-6)); x = np.tanh(x * 1.1) / 1.1
-    f = int(.012 * SR); x[:f] *= np.linspace(0, 1, f); x[-f * 3:] *= np.linspace(1, 0, f * 3); return x
+def tidy(x):  # trim the silence but let the last sound ring out, shorten long pauses, same loudness for every voice
+    x = np.asarray(x, np.float32); e = librosa.feature.rms(y=x, frame_length=960, hop_length=240)[0]; m = e.max(); v = np.where(e > m * .035)[0]; end = v[-1]
+    while end + 1 < len(e) and end < v[-1] + 26 and e[end + 1] > m * .008: end += 1  # follow the fading end of the last word
+    x = x[max(0, v[0] - 4) * 240:(end + 6) * 240]; q = np.array([np.sqrt(np.mean(x[i:i + 240] ** 2)) for i in range(0, len(x), 240)]) < m * .02; out = []; i = 0
+    while i < len(q):
+        j = i
+        while j < len(q) and q[j] == q[i]: j += 1
+        s = x[i * 240:j * 240]
+        if q[i] and j - i > 15 and i and j < len(q):  # a comma is .15 seconds, not half a second; joined softly so that no edge is heard
+            n = 15 * 240; k = n // 2; w = np.linspace(0, 1, k, dtype=np.float32); s = np.concatenate([s[:n - k], s[n - k:n] * (1 - w) + s[-k:] * w])
+        out.append(s); i = j
+    x = np.concatenate(out); x = x * (.11 / (np.sqrt(np.mean(x ** 2)) + 1e-6)); x = np.tanh(x * 1.1) / 1.1
+    a, z = int(.012 * SR), min(len(x) // 3, int(.11 * SR)); x[:a] *= np.linspace(0, 1, a); x[-z:] *= np.cos(np.linspace(0, np.pi / 2, z)) ** 2; return x
 
 
 def main():
@@ -69,7 +74,7 @@ def main():
 
 def mouth(x):  # loudness of the voice, 30 values a second, 0 = closed, 1 = wide open
     n = SR // 30; e = np.array([np.sqrt(np.mean(x[i:i + n] ** 2)) for i in range(0, len(x), n)]); e = np.clip((e / (np.percentile(e, 90) + 1e-6) - .12) / .95, 0, 1)
-    e = np.maximum(e, np.r_[0, e[:-1]] * .45); return [round(float(v), 2) for v in e]
+    e = np.maximum(e, np.r_[0, e[:-1]] * .5); e = np.convolve(np.pad(e, 1, mode='edge'), [.22, .56, .22], 'valid'); return [round(float(v), 2) for v in e]
 
 
 def join():
@@ -78,7 +83,7 @@ def join():
         a = t; P = parts(l)
         for j in range(len(P)):
             x = np.load(f"{OUT}.{i}.{j}.npy"); out.append(x); said.append({"line": i, "who": P[j][0], "text": P[j][1], "a": round(t, 3), "b": round(t + len(x) / SR, 3), "open": mouth(x)}); t += len(x) / SR
-            if j < len(P) - 1: z = np.zeros(int(.1 * SR), np.float32); out.append(z); t += len(z) / SR
+            if j < len(P) - 1: z = np.zeros(int(.05 * SR), np.float32); out.append(z); t += len(z) / SR
         B.append([t0 := round(a, 3), round(t, 3)]); z = np.zeros(int(SR * ((GAP if i < n - 1 else .6) + float(l.get("after", 0)))), np.float32); out.append(z); t += len(z) / SR
     sf.write(OUT, np.concatenate(out), SR); json.dump(B, open(OUT + ".bounds.json", "w")); json.dump(said, open(OUT + ".said.json", "w"), ensure_ascii=False); print("voice seconds", round(t, 2), "lines", n)
 

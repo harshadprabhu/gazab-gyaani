@@ -10,7 +10,7 @@
   "tune": 1
  },
  "title": "Chaand Par Cricket: Chhakka Kitni Door Jaayega? 🏏🌕",
- "approved": true,
+ "approved": false,
  "sources": [
   {
    "name": "NASA: Moon facts",
@@ -50,8 +50,8 @@
  "lines": [
   {
    "id": "hook",
-   "hi": "अगर क्रिकेट का मैच चाँद पर हो, तो एक छक्का कितनी दूर जाएगा?",
-   "cap": "Agar cricket ka match | chaand par ho, | toh ek chhakka | kitni door jaayega?",
+   "hi": "चाँद पर छक्का मारा। और गेंद स्टेडियम नहीं, पूरा मोहल्ला पार कर गई!",
+   "cap": "Chaand par chhakka maara. | Aur gend stadium nahi, | poora mohalla | paar kar gayi!",
    "pops": [
     0.2,
     2.0
@@ -71,16 +71,16 @@
      {
       "is": "ball",
       "at": [
-       0.6,
-       1.6,
-       0.6
+       0.3,
+       1.2,
+       0.9
       ],
       "to": [
        4,
-       8,
-       -12
+       9,
+       -14
       ],
-      "size": 1.4
+      "size": 0.7
      }
     ],
     "cast": [
@@ -92,27 +92,23 @@
        0.5
       ],
       "do": "chop",
-      "face": 20
+      "face": 20,
+      "hold": "bat"
      }
     ],
     "big": [
      {
-      "text": "CHAAND PAR",
+      "text": "CHAAND PAR CHHAKKA!",
       "at": 0.1,
-      "size": 165
-     },
-     {
-      "text": "CRICKET!",
-      "at": 0.5,
-      "size": 185
+      "size": 120
      }
     ]
    }
   },
   {
    "id": "earth",
-   "hi": "ज़मीन पर, सौ मीटर का छक्का बहुत बड़ा होता है।",
-   "cap": "Zameen par | 100 metre ka chhakka | bahut bada hota hai",
+   "hi": "वही बल्ला, वही ज़ोर। पर चाँद, आपको छह गुना कम खींचता है।",
+   "cap": "Wahi balla, wahi zor. | Par chaand aapko | 6 guna kam | kheenchta hai",
    "pops": [
     1.0
    ],
@@ -135,23 +131,17 @@
        0,
        0.4
       ],
-      "do": "cheer"
+      "do": "show",
+      "hold": "bat"
      }
     ],
-    "big": [
-     {
-      "text": "100 METRE",
-      "at": 0.3,
-      "size": 180
-     }
-    ],
-    "confetti": true
+    "big": []
    }
   },
   {
    "id": "grav",
-   "hi": "लेकिन चाँद की ग्रैविटी, छह गुना कम है। तो वही शॉट जाएगा, छह सौ मीटर!",
-   "cap": "Lekin chaand ki gravity | 6 guna kam hai. | Toh wahi shot jaayega | 600 metre!",
+   "hi": "तो जो छक्का यहाँ सौ मीटर जाता, वहाँ जाएगा, छह सौ!",
+   "cap": "Toh jo chhakka yahan | 100 metre jaata, | wahan jaayega 600!",
    "pops": [
     3.4
    ],
@@ -179,19 +169,20 @@
        6.5,
        -5
       ],
-      "size": 2
+      "size": 1
      }
     ],
     "cast": [
      {
       "as": "batsman",
       "at": [
-       -2.4,
+       -1.6,
        0,
        0.4
       ],
       "do": "chop",
-      "face": 40
+      "face": 40,
+      "hold": "bat"
      }
     ],
     "big": [
@@ -216,60 +207,50 @@
   },
   {
    "id": "time",
-   "hi": "और गेंद हवा में रहेगी, सत्ताईस सेकंड!",
-   "cap": "Aur gend upar rahegi | 27 second!",
+   "hi": "और गेंद इतनी देर ऊपर रहेगी, कि फ़ील्डर को नींद आ जाए!",
+   "cap": "Aur gend itni der | upar rahegi, | ki fielder ko | neend aa jaaye!",
    "pops": [
     1.2
    ],
    "scene": {
     "place": "moon",
     "cam": {
-     "shot": "up",
-     "d": 9,
+     "shot": "top",
+     "d": 8,
      "on": [
       0,
-      4,
-      -1
+      1,
+      0
      ]
     },
     "props": [
      {
       "is": "ball",
       "at": [
-       0,
-       5,
+       0.6,
+       4.4,
        -1
       ],
-      "size": 2.2,
+      "size": 1,
       "move": "bob"
-     },
-     {
-      "is": "clock",
-      "at": [
-       2,
-       6,
-       -4
-      ],
-      "speed": 8,
-      "size": 0.8
      }
     ],
     "cast": [
      {
       "as": "boy",
       "at": [
-       -0.8,
+       0,
        0,
        0.6
       ],
-      "do": "look"
+      "do": "sleep"
      }
     ],
     "big": [
      {
-      "text": "27 SECOND",
-      "at": 0.4,
-      "size": 170
+      "text": "KHARRATE...",
+      "at": 0.5,
+      "size": 150
      }
     ]
    }
@@ -330,7 +311,7 @@
        1.6,
        0.7
       ],
-      "size": 1.3,
+      "size": 0.8,
       "move": "spin"
      }
     ],
@@ -345,14 +326,7 @@
       "do": "tired"
      }
     ],
-    "big": [
-     {
-      "text": "SWING = 0",
-      "at": 0.6,
-      "size": 175,
-      "color": "#ff5a7a"
-     }
-    ]
+    "big": []
    }
   },
   {
@@ -390,13 +364,7 @@
       "face": -20
      }
     ],
-    "big": [
-     {
-      "text": "AAWAAZ = 0",
-      "at": 0.3,
-      "size": 160
-     }
-    ]
+    "big": []
    },
    "say": [
     [
@@ -411,8 +379,8 @@
   },
   {
    "id": "jump",
-   "hi": "लेकिन बाउंड्री पर कैच मस्त होगा। फ़ील्डर तीन मीटर ऊँचा कूद जाएगा!",
-   "cap": "Lekin boundary par catch | mast hoga. | Fielder 3 metre ooncha | kood jaayega!",
+   "hi": "लेकिन बाउंड्री पर कैच मस्त होगा। फ़ील्डर सुपरमैन की तरह उड़ेगा!",
+   "cap": "Lekin boundary par | catch mast hoga. | Fielder superhero | ki tarah udega!",
    "pops": [
     2.8
    ],
@@ -431,22 +399,28 @@
      {
       "is": "ball",
       "at": [
-       0.4,
-       4.4,
+       1.4,
+       3.4,
        0.2
       ],
-      "size": 1.4
+      "size": 0.8
      }
     ],
     "cast": [
      {
       "as": "boy",
       "at": [
-       0,
-       1.8,
+       -1.6,
+       0.6,
        0.2
       ],
-      "do": "cheer"
+      "to": [
+       0.6,
+       2.1,
+       0.2
+      ],
+      "do": "fly",
+      "face": 80
      }
     ],
     "big": [
@@ -464,8 +438,8 @@
   },
   {
    "id": "true",
-   "hi": "और सच बात। उन्नीस सौ इकहत्तर में, एक अंतरिक्ष यात्री चाँद पर गोल्फ़ खेल चुका है!",
-   "cap": "Aur sach baat. | 1971 mein ek astronaut | chaand par golf | khel chuka hai!",
+   "hi": "और ये सिर्फ़ मज़ाक नहीं। एक अंतरिक्ष यात्री, चाँद पर सच में गोल्फ़ खेल चुका है!",
+   "cap": "Aur ye sirf mazaak nahi. | Ek astronaut chaand par | sach mein golf | khel chuka hai!",
    "pops": [
     1.6
    ],
@@ -504,7 +478,8 @@
        0,
        0.5
       ],
-      "do": "chop"
+      "do": "chop",
+      "hold": "bat"
      }
     ],
     "big": [
@@ -568,8 +543,8 @@
   },
   {
    "id": "end",
-   "hi": "बताओ, चाँद की टीम का कप्तान कौन होगा?",
-   "cap": "Batao, chaand ki team ka | captain kaun hoga?",
+   "hi": "ये उस दोस्त को भेजो, जो गली में छक्का मारकर, गेंद लाने नहीं जाता!",
+   "cap": "Ye us dost ko bhejo | jo gali mein chhakka maar kar | gend laane | nahi jaata!",
    "pops": [
     0.2
    ],
@@ -581,7 +556,7 @@
     },
     "cast": [
      {
-      "as": "batsman",
+      "as": "boy",
       "at": [
        0,
        0,
@@ -590,26 +565,21 @@
       "do": "point"
      }
     ],
-    "crowd": {
-     "n": 8,
-     "do": "bhangra",
-     "z": -1.4
-    },
     "big": [
      {
-      "text": "CAPTAIN KAUN?",
+      "text": "US DOST KO BHEJO",
       "at": 0.1,
-      "size": 145
+      "size": 130
      }
-    ],
-    "confetti": true
+    ]
    },
    "say": [
     [
      "boy",
-     "बताओ, चाँद की टीम का कप्तान कौन होगा?"
+     "ये उस दोस्त को भेजो, जो गली में छक्का मारकर, गेंद लाने नहीं जाता!"
     ]
    ]
   }
- ]
+ ],
+ "first": true
 }

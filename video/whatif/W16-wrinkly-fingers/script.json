@@ -10,7 +10,7 @@
   "tune": 2
  },
  "title": "Paani Mein Ungliyan Budhi Kyun Ho Jaati Hain? 🖐️😱",
- "approved": true,
+ "approved": false,
  "sources": [
   {
    "name": "Newcastle University, 2013",
@@ -58,8 +58,8 @@
  "lines": [
   {
    "id": "hook",
-   "hi": "अगर आपको लगता है, पानी में उँगलियाँ पानी पीकर फूल जाती हैं, तो एक ख़बर है!",
-   "cap": "Agar aapko lagta hai | paani mein ungliyan | paani pee kar phool jaati hain, | toh ek khabar hai!",
+   "hi": "पानी में उँगलियाँ फूलती नहीं हैं! आपका शरीर, उन्हें जानबूझकर सिकोड़ता है!",
+   "cap": "Paani mein ungliyan | phoolti nahi hain! | Aapka shareer unhe | jaan boojh kar sikodta hai!",
    "pops": [
     0.2
    ],
@@ -93,7 +93,7 @@
        0,
        0.6
       ],
-      "do": "shock"
+      "do": "show"
      }
     ],
     "big": [
@@ -154,8 +154,8 @@
   },
   {
    "id": "odd",
-   "hi": "डॉक्टरों ने एक अजीब बात देखी। जिनकी उँगली की नस कटी हो, उनकी उँगली पानी में सिकुड़ती ही नहीं!",
-   "cap": "Doctors ne ek ajeeb baat dekhi. | Jinki ungli ki nas kati ho, | unki ungli paani mein | sikudti hi nahi!",
+   "hi": "डॉक्टरों ने देखा, जिनकी उँगली की नस काम नहीं करती, उनकी उँगली पानी में सिकुड़ती ही नहीं!",
+   "cap": "Doctors ne dekha, | jinki ungli ki nas | kaam nahi karti, | unki ungli paani mein | sikudti hi nahi!",
    "pops": [
     3.6
    ],
@@ -189,9 +189,9 @@
     ],
     "big": [
      {
-      "text": "SIKUDAN = 0",
+      "text": "SIKUDI HI NAHI!",
       "at": 0.6,
-      "size": 155
+      "size": 140
      }
     ]
    }
@@ -339,8 +339,8 @@
   },
   {
    "id": "test",
-   "hi": "इंग्लैंड के वैज्ञानिकों ने टेस्ट किया। पानी में डूबे कंचे, जल्दी जल्दी उठाओ!",
-   "cap": "England ke scientists ne | test kiya. | Paani mein doobe kanche | jaldi jaldi uthao!",
+   "hi": "तो वैज्ञानिकों ने मुक़ाबला कराया। पानी से कंचे उठाओ! चिकनी उँगली, या सिकुड़ी उँगली?",
+   "cap": "Toh scientists ne | muqabla karaya. | Paani se kanche uthao! | Chikni ungli, | ya sikudi ungli?",
    "pops": [
     1.4
    ],
@@ -357,42 +357,44 @@
     },
     "props": [
      {
-      "is": "table",
+      "is": "bucket",
       "at": [
-       0.7,
+       0.8,
        0,
-       -0.4
-      ]
+       0.9
+      ],
+      "size": 1.3
      },
      {
       "is": "ball",
       "at": [
-       0.55,
-       1.5,
-       -0.1
+       0.65,
+       1.05,
+       0.9
       ],
-      "size": 0.6
+      "size": 0.3
      },
      {
       "is": "ball",
       "at": [
        0.95,
-       1.5,
-       -0.2
+       1.05,
+       0.95
       ],
-      "size": 0.6
+      "size": 0.3,
+      "color": "0x2f7de1"
      }
     ],
     "cast": [
      {
       "as": "uncle",
       "at": [
-       -0.8,
+       -0.6,
        0,
        0.6
       ],
-      "do": "pick",
-      "face": 30
+      "do": "show",
+      "face": 40
      }
     ],
     "notes": [
@@ -402,8 +404,8 @@
   },
   {
    "id": "res",
-   "hi": "सिकुड़ी उँगलियाँ, बारह परसेंट तेज़ निकलीं!",
-   "cap": "Sikudi ungliyan | 12% tez nikli!",
+   "hi": "सिकुड़ी उँगलियाँ जीत गईं! गीले कंचे, जल्दी उठ गए।",
+   "cap": "Sikudi ungliyan | jeet gayi! | Geele kanche | jaldi uth gaye",
    "pops": [
     1.2
    ],
@@ -431,9 +433,9 @@
     ],
     "big": [
      {
-      "text": "12% TEZ!",
-      "at": 0.35,
-      "size": 195,
+      "text": "SIKUDI JEETI!",
+      "at": 0.3,
+      "size": 155,
       "color": "#7CFC5a"
      }
     ],
@@ -442,8 +444,8 @@
   },
   {
    "id": "dry",
-   "hi": "लेकिन सूखे कंचों में, कोई फ़ायदा नहीं हुआ।",
-   "cap": "Lekin sookhe kanchon mein | koi fayda nahi hua",
+   "hi": "और सूखे कंचे? वहाँ कोई फ़ायदा नहीं!",
+   "cap": "Aur sookhe kanche? | Wahan koi | fayda nahi!",
    "pops": [
     1.0
    ],
@@ -464,19 +466,13 @@
       "do": "tired"
      }
     ],
-    "big": [
-     {
-      "text": "SOOKHA = 0",
-      "at": 0.4,
-      "size": 160
-     }
-    ]
+    "big": []
    }
   },
   {
    "id": "but",
-   "hi": "हाँ, एक और स्टडी में ये फ़ायदा नहीं मिला। तो बहस अभी जारी है!",
-   "cap": "Haan, ek aur study mein | ye fayda nahi mila. | Toh behas | abhi jaari hai!",
+   "hi": "हाँ, एक दूसरी टीम को ये फ़ायदा नहीं मिला। बहस अभी जारी है!",
+   "cap": "Haan, ek doosri team ko | ye fayda nahi mila. | Behas abhi jaari hai!",
    "pops": [],
    "scene": {
     "place": "room",
@@ -501,12 +497,8 @@
    },
    "say": [
     [
-     "narrator",
-     "हाँ, एक और स्टडी में ये फ़ायदा नहीं मिला।"
-    ],
-    [
      "scientist",
-     "तो बहस अभी जारी है!"
+     "हाँ, एक दूसरी टीम को ये फ़ायदा नहीं मिला। बहस अभी जारी है!"
     ]
    ]
   },
@@ -568,5 +560,6 @@
     ]
    ]
   }
- ]
+ ],
+ "first": true
 }

@@ -10,7 +10,7 @@
   "tune": 2
  },
  "title": "Baarish Mein Bhaage Ya Aaram Se Chalein? ☔😂",
- "approved": true,
+ "approved": false,
  "sources": [
   {
    "name": "IOP Publishing: Whether or not to run in the rain (Bocci, 2012)",
@@ -50,8 +50,8 @@
  "lines": [
   {
    "id": "hook",
-   "hi": "बारिश हो रही है, और छाता घर पर है। भागोगे, या आराम से चलोगे?",
-   "cap": "Baarish ho rahi hai, | aur chhata ghar par hai. | Bhaagoge, ya | aaram se chaloge?",
+   "hi": "बारिश में कौन ज़्यादा भीगेगा? जो भागेगा, या जो आराम से चलेगा?",
+   "cap": "Baarish mein kaun | zyada bheegega? | Jo bhaagega, | ya jo aaram se chalega?",
    "pops": [
     0.2,
     2.4
@@ -66,38 +66,33 @@
     "props": [
      {
       "is": "rain"
-     },
-     {
-      "is": "umbrella",
-      "at": [
-       1.2,
-       1.2,
-       0.2
-      ],
-      "move": "bob"
      }
     ],
     "cast": [
      {
       "as": "uncle",
       "at": [
-       -0.5,
+       -0.75,
        0,
        0.7
       ],
-      "do": "shock"
+      "do": "sprint"
+     },
+     {
+      "as": "dada",
+      "at": [
+       0.75,
+       0,
+       0.5
+      ],
+      "do": "walk"
      }
     ],
     "big": [
      {
-      "text": "BHAAGO?",
+      "text": "KAUN BHEEGEGA?",
       "at": 0.1,
-      "size": 195
-     },
-     {
-      "text": "YA CHALO?",
-      "at": 0.55,
-      "size": 165
+      "size": 135
      }
     ]
    }
@@ -155,104 +150,20 @@
   },
   {
    "id": "both",
-   "hi": "दोनों की बात में दम है। तो गिनते हैं, बूँदें।",
-   "cap": "Dono ki baat mein | dum hai. | Toh ginte hain, boondein",
+   "hi": "तो हो जाए मुक़ाबला! अंकल भागेंगे, दादाजी चलेंगे।",
+   "cap": "Toh ho jaaye muqabla! | Uncle bhaagenge, | Dadaji chalenge",
    "pops": [],
    "scene": {
-    "place": "sky",
+    "place": "road",
     "cam": {
-     "shot": "orbit",
+     "shot": "low",
      "d": 8,
      "on": [
       0,
-      1.6,
+      1.5,
       0
      ]
     },
-    "props": [
-     {
-      "is": "drop",
-      "at": [
-       -1.2,
-       3.0,
-       0
-      ],
-      "size": 1.3,
-      "move": "bob"
-     },
-     {
-      "is": "drop",
-      "at": [
-       -0.6,
-       2.3,
-       0
-      ],
-      "size": 1.3,
-      "move": "bob"
-     },
-     {
-      "is": "drop",
-      "at": [
-       0.0,
-       3.0,
-       0
-      ],
-      "size": 1.3,
-      "move": "bob"
-     },
-     {
-      "is": "drop",
-      "at": [
-       0.5999999999999999,
-       2.3,
-       0
-      ],
-      "size": 1.3,
-      "move": "bob"
-     },
-     {
-      "is": "drop",
-      "at": [
-       1.2,
-       3.0,
-       0
-      ],
-      "size": 1.3,
-      "move": "bob"
-     }
-    ],
-    "cast": [
-     {
-      "as": "scientist",
-      "at": [
-       0,
-       0,
-       0.6
-      ],
-      "do": "point"
-     }
-    ]
-   }
-  },
-  {
-   "id": "head",
-   "hi": "पहली, जो सिर पर गिरती हैं। जितनी देर बारिश में रहोगे, उतनी ज़्यादा।",
-   "cap": "Pehli, jo sir par girti hain. | Jitni der baarish mein rahoge, | utni zyada",
-   "pops": [
-    2.2
-   ],
-   "scene": {
-    "place": "town",
-    "cam": {
-     "shot": "top",
-     "d": 8,
-     "on": [
-      0,
-      1.2,
-      0
-     ]
-    },
-    "time": "dusk",
     "props": [
      {
       "is": "rain"
@@ -262,6 +173,65 @@
      {
       "as": "uncle",
       "at": [
+       -0.9,
+       0,
+       -5
+      ],
+      "to": [
+       -0.9,
+       0,
+       1.6
+      ],
+      "do": "run"
+     },
+     {
+      "as": "dada",
+      "at": [
+       0.9,
+       0,
+       -2
+      ],
+      "to": [
+       0.9,
+       0,
+       0.8
+      ],
+      "do": "walk"
+     }
+    ],
+    "time": "dusk",
+    "big": [
+     {
+      "text": "UNCLE VS DADAJI",
+      "at": 0.1,
+      "size": 130
+     }
+    ]
+   }
+  },
+  {
+   "id": "head",
+   "hi": "सिर पर गिरने वाली बूँदें। जितनी देर बाहर, उतना भीगे। दादाजी, गए काम से!",
+   "cap": "Sir par girne waali boondein. | Jitni der bahar, | utna bheege. | Dadaji, gaye kaam se!",
+   "pops": [
+    2.2
+   ],
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "push",
+     "d": 7
+    },
+    "time": "dusk",
+    "props": [
+     {
+      "is": "rain"
+     }
+    ],
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
        0,
        0,
        0.5
@@ -269,19 +239,13 @@
       "do": "walk"
      }
     ],
-    "big": [
-     {
-      "text": "SIR PAR: TIME",
-      "at": 0.4,
-      "size": 140
-     }
-    ]
+    "big": []
    }
   },
   {
    "id": "front",
-   "hi": "दूसरी, जो सामने से लगती हैं। ये भागो या चलो, उतनी ही रहती हैं!",
-   "cap": "Doosri, jo saamne se lagti hain. | Ye bhaago ya chalo, | utni hi rehti hain!",
+   "hi": "और सामने वाली बूँदें? रास्ते में जितनी हैं, दोनों को उतनी ही लगेंगी!",
+   "cap": "Aur saamne waali boondein? | Raaste mein jitni hain, | dono ko | utni hi lagengi!",
    "pops": [
     2.6
    ],
@@ -313,19 +277,13 @@
       "do": "run"
      }
     ],
-    "big": [
-     {
-      "text": "SAAMNE: BARABAR",
-      "at": 0.5,
-      "size": 125
-     }
-    ]
+    "big": []
    }
   },
   {
    "id": "why",
-   "hi": "क्योंकि रास्ते में जितनी बूँदें लटकी हैं, आपको उनसे टकराना ही है।",
-   "cap": "Kyunki raaste mein | jitni boondein latki hain, | aapko unse | takraana hi hai",
+   "hi": "मतलब, मैं जीत गया!",
+   "cap": "Matlab, | main jeet gaya!",
    "pops": [],
    "scene": {
     "place": "road",
@@ -341,168 +299,27 @@
     "time": "dusk",
     "props": [
      {
-      "is": "drop",
-      "at": [
-       -1.6,
-       0.7,
-       1.0
-      ],
-      "size": 0.8,
-      "move": "bob"
-     },
-     {
-      "is": "drop",
-      "at": [
-       -0.8,
-       0.7,
-       1.4
-      ],
-      "size": 0.8,
-      "move": "bob"
-     },
-     {
-      "is": "drop",
-      "at": [
-       0.0,
-       0.7,
-       1.0
-      ],
-      "size": 0.8,
-      "move": "bob"
-     },
-     {
-      "is": "drop",
-      "at": [
-       0.8000000000000003,
-       0.7,
-       1.4
-      ],
-      "size": 0.8,
-      "move": "bob"
-     },
-     {
-      "is": "drop",
-      "at": [
-       1.6,
-       0.7,
-       1.0
-      ],
-      "size": 0.8,
-      "move": "bob"
-     },
-     {
-      "is": "drop",
-      "at": [
-       -1.6,
-       1.6,
-       1.4
-      ],
-      "size": 0.8,
-      "move": "bob"
-     },
-     {
-      "is": "drop",
-      "at": [
-       -0.8,
-       1.6,
-       1.0
-      ],
-      "size": 0.8,
-      "move": "bob"
-     },
-     {
-      "is": "drop",
-      "at": [
-       0.0,
-       1.6,
-       1.4
-      ],
-      "size": 0.8,
-      "move": "bob"
-     },
-     {
-      "is": "drop",
-      "at": [
-       0.8000000000000003,
-       1.6,
-       1.0
-      ],
-      "size": 0.8,
-      "move": "bob"
-     },
-     {
-      "is": "drop",
-      "at": [
-       1.6,
-       1.6,
-       1.4
-      ],
-      "size": 0.8,
-      "move": "bob"
-     },
-     {
-      "is": "drop",
-      "at": [
-       -1.6,
-       2.5,
-       1.0
-      ],
-      "size": 0.8,
-      "move": "bob"
-     },
-     {
-      "is": "drop",
-      "at": [
-       -0.8,
-       2.5,
-       1.4
-      ],
-      "size": 0.8,
-      "move": "bob"
-     },
-     {
-      "is": "drop",
-      "at": [
-       0.0,
-       2.5,
-       1.0
-      ],
-      "size": 0.8,
-      "move": "bob"
-     },
-     {
-      "is": "drop",
-      "at": [
-       0.8000000000000003,
-       2.5,
-       1.4
-      ],
-      "size": 0.8,
-      "move": "bob"
-     },
-     {
-      "is": "drop",
-      "at": [
-       1.6,
-       2.5,
-       1.0
-      ],
-      "size": 0.8,
-      "move": "bob"
+      "is": "rain"
      }
     ],
     "cast": [
      {
-      "as": "boy",
+      "as": "uncle",
       "at": [
        0,
        0,
-       -0.6
+       0.5
       ],
-      "do": "run"
+      "do": "cheer"
      }
     ]
-   }
+   },
+   "say": [
+    [
+     "uncle",
+     "मतलब, मैं जीत गया!"
+    ]
+   ]
   },
   {
    "id": "ans",
@@ -555,8 +372,8 @@
   },
   {
    "id": "sky",
-   "hi": "अगर हवा पीछे से हो, तो कभी कभी, हवा जितनी रफ़्तार सबसे अच्छी होती है।",
-   "cap": "Agar hawa peechhe se ho, | toh kabhi kabhi | hawa jitni raftaar | sabse achhi hoti hai",
+   "hi": "हाँ, अगर हवा पीछे से आ रही हो, तो बात थोड़ी बदल जाती है।",
+   "cap": "Haan, agar hawa peechhe se | aa rahi ho, | toh baat thodi | badal jaati hai",
    "pops": [],
    "scene": {
     "place": "field",
@@ -714,8 +531,8 @@
   },
   {
    "id": "end",
-   "hi": "अब बताओ। आप छाता भूलते हो, या खोते हो?",
-   "cap": "Ab batao. | Aap chhata bhoolte ho, | ya khote ho?",
+   "hi": "ये उसे भेजो, जिसका छाता हमेशा घर पर रहता है!",
+   "cap": "Ye usko bhejo | jiska chhata hamesha | ghar par rehta hai!",
    "pops": [
     0.2
    ],
@@ -733,10 +550,11 @@
      {
       "is": "umbrella",
       "at": [
-       1.2,
-       0,
-       0.6
-      ]
+       1.1,
+       0.2,
+       0.2
+      ],
+      "size": 0.9
      }
     ],
     "cast": [
@@ -752,7 +570,7 @@
     ],
     "big": [
      {
-      "text": "SACH BATAO!",
+      "text": "USKO BHEJO!",
       "at": 0.1,
       "size": 165
      }
@@ -760,14 +578,11 @@
    },
    "say": [
     [
-     "narrator",
-     "अब बताओ।"
-    ],
-    [
      "uncle",
-     "आप छाता भूलते हो, या खोते हो?"
+     "ये उसे भेजो, जिसका छाता हमेशा घर पर रहता है!"
     ]
    ]
   }
- ]
+ ],
+ "first": true
 }

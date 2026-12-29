@@ -3,11 +3,19 @@
 One video = one folder here with one `script.json`. No code is needed: GitHub makes the voices, the 3D animation,
 the music and the text on screen from it. Copy the newest folder and change it.
 
-`Daily video` takes the first folder (by name) with `"approved": true`, makes it and uploads it: up to 5 a day,
-and `Publish job` makes them public at 5 fixed times a day (`tools/slots.py`), on all three platforms together.
+`Daily video` takes the first folder (by name) with `"approved": true`, makes it and uploads it: up to 3 a day,
+and `Publish job` makes them public at 3 fixed times a day (`tools/slots.py`), on all three platforms together.
 True stories carry `"style": "true"`: two of them go out for every "what if". `"first": true` puts a script ahead of the others. `Make videos for stock` makes every video here ahead of time, approved or not, and keeps it in the draft release
 "Videos in stock" (Releases page; only people who can edit the repository see it). Watch it there, then approve it.
 A changed script is made again. To have one video made again without changing it, raise `"take"` in its `voice`.
+
+## What viewers want (from `.claude/agents/viewer.md`)
+1. Second 1 shows the impossible thing already happening, not a question over an empty road.
+2. One question, answered in the last third, then at most two more lines.
+3. Show it, don't count it: at most two numbers in a video.
+4. Somebody wants something and does it with their hands (`hold`). Faces close, something always moving. Nobody just stands and explains.
+5. End on a line for one certain person: "ye us dost ko bhejo jo ...". Never the same ending twice in a row.
+Length stays 45 to 65 seconds: the owner wants the watch time.
 
 ## The story (10 to 13 lines, 40 to 60 seconds)
 1. Hook in the first 2 seconds: an impossible question from everyday Indian life. Ordinary thing + absurd size.
@@ -58,6 +66,7 @@ Voices: narrator, driver, uncle, mummy, aunty, boy, girl, kid, dada, fufaji, sci
   - do: stand, walk, bhangra, clap, nagin, jump, point, shock, sulk (sits on a chair or sofa, else folds arms), sleep, ride, dhol, look, talk, phone, arms, no, yes, tired, cry, cheer, angry, give,
     show, eat, drink, drive, sit, sitTalk, nod, floor, strut, carry, run, sprint, push, fall, faint, hit (gets hit and falls), throw, pick, work, water, dig, chop, float, swim,
     fly, flip, zombie, crawl. `then`: `{"at": 0.5, "do": "bhangra"}`
+  - `hold`: a thing in the hand: `"hold": "bat"` (also phone, ball, broom, umbrella, cup, flask, biscuit, dhaniya, bucket, belan, tiffin, sign, microscope); `"left": true` for the other hand
 - `crowd`: `{"n": 12, "do": "bhangra", "z": -2, "wide": 4}`
 - `props`: `{"is": "auto", "at": [x, y, z], "to": [x, y, z], "size": 1, "move": "bob"}`
   - is: auto, truck, car, cycle, train, tiffin, rocket, lift, tower, minar, roti, tawa, fire, cooker, belan, dhaniya, thela, ball, bat,

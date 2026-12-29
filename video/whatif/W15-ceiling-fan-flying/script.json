@@ -10,7 +10,7 @@
   "tune": 1
  },
  "title": "Pankhe Se Udna Hai? Kitne Pankhe Lagenge? 🌀😂",
- "approved": true,
+ "approved": false,
  "sources": [
   {
    "name": "NASA Glenn: propeller thrust (momentum theory)",
@@ -789,5 +789,6 @@
     ]
    ]
   }
- ]
+ ],
+ "hold": "Viewers: Watts, kilos, 11,000, 145: a physics problem. Fun first picture, nothing to tell a friend after it."
 }

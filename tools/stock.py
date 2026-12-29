@@ -7,7 +7,7 @@
 Needs the gh command and GH_TOKEN.
 """
 import glob, hashlib, json, os, subprocess, sys, tempfile
-STYLE = 3  # add 1 after changing the voices or the animation code, so that every waiting video is made again
+STYLE = 4  # add 1 after changing the voices or the animation code, so that every waiting video is made again
 TAG = "video-stock"; REPO = os.environ.get("GITHUB_REPOSITORY", "harshadprabhu/gazab-gyaani")
 
 
@@ -46,7 +46,7 @@ def drop(i): run("gh", "api", "-X", "DELETE", f"repos/{REPO}/releases/assets/{i}
 
 
 def missing(have, root="video/whatif"):
-    d = sorted((not json.load(open(p)).get("first"), os.path.dirname(p)) for p in glob.glob(root + "/*/script.json"))  # those to be posted first are made first
+    d = sorted((not json.load(open(p)).get("first"), os.path.dirname(p)) for p in glob.glob(root + "/*/script.json") if not json.load(open(p)).get("hold"))  # those to be posted first are made first; "hold" = the viewers said no, so no machine time
     return [os.path.basename(x) for _, x in d if asset(x) not in have]
 
 
@@ -69,7 +69,7 @@ def main(cmd, *a):
             if k != n and k.rsplit(".", 2)[0] == base: drop(v)
         print("In stock:", n)
     elif cmd == "get":
-        d, out = a; have = assets(); n = next((x for x in (asset(d), asset(d, STYLE - 1)) if x in have), None); i = have.get(n)  # until the new look is made, the last one is posted rather than nothing
+        d, out = a; have = assets(); n = next((x for x in (asset(d), asset(d, 2)) if x in have), None); i = have.get(n)  # until the new look is made, the last one is posted rather than nothing
         if not i: sys.exit(1)
         os.makedirs(out, exist_ok=True)
         with open(out + "/video.mp4", "wb") as f: subprocess.run(["gh", "api", "-H", "Accept: application/octet-stream", f"repos/{REPO}/releases/assets/{i}"], check=True, stdout=f)

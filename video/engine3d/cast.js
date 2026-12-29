@@ -67,6 +67,7 @@ export function body(n, o = {}) {
 }
 
 // ---------- movement ----------
+const smooth = x => { x = clamp(x); return x * x * x * (x * (x * 6 - 15) + 10); };
 const frame = (c, x) => { const n = c.n, f = c.loop ? ((x % (n - 1)) + (n - 1)) % (n - 1) : clamp(x, 0, n - 1.001), i = Math.floor(f); return [c.at + i * W, c.at + Math.min(n - 1, i + 1) * W, f - i]; }; const W = 22 * 4 + 3, qa = Q(), qb = Q();
 function clip(p, name, t, out) { // -> world rotation of every bone, plus where the hips are
   const c = M.clips[name], [a, b, k] = frame(c, t * 30), R = p.rig; for (let i = 0; i < B.length; i++) { qa.fromArray(D, a + i * 4).normalize(); qb.fromArray(D, b + i * 4).normalize(); out.q[i].copy(qa.slerp(qb, k)).multiply(R.align.clip[i]).multiply(R.rest[i]); }
@@ -78,17 +79,19 @@ function routine(p, kind, t, ph, out) { // the coded dance steps, carried over t
   const S = { pelvis: bo, spine_01: mix(.4), spine_02: mix(.7), spine_03: up, neck_01: up.clone().slerp(hd, .5), Head: hd, clavicle_l: up, clavicle_r: up, upperarm_l: dq(J.sh1), lowerarm_l: dq(J.el1), hand_l: dq(J.el1), upperarm_r: dq(J['sh-1']), lowerarm_r: dq(J['el-1']), hand_r: dq(J['el-1']), thigh_l: dq(J.hip1), calf_l: dq(J.knee1), thigh_r: dq(J['hip-1']), calf_r: dq(J['knee-1']) }; S.foot_l = S.ball_l = bo.clone().slerp(S.calf_l, .3); S.foot_r = S.ball_r = bo.clone().slerp(S.calf_r, .3);
   B.forEach((k, i) => { const j = k.startsWith('hand') ? i - 1 : i; out.q[i].copy(S[k]).multiply(R.align.old[j]).multiply(R.rest[i]); }); out.h.set(d.children[0].position.x, R.hipY + d.children[0].position.y, 0); out.ground = kind !== 'ride' && kind !== 'sulk'; out.lift = Math.max(0, d.children[0].position.y); return out;
 }
-const buf = () => ({ q: B.map(() => Q()), h: V(), ground: false, lift: 0 }); let b1, b2, b3;
+const buf = () => ({ q: B.map(() => Q()), h: V(), ground: false, lift: 0 }); let b1, b2, b3, b4;
 // kind -> [clip, speed, starts fresh?]; face: brow, wide eyes, smile, sleepy lids
 const KIND = {
   stand: ['idle', 1], look: ['idle-look-around', 1], talk: ['idle-talking', 1.1], phone: ['idle-talking-phone', 1], arms: ['idle-fold-arms', 1], no: ['idle-no', 1.1], tired: ['idle-tired', 1], yes: ['yes', 1.1], shock: ['surprise', 1.15, 1], cry: ['crying', 1], cheer: ['celebration', 1.1], angry: ['counter-angry', 1.1], give: ['counter-give', 1], show: ['counter-show', 1], eat: ['consume', .9], drink: ['drink', 1],
   drive: ['driving', 1], sit: ['sitting-idle02', 1], sitTalk: ['sitting-talking', 1.1], nod: ['sitting-nodding', 1], floor: ['ground-sit-idle', 1], walk: ['walk', 1.05], strut: ['walk-formal', 1], carry: ['walk-carry', 1], run: ['jog-fwd', 1.1], sprint: ['sprint', 1], push: ['push', 1], fall: ['death01', 1, 1], faint: ['death01', .9, 1], hit: ['hit-knockback', 1, 1], throw: ['overhand-throw', 1], pick: ['pick-up-kneeling', 1], work: ['fixing-kneeling', 1], water: ['farm-watering', 1], dig: ['mining', 1], chop: ['tree-chopping', 1], float: ['lift-air-idle', .8], swim: ['swim-fwd', 1], fly: ['swim-idle', .8], flip: ['back-flip', 1], zombie: ['zombie-walk-fwd', 1], crawl: ['crawl-fwd', 1], jumpUp: ['jump', 1], point: ['idle', 1], sulk: ['sitting-idle', .8], cycle: ['driving', 1], step: ['dance', 1]
 };
 export const STEP = { walk: 1.25, strut: 1.2, carry: 1.1, run: 3.1, sprint: 6 }; // metres a second at normal speed
+const GEST = ['idle-talking', 'counter-give', 'idle-talking', 'counter-show']; // hands while speaking: another way for each sentence
+const REST = { work: null, water: null, eat: 'idle', drink: 'idle' }; // what they do between two goes; null = straight on
 const OLD = { bhangra: 1, clap: 1, nagin: 1, dhol: 1, lamp: 1, ride: 1, jump: 1 };
 const MOOD = { shock: [1, .9, -.2, 0, .55], sulk: [-1, 0, -.9, .25], angry: [-1, .1, -.7, .1], arms: [-.7, 0, -.6, .2], cry: [.8, 0, -1, .5, .3], cheer: [.7, .3, 1, 0, .45], bhangra: [.6, .2, 1, 0, .35], clap: [.5, .1, 1, 0, .3], jump: [.8, .4, 1, 0, .55], dhol: [.5, 0, 1, 0, .3], nagin: [.4, 0, .8, .2], tired: [.3, 0, -.5, .5], sleep: [0, 0, .2, 1], point: [.4, .2, .3, 0], no: [-.3, 0, -.4, .1], run: [.7, .5, -.3, 0, .4], sprint: [.8, .7, -.4, 0, .5], fall: [1, 1, -.5, 0, .6], hit: [.8, .8, -.6, 0, .5], eat: [.3, 0, .6, .1], step: [.5, .1, 1, 0, .3], talk: [.25, 0, .3, 0] };
 const DEF = [.1, 0, .25, 0, 0];
-function sample(p, kind, t, ph, out) { if (OLD[kind]) return routine(p, kind, t, ph, out); if (kind === 'sleep') { clip(p, 'idle-to-lay', 9, out); return out; } const [c, sp, once] = KIND[kind] || KIND.stand; return clip(p, c, t * sp * (STEP[kind] ? p.rate || 1 : 1) + (once ? 0 : ph * .7 + p.seed * 3), out); }
+function sample(p, kind, t, ph, out) { if (OLD[kind]) return routine(p, kind, t, ph, out); if (kind === 'sleep') { clip(p, 'idle-to-lay', 9, out); return out; } const [c, sp, once] = KIND[kind] || KIND.stand, C = M.clips[c]; if (!C.loop && !once) { const L = C.n / 30 / sp, rest = REST[kind] ?? 'idle', wait = REST[kind] === null ? 0 : .9 + p.seed, D = L + wait - .45, x = ((t + ph * .7) % D + D) % D; clip(p, c, Math.min(x, L) * sp, out); const a = 1 - smooth(x / .45), b = smooth((x - L + .5) / .5), w = REST[kind] === null ? a : Math.max(t < .02 + D ? 0 : a, b); if (w > 0) { b4 ||= buf(); if (REST[kind] === null) clip(p, c, Math.min(L, x + D) * sp, b4); else clip(p, rest, t + p.seed * 3, b4); out.q.forEach((q, i) => q.slerp(b4.q[i], w)); out.h.lerp(b4.h, w); } return out; } return clip(p, c, t * sp * (STEP[kind] ? p.rate || 1 : 1) + (once ? 0 : ph * .7 + p.seed * 3), out); }
 function reach(p, out, side, dir, dir2, w) { // point an arm along a direction (character space)
   const i = B.indexOf('upperarm_' + side), j = i + 1, R = p.rig, f = (n, d) => { const r = R.pos[n + 1].clone().sub(R.pos[n]).normalize(), q = Q().setFromUnitVectors(r, d.clone().normalize()).multiply(R.rest[n]); out.q[n].slerp(q, w); return q; }; f(i, dir); const q = f(j, dir2), h = q.multiply(R.rest[j].clone().invert()).multiply(R.rest[j + 1]); h.premultiply(Q().setFromAxisAngle(dir2.clone().cross(UP).normalize(), .5)); out.q[j + 1].slerp(h, w);
 }
@@ -96,9 +99,10 @@ const wob = (t, s) => Math.sin(t * 2.1 + s) * .6 + Math.sin(t * 3.7 + s * 2.3) *
 export function act(p, kind, t, ph = 0, talk = { on: 0, open: 0 }) {
   b1 ||= buf(); b2 ||= buf(); const H = p.hist ||= { k: kind, t0: -9, prev: null, start: 0 }; if (t < H.t0) Object.assign(H, { k: kind, t0: -9, prev: null, start: 0 });
   if (H.k !== kind) { H.prev = H.k; H.pstart = H.start; H.k = kind; H.t0 = t; H.start = t; } const R = p.rig, once = k => KIND[k]?.[2] ? 1 : 0;
-  const pose1 = (k, st, out) => { sample(p, k, once(k) ? t - st : t, ph, out); if ((k === 'stand' || k === 'look') && talk.on > 0) { b3 ||= buf(); clip(p, 'idle-talking', t * 1.15 + p.seed * 3, b3); out.q.forEach((q, i) => q.slerp(b3.q[i], talk.on)); out.h.lerp(b3.h, talk.on); }
-    if (k === 'point') { const w = ease((t - st) / .35), s = wob(t * 1.6, p.seed) * .06; reach(p, out, p.o.left ? 'l' : 'r', V(p.o.left ? .25 : -.25, .02 + s, 1), V(p.o.left ? .12 : -.12, .1 + s * 1.6, 1), w); } return out; };
-  const o = pose1(kind, H.start, b1); const w = H.prev ? ease((t - H.t0) / .38) : 1; if (w < 1) { pose1(H.prev, H.pstart, b2); o.q.forEach((q, i) => q.copy(qa.copy(b2.q[i]).slerp(q, w))); o.h.lerpVectors(b2.h, o.h.clone(), w); o.ground = o.ground || b2.ground; }
+  const pose1 = (k, st, out) => { sample(p, k, once(k) ? t - st : t, ph, out); const TW = { stand: 1, look: 1, point: .5, arms: .75, no: .6, angry: .45, tired: .7, shock: .5 }[k]; if (TW && talk.on > 0) { b3 ||= buf(); { const f = talk.from ?? 0, g = GEST[Math.floor((f * 3.7 + p.seed * 11) % GEST.length)], C = M.clips[g], L = (C.n - 1) / 30, y = (t - f + .15) * 1.05; clip(p, g, C.loop ? t * 1.15 + p.seed * 3 : L - Math.abs(L - y % (2 * L)), b3); } out.q.forEach((q, i) => q.slerp(b3.q[i], talk.on * TW)); out.h.lerp(b3.h, talk.on * TW); }
+    if (k === 'point') { const u = t - st, L = 2.6 + p.seed * .8, x = u % L, w = smooth(x / .4) * (1 - .82 * smooth((x - L + .95) / .5)), j = .16 * Math.exp(-((x - .62) ** 2) / .012) + .13 * Math.exp(-((x - 1.05) ** 2) / .012), s = wob(t * 1.6, p.seed) * .07 + j; // point, jab twice, let go, point again
+      if (!(talk.on > .5)) { b3 ||= buf(); clip(p, 'idle-talking', t * 1.1 + p.seed * 3, b3); out.q.forEach((q, i) => q.slerp(b3.q[i], .55 * (1 - talk.on))); } reach(p, out, p.o.left ? 'l' : 'r', V(p.o.left ? .25 : -.25, .02 + s, 1), V(p.o.left ? .12 : -.12, .1 + s * 1.6, 1), w); } return out; };
+  const o = pose1(kind, H.start, b1); const w = H.prev ? smooth((t - H.t0) / .55) : 1; if (w < 1) { pose1(H.prev, H.pstart, b2); o.q.forEach((q, i) => q.copy(qa.copy(b2.q[i]).slerp(q, w))); o.h.lerpVectors(b2.h, o.h.clone(), w); o.ground = o.ground || b2.ground; }
   // breathing, a living head, and nods while talking
   const lay = kind === 'sleep' || kind === 'faint' || kind === 'fall', e = new T.Euler(), hd = 5, s = p.seed * 9; if (!lay) { const n = talk.on; e.set((p.gazeUp || 0) + .035 * wob(t * .8, s) + n * (.07 * Math.sin(t * 7.3 + s) * .6 + talk.open * .09), (p.gaze || 0) + .07 * wob(t * .55, s + 2) + n * .09 * wob(t * 1.5, s), .03 * wob(t * .6, s + 4) + n * .06 * wob(t * 1.9, s + 1)); qa.setFromEuler(e); o.q[hd].premultiply(qa); qb.identity().slerp(qa, .5); o.q[4].premultiply(qb); }
   // write to the bones, parents first
@@ -128,7 +132,7 @@ export function named(as, a = {}) {
   const [n, o = {}] = WHO[as] || WHO.boy, p = body(n, { ...o, ...(a.angry ? { angry: true } : {}), seed: a.seed ?? ((as.length * 37 + as.charCodeAt(0) * 13) % 97) / 97, left: a.left }); return finish(p, { ...o, helmet: a.space });
 }
 function finish(p, o) {
-  if (o.hat && !o.helmet) HAT[o.hat](p.J.head, o.turban || 0xff9d1c); if (o.helmet) { const h = new T.Mesh(new T.SphereGeometry(.62, 32, 22), new T.MeshPhysicalMaterial({ color: 0xcfeaff, transparent: true, opacity: .16, roughness: .04, metalness: .1, clearcoat: 1 })); h.position.y = .06; p.J.head.add(h, cyl(.25, .28, .07, mat(0xe6ebf2, { roughness: .4 }), 0, -.46, -.1, 30)); }
+  if (o.hat && !o.helmet) HAT[o.hat](p.J.head, o.turban || 0xff9d1c); if (o.helmet) { const h = new T.Mesh(new T.SphereGeometry(.62, 32, 22), new T.MeshPhysicalMaterial({ color: 0xe6f6ff, transparent: true, opacity: .09, roughness: .06, metalness: 0, envMapIntensity: .5, depthWrite: false })); h.position.y = .06; p.J.head.add(h, cyl(.25, .28, .07, mat(0xe6ebf2, { roughness: .4 }), 0, -.46, -.1, 30)); }
   return p;
 }
 const MEN = ['man', 'businessman', 'man-in-t-shirt', 'teacher', 'teen-character', 'mechanic'], WOMEN = ['woman', 'woman-in-sweater', 'teen-girl'];

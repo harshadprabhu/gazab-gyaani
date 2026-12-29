@@ -319,8 +319,8 @@
   },
   {
    "id": "fail",
-   "hi": "और हान्स, ज़ीरो! नवासी प्रतिशत से गिरकर, सीधा छह प्रतिशत!",
-   "cap": "Aur Hans, zero! | 89 percent se girkar, | seedha 6 percent!",
+   "hi": "और हान्स, फ़ेल! अब उसके, लगभग सारे जवाब ग़लत थे!",
+   "cap": "Aur Hans, fail! | Ab uske | lagbhag saare jawaab | galat the!",
    "pops": [
     1,
     3.6
@@ -350,12 +350,9 @@
     ],
     "big": [
      {
-      "text": "89%",
-      "at": 0.25
-     },
-     {
-      "text": "6%!",
-      "at": 0.65,
+      "text": "FAIL!",
+      "at": 0.1,
+      "size": 210,
       "color": "#ff5a7a"
      }
     ],

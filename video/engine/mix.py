@@ -8,7 +8,7 @@ mus = np.zeros(N); mus[:min(N, len(m))] = m[:N]
 voice /= np.abs(voice).max() + 1e-9
 env = np.convolve(np.abs(voice), np.ones(4800) / 4800, 'same')  # 100 ms envelope
 duck = 1 - 0.6 * np.clip(env / 0.05, 0, 1)
-duck = np.convolve(duck, np.ones(9600) / 9600, 'same')  # smooth 200 ms
+duck = np.convolve(duck, np.ones(33600) / 33600, 'same')  # .7 s, so the music does not jump up in every small pause
 out = 0.85 * voice + 0.30 * mus * duck
 if len(sys.argv) > 5:
     fx, _ = sf.read(sys.argv[5]); fx = fx.mean(1) if fx.ndim > 1 else fx

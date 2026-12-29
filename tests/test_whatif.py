@@ -17,15 +17,14 @@ class WhatIf(unittest.TestCase):
         with tempfile.TemporaryDirectory() as r:
             self.make(r, "W01", approved="yes"); self.assertEqual(P.next_folder(r), "")
 
-    def test_five_a_day_and_three_waiting(self):
+    def test_three_a_day_and_one_waiting(self):
         with tempfile.TemporaryDirectory() as r:
             def up(i, h, public=True):
                 os.makedirs(f"{r}/done/{i}"); json.dump({"uploaded_at_utc": f"2026-12-28T{h:02}:00"}, open(f"{r}/done/{i}/uploaded.json", "w"))
                 if public: open(f"{r}/done/{i}/published.json", "w").write("{}")
-            now = datetime.datetime(2026, 12, 28, 12); up(1, 1, False); up(2, 2, False); self.assertTrue(P.due(r, now)); up(3, 3, False); self.assertFalse(P.due(r, now))
-            for i in (1, 2, 3): open(f"{r}/done/{i}/published.json", "w").write("{}")
-            self.assertTrue(P.due(r, now)); up(4, 4); up(5, 5)
-            self.assertFalse(P.due(r, datetime.datetime(2026, 12, 28, 7, 59))); self.assertTrue(P.due(r, datetime.datetime(2026, 12, 28, 8, 1)))  # the quota is new at 08:00 UTC in winter
+            now = datetime.datetime(2026, 12, 28, 7, 59); self.assertTrue(P.due(r, now)); up(1, 1, False); self.assertFalse(P.due(r, now))
+            open(f"{r}/done/1/published.json", "w").write("{}"); self.assertTrue(P.due(r, now)); up(2, 2); self.assertTrue(P.due(r, now)); up(3, 3)
+            self.assertFalse(P.due(r, now)); self.assertTrue(P.due(r, datetime.datetime(2026, 12, 28, 8, 1)))  # the quota is new at 08:00 UTC in winter
 
     def test_two_stories_for_each_what_if(self):
         with tempfile.TemporaryDirectory() as r:
@@ -57,14 +56,14 @@ class Slots(unittest.TestCase):
         import slots as L
         t = lambda h, m=0: datetime.datetime(2026, 12, 28, h, m)  # UTC; India is 5:30 ahead
         self.assertEqual(L.pick(t(13), set()), ("2026-12-28T17:30", 0))              # 18:30: the 17:30 one is an hour late, post now
-        self.assertEqual(L.pick(t(13), {"2026-12-28T17:30"}), ("2026-12-28T19:30", 3600))
+        self.assertEqual(L.pick(t(13), {"2026-12-28T17:30"}), ("2026-12-28T21:30", 10800))
         self.assertIsNone(L.pick(t(19), set()))                                       # 00:30 at night: nothing
-        self.assertIsNone(L.pick(t(2), {"2026-12-28T09:00"}))                         # 07:30, used, and 13:00 is too far away
+        self.assertIsNone(L.pick(t(2), set()))                                        # 07:30: 13:00 is too far away
         day, taken = [], set()
         for k in range(24 * 6):
             r = L.pick(t(0) + datetime.timedelta(minutes=10 * k), taken)
             if r and r[0].startswith("2026-12-28") and r[1] == 0: taken.add(r[0]); day.append(r[0])
-        self.assertEqual(len(day), 5)
+        self.assertEqual(day, ["2026-12-28T13:00", "2026-12-28T17:30", "2026-12-28T21:30"])
 
 
 class Stock(unittest.TestCase):
@@ -72,7 +71,7 @@ class Stock(unittest.TestCase):
         import stock as K
         with tempfile.TemporaryDirectory() as r:
             os.makedirs(r + "/A"); s = {"lines": [{"hi": "x"}], "approved": False}; w = lambda: json.dump(s, open(r + "/A/script.json", "w"))
-            w(); n = K.asset(r + "/A"); self.assertEqual(K.missing({}, r), ["A"]); self.assertEqual(K.missing({n: 1}, r), [])
+            w(); n = K.asset(r + "/A"); self.assertEqual(K.missing({}, r), ["A"]); self.assertEqual(K.missing({n: 1}, r), []); s["hold"] = "no"; w(); self.assertEqual(K.missing({}, r), []); del s["hold"]
             s["approved"] = True; w(); self.assertEqual(K.missing({n: 1}, r), [])  # approving keeps the finished video
             self.assertNotEqual(K.asset(r + "/A", K.STYLE - 1), n); self.assertEqual(K.asset(r + "/A", K.STYLE), n)
             s["lines"][0]["hi"] = "y"; w(); self.assertEqual(K.missing({n: 1}, r), ["A"])

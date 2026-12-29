@@ -1,11 +1,12 @@
-"""When videos go public: at most one per time slot, 5 slots a day (India time).
+"""When videos go public: at most one per time slot, 3 slots a day (India time).
   slots.py wait   finds the next free slot, waits for it (30 minutes before, it has the next video uploaded),
                   and prints slot=<name>; prints slot= when no slot is near
 GitHub starts scheduled jobs late, so a run that starts up to 5 hours early waits, and one up to 90 minutes late posts at once.
-The times: guides for India agree on 6 to 10 PM; morning and lunch cover the other two. Change them when our own numbers say so.
+The owner's rule (29 December 2026): 2 or 3 a day, one at a time, only at the best hours. 13:00 brought the best Instagram reel, 17:30 the best
+YouTube Short, and the evening is when India watches most. Change them only when our own numbers say so.
 """
 import datetime as D, glob, json, os, subprocess, sys, time
-SLOTS = ("09:00", "13:00", "17:30", "19:30", "21:30"); IST = D.timedelta(hours=5, minutes=30)
+SLOTS = ("13:00", "17:30", "21:30"); IST = D.timedelta(hours=5, minutes=30)
 EARLY, LATE = D.timedelta(minutes=300), D.timedelta(minutes=90)
 
 

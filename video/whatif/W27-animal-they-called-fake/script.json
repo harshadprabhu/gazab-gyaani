@@ -422,8 +422,8 @@
   },
   {
    "id": "glow",
-   "hi": "यूवी रोशनी में तो ये चमकता भी है! ये जानवर है या पूरा सुपरहीरो?",
-   "cap": "UV roshni mein toh | ye chamakta bhi hai! | Ye jaanwar hai | ya poora superhero?",
+   "hi": "दूध, अंडे, ज़हर, बिजली! ये जानवर है, या पूरा सुपरहीरो?",
+   "cap": "Doodh, ande, zeher, bijli! | Ye jaanwar hai, | ya poora superhero?",
    "pops": [
     2
    ],
@@ -465,12 +465,8 @@
    },
    "say": [
     [
-     "narrator",
-     "यूवी रोशनी में तो ये चमकता भी है!"
-    ],
-    [
      "boy",
-     "ये जानवर है या पूरा सुपरहीरो?"
+     "दूध, अंडे, ज़हर, बिजली! ये जानवर है, या पूरा सुपरहीरो?"
     ]
    ]
   },

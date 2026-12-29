@@ -10,7 +10,7 @@
   "tune": 2
  },
  "title": "India Ka Apna GPS Wapas Aa Gaya! NavIC 🛰️🇮🇳",
- "approved": true,
+ "approved": false,
  "sources": [
   {
    "name": "ISRO: Achievements of Department of Space 2026",
@@ -689,5 +689,6 @@
    ]
   }
  ],
- "expires": "2027-02-28"
+ "expires": "2027-02-28",
+ "hold": "Viewers: A news item with dates, part names (NVS-03) and a lesson on how GPS works. 'Desi GPS' is proud but gives nothing to laugh or gasp at, gets old fast, and the signal is drawn as a small smiling sun. If "
 }

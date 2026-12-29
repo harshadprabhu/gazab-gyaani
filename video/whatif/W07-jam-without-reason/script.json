@@ -10,7 +10,7 @@
   "tune": 2
  },
  "title": "Bina Wajah Traffic Jam Kaise Lagta Hai? 🚗😱",
- "approved": true,
+ "approved": false,
  "sources": [
   {
    "name": "Sugiyama et al. 2008, New Journal of Physics: Traffic jams without bottlenecks",
@@ -48,8 +48,8 @@
  "lines": [
   {
    "id": "hook",
-   "hi": "अगर आप ट्रैफ़िक में, आगे वाली गाड़ी से चिपककर चलते हो, तो आपके लिए एक बुरी ख़बर है!",
-   "cap": "Agar aap traffic mein | aage waali gaadi se | chipak kar chalte ho, | toh ek buri khabar hai!",
+   "hi": "आगे ना सिग्नल, ना गड्ढा, ना बारात। फिर भी जाम! तो ये जाम लगाया किसने?",
+   "cap": "Aage na signal, | na gaddha, na baraat. | Phir bhi jam! | Toh ye jam lagaya kisne?",
    "pops": [
     0.1,
     2.7
@@ -70,9 +70,9 @@
      {
       "is": "auto",
       "at": [
-       0.9,
+       1.3,
        0,
-       1.0
+       0.2
       ]
      },
      {
@@ -94,75 +94,91 @@
      }
     ],
     "cam": {
-     "shot": "orbit",
-     "d": 11,
+     "shot": "push",
+     "d": 10,
      "on": [
-      0.4,
-      1.3,
-      -1
+      0,
+      1.4,
+      0
      ]
     },
     "big": [
      {
-      "text": "CHIPAK KE?",
-      "at": 0.05,
-      "end": 0.62,
-      "size": 165
-     },
+      "text": "PHIR BHI JAM!",
+      "at": 0.4,
+      "size": 150
+     }
+    ],
+    "cast": [
      {
-      "text": "BURI KHABAR!",
-      "at": 0.64,
-      "y": 300,
-      "size": 165,
-      "color": "#ff5a7a"
+      "as": "uncle",
+      "at": [
+       -0.7,
+       0,
+       1.6
+      ],
+      "do": "angry",
+      "face": 10,
+      "angry": true
      }
     ]
    }
   },
   {
    "id": "rule",
-   "hi": "हमें लगता है, जाम का कारण होता है, सिग्नल, गड्ढा, या किसी की बारात।",
-   "cap": "Humein lagta hai, | jam ka kaaran hota hai | signal, gaddha, | ya kisi ki baraat",
+   "hi": "ज़रूर आगे कोई गाड़ी ख़राब है! नहीं। आगे सड़क एकदम ख़ाली है!",
+   "cap": "Zaroor aage | koi gaadi kharab hai! | Nahi. Aage sadak | ekdum khaali hai!",
    "pops": [
     0.3
    ],
    "scene": {
-    "place": "town",
-    "time": "night",
+    "place": "road",
+    "time": "day",
     "props": [
      {
-      "is": "signal",
+      "is": "car",
       "at": [
-       1.5,
+       1.6,
        0,
-       -0.5
+       -2.4
       ],
-      "on": "red"
+      "color": "0x2f7de1"
      }
     ],
-    "crowd": {
-     "n": 8,
-     "do": "bhangra",
-     "z": -1.5,
-     "wide": 3
-    },
     "cam": {
-     "shot": "pull",
-     "d": 10,
-     "on": [
-      0.2,
-      1.9,
-      -1
-     ]
+     "shot": "push",
+     "d": 8
     },
     "big": [
      {
-      "text": "JAM KYUN?",
-      "at": 0.1,
-      "size": 170
+      "text": "KHAALI?!",
+      "at": 0.65,
+      "size": 175
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -0.4,
+       0,
+       0.8
+      ],
+      "do": "point",
+      "face": 15
      }
     ]
-   }
+   },
+   "say": [
+    [
+     "uncle",
+     "ज़रूर आगे कोई गाड़ी ख़राब है!"
+    ],
+    [
+     "narrator",
+     "नहीं। आगे सड़क एकदम ख़ाली है!"
+    ]
+   ]
   },
   {
    "id": "odd",
@@ -255,8 +271,8 @@
   },
   {
    "id": "free",
-   "hi": "ना सिग्नल, ना गड्ढा, ना बारात। बस बोला, सब तीस की स्पीड से चलते रहो।",
-   "cap": "Na signal, na gaddha, na baraat. | Bas bola, sab 30 ki speed se | chalte raho",
+   "hi": "सबसे कहा, बस गोल गोल चलते रहो। एक ही रफ़्तार से।",
+   "cap": "Sabse kaha, | bas gol gol chalte raho. | Ek hi raftaar se",
    "pops": [
     0.3,
     2.4
@@ -283,24 +299,13 @@
       0
      ]
     },
-    "big": [
-     {
-      "text": "RUKAAWAT = 0",
-      "at": 0.1,
-      "size": 155
-     },
-     {
-      "text": "30 KM/H",
-      "at": 0.6,
-      "size": 140
-     }
-    ]
+    "big": []
    }
   },
   {
    "id": "jam",
-   "hi": "और थोड़ी ही देर में, अपने आप जाम लग गया!",
-   "cap": "Aur thodi hi der mein, | apne aap | jam lag gaya!",
+   "hi": "किसी ने कुछ ग़लत नहीं किया। और फिर भी, ये लो, जाम!",
+   "cap": "Kisi ne kuchh | galat nahi kiya. | Aur phir bhi, | ye lo, jam!",
    "pops": [
     1.7
    ],
@@ -481,8 +486,8 @@
   },
   {
    "id": "wave",
-   "hi": "और ये जाम पीछे की तरफ़ भागता है, करीब बीस की स्पीड से। असली हाईवे जैसा!",
-   "cap": "Aur ye jam peeche ki taraf | bhaagta hai, kareeb 20 ki speed se. | Asli highway jaisa!",
+   "hi": "और सुनो। गाड़ियाँ आगे जाती हैं, पर जाम, पीछे की तरफ़ भागता है!",
+   "cap": "Aur suno. | Gaadiyan aage jaati hain, | par jam peeche ki taraf | bhaagta hai!",
    "pops": [
     0.4,
     2.2
@@ -513,14 +518,9 @@
     },
     "big": [
      {
-      "text": "PEECHE BHAAGE",
-      "at": 0.1,
-      "size": 145
-     },
-     {
-      "text": "20 KM/H",
-      "at": 0.5,
-      "size": 170
+      "text": "PEECHE BHAAGE!",
+      "at": 0.55,
+      "size": 140
      }
     ]
    }
@@ -645,8 +645,8 @@
   },
   {
    "id": "end",
-   "hi": "तो अगली बार जाम में फँसो, तो आगे वाले को मत कोसो। हो सकता है, पहला ब्रेक आपने ही मारा हो!",
-   "cap": "Toh agli baar jam mein phaso, | toh aage waale ko mat koso. | Ho sakta hai pehla brake | aapne hi maara ho!",
+   "hi": "ये उस दोस्त को भेजो, जो हर पाँच सेकंड में ब्रेक मारता है! शायद पहला ब्रेक, उसी का था!",
+   "cap": "Ye us dost ko bhejo | jo har 5 second mein | brake maarta hai! | Shayad pehla brake | usi ka tha!",
    "pops": [
     3.6
    ],
@@ -693,13 +693,13 @@
     },
     "big": [
      {
-      "text": "AAPNE?!",
-      "at": 0.72,
-      "size": 215,
-      "color": "#ff5a7a"
+      "text": "US DOST KO BHEJO",
+      "at": 0.1,
+      "size": 130
      }
     ]
    }
   }
- ]
+ ],
+ "first": true
 }

@@ -10,7 +10,7 @@
   "tune": 3
  },
  "title": "Poore India Ke Liye Ek Hi Roti Banaye Toh? 🫓😂",
- "approved": true,
+ "approved": false,
  "sources": [
   {
    "name": "UNFPA: India population",
@@ -845,5 +845,6 @@
     "confetti": true
    }
   }
- ]
+ ],
+ "hold": "Viewers: fix the story first. One giant roti is easy to picture and very Indian, but five number cards in a row kill it. Make it about disasters: who flips it, who gets the first one."
 }

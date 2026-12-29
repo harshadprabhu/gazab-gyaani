@@ -2,7 +2,7 @@ name: Make videos for stock
 
 # Makes the "what if" videos in video/whatif/ ahead of time, several at once, and keeps them in the draft release
 # "video-stock". Only people who can edit this repository can see a draft release. This never posts anything:
-# the Daily video job takes approved videos from the stock, up to 5 a day.
+# the Daily video job takes approved videos from the stock, up to 3 a day.
 on:
   schedule:
     - cron: "23 */3 * * *"
