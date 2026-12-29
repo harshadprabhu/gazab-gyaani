@@ -80,6 +80,8 @@ Voices: narrator, driver, uncle, mummy, aunty, boy, girl, kid, dada, fufaji, sci
     light, signal, clock, sign, phone, globe, moonball, mars, sun, iss, horse, cow, waves, coin, note, stack, ring, cabin, plane, broom, monkey, thali, quasar, sofa, chair, bed, boat, tent,
     bus, scooter, bike, dog, donkey, crow, fridge, crate, alarm, tree, palm, house, farm, shop, hay, oven, table, mountains, cup, biscuit, fan, trolley, counter, umbrella, sat, cat, parrot, bucket, bags, rain, drop, pony, platypus, stork (`"arrow": true`), pigeon, eel, dish (radio telescope, `"turn": true`),
     microwave (`"open": 0.5`), flask, microscope, desk, bench, scissors, tongue (`"map": true`), jar (of pickle), aam (mango slices on a cloth, `"boil"`, `"frost"`), kambal (furry blanket), patanga (moth), chulha (hot spring on the sea floor, `"pot": true`), chamgadar (bat), lander (Mars lander), dhool (blowing dust), spear (`ring` is a circle of cars in a jam)
+  - diary: a page with six days crossed out and one left, `"day": "SUNDAY"`, `"bad": true` = red. `"faces": false` in a scene: the camera does not go close to the speaker (when a thing must stay in the picture)
+  - cow with a broom in its mouth: `"jhaadu": "back"` (scratches its back), `"belly"`, `"both"` (one after the other) or `"hold"`
   - animals move by themselves; `do`: eat, yes, no, sing, dance, jump, run
   - move: fall, grow, swell, bob, spin, roll, flip, shake
 - `cam`: `{"shot": "push", "d": 8, "on": [x, y, z]}`; shot: front, low, side, pull, push, orbit, top, close, up

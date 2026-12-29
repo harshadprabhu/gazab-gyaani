@@ -1,0 +1,711 @@
+{
+ "kind": "whatif",
+ "style": "whatif",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 3
+ },
+ "title": "Mummy Ne Jhaadu Lagane Ke Liye Gaay Rakh Li! 🐄🧹",
+ "approved": false,
+ "unique": {
+  "searches": [
+   "gaay ko jhaadu mummy ne naukri par rakha",
+   "गाय झाड़ू लगाती है मम्मी ने काम पर रखा",
+   "cow hired as house cleaner funny animation"
+  ],
+  "closest": "News retellings of Veronika, and short clips of cows sweeping; nobody has Mummy hiring the cow, the sleeping boy or the scratching instead of sweeping.",
+  "checked": "2026-12-29"
+ },
+ "sources": [
+  {
+   "name": "Smithsonian Magazine, January 2026: Veronika, the cow that uses a broom",
+   "url": "https://www.smithsonianmag.com/smart-news/a-cow-named-veronika-can-scratch-her-back-with-a-broom-watch-the-video-that-scientists-are-calling-the-first-documented-evidence-of-cattle-using-tools-180988033/"
+  },
+  {
+   "name": "Science News: brush end for the back, handle for the softer belly",
+   "url": "https://www.sciencenews.org/article/tool-using-cow-cognition-scratch"
+  }
+ ],
+ "post": {
+  "title": "Mummy Ne Jhaadu Lagane Ke Liye Gaay Rakh Li! 🐄🧹 #shorts",
+  "description": "Pehla din, aur gaay ne jhaadu uthayi... apni peeth khujaane ke liye! 😂\n\nAustria ki gaay Veronika sach mein jhaadu ke dono sire alag kaam mein leti hai.\n\nAapke ghar mein jhaadu dekhte hi kaun bhaagta hai? 👇",
+  "hashtags": [
+   "#Mummy",
+   "#Cow",
+   "#FunnyScience",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Mummy Ne Jhaadu Lagane Ke Liye Gaay Rakh Li! 🐄🧹 #shorts",
+  "description": "Pehla din, aur gaay ne jhaadu uthayi... apni peeth khujaane ke liye! 😂\n\nAustria ki gaay Veronika sach mein jhaadu ke dono sire alag kaam mein leti hai.\n\nAapke ghar mein jhaadu dekhte hi kaun bhaagta hai? 👇",
+  "hashtags": [
+   "#Mummy",
+   "#Cow",
+   "#FunnyScience",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "मम्मी ने झाड़ू लगाने के लिए, गाय रख ली! कोना कोना चमकना चाहिए!",
+   "cap": "Mummy ne jhaadu lagane ke liye, | gaay rakh li! | Kona kona | chamakna chahiye!",
+   "pops": [
+    0.3
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "home",
+    "props": [
+     {
+      "is": "cow",
+      "at": [
+       0.8,
+       0,
+       -0.3
+      ],
+      "face": -20,
+      "size": 1,
+      "jhaadu": "hold"
+     }
+    ],
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -1.05,
+       0.6
+      ],
+      "do": "point",
+      "face": 35
+     }
+    ],
+    "faces": false,
+    "big": [
+     {
+      "text": "NAYI HELPER!",
+      "at": 0.15,
+      "size": 150
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "मम्मी ने झाड़ू लगाने के लिए, गाय रख ली!"
+    ],
+    [
+     "mummy",
+     "कोना कोना चमकना चाहिए!"
+    ]
+   ]
+  },
+  {
+   "id": "why",
+   "hi": "क्योंकि घर का एक आदमी, झाड़ू देखते ही सो जाता है। उठ जा! पाँच मिनट!",
+   "cap": "Kyunki ghar ka ek aadmi, | jhaadu dekhte hi so jaata hai. | Uth jaa! | Paanch minute!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 7.5,
+     "on": [
+      0,
+      1.1,
+      0
+     ]
+    },
+    "look": "bedroom",
+    "props": [
+     {
+      "is": "bed",
+      "at": [
+       0.5,
+       0,
+       -0.3
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0.5,
+       0.9,
+       -0.3
+      ],
+      "do": "sleep"
+     },
+     {
+      "as": "mummy",
+      "at": [
+       -1.3,
+       0.6
+      ],
+      "do": "arms",
+      "face": 35,
+      "angry": true,
+      "hold": "broom"
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "क्योंकि घर का एक आदमी, झाड़ू देखते ही सो जाता है।"
+    ],
+    [
+     "mummy",
+     "उठ जा!"
+    ],
+    [
+     "kid",
+     "पाँच मिनट!"
+    ]
+   ]
+  },
+  {
+   "id": "saw",
+   "hi": "फिर मम्मी ने देखा, एक गाय ने मुँह से झाड़ू उठाई! मिल गई मेरी हेल्पर!",
+   "cap": "Phir mummy ne dekha, | ek gaay ne | munh se jhaadu uthayi! | Mil gayi meri helper!",
+   "pops": [],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "orbit",
+     "d": 8,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "cow",
+      "at": [
+       0.8,
+       0,
+       0
+      ],
+      "face": -35,
+      "size": 1.1,
+      "jhaadu": "hold"
+     }
+    ],
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -1.1,
+       0.5
+      ],
+      "do": "cheer",
+      "face": 35
+     }
+    ],
+    "faces": false
+   },
+   "say": [
+    [
+     "narrator",
+     "फिर मम्मी ने देखा, एक गाय ने मुँह से झाड़ू उठाई!"
+    ],
+    [
+     "mummy",
+     "मिल गई मेरी हेल्पर!"
+    ]
+   ]
+  },
+  {
+   "id": "start",
+   "hi": "पहला दिन। गाय आई। झाड़ू उठाई। सब तैयार! देख, कुछ सीख!",
+   "cap": "Pehla din. | Gaay aayi. | Jhaadu uthayi. | Sab taiyaar! | Dekh, kuch seekh!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.8,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "props": [
+     {
+      "is": "cow",
+      "at": [
+       1,
+       0,
+       -0.4
+      ],
+      "face": -30,
+      "size": 0.95,
+      "jhaadu": "hold"
+     }
+    ],
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -0.4,
+       0.5
+      ],
+      "do": "point",
+      "face": -50
+     },
+     {
+      "as": "kid",
+      "at": [
+       -1.5,
+       0.7
+      ],
+      "do": "tired",
+      "face": 30
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "पहला दिन। गाय आई। झाड़ू उठाई। सब तैयार!"
+    ],
+    [
+     "mummy",
+     "देख, कुछ सीख!"
+    ]
+   ]
+  },
+  {
+   "id": "itch",
+   "hi": "और गाय ने, अपनी ही पीठ खुजा ली! अरे! फ़र्श नीचे है!",
+   "cap": "Aur gaay ne, | apni hi peeth khuja li! | Arre! | Farsh neeche hai!",
+   "pops": [
+    0.4
+   ],
+   "after": 0.25,
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 8,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "props": [
+     {
+      "is": "cow",
+      "at": [
+       0.6,
+       0,
+       -0.3
+      ],
+      "face": 65,
+      "size": 1,
+      "jhaadu": "back"
+     }
+    ],
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -0.95,
+       0.8
+      ],
+      "do": "shock",
+      "face": 40
+     }
+    ],
+    "faces": false
+   },
+   "say": [
+    [
+     "narrator",
+     "और गाय ने, अपनी ही पीठ खुजा ली!"
+    ],
+    [
+     "mummy",
+     "अरे! फ़र्श नीचे है!"
+    ]
+   ]
+  },
+  {
+   "id": "flip",
+   "hi": "मम्मी ने झाड़ू सीधी की। गाय ने पलट दी, और पेट भी खुजा लिया! ये तो बॉस निकली!",
+   "cap": "Mummy ne jhaadu seedhi ki. | Gaay ne palat di, | aur pet bhi khuja liya! | Ye toh boss nikli!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 7.4,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "props": [
+     {
+      "is": "cow",
+      "at": [
+       0.4,
+       0,
+       -0.3
+      ],
+      "face": 65,
+      "size": 1,
+      "jhaadu": "belly"
+     }
+    ],
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       -1.1,
+       1
+      ],
+      "do": "clap",
+      "face": 40
+     }
+    ],
+    "faces": false
+   },
+   "say": [
+    [
+     "narrator",
+     "मम्मी ने झाड़ू सीधी की। गाय ने पलट दी, और पेट भी खुजा लिया!"
+    ],
+    [
+     "kid",
+     "ये तो बॉस निकली!"
+    ]
+   ]
+  },
+  {
+   "id": "smart",
+   "hi": "और पलटी सोच समझकर! पीठ की खाल मोटी है, तो सख़्त ब्रश। पेट नरम है, तो चिकना डंडा!",
+   "cap": "Aur palti soch samajhkar! | Peeth ki khaal moti hai, | toh sakht brush. | Pet naram hai, | toh chikna danda!",
+   "pops": [],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "orbit",
+     "d": 6.8,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "cow",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": 60,
+      "size": 1.2,
+      "jhaadu": "both"
+     }
+    ],
+    "big": [
+     {
+      "text": "PEETH: BRUSH",
+      "at": 0.35,
+      "size": 140
+     },
+     {
+      "text": "PET: DANDA",
+      "at": 0.7,
+      "size": 135
+     }
+    ]
+   }
+  },
+  {
+   "id": "true",
+   "hi": "ये मज़ाक नहीं है! ऑस्ट्रिया की गाय वेरोनिका, सच में ऐसा करती है! बार बार देखा गया, ये तुक्का नहीं था।",
+   "cap": "Ye mazaak nahi hai! | Austria ki gaay Veronika, | sach mein aisa karti hai! | Baar baar dekha gaya, | ye tukka nahi tha.",
+   "pops": [],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "push",
+     "d": 7.5,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "time": "dusk",
+    "props": [
+     {
+      "is": "cow",
+      "at": [
+       0.9,
+       0,
+       -0.3
+      ],
+      "face": -30,
+      "size": 1.1,
+      "jhaadu": "back"
+     }
+    ],
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       -1.2,
+       0.6
+      ],
+      "do": "talk",
+      "face": 20
+     }
+    ],
+    "notes": [
+     "Current Biology, January 2026"
+    ]
+   },
+   "say": [
+    [
+     "scientist",
+     "ये मज़ाक नहीं है! ऑस्ट्रिया की गाय वेरोनिका, सच में ऐसा करती है!"
+    ],
+    [
+     "narrator",
+     "बार बार देखा गया, ये तुक्का नहीं था।"
+    ]
+   ]
+  },
+  {
+   "id": "salary",
+   "hi": "तनख़्वाह काट लूँगी! तनख़्वाह? वो तो, मम्मी की सारी रोटियाँ खा गई!",
+   "cap": "Tankhwaah kaat loongi! | Tankhwaah? | Wo toh, | mummy ki saari rotiyaan | kha gayi!",
+   "pops": [
+    0.5
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "props": [
+     {
+      "is": "cow",
+      "at": [
+       0.9,
+       0,
+       -0.3
+      ],
+      "face": -25,
+      "size": 1,
+      "do": "eat"
+     },
+     {
+      "is": "roti",
+      "at": [
+       0.45,
+       0.25,
+       1.0
+      ],
+      "size": 0.6
+     }
+    ],
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -1.2,
+       0.6
+      ],
+      "do": "arms",
+      "face": 35,
+      "angry": true
+     }
+    ]
+   },
+   "say": [
+    [
+     "mummy",
+     "तनख़्वाह काट लूँगी!"
+    ],
+    [
+     "narrator",
+     "तनख़्वाह? वो तो, मम्मी की सारी रोटियाँ खा गई!"
+    ]
+   ]
+  },
+  {
+   "id": "turn",
+   "hi": "अब झाड़ू कौन लगाएगा? जो सबसे ज़ोर से हँस रहा था!",
+   "cap": "Ab jhaadu kaun lagayega? | Jo sabse zor se | hans raha tha!",
+   "pops": [],
+   "after": 0.2,
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 7.2,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "home",
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0.9,
+       0.5
+      ],
+      "do": "stand",
+      "face": -25
+     },
+     {
+      "as": "mummy",
+      "at": [
+       -0.9,
+       0.4
+      ],
+      "do": "give",
+      "face": 30,
+      "hold": "broom"
+     }
+    ]
+   },
+   "say": [
+    [
+     "kid",
+     "अब झाड़ू कौन लगाएगा?"
+    ],
+    [
+     "mummy",
+     "जो सबसे ज़ोर से हँस रहा था!"
+    ]
+   ]
+  },
+  {
+   "id": "last",
+   "hi": "और गाय? वो आराम से, सब देख रही है!",
+   "cap": "Aur gaay? | Wo aaraam se, | sab dekh rahi hai!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 6.6,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "look": "home",
+    "props": [
+     {
+      "is": "cow",
+      "at": [
+       0.9,
+       0,
+       -0.6
+      ],
+      "face": -30,
+      "size": 0.95,
+      "do": "yes"
+     }
+    ],
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       -0.6,
+       0.9
+      ],
+      "do": "tired",
+      "face": 15,
+      "hold": "broom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "hi": "ये उसे भेजो, जो झाड़ू देखते ही, पाँच मिनट माँगता है!",
+   "cap": "Ye use bhejo, | jo jhaadu dekhte hi, | paanch minute maangta hai!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "look": "home",
+    "props": [
+     {
+      "is": "cow",
+      "at": [
+       0.9,
+       0,
+       -0.5
+      ],
+      "face": -30,
+      "size": 1,
+      "jhaadu": "hold"
+     }
+    ],
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       -0.55,
+       0.8
+      ],
+      "do": "run",
+      "face": -40
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -29,7 +29,10 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 
 **Posting**
 11. One video at a time, then look at how it did. At most 2 or 3 a day, only at the times in `tools/slots.py`, on all three platforms. Never more than one approved.
-12. A posted video is never deleted, changed or posted again. Mistakes are put right in the next one.
+12. A posted video is not changed or posted again, and mistakes are put right in the next one. The owner may have a weak one taken down (29 December 2026: four on YouTube).
+   Only when the owner asks, only the videos they mean, and platform by platform: a video can be weak on YouTube and strong on Instagram. Take down = set to private
+   (`youtube.yml`, `youtube_update_video`), so nothing is lost; erasing for good needs the owner's word. Never on our own because of low views: some start hours late.
+   The topic may come back only as a new story with a new title and new pictures (`W35`, `W36`), never as the same file. Known facts retold do not come back.
 13. No language is named in the profile, titles or hashtags. "AI" is not advertised, but where a platform's rules ask for a label it is given.
 14. Always keep checked videos in stock, so that we never run out.
 15. Nothing about the owner, no keys and no view counts in this repository, its logs or commit messages: it is public. Profile, settings and logins are changed only by the owner.

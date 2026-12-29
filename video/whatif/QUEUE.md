@@ -13,3 +13,12 @@ The first three new-look videos go out at 17:30, so that only the video changes 
 W32 (Mummy with bat ears), W34 (Dadi's pickle on Mars), W33 (Papa's cooker on the ocean floor). Not next to each other: put another kind between W32 and W33.
 
 Manager, 29 December: after W26 comes W32 (30 December, 17:30), then watch. Leave 13:00 and 21:30 empty for the first three new-look videos.
+
+## Taken down on YouTube by the owner's wish (29 December 2026), and what comes instead
+| Old | New | Place in the queue |
+|---|---|---|
+| W09 cow with a broom | W36 Mummy hires a cow | first of the two; after W32, with another kind between them |
+| W02 auto around the earth | W35 the auto ate my Sunday | at least three videos after W36 |
+| 029 octopus, three hearts | a new octopus story is still to be invented (hearts, blue blood and swimming are told by hundreds); needs an octopus model | later |
+| L01 six animal facts | nothing: known facts retold | - |
+The old ones stay private and are not posted again. Instagram and Facebook were left as they are.

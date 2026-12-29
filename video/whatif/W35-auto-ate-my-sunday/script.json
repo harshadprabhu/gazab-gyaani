@@ -1,0 +1,808 @@
+{
+ "kind": "whatif",
+ "style": "whatif",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 2
+ },
+ "title": "Auto Wale Bhaiya Mera Poora Sunday Kha Gaye! 🛺😭",
+ "approved": false,
+ "unique": {
+  "searches": [
+   "auto wala duniya ghuma laya ek din gayab kal aaj",
+   "ऑटो से दुनिया का चक्कर एक दिन गायब",
+   "taxi goes around the world loses a day date line funny"
+  ],
+  "closest": "No video with an auto, a boy or a lost Sunday; only plain date line lessons.",
+  "checked": "2026-12-29"
+ },
+ "sources": [
+  {
+   "name": "Antonio Pigafetta, who kept the diary of the first voyage around the world: one day was missing at Cape Verde, July 1522",
+   "url": "https://www.lindahall.org/about/news/scientist-of-the-day/antonio-pigafetta/"
+  },
+  {
+   "name": "Magellan expedition: the ship's calendar was one day behind",
+   "url": "https://en.wikipedia.org/wiki/Magellan_expedition"
+  },
+  {
+   "name": "International Date Line: going west loses a day, going east gains one",
+   "url": "https://en.wikipedia.org/wiki/International_Date_Line"
+  }
+ ],
+ "post": {
+  "title": "Auto Wale Bhaiya Mera Poora Sunday Kha Gaye! 🛺😭 #shorts",
+  "description": "Dhaniya lene nikla tha, duniya ghoom kar lauta. Aur Sunday gayab! 😭\n\nPaanch sau saal pehle jahaaziyon ke saath sach mein yahi hua tha.\n\nAapka Sunday kahan gayab hota hai? 👇",
+  "hashtags": [
+   "#Auto",
+   "#Sunday",
+   "#FunnyScience",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Auto Wale Bhaiya Mera Poora Sunday Kha Gaye! 🛺😭 #shorts",
+  "description": "Dhaniya lene nikla tha, duniya ghoom kar lauta. Aur Sunday gayab! 😭\n\nPaanch sau saal pehle jahaaziyon ke saath sach mein yahi hua tha.\n\nAapka Sunday kahan gayab hota hai? 👇",
+  "hashtags": [
+   "#Auto",
+   "#Sunday",
+   "#FunnyScience",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "एक ऑटो, समुंदर में! भैया, मेरा इतवार कहाँ गया?",
+   "cap": "Ek auto, samundar mein! | Bhaiya, | mera Itvaar kahan gaya?",
+   "pops": [
+    0.3
+   ],
+   "scene": {
+    "place": "sea",
+    "cam": {
+     "shot": "push",
+     "d": 8,
+     "on": [
+      0.3,
+      1.5,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "boat",
+      "at": [
+       0,
+       -0.15,
+       0
+      ],
+      "size": 1.35,
+      "move": "bob",
+      "face": 25
+     },
+     {
+      "is": "auto",
+      "at": [
+       0,
+       0.55,
+       0
+      ],
+      "size": 0.95,
+      "move": "bob",
+      "face": 25
+     }
+    ],
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0.45,
+       0.5,
+       1.6
+      ],
+      "do": "shock",
+      "face": 10
+     }
+    ],
+    "big": [
+     {
+      "text": "SUNDAY GAYAB!",
+      "at": 0.3,
+      "size": 165
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "एक ऑटो, समुंदर में!"
+    ],
+    [
+     "kid",
+     "भैया, मेरा इतवार कहाँ गया?"
+    ]
+   ]
+  },
+  {
+   "id": "why",
+   "hi": "सब शुरू हुआ, धनिया से। नुक्कड़ से धनिया ले आ! बैठो, शॉर्टकट पता है!",
+   "cap": "Sab shuru hua, dhaniya se. | Nukkad se | dhaniya le aa! | Baitho, | shortcut pata hai!",
+   "pops": [],
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "front",
+     "d": 8.5,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "auto",
+      "at": [
+       1.3,
+       0,
+       -0.6
+      ],
+      "face": -25,
+      "driver": false
+     }
+    ],
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -1.7,
+       0.3
+      ],
+      "do": "point",
+      "face": 35,
+      "angry": true
+     },
+     {
+      "as": "kid",
+      "at": [
+       -0.55,
+       0.9
+      ],
+      "do": "nod",
+      "face": 20,
+      "hold": "bags"
+     },
+     {
+      "as": "driver",
+      "at": [
+       1.5,
+       1.1
+      ],
+      "do": "talk",
+      "face": -20
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "सब शुरू हुआ, धनिया से।"
+    ],
+    [
+     "mummy",
+     "नुक्कड़ से धनिया ले आ!"
+    ],
+    [
+     "driver",
+     "बैठो, शॉर्टकट पता है!"
+    ]
+   ]
+  },
+  {
+   "id": "west",
+   "hi": "भैया सीधे पश्चिम चले। रुके ही नहीं! भैया, नुक्कड़ पीछे छूट गया!",
+   "cap": "Bhaiya seedhe pashchim chale. | Ruke hi nahi! | Bhaiya, | nukkad peeche chhoot gaya!",
+   "pops": [],
+   "scene": {
+    "place": "road",
+    "cam": {
+     "shot": "side",
+     "d": 7.5,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "time": "dusk",
+    "props": [
+     {
+      "is": "auto",
+      "at": [
+       -0.9,
+       0,
+       -0.6
+      ],
+      "face": 60
+     }
+    ],
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       1.5,
+       0.8
+      ],
+      "do": "run",
+      "face": -60
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "भैया सीधे पश्चिम चले। रुके ही नहीं!"
+    ],
+    [
+     "kid",
+     "भैया, नुक्कड़ पीछे छूट गया!"
+    ]
+   ]
+  },
+  {
+   "id": "sea",
+   "hi": "आगे समुंदर आया। तो भैया ने, ऑटो नाव पर चढ़ा दिया! डरो मत! मीटर चालू है!",
+   "cap": "Aage samundar aaya. | Toh bhaiya ne, | auto naav par chadha diya! | Daro mat! | Meter chaalu hai!",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "sea",
+    "cam": {
+     "shot": "orbit",
+     "d": 8.5,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "boat",
+      "at": [
+       0,
+       -0.15,
+       0
+      ],
+      "size": 1.35,
+      "move": "bob",
+      "face": -20
+     },
+     {
+      "is": "auto",
+      "at": [
+       -0.1,
+       0.55,
+       -0.3
+      ],
+      "size": 0.95,
+      "move": "bob",
+      "face": -20,
+      "driver": false
+     }
+    ],
+    "cast": [
+     {
+      "as": "driver",
+      "at": [
+       0.35,
+       0.5,
+       1.25
+      ],
+      "do": "strut",
+      "face": 5
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "आगे समुंदर आया। तो भैया ने, ऑटो नाव पर चढ़ा दिया!"
+    ],
+    [
+     "driver",
+     "डरो मत! मीटर चालू है!"
+    ]
+   ]
+  },
+  {
+   "id": "diary",
+   "hi": "बच्चा रोज़ सुबह, कॉपी में एक दिन काटता रहा। कल इतवार! पूरा दिन क्रिकेट!",
+   "cap": "Baccha roz subah, | copy mein ek din kaatta raha. | Kal Itvaar! | Poora din cricket!",
+   "pops": [],
+   "scene": {
+    "place": "sea",
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      0.2,
+      1.5,
+      0.4
+     ]
+    },
+    "time": "day",
+    "props": [
+     {
+      "is": "boat",
+      "at": [
+       0,
+       -0.15,
+       0
+      ],
+      "size": 1.35,
+      "move": "bob",
+      "face": -15
+     },
+     {
+      "is": "auto",
+      "at": [
+       0,
+       0.55,
+       0
+      ],
+      "size": 0.95,
+      "move": "bob",
+      "face": -15
+     },
+     {
+      "is": "diary",
+      "at": [
+       -0.45,
+       1.15,
+       1.5
+      ],
+      "size": 0.42,
+      "face": 8,
+      "day": "SUNDAY"
+     }
+    ],
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0.6,
+       0.5,
+       1.1
+      ],
+      "do": "cheer",
+      "face": -5
+     }
+    ],
+    "faces": false,
+    "big": [
+     {
+      "text": "KAL SUNDAY!",
+      "at": 0.55,
+      "size": 170
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "बच्चा रोज़ सुबह, कॉपी में एक दिन काटता रहा।"
+    ],
+    [
+     "kid",
+     "कल इतवार! पूरा दिन क्रिकेट!"
+    ]
+   ]
+  },
+  {
+   "id": "home",
+   "hi": "आख़िर, घर आ गया। कॉपी में, इतवार! मम्मी! आज छुट्टी है!",
+   "cap": "Aakhir, ghar aa gaya. | Copy mein, Itvaar! | Mummy! | Aaj chhutti hai!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 7.5,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "home",
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0.8,
+       0.6
+      ],
+      "do": "bhangra",
+      "face": -20,
+      "hold": "bat"
+     },
+     {
+      "as": "mummy",
+      "at": [
+       -0.9,
+       0.1
+      ],
+      "do": "arms",
+      "face": 30
+     }
+    ],
+    "props": [
+     {
+      "is": "diary",
+      "at": [
+       0,
+       1.9,
+       -1.6
+      ],
+      "size": 0.8,
+      "day": "SUNDAY"
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "आख़िर, घर आ गया। कॉपी में, इतवार!"
+    ],
+    [
+     "kid",
+     "मम्मी! आज छुट्टी है!"
+    ]
+   ]
+  },
+  {
+   "id": "monday",
+   "hi": "कौन सी छुट्टी? आज सोमवार है। स्कूल जा! क्या?!",
+   "cap": "Kaun si chhutti? | Aaj Somvaar hai. | School jaa! | Kya?!",
+   "pops": [
+    0.4
+   ],
+   "after": 0.25,
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "look": "home",
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -0.8,
+       0.4
+      ],
+      "do": "point",
+      "face": 30,
+      "angry": true
+     },
+     {
+      "as": "kid",
+      "at": [
+       0.9,
+       0.4
+      ],
+      "do": "shock",
+      "face": -25
+     }
+    ],
+    "big": [
+     {
+      "text": "SOMVAAR!",
+      "at": 0.4,
+      "size": 200,
+      "color": "#ff5a7a"
+     }
+    ],
+    "shake": true
+   },
+   "say": [
+    [
+     "mummy",
+     "कौन सी छुट्टी? आज सोमवार है। स्कूल जा!"
+    ],
+    [
+     "kid",
+     "क्या?!"
+    ]
+   ]
+  },
+  {
+   "id": "how",
+   "hi": "सूरज भी पश्चिम ही जाता है। ऑटो रोज़ उसके पीछे भागा। तो हर दिन, थोड़ा लंबा होता गया!",
+   "cap": "Sooraj bhi pashchim hi jaata hai. | Auto roz uske peeche bhaaga. | Toh har din, | thoda lamba hota gaya!",
+   "pops": [],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "orbit",
+     "d": 11,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "road": false,
+    "earth": false,
+    "props": [
+     {
+      "is": "globe",
+      "r": 4,
+      "at": [
+       0,
+       -1.6,
+       0
+      ],
+      "spin": -0.5
+     },
+     {
+      "is": "auto",
+      "at": [
+       0,
+       2.35,
+       0
+      ],
+      "face": -90,
+      "size": 1.1,
+      "move": "bob",
+      "space": true
+     },
+     {
+      "is": "sun",
+      "r": 2,
+      "at": [
+       -6,
+       5,
+       -16
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "sum",
+   "hi": "दिन लंबे हुए, तो गिनती में एक दिन कम पड़ गया! मैंने नहीं, सूरज ने खाया!",
+   "cap": "Din lambe hue, | toh ginti mein | ek din kam pad gaya! | Maine nahi, | sooraj ne khaya!",
+   "pops": [],
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "time": "dusk",
+    "props": [
+     {
+      "is": "auto",
+      "at": [
+       -1.2,
+       0,
+       -0.9
+      ],
+      "face": 30,
+      "driver": false
+     }
+    ],
+    "cast": [
+     {
+      "as": "driver",
+      "at": [
+       0.5,
+       0.5
+      ],
+      "do": "no",
+      "face": -10
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "दिन लंबे हुए, तो गिनती में एक दिन कम पड़ गया!"
+    ],
+    [
+     "driver",
+     "मैंने नहीं, सूरज ने खाया!"
+    ]
+   ]
+  },
+  {
+   "id": "true",
+   "hi": "और ये सच में हुआ था! पाँच सौ साल पहले, जो जहाज़ सबसे पहले दुनिया घूमकर लौटा, उसकी डायरी भी, एक दिन पीछे निकली!",
+   "cap": "Aur ye sach mein hua tha! | Paanch sau saal pehle, | jo jahaaz sabse pehle | duniya ghoomkar lauta, | uski diary bhi, | ek din peeche nikli!",
+   "pops": [],
+   "scene": {
+    "place": "sea",
+    "cam": {
+     "shot": "orbit",
+     "d": 8,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "time": "dusk",
+    "props": [
+     {
+      "is": "boat",
+      "at": [
+       0,
+       -0.15,
+       0
+      ],
+      "size": 1.6,
+      "move": "bob",
+      "face": 35
+     },
+     {
+      "is": "diary",
+      "at": [
+       0.5,
+       1.55,
+       1.5
+      ],
+      "size": 0.42,
+      "day": "1 DIN KAM",
+      "bad": true
+     }
+    ],
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       -0.6,
+       0.5,
+       1.3
+      ],
+      "do": "look",
+      "face": 25
+     }
+    ],
+    "notes": [
+     "Pigafetta ki diary, July 1522"
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "और ये सच में हुआ था! पाँच सौ साल पहले, जो जहाज़ सबसे पहले दुनिया घूमकर लौटा, उसकी डायरी भी, एक दिन पीछे निकली!"
+    ]
+   ]
+  },
+  {
+   "id": "back",
+   "hi": "भैया, अब उल्टी तरफ़ चलो! एक इतवार फ़्री मिलेगा! पहले मेरा धनिया!",
+   "cap": "Bhaiya, ab ulti taraf chalo! | Ek Itvaar free milega! | Pehle mera dhaniya!",
+   "pops": [
+    0.3
+   ],
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "front",
+     "d": 8,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "auto",
+      "at": [
+       1.2,
+       0,
+       -0.9
+      ],
+      "face": -20
+     }
+    ],
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0.2,
+       0.8
+      ],
+      "do": "jump",
+      "face": 15
+     },
+     {
+      "as": "mummy",
+      "at": [
+       -1.4,
+       0.4
+      ],
+      "do": "arms",
+      "face": 30,
+      "angry": true
+     }
+    ]
+   },
+   "say": [
+    [
+     "kid",
+     "भैया, अब उल्टी तरफ़ चलो! एक इतवार फ़्री मिलेगा!"
+    ],
+    [
+     "mummy",
+     "पहले मेरा धनिया!"
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "hi": "ये उस दोस्त को भेजो, जिसका इतवार, सोते सोते ही निकल जाता है!",
+   "cap": "Ye us dost ko bhejo, | jiska Itvaar, | sote sote hi nikal jaata hai!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 6,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "look": "class",
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0.7,
+       0.6
+      ],
+      "do": "tired",
+      "face": -10
+     }
+    ],
+    "props": [
+     {
+      "is": "diary",
+      "at": [
+       -0.55,
+       0.1,
+       -0.6
+      ],
+      "size": 0.6,
+      "face": 15,
+      "day": "MONDAY",
+      "bad": true
+     }
+    ]
+   }
+  }
+ ]
+}
