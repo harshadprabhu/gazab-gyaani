@@ -13,5 +13,19 @@
   "#comedy",
   "#funny",
   "#trending"
+ ],
+ "youtube_facts": [
+  "#shorts",
+  "#viral",
+  "#trending",
+  "#facts",
+  "#amazingfacts"
+ ],
+ "social_facts": [
+  "#reels",
+  "#viral",
+  "#trending",
+  "#facts",
+  "#amazingfacts"
  ]
 }

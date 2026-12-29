@@ -1,0 +1,30 @@
+name: Hashtags on posted videos
+# By hand only, after the owner's yes: puts the viral hashtags on videos that are already public (YouTube, Facebook).
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry = only show, go = change"
+        type: choice
+        options: [dry, go]
+        default: dry
+permissions:
+  contents: read
+concurrency:
+  group: youtube-job
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GG_YT_CLIENT_ID: ${{ secrets.GG_YT_CLIENT_ID }}
+          GG_YT_CLIENT_SECRET: ${{ secrets.GG_YT_CLIENT_SECRET }}
+          GG_YT_REFRESH_TOKEN: ${{ secrets.GG_YT_REFRESH_TOKEN }}
+          GG_IG_ACCESS_TOKEN: ${{ secrets.GG_IG_ACCESS_TOKEN }}
+          GG_IG_USER_ID: ${{ secrets.GG_IG_USER_ID }}
+          GG_IG_ROUTE: ${{ vars.GG_IG_ROUTE }}
+          MODE: ${{ inputs.mode }}
+        run: python3 -I tools/retag.py "$MODE"
