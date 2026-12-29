@@ -7,4 +7,4 @@ All free for commercial use, no credit needed (CC0 1.0):
   put on this skeleton.
 
 `cast.js` moves the people, `things.js` loads the models and `sets.js` builds places and props from them.
-`ink.js` gives everything the drawn look: flat shading, painted leaves, ink lines.
+`studio.js` gives everything the refined 3D look: contact shade, lens blur, living grass, film colours.
