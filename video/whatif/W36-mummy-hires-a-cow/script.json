@@ -233,71 +233,9 @@
    ]
   },
   {
-   "id": "start",
-   "hi": "पहला दिन। गाय आई। झाड़ू उठाई। सब तैयार! देख, कुछ सीख!",
-   "cap": "Pehla din. | Gaay aayi. | Jhaadu uthayi. | Sab taiyaar! | Dekh, kuch seekh!",
-   "pops": [],
-   "scene": {
-    "place": "room",
-    "cam": {
-     "shot": "push",
-     "d": 7.8,
-     "on": [
-      0,
-      1.3,
-      0
-     ]
-    },
-    "look": "kitchen",
-    "props": [
-     {
-      "is": "cow",
-      "at": [
-       1,
-       0,
-       -0.4
-      ],
-      "face": -30,
-      "size": 0.95,
-      "jhaadu": "hold"
-     }
-    ],
-    "cast": [
-     {
-      "as": "mummy",
-      "at": [
-       -0.4,
-       0.5
-      ],
-      "do": "point",
-      "face": -50
-     },
-     {
-      "as": "kid",
-      "at": [
-       -1.5,
-       0.7
-      ],
-      "do": "tired",
-      "face": 30
-     }
-    ]
-   },
-   "say": [
-    [
-     "narrator",
-     "पहला दिन। गाय आई। झाड़ू उठाई। सब तैयार!"
-    ],
-    [
-     "mummy",
-     "देख, कुछ सीख!"
-    ]
-   ]
-  },
-  {
    "id": "itch",
-   "hi": "और गाय ने, अपनी ही पीठ खुजा ली! अरे! फ़र्श नीचे है!",
-   "cap": "Aur gaay ne, | apni hi peeth khuja li! | Arre! | Farsh neeche hai!",
+   "hi": "पहले ही दिन, गाय ने झाड़ू उठाई। और अपनी ही पीठ खुजा ली! अरे! फ़र्श नीचे है!",
+   "cap": "Pehle hi din, | gaay ne jhaadu uthayi. | Aur apni hi peeth khuja li! | Arre! | Farsh neeche hai!",
    "pops": [
     0.4
    ],
@@ -343,7 +281,7 @@
    "say": [
     [
      "narrator",
-     "और गाय ने, अपनी ही पीठ खुजा ली!"
+     "पहले ही दिन, गाय ने झाड़ू उठाई। और अपनी ही पीठ खुजा ली!"
     ],
     [
      "mummy",

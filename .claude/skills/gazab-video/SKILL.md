@@ -52,6 +52,7 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 
 ## Before a video is approved or sent: every point must be yes
 - [ ] Something strange happens in the first second, and the first words are the hook
+- [ ] A second joke before second 10; no explanation before second 20
 - [ ] 45 to 65 seconds without the ending
 - [ ] Names and logos easy to read on every background, not touching the big text
 - [ ] The ending is there: a character asks, three buttons, nothing covers a face
@@ -75,6 +76,8 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 | A post on YouTube but not on Instagram and Facebook | Check all three after each time; 0 to 5 views is a delivery problem, not a bad video |
 | Videos called failures after one day and removed | Judge a Short only after 7 days: some start hours late. A removed video can no longer be examined ("Shown in feed", "Viewed vs. swiped away"). Say this to the owner before removing anything |
 | Views shoot up, then stop near one level | YouTube shows a Short to a small test group and widens only if enough of them watch instead of swiping. So work on second 1 and on watching to the end; the hour of the day and hashtags do not repair it. Never post the same file again after removing it: it can count as spam |
+| A lesson between second 5 and 20: on YouTube about half of the viewers left there, although nearly all were still there at second 5 (Banana, Venus) | The second joke comes before second 10, and up to second 20 something happens in every line. The explanation comes later and is one line long |
+| Asking the owner for numbers we can read | `numbers.yml` gives views, engaged views (who stayed), watch time and the second where people leave. YouTube is 2 to 3 days late with them: wait and read, do not send the owner to Studio |
 | Looking for one hidden fault behind near-zero Shorts | W02 and W06 were made, tagged and uploaded in the same way; one was hardly shown, the other was shown normally. Check blocks and settings once (`numbers.yml`, `limits`), then work on the opening and on watch time |
 | Known facts retold: hundreds of the same videos exist | Invent the situation; the fact is only the reason |
 
