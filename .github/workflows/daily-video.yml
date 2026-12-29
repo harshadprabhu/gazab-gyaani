@@ -95,7 +95,7 @@ jobs:
           # English (YouTube, so its automatic dubbing reaches about 20 languages). A long video is English only.
           export CLIPS_DIR="$PWD/clips"
           if [[ "${{ steps.pick.outputs.next }}" == video/whatif/* ]]; then   # 3D "what if": the same video goes to all three
-            bash video/engine3d/make3d.sh "${{ steps.pick.outputs.next }}" out && cp -r out out_hi
+            bash video/engine3d/make3d.sh "${{ steps.pick.outputs.next }}" out && bash video/engine3d/handles.sh out/video.mp4 && cp -r out out_hi
           elif [ "${{ steps.pick.outputs.done }}" = "video/done_long" ]; then
             VOICE_LANG=en bash video/make.sh "${{ steps.pick.outputs.next }}" out
           else

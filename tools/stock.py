@@ -72,6 +72,7 @@ def main(cmd, *a):
         if not i: sys.exit(1)
         os.makedirs(out, exist_ok=True)
         with open(out + "/video.mp4", "wb") as f: subprocess.run(["gh", "api", "-H", "Accept: application/octet-stream", f"repos/{REPO}/releases/assets/{i}"], check=True, stdout=f)
+        run("bash", "video/engine3d/handles.sh", out + "/video.mp4")  # our names on every video, also those made before this was added
         open(out + "/script.resolved.json", "w").write(open(d + "/script.json").read()); open(out + "/post.txt", "w").write(run(sys.executable, "video/engine/post_text.py", d + "/script.json"))
         run("ffmpeg", "-y", "-loglevel", "error", "-ss", "1", "-i", out + "/video.mp4", "-frames:v", "1", "-q:v", "2", out + "/cover.jpg"); print("From stock:", asset(d))
     elif cmd == "clean":

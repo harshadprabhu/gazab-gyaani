@@ -73,6 +73,13 @@ class Stock(unittest.TestCase):
             s["lines"][0]["hi"] = "y"; w(); self.assertEqual(K.missing({n: 1}, r), ["A"])
 
 
+class Names(unittest.TestCase):
+    def test_every_way_to_a_post_puts_our_names_on(self):  # they went missing once when the 3D videos started
+        flow = open(".github/workflows/daily-video.yml").read(); stock = open("tools/stock.py").read()
+        self.assertIn("handles.sh out/video.mp4", flow); self.assertIn("video/engine3d/handles.sh", stock[stock.index('cmd == "get"'):stock.index('cmd == "clean"')])
+        self.assertTrue(os.path.getsize("video/engine/handles.png") > 5000)
+
+
 class Scripts(unittest.TestCase):
     """Every what-if script must be complete, so a bad one is found before the daily job takes it."""
     def test_all(self):
