@@ -9,7 +9,7 @@
  "music": {
   "tune": 4
  },
- "title": "Dadi Ne Mars Par Achaar Banaya, Aam Ubla Bhi Aur Jama Bhi! 🥭🪐",
+ "title": "Dadi Ne Mars Par Aam Sukhaye, Ubla Bhi Aur Jama Bhi! 🥭🪐",
  "approved": false,
  "unique": {
   "searches": [
@@ -39,8 +39,8 @@
   }
  ],
  "post": {
-  "title": "Dadi Ne Mars Par Achaar Banaya, Aam Ubla Bhi Aur Jama Bhi! 🥭🪐 #shorts",
-  "description": "Dhoop poori, padosi zero. Dadi ko laga Mars achaar ke liye best chhat hai. Phir wahan ki mitti ne sab bigaad diya! 😂",
+  "title": "Dadi Ne Mars Par Aam Sukhaye, Ubla Bhi Aur Jama Bhi! 🥭🪐 #shorts",
+  "description": "Baarish zero, padosi bhi zero. Dadi ko laga Mars achaar ke liye best chhat hai. Phir wahan ki mitti ne sab bigaad diya! 😂\n\nAapke ghar mein achaar kaun churaata hai? 👇",
   "hashtags": [
    "#Achaar",
    "#Mars",
@@ -49,8 +49,8 @@
   ]
  },
  "post_hi": {
-  "title": "Dadi Ne Mars Par Achaar Banaya, Aam Ubla Bhi Aur Jama Bhi! 🥭🪐 #shorts",
-  "description": "Dhoop poori, padosi zero. Dadi ko laga Mars achaar ke liye best chhat hai. Phir wahan ki mitti ne sab bigaad diya! 😂",
+  "title": "Dadi Ne Mars Par Aam Sukhaye, Ubla Bhi Aur Jama Bhi! 🥭🪐 #shorts",
+  "description": "Baarish zero, padosi bhi zero. Dadi ko laga Mars achaar ke liye best chhat hai. Phir wahan ki mitti ne sab bigaad diya! 😂\n\nAapke ghar mein achaar kaun churaata hai? 👇",
   "hashtags": [
    "#Achaar",
    "#Mars",
@@ -83,7 +83,7 @@
       "as": "dadi",
       "at": [
        -0.2,
-       -0.9
+       -0.4
       ],
       "do": "shock"
      }
@@ -94,11 +94,11 @@
       "at": [
        0,
        0.05,
-       0.8
+       1.1
       ],
       "boil": true,
       "frost": true,
-      "size": 0.95
+      "size": 0.8
      }
     ],
     "big": [
@@ -112,8 +112,8 @@
   },
   {
    "id": "why",
-   "hi": "दादी मार्स गई क्यों? यहाँ धूप पूरी, और पड़ोसी ज़ीरो! कोई अचार नहीं चुराएगा!",
-   "cap": "Dadi Mars gayi kyun? | Yahan dhoop poori, | aur padosi zero! | Koi achaar nahi churaayega!",
+   "hi": "दादी मार्स गई क्यों? यहाँ बारिश ज़ीरो, पड़ोसी भी ज़ीरो! कोई अचार नहीं चुराएगा!",
+   "cap": "Dadi Mars gayi kyun? | Yahan baarish zero, | padosi bhi zero! | Koi achaar nahi churaayega!",
    "pops": [
     2
    ],
@@ -175,7 +175,7 @@
     ],
     [
      "aunty",
-     "यहाँ धूप पूरी, और पड़ोसी ज़ीरो! कोई अचार नहीं चुराएगा!"
+     "यहाँ बारिश ज़ीरो, पड़ोसी भी ज़ीरो! कोई अचार नहीं चुराएगा!"
     ]
    ]
   },
@@ -288,8 +288,8 @@
   },
   {
    "id": "win",
-   "hi": "फिर धीरे धीरे, बर्फ़ भी उड़ गई। आम, बिना गरमी के सूख गया! देखा? मार्स भी हार गया!",
-   "cap": "Phir dheere dheere, | baraf bhi ud gayi. | Aam, bina garmi ke sookh gaya! | Dekha? | Mars bhi haar gaya!",
+   "hi": "फिर धीरे धीरे, बर्फ़ भी उड़ गई। आम, बिना चूल्हे के सूख गया! देखा? मार्स भी हार गया!",
+   "cap": "Phir dheere dheere, | baraf bhi ud gayi. | Aam, bina chulhe ke sookh gaya! | Dekha? | Mars bhi haar gaya!",
    "pops": [
     0.4,
     2.6
@@ -322,9 +322,10 @@
       "at": [
        0,
        0.05,
-       1
+       1.2
       ],
-      "size": 0.8
+      "dry": true,
+      "size": 0.85
      }
     ],
     "big": [
@@ -339,7 +340,7 @@
    "say": [
     [
      "narrator",
-     "फिर धीरे धीरे, बर्फ़ भी उड़ गई। आम, बिना गरमी के सूख गया!"
+     "फिर धीरे धीरे, बर्फ़ भी उड़ गई। आम, बिना चूल्हे के सूख गया!"
     ],
     [
      "aunty",
@@ -349,8 +350,8 @@
   },
   {
    "id": "astro",
-   "hi": "इसे कहते हैं फ़्रीज़ ड्राइंग। एस्ट्रोनॉट का खाना भी, ऐसे ही सुखाया जाता है!",
-   "cap": "Ise kehte hain freeze drying. | Astronaut ka khaana bhi, | aise hi sukhaya jaata hai!",
+   "hi": "इसे कहते हैं फ़्रीज़ ड्राइंग। एस्ट्रोनॉट का कुछ खाना भी, ऐसे ही सुखाया जाता है!",
+   "cap": "Ise kehte hain freeze drying. | Astronaut ka kuch khaana bhi, | aise hi sukhaya jaata hai!",
    "pops": [
     0.4
    ],
@@ -446,13 +447,22 @@
     ],
     "props": [
      {
-      "is": "jar",
+      "is": "aam",
       "at": [
-       -1.7,
-       0.02,
-       0.6
+       -0.2,
+       0.05,
+       1.3
       ],
-      "size": 0.8
+      "dry": true,
+      "size": 0.7
+     },
+     {
+      "is": "dhool",
+      "at": [
+       0,
+       0.1,
+       0.6
+      ]
      }
     ],
     "shake": true,
@@ -550,22 +560,14 @@
     "mars": true,
     "props": [
      {
-      "is": "sat",
+      "is": "lander",
       "at": [
-       0,
-       1.4,
+       -0.1,
+       0.02,
        0
       ],
-      "size": 0.9
-     },
-     {
-      "is": "jar",
-      "at": [
-       1.5,
-       0.02,
-       0.9
-      ],
-      "size": 0.7
+      "face": 25,
+      "size": 1.15
      }
     ],
     "notes": [
@@ -575,8 +577,8 @@
   },
   {
    "id": "back",
-   "hi": "धूप अच्छी, पड़ोसी भी नहीं। पर मिट्टी ही ख़राब! चलो, अपनी छत पर वापस!",
-   "cap": "Dhoop achhi, padosi bhi nahi. | Par mitti hi kharaab! | Chalo, apni chhat par waapas!",
+   "hi": "बारिश नहीं, पड़ोसी भी नहीं। पर मिट्टी ही ख़राब! चलो, अपनी छत पर वापस!",
+   "cap": "Baarish nahi, padosi bhi nahi. | Par mitti hi kharaab! | Chalo, apni chhat par waapas!",
    "pops": [
     0.4
    ],
@@ -618,7 +620,7 @@
    "say": [
     [
      "aunty",
-     "धूप अच्छी, पड़ोसी भी नहीं। पर मिट्टी ही ख़राब! चलो, अपनी छत पर वापस!"
+     "बारिश नहीं, पड़ोसी भी नहीं। पर मिट्टी ही ख़राब! चलो, अपनी छत पर वापस!"
     ]
    ]
   },

@@ -32,7 +32,7 @@
  ],
  "post": {
   "title": "Andhere Mein Bhi Mummy Ne Biscuit Chor Pakad Liya! 🦇🍪 #shorts",
-  "description": "Ghup andhera, aankhein band, phir bhi mummy ko sab pata! Bacche ke paas bachne ka ek hi tareeka hai: patange wala kambal. 🦋",
+  "description": "Ghup andhera, aankhein band, phir bhi mummy ko sab pata! 🦇🍪\n\nKuch patangon ke royen chamgadar ki kareeb do tihaai awaaz pee jaate hain.\n\nAapke ghar ka biscuit chor kaun hai? 👇\nYe us chor ko bhejo!",
   "hashtags": [
    "#Mummy",
    "#Bats",
@@ -42,7 +42,7 @@
  },
  "post_hi": {
   "title": "Andhere Mein Bhi Mummy Ne Biscuit Chor Pakad Liya! 🦇🍪 #shorts",
-  "description": "Ghup andhera, aankhein band, phir bhi mummy ko sab pata! Bacche ke paas bachne ka ek hi tareeka hai: patange wala kambal. 🦋",
+  "description": "Ghup andhera, aankhein band, phir bhi mummy ko sab pata! 🦇🍪\n\nKuch patangon ke royen chamgadar ki kareeb do tihaai awaaz pee jaate hain.\n\nAapke ghar ka biscuit chor kaun hai? 👇\nYe us chor ko bhejo!",
   "hashtags": [
    "#Mummy",
    "#Bats",
@@ -80,6 +80,7 @@
        0.1
       ],
       "do": "arms",
+      "batEars": true,
       "face": 35,
       "angry": true
      },
@@ -149,6 +150,7 @@
        0.2
       ],
       "do": "strut",
+      "batEars": true,
       "face": 20
      }
     ],
@@ -194,22 +196,35 @@
      {
       "as": "mummy",
       "at": [
-       0,
-       0
+       -0.95,
+       -0.2
       ],
-      "do": "point"
+      "do": "look",
+      "face": 25,
+      "batEars": true
      }
     ],
     "props": [
      {
+      "is": "chamgadar",
+      "at": [
+       0.55,
+       1.9,
+       0.5
+      ],
+      "face": -20,
+      "size": 1.25,
+      "move": "bob"
+     },
+     {
       "is": "waves",
       "at": [
-       0.7,
-       1.6,
-       0.4
+       0.55,
+       2.2,
+       -0.3
       ],
-      "face": 20,
-      "size": 0.8
+      "face": -10,
+      "size": 0.6
      }
     ]
    }
@@ -244,6 +259,7 @@
        0.5
       ],
       "do": "point",
+      "batEars": true,
       "face": 45
      },
      {
@@ -266,14 +282,23 @@
       ]
      },
      {
+      "is": "fan",
+      "at": [
+       0.2,
+       3.6,
+       -0.6
+      ],
+      "size": 0.9
+     },
+     {
       "is": "waves",
       "at": [
-       -0.6,
-       1.5,
+       -0.5,
+       1.6,
        0.6
       ],
       "face": 70,
-      "size": 0.7
+      "size": 0.45
      }
     ]
    },
@@ -290,8 +315,8 @@
   },
   {
    "id": "hide",
-   "hi": "बच्चा सोफ़े के पीछे छुपा। साँस मत रोको, दिख रहे हो!",
-   "cap": "Baccha sofe ke peeche chhupa. | Saans mat roko, | dikh rahe ho!",
+   "hi": "बच्चा सोफ़े के पीछे छुपा। पर सिर बाहर है, दिख रहे हो!",
+   "cap": "Baccha sofe ke peeche chhupa. | Par sir baahar hai, | dikh rahe ho!",
    "pops": [
     0.4
    ],
@@ -314,9 +339,9 @@
       "as": "kid",
       "at": [
        0.7,
-       -1.6
+       -1.35
       ],
-      "do": "sit"
+      "do": "look"
      },
      {
       "as": "mummy",
@@ -325,6 +350,7 @@
        0.5
       ],
       "do": "arms",
+      "batEars": true,
       "face": 30
      }
     ],
@@ -352,7 +378,7 @@
     ],
     [
      "mummy",
-     "साँस मत रोको, दिख रहे हो!"
+     "पर सिर बाहर है, दिख रहे हो!"
     ]
    ]
   },
@@ -545,6 +571,7 @@
        0.3
       ],
       "do": "look",
+      "batEars": true,
       "face": 10
      },
      {
@@ -618,6 +645,7 @@
        0.1
       ],
       "do": "point",
+      "batEars": true,
       "face": 40,
       "angry": true
      }

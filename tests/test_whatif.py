@@ -105,7 +105,7 @@ class Scripts(unittest.TestCase):
                     c = l["scene"]; self.assertRegex(stage + sets, rf"\n  {c['place']}(\(s|: \(?s)")
                     for p in c.get("props", []): self.assertIn(p["is"], props)
                     for a in c.get("cast", []): self.assertRegex(people, r"\b%s: " % a["as"]); self.assertFalse([k for k in a if k.startswith("say")], "words on screen must be spoken: put them in say")
-                    here = {a["as"] for a in c.get("cast", [])} | {"driver" for p in c.get("props", []) if p["is"] == "auto"}; here |= {other.get(a) for a in here}
+                    here = {a.get("voice") or a["as"] for a in c.get("cast", [])} | {"driver" for p in c.get("props", []) if p["is"] == "auto"}; here |= {other.get(a) for a in here}
                     for w, *_ in l.get("say", []): self.assertIn(w, here | {"narrator"}, l["id"] + ": this voice is not in the picture")
 
 

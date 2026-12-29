@@ -70,15 +70,16 @@ Voices: narrator, driver, uncle, mummy, aunty, boy, girl, kid, dada, fufaji, sci
     show, eat, drink, drive, sit, sitTalk, nod, floor, strut, carry, run, sprint, push, fall, faint, hit (gets hit and falls), throw, pick, work, water, dig, chop, float, swim,
     fly, flip, zombie, crawl. `then`: `{"at": 0.5, "do": "bhangra"}`
   - `hold`: a thing in the hand: `"hold": "bat"` (also phone, ball, broom, umbrella, cup, flask, biscuit, dhaniya, bucket, belan, tiffin, sign, microscope); `"left": true` for the other hand
+  - `voice`: another voice for this character (`"as": "bhai", "voice": "uncle"`: a young Papa); `batEars`: true
 - `crowd`: `{"n": 12, "do": "bhangra", "z": -2, "wide": 4}`
 - `props`: `{"is": "auto", "at": [x, y, z], "to": [x, y, z], "size": 1, "move": "bob"}`
   - is: auto, truck, car, cycle, train, tiffin, rocket, lift, tower, minar, roti, tawa, fire, cooker (`"off": true` no steam, `"crush": true`), belan, dhaniya, thela, ball, bat,
     light, signal, clock, sign, phone, globe, moonball, mars, sun, iss, horse, cow, waves, coin, note, stack, ring, cabin, plane, broom, monkey, thali, quasar, sofa, chair, bed, boat, tent,
     bus, scooter, bike, dog, donkey, crow, fridge, crate, alarm, tree, palm, house, farm, shop, hay, oven, table, mountains, cup, biscuit, fan, trolley, counter, umbrella, sat, cat, parrot, bucket, bags, rain, drop, pony, platypus, stork (`"arrow": true`), pigeon, eel, dish (radio telescope, `"turn": true`),
-    microwave (`"open": 0.5`), flask, microscope, desk, bench, scissors, tongue (`"map": true`), jar (of pickle), aam (mango slices on a cloth, `"boil"`, `"frost"`), kambal (furry blanket), patanga (moth), chulha (hot spring on the sea floor, `"pot": true`), spear (``ring` is a circle of cars in a jam)
+    microwave (`"open": 0.5`), flask, microscope, desk, bench, scissors, tongue (`"map": true`), jar (of pickle), aam (mango slices on a cloth, `"boil"`, `"frost"`), kambal (furry blanket), patanga (moth), chulha (hot spring on the sea floor, `"pot": true`), chamgadar (bat), lander (Mars lander), dhool (blowing dust), spear (``ring` is a circle of cars in a jam)
   - animals move by themselves; `do`: eat, yes, no, sing, dance, jump, run
   - move: fall, grow, swell, bob, spin, roll, flip, shake
 - `cam`: `{"shot": "push", "d": 8, "on": [x, y, z]}`; shot: front, low, side, pull, push, orbit, top, close, up
 - `big`: big text, at most two: `{"text": "42 DIN", "at": 0.5}`. `notes`: small text. `confetti`, `shake`: true.
-- `dark`: true = lights off, moonlight only (rooms).
+- `dark`: true = lights off, moonlight only (rooms); under water: the deep sea.
 - `music`: `{"tune": 1}` to 4.
