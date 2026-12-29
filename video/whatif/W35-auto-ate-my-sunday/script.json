@@ -636,18 +636,18 @@
   },
   {
    "id": "true",
-   "hi": "और ये सच में हुआ था! पाँच सौ साल पहले, जो जहाज़ सबसे पहले दुनिया घूमकर लौटा, उसकी डायरी भी, एक दिन पीछे निकली!",
-   "cap": "Aur ye sach mein hua tha! | Paanch sau saal pehle, | jo jahaaz sabse pehle | duniya ghoomkar lauta, | uski diary bhi, | ek din peeche nikli!",
+   "hi": "और ये सच में हुआ था! जो जहाज़ सबसे पहले दुनिया घूमकर लौटा, उसकी डायरी भी, एक दिन पीछे निकली!",
+   "cap": "Aur ye sach mein hua tha! | jo jahaaz sabse pehle | duniya ghoomkar lauta, | uski diary bhi, | ek din peeche nikli!",
    "pops": [],
    "scene": {
     "place": "sea",
     "cam": {
-     "shot": "orbit",
-     "d": 8,
+     "shot": "front",
+     "d": 7,
      "on": [
-      0,
-      1.3,
-      0
+      0.2,
+      1.5,
+      0.4
      ]
     },
     "time": "dusk",
@@ -659,18 +659,19 @@
        -0.15,
        0
       ],
-      "size": 1.6,
+      "size": 1.35,
       "move": "bob",
-      "face": 35
+      "face": -15
      },
      {
       "is": "diary",
       "at": [
-       0.5,
-       1.55,
+       -0.25,
+       1.85,
        1.5
       ],
       "size": 0.42,
+      "face": 8,
       "day": "1 DIN KAM",
       "bad": true
      }
@@ -679,14 +680,15 @@
      {
       "as": "dada",
       "at": [
-       -0.6,
-       0.5,
-       1.3
+       0.6,
+       0.9,
+       0.5
       ],
       "do": "look",
-      "face": 25
+      "face": -5
      }
     ],
+    "faces": false,
     "notes": [
      "Pigafetta ki diary, July 1522"
     ]
@@ -694,7 +696,7 @@
    "say": [
     [
      "narrator",
-     "और ये सच में हुआ था! पाँच सौ साल पहले, जो जहाज़ सबसे पहले दुनिया घूमकर लौटा, उसकी डायरी भी, एक दिन पीछे निकली!"
+     "और ये सच में हुआ था! जो जहाज़ सबसे पहले दुनिया घूमकर लौटा, उसकी डायरी भी, एक दिन पीछे निकली!"
     ]
    ]
   },
