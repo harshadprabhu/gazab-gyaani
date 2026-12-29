@@ -37,7 +37,8 @@ for i in range(0, len(ids), 50):
     vids += r.get("items", []) if "items" in r else [r]
 rep["videos"] = [{"id": v.get("id"), "title": v.get("snippet", {}).get("title"), "published": v.get("snippet", {}).get("publishedAt"),
                   "privacy": v.get("status", {}).get("privacyStatus"), "duration": v.get("contentDetails", {}).get("duration"),
-                  "stats": v.get("statistics"), "upload_status": v.get("status", {}).get("uploadStatus")} for v in vids if "id" in v]
+                  "stats": v.get("statistics"), "upload_status": v.get("status", {}).get("uploadStatus"),
+                  "limits": {"status": v.get("status"), "blocked_in": v.get("contentDetails", {}).get("regionRestriction"), "age": v.get("contentDetails", {}).get("contentRating"), "licensed": v.get("contentDetails", {}).get("licensedContent")}} for v in vids if "id" in v]
 end = datetime.date.today().isoformat(); start = (datetime.date.today() - datetime.timedelta(days=30)).isoformat()
 base = dict(ids="channel==MINE", startDate=start, endDate=end)
 for name, metrics in [("per_video_full", "views,engagedViews,averageViewDuration,averageViewPercentage,likes,comments,shares,subscribersGained"),
