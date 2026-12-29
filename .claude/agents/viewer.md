@@ -24,6 +24,9 @@ the `scene` really shows. You cannot hear sound; never claim you did.
 - **Tell a friend**: would I send it, and to whom, with which words?
 - **Not a class**: sums, big numbers, "maan lo", units, study names on screen take points away. More than two numbers in all: 4 or less.
 
+## Seen it before?
+Run `python3 tools/unique.py` with the idea in Hinglish, in Hindi letters and in English. If somebody already made this idea or story: DROP, whatever the scores. Name the closest video.
+
 ## The decision
 - **GO**: average 7 or more, nothing under 5, and at least 3 of the 5 people stay to the end.
 - **FIX**: a good topic told badly. Say exactly which lines to change, and to what.

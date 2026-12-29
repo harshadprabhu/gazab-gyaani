@@ -5,7 +5,7 @@ the music and the text on screen from it. Copy the newest folder and change it.
 
 `Daily video` takes the first folder (by name) with `"approved": true`, makes it and uploads it: up to 3 a day,
 and `Publish job` makes them public at 3 fixed times a day (`tools/slots.py`), on all three platforms together.
-True stories carry `"style": "true"`: two of them go out for every "what if". `"first": true` puts a script ahead of the others. `Make videos for stock` makes every video here ahead of time, approved or not, and keeps it in the draft release
+True stories carry `"style": "true"`; write one only if nobody has told it. `"first": true` puts a script ahead of the others. `Make videos for stock` makes every video here ahead of time, approved or not, and keeps it in the draft release
 "Videos in stock" (Releases page; only people who can edit the repository see it). Watch it there, then approve it.
 A changed script is made again. To have one video made again without changing it, raise `"take"` in its `voice`.
 
@@ -17,6 +17,9 @@ A changed script is made again. To have one video made again without changing it
 5. End on a line for one certain person: "ye us dost ko bhejo jo ...". Never the same ending twice in a row.
 Length stays 45 to 65 seconds: the owner wants the watch time.
 
+## Our own idea, always
+The situation is invented by us and passes `tools/unique.py` (see `DAILY.md`, step 2). A known fact retold is not enough, even with new pictures.
+
 ## The story (10 to 13 lines, 40 to 60 seconds)
 1. Hook in the first 2 seconds: an impossible question from everyday Indian life. Ordinary thing + absurd size.
 2. Simple sums, one number per line. Real numbers, with a link in `sources`; our own guesses say so in `notes`.
@@ -24,8 +27,8 @@ Length stays 45 to 65 seconds: the owner wants the watch time.
 4. A twist: the thing everybody forgot.
 5. End on a new question that people can answer in the comments.
 
-## The main kind: a scientist's wrong guess, a mystery, an accident (9 or 10 lines, 45 to 60 seconds)
-Two of these are posted for every "what if". Few numbers, no sums. Newest examples: `W25` to `W31`.
+## Rarely: a scientist's wrong guess, a mystery, an accident (9 or 10 lines, 45 to 60 seconds)
+Only when `tools/unique.py` finds nobody who told it. Few numbers, no sums. Newest examples: `W25` to `W31`.
 1. Hook: the strangest true sentence of the story ("Scientists ko space se signal mila. Wo kisi ka lunch nikla!").
 2. What everybody believed, played seriously by a character.
 3. The clue that didn't fit. Then the test, the accident or the person who found out.

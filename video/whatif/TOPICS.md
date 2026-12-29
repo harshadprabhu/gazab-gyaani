@@ -1,4 +1,13 @@
-# Ideas the viewers liked
+# Ideas
+
+## Ours: invented, no match found on YouTube on 29 December 2026 (one Hinglish search each; do all three before writing)
+- Dadi dries mango pickle on Mars: thin air, water boils away, no oxygen. Does it ever go bad?
+- A baraat with a DJ under the sea: what does the band sound like, who hears it first, how does Fufaji complain?
+- An octopus gets a job as halwai: each arm half decides for itself. CLOSE: an octopus fish shop and an octopus job interview exist as comedy shorts; needs a very different story.
+- Mummy's pressure cooker at the bottom of the Mariana Trench: does the whistle ever blow?
+- A dog as the wedding's gatekeeper: can it smell who came without an invitation?
+
+## Known stories the viewers liked. ALREADY ON YOUTUBE: do not make them as they are
 
 Judged by the `viewer` agent: imagined people, not data. Take the TOP 8 first. Cross an idea out when its script exists. Open and read the source itself before writing.
 

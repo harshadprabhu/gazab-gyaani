@@ -6,11 +6,17 @@ Goal: 5 new scripts a day that the viewers would really watch, while 3 are poste
 not even as a better copy. Mistakes are fixed in the next videos.**
 
 1. **Look at what exists.** Folder names in `video/whatif/`, `video/done/` and `video/queue/`. Never repeat an idea, a joke or an ending.
-2. **Find topics, about 20, then let the viewers choose.** At least 6 different kinds in every 10 posted, never the same kind twice in a row: strange animals,
+2. **Only ideas nobody has made (the owner's rule).** Known "amazing facts" are all on YouTube already, mostly in Hindi (checked 29 December 2026: 20 of 20).
+   So the story is INVENTED by us: our own people (Fufaji, Mummy, Dadaji, the boy) in a situation nobody has shown, with true science deciding what happens.
+   The fact is the reason, never the headline. Our best watched videos (baraat to the moon, auto around the earth) were made this way.
+   For every idea run `python3 tools/unique.py` with three searches: Hinglish, Hindi letters and English. The same idea or the same story there = drop it, however good it is.
+   Write the three searches and the closest video found into the script's `"unique"` field. No `"unique"` field = never approve.
+   Never take lines, jokes, order of scenes or pictures from another video. Each video needs its own situation, places and ending, so that no two of ours feel like one template.
+   **Find topics this way, about 20, then let the viewers choose.** At least 6 different kinds in every 10 posted, never the same kind twice in a row: strange animals,
    what scientists got wrong, mysteries, space, body and mind, history and lost things, food, inventions by accident, everyday myths, oceans and
    extreme places, India's own surprising true stories, "what if" about what would happen to us. **Not a maths class:** at most 1 of 5 scripts has sums,
    at most two numbers in a video, no "=" or "×", no study name in big text. No politics, religion, crime, deaths, disasters, medical advice,
-   or jokes about real private people. Drop an idea if YouTube already has the same video. Ideas already judged: `TOPICS.md`; add new ones there.
+   or jokes about real private people. Ideas already judged: `TOPICS.md`; add new ones there.
    **Start the `viewer` agent** (`.claude/agents/viewer.md`; if that type isn't there, a general agent told to read that file) on the ideas. Write only what gets GO.
    Then let it judge the finished script; FIX what it says, at most twice; DROP means out. In a script that is stopped, `"hold": "why"` keeps GitHub from making it.
 3. **Check every fact** on the source page itself, not in a search summary. Prefer the paper, the university or the agency. Work out every
