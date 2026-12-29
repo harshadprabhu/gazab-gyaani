@@ -1,0 +1,41 @@
+name: Sealed numbers of all three platforms
+# Reads the views, watch time and traffic of every video on YouTube, Instagram and Facebook and prints them ONLY encrypted,
+# sealed with the public key passed in. Logs are public; only the key holder can read the result. Changes nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      pubkey_b64:
+        description: "Base64 of the PEM public key to seal the result with"
+        required: true
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get and seal
+        env:
+          GG_YT_CLIENT_ID: ${{ secrets.GG_YT_CLIENT_ID }}
+          GG_YT_CLIENT_SECRET: ${{ secrets.GG_YT_CLIENT_SECRET }}
+          GG_YT_REFRESH_TOKEN: ${{ secrets.GG_YT_REFRESH_TOKEN }}
+          GG_IG_ACCESS_TOKEN: ${{ secrets.GG_IG_ACCESS_TOKEN }}
+          GG_IG_USER_ID: ${{ secrets.GG_IG_USER_ID }}
+          PUB: ${{ inputs.pubkey_b64 }}
+        run: |
+          set -e
+          umask 077
+          mkdir n
+          echo "$PUB" | base64 -d > pub.pem
+          python3 -I tools/ytreport.py n
+          IDS=$(python3 -I -c "import json; print(*[v['id'] for v in json.load(open('n/report.json'))['videos'] if v['privacy'] == 'public'][:30])")
+          python3 -I tools/ytretention.py n/retention.json $IDS
+          python3 -I tools/socialnumbers.py n/social.json || echo "Instagram and Facebook could not be read"
+          tar -czf out.tgz n
+          openssl rand -out k.bin 32
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in out.tgz -out out.enc -pass file:k.bin
+          openssl pkeyutl -encrypt -pubin -inkey pub.pem -pkeyopt rsa_padding_mode:oaep -in k.bin -out k.enc
+          rm -rf k.bin out.tgz n
+          echo "SEALED_KEY=$(base64 -w0 k.enc)"
+          base64 -w 4000 out.enc | sed 's/^/SEALED_DATA=/'
