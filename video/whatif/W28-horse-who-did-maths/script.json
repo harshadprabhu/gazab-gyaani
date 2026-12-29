@@ -1,0 +1,586 @@
+{
+ "kind": "whatif",
+ "style": "true",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 1
+ },
+ "title": "Maths Karne Waala Ghoda! Sach Pata Chala Toh Sab Hairaan 🐴😱",
+ "approved": false,
+ "sources": [
+  {
+   "name": "Clever Hans",
+   "url": "https://en.wikipedia.org/wiki/Clever_Hans"
+  },
+  {
+   "name": "Oskar Pfungst, Clever Hans (Project Gutenberg)",
+   "url": "https://gutenberg.org/ebooks/33936"
+  }
+ ],
+ "post": {
+  "title": "Maths Karne Waala Ghoda! Sach Pata Chala Toh Sab Hairaan 🐴😱 #shorts",
+  "description": "Clever Hans khur maar kar sawaal hal karta tha. Commission bhi dhokha kha gaya. Asli raaz maths se bhi bada tha.",
+  "hashtags": [
+   "#Facts",
+   "#CleverHans",
+   "#Animals",
+   "#Psychology",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Maths Karne Waala Ghoda! Sach Pata Chala Toh Sab Hairaan 🐴😱 #shorts",
+  "description": "Clever Hans khur maar kar sawaal hal karta tha. Commission bhi dhokha kha gaya. Asli raaz maths se bhi bada tha.",
+  "hashtags": [
+   "#Facts",
+   "#CleverHans",
+   "#Animals",
+   "#Psychology",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "जर्मनी में एक घोड़ा था, जो सवाल हल करता था!",
+   "cap": "Germany mein ek ghoda tha, | jo sawaal hal karta tha!",
+   "pops": [
+    0.4,
+    1.8
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "push",
+     "d": 8,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "pony",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": 20,
+      "do": "yes"
+     }
+    ],
+    "big": [
+     {
+      "text": "GHODA",
+      "at": 0
+     },
+     {
+      "text": "TOPPER!",
+      "at": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "id": "hans",
+   "hi": "नाम, हान्स। सवाल पूछो, और वो खुर मार मार कर जवाब देता था। टक, टक, टक!",
+   "cap": "Naam, Hans. | Sawaal poochho, | aur wo khur maar maar kar | jawaab deta tha. | Tak, tak, tak!",
+   "pops": [
+    0.4,
+    4
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "front",
+     "d": 8.4,
+     "on": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       -1.4,
+       0
+      ],
+      "do": "talk",
+      "face": 35
+     }
+    ],
+    "props": [
+     {
+      "is": "pony",
+      "at": [
+       0.9,
+       0,
+       0
+      ],
+      "face": -20,
+      "do": "yes"
+     }
+    ],
+    "big": [
+     {
+      "text": "HANS",
+      "at": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "fame",
+   "hi": "पूरा देश दीवाना हो गया। देख! घोड़ा भी पढ़ता है, और तू?",
+   "cap": "Poora desh deewana ho gaya. | Dekh! Ghoda bhi padhta hai, | aur tu?",
+   "pops": [
+    2
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "front",
+     "d": 8,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -1.1,
+       0
+      ],
+      "do": "angry",
+      "face": 25,
+      "angry": true
+     },
+     {
+      "as": "boy",
+      "at": [
+       0.3,
+       0
+      ],
+      "do": "tired",
+      "face": -15
+     }
+    ],
+    "props": [
+     {
+      "is": "pony",
+      "at": [
+       2,
+       0,
+       -1.4
+      ],
+      "face": -25
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "पूरा देश दीवाना हो गया।"
+    ],
+    [
+     "mummy",
+     "देख! घोड़ा भी पढ़ता है, और तू?"
+    ]
+   ]
+  },
+  {
+   "id": "comm",
+   "hi": "उन्नीस सौ चार में, जाँच के लिए कमीशन बैठा। नतीजा? कोई चालाकी नहीं!",
+   "cap": "1904 mein, | jaanch ke liye commission baitha. | Nateeja? | Koi chaalaaki nahi!",
+   "pops": [
+    0.4,
+    4
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 7.6,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -1.4,
+       0
+      ],
+      "do": "arms",
+      "face": 15
+     },
+     {
+      "as": "cop",
+      "at": [
+       0,
+       -0.4
+      ],
+      "do": "stand"
+     },
+     {
+      "as": "scientist",
+      "at": [
+       1.4,
+       0
+      ],
+      "do": "arms",
+      "face": -15
+     }
+    ],
+    "big": [
+     {
+      "text": "1904",
+      "at": 0
+     },
+     {
+      "text": "CLEAN CHIT!",
+      "at": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "test",
+   "hi": "फिर ऑस्कर फ़ुंग्स्ट ने एक छोटा सा काम किया। पूछने वाले को, घोड़े से छुपा दिया!",
+   "cap": "Phir Oskar Pfungst ne | ek chhota sa kaam kiya. | Poochhne waale ko, | ghode se chhupa diya!",
+   "pops": [
+    4.5
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "front",
+     "d": 8.4,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -1.7,
+       -0.6
+      ],
+      "do": "stand",
+      "face": 60
+     }
+    ],
+    "props": [
+     {
+      "is": "pony",
+      "at": [
+       1.3,
+       0,
+       0
+      ],
+      "face": -30
+     },
+     {
+      "is": "sign",
+      "at": [
+       -0.55,
+       -1.2,
+       0.1
+      ],
+      "text": "PARDA",
+      "w": 1.6,
+      "hgt": 2.2,
+      "bg": "#7a2fae",
+      "move": "grow",
+      "when": 0.55
+     }
+    ]
+   }
+  },
+  {
+   "id": "fail",
+   "hi": "और हान्स, ज़ीरो! नवासी प्रतिशत से गिरकर, सीधा छह प्रतिशत!",
+   "cap": "Aur Hans, zero! | 89 percent se girkar, | seedha 6 percent!",
+   "pops": [
+    1,
+    3.6
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "push",
+     "d": 7.6,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "pony",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": -15,
+      "do": "no"
+     }
+    ],
+    "big": [
+     {
+      "text": "89%",
+      "at": 0.25
+     },
+     {
+      "text": "6%!",
+      "at": 0.65,
+      "color": "#ff5a7a"
+     }
+    ],
+    "notes": [
+     {
+      "text": "Sahi jawaab: dikhne par 50/56, chhupne par 2/35",
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "why",
+   "hi": "तो राज़ क्या था? जैसे ही सही गिनती आती, इंसान का चेहरा ज़रा सा बदल जाता था। और हान्स, वहीं रुक जाता था!",
+   "cap": "Toh raaz kya tha? | Jaise hi sahi ginti aati, | insaan ka chehra | zara sa badal jaata tha. | Aur Hans, wahin ruk jaata tha!",
+   "pops": [
+    1,
+    6
+   ],
+   "scene": {
+    "place": "field",
+    "cam": [
+     {
+      "shot": "front",
+      "d": 8,
+      "on": [
+       0,
+       1.6,
+       0
+      ]
+     },
+     {
+      "shot": "close",
+      "d": 5.2,
+      "on": [
+       -1,
+       1.7,
+       0
+      ],
+      "at": 0.38
+     },
+     {
+      "shot": "low",
+      "d": 7.6,
+      "on": [
+       0.4,
+       1.6,
+       0
+      ],
+      "at": 0.72
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -1.1,
+       0
+      ],
+      "do": "look",
+      "face": 35
+     }
+    ],
+    "props": [
+     {
+      "is": "pony",
+      "at": [
+       1.1,
+       0,
+       0
+      ],
+      "face": -30,
+      "look": -0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "wow",
+   "hi": "यानी उसे गणित नहीं आती थी। वो इंसानों का चेहरा पढ़ता था! और मालिक को ख़ुद नहीं पता था।",
+   "cap": "Yaani use ganit nahi aati thi. | Wo insaanon ka chehra padhta tha! | Aur maalik ko khud nahi pata tha.",
+   "pops": [
+    2.4
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "orbit",
+     "d": 8,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "time": "dusk",
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       -1.2,
+       0
+      ],
+      "do": "shock",
+      "face": 25
+     }
+    ],
+    "props": [
+     {
+      "is": "pony",
+      "at": [
+       1,
+       0,
+       0
+      ],
+      "face": -15
+     }
+    ],
+    "big": [
+     {
+      "text": "CHEHRA PADHTA!",
+      "at": 0.4,
+      "size": 145
+     }
+    ]
+   }
+  },
+  {
+   "id": "now",
+   "hi": "आज भी वैज्ञानिक इसे, क्लेवर हान्स इफ़ेक्ट कहते हैं। इसीलिए कई टेस्ट में, जाँचने वाले को भी जवाब नहीं बताते।",
+   "cap": "Aaj bhi scientists ise, | Clever Hans effect kehte hain. | Isiliye kai test mein, | jaanchne waale ko bhi | jawaab nahi bataate.",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "look": "lab",
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       0,
+       0
+      ],
+      "do": "talk"
+     }
+    ],
+    "big": [
+     {
+      "text": "CLEVER HANS",
+      "at": 0
+     },
+     {
+      "text": "EFFECT",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "hi": "मैं भी चेहरा देख कर बता देती हूँ! मम्मी, आप क्लेवर हान्स हो!",
+   "cap": "Main bhi chehra dekh kar | bata deti hoon! | Mummy, aap Clever Hans ho!",
+   "pops": [
+    2.5
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 7,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -0.8,
+       0
+      ],
+      "do": "arms",
+      "face": 25
+     },
+     {
+      "as": "boy",
+      "at": [
+       0.8,
+       0
+      ],
+      "do": "stand",
+      "face": -25
+     }
+    ],
+    "big": [
+     {
+      "text": "MUMMY = HANS",
+      "at": 0.55,
+      "size": 150
+     }
+    ]
+   },
+   "say": [
+    [
+     "mummy",
+     "मैं भी चेहरा देख कर बता देती हूँ!"
+    ],
+    [
+     "boy",
+     "मम्मी, आप क्लेवर हान्स हो!"
+    ]
+   ]
+  }
+ ],
+ "first": true
+}

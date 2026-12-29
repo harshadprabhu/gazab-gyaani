@@ -1,0 +1,538 @@
+{
+ "kind": "whatif",
+ "style": "true",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 1
+ },
+ "title": "Scientist Bola: Ye Jaanwar Nakli Hai! Kisi Ne Sil Diya! 🦆😂",
+ "approved": false,
+ "sources": [
+  {
+   "name": "BBC Science Focus: why scientists once thought the platypus was a hoax",
+   "url": "https://www.sciencefocus.com/nature/natures-weirdest-platypus"
+  },
+  {
+   "name": "Linda Hall Library: George Shaw",
+   "url": "https://www.lindahall.org/george-shaw"
+  },
+  {
+   "name": "Platypus",
+   "url": "https://en.wikipedia.org/wiki/Platypus"
+  }
+ ],
+ "post": {
+  "title": "Scientist Bola: Ye Jaanwar Nakli Hai! Kisi Ne Sil Diya! 🦆😂 #shorts",
+  "description": "Batakh ki chonch, beaver jaisi poonchh, aur ande bhi deta hai. Platypus dekh kar scientist ne taanke dhoondhe!",
+  "hashtags": [
+   "#Facts",
+   "#Platypus",
+   "#Animals",
+   "#Science",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Scientist Bola: Ye Jaanwar Nakli Hai! Kisi Ne Sil Diya! 🦆😂 #shorts",
+  "description": "Batakh ki chonch, beaver jaisi poonchh, aur ande bhi deta hai. Platypus dekh kar scientist ne taanke dhoondhe!",
+  "hashtags": [
+   "#Facts",
+   "#Platypus",
+   "#Animals",
+   "#Science",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "जब वैज्ञानिकों ने ये जानवर पहली बार देखा, तो बोले, ये नक़ली है!",
+   "cap": "Jab scientists ne ye jaanwar | pehli baar dekha, | toh bole, ye nakli hai!",
+   "pops": [
+    0.4,
+    3
+   ],
+   "scene": {
+    "place": "forest",
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      0,
+      0.8,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "platypus",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": 25
+     }
+    ],
+    "big": [
+     {
+      "text": "ASLI",
+      "at": 0
+     },
+     {
+      "text": "YA NAKLI?",
+      "at": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "id": "box",
+   "hi": "सत्रह सौ निन्यानवे के आसपास। ऑस्ट्रेलिया से एक खाल, इंग्लैंड पहुँची।",
+   "cap": "1799 ke aaspaas. | Australia se ek khaal, | England pahunchi.",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 7,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       -1.2,
+       0
+      ],
+      "do": "look",
+      "face": 30
+     }
+    ],
+    "props": [
+     {
+      "is": "table",
+      "at": [
+       0.8,
+       0,
+       0
+      ],
+      "face": 180,
+      "size": 0.7,
+      "r": 1
+     },
+     {
+      "is": "platypus",
+      "at": [
+       0.8,
+       0.98,
+       0
+      ],
+      "size": 0.72,
+      "face": 20
+     }
+    ],
+    "big": [
+     {
+      "text": "1799",
+      "at": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "see",
+   "hi": "चोंच बत्तख़ की। शरीर ऊदबिलाव जैसा। ये किसने सिल दिया भाई?",
+   "cap": "Chonch batakh ki. | Shareer oodbilaav jaisa. | Ye kisne sil diya bhai?",
+   "pops": [
+    0.4,
+    2
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 7,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       -1,
+       0
+      ],
+      "do": "shock",
+      "face": 25
+     }
+    ],
+    "props": [
+     {
+      "is": "table",
+      "at": [
+       0.9,
+       0,
+       0
+      ],
+      "face": 180,
+      "size": 0.7,
+      "r": 1
+     },
+     {
+      "is": "platypus",
+      "at": [
+       0.9,
+       0.98,
+       0
+      ],
+      "size": 0.72,
+      "face": 20
+     }
+    ],
+    "big": [
+     {
+      "text": "CHONCH?",
+      "at": 0
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "चोंच बत्तख़ की। शरीर ऊदबिलाव जैसा।"
+    ],
+    [
+     "dada",
+     "ये किसने सिल दिया भाई?"
+    ]
+   ]
+  },
+  {
+   "id": "shaw",
+   "hi": "जॉर्ज शॉ को शक़ हुआ, कि किसी ने मज़ाक किया है। तो उन्होंने खाल में, टाँके ढूँढे!",
+   "cap": "George Shaw ko shak hua, | ki kisi ne mazaak kiya hai. | Toh unhone khaal mein, | taanke dhoondhe!",
+   "pops": [
+    2.5
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 6.6,
+     "on": [
+      0.2,
+      1.3,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       -0.9,
+       0
+      ],
+      "do": "look",
+      "face": 40
+     }
+    ],
+    "props": [
+     {
+      "is": "table",
+      "at": [
+       0.9,
+       0,
+       0
+      ],
+      "face": 180,
+      "size": 0.7,
+      "r": 1
+     },
+     {
+      "is": "platypus",
+      "at": [
+       0.9,
+       0.98,
+       0
+      ],
+      "size": 0.72,
+      "face": 20
+     }
+    ],
+    "notes": [
+     {
+      "text": "George Shaw, British Museum",
+      "at": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "zero",
+   "hi": "और मिला क्या? एक भी टाँका नहीं! ये असली है!",
+   "cap": "Aur mila kya? | Ek bhi taanka nahi! | Ye asli hai!",
+   "pops": [
+    1.2,
+    2.6
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 7,
+     "on": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       0,
+       0
+      ],
+      "do": "shock"
+     }
+    ],
+    "big": [
+     {
+      "text": "TAANKE: 0",
+      "at": 0.3
+     },
+     {
+      "text": "ASLI HAI!",
+      "at": 0.65
+     }
+    ],
+    "confetti": true
+   },
+   "say": [
+    [
+     "narrator",
+     "और मिला क्या?"
+    ],
+    [
+     "scientist",
+     "एक भी टाँका नहीं! ये असली है!"
+    ]
+   ]
+  },
+  {
+   "id": "weird",
+   "hi": "और असली कहानी तो और भी अजीब निकली। ये दूध पिलाता है, पर अंडे देता है!",
+   "cap": "Aur asli kahani toh | aur bhi ajeeb nikli. | Ye doodh pilaata hai, | par ande deta hai!",
+   "pops": [
+    3.4
+   ],
+   "scene": {
+    "place": "forest",
+    "cam": {
+     "shot": "orbit",
+     "d": 7,
+     "on": [
+      0,
+      0.8,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "platypus",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": -20
+     }
+    ],
+    "big": [
+     {
+      "text": "DOODH + ANDE",
+      "at": 0.55,
+      "size": 145
+     }
+    ]
+   }
+  },
+  {
+   "id": "venom",
+   "hi": "नर के पैर में ज़हरीला काँटा होता है। और चोंच से वो, बिजली महसूस करता है!",
+   "cap": "Nar ke pair mein | zehreela kaanta hota hai. | Aur chonch se wo, | bijli mehsoos karta hai!",
+   "pops": [
+    1,
+    4
+   ],
+   "scene": {
+    "place": "underwater",
+    "cam": {
+     "shot": "low",
+     "d": 7,
+     "on": [
+      0,
+      1,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "platypus",
+      "at": [
+       0,
+       0.7,
+       0
+      ],
+      "face": 30,
+      "move": "bob"
+     }
+    ],
+    "big": [
+     {
+      "text": "ZEHAR!",
+      "at": 0.15
+     },
+     {
+      "text": "+ BIJLI",
+      "at": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "glow",
+   "hi": "यूवी रोशनी में तो ये चमकता भी है! ये जानवर है या पूरा सुपरहीरो?",
+   "cap": "UV roshni mein toh | ye chamakta bhi hai! | Ye jaanwar hai | ya poora superhero?",
+   "pops": [
+    2
+   ],
+   "scene": {
+    "place": "forest",
+    "cam": {
+     "shot": "front",
+     "d": 7.4,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "time": "night",
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       1,
+       0
+      ],
+      "do": "shock",
+      "face": -25
+     }
+    ],
+    "props": [
+     {
+      "is": "platypus",
+      "at": [
+       -1,
+       0,
+       0.1
+      ],
+      "face": 30,
+      "glow": true
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "यूवी रोशनी में तो ये चमकता भी है!"
+    ],
+    [
+     "boy",
+     "ये जानवर है या पूरा सुपरहीरो?"
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "hi": "अब बताओ, अगर आप नया जानवर बनाते, तो किस किस को जोड़ते?",
+   "cap": "Ab batao, | agar aap naya jaanwar banaate, | toh kis kis ko jodte?",
+   "pops": [
+    1.4
+   ],
+   "scene": {
+    "place": "forest",
+    "cam": {
+     "shot": "push",
+     "d": 7.4,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       0.9,
+       0
+      ],
+      "do": "talk",
+      "face": -10
+     }
+    ],
+    "props": [
+     {
+      "is": "platypus",
+      "at": [
+       -1.1,
+       0,
+       0
+      ],
+      "face": 25
+     }
+    ],
+    "big": [
+     {
+      "text": "COMMENT KARO!",
+      "at": 0.3,
+      "size": 150
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "अब बताओ, अगर आप नया जानवर बनाते,"
+    ],
+    [
+     "boy",
+     "तो किस किस को जोड़ते?"
+    ]
+   ]
+  }
+ ],
+ "first": true
+}

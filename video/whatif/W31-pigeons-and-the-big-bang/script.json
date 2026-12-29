@@ -1,0 +1,630 @@
+{
+ "kind": "whatif",
+ "style": "true",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 4
+ },
+ "title": "Kabootar Ki Beet Saaf Ki, Aur Nobel Mil Gaya! 🕊️🏆",
+ "approved": false,
+ "sources": [
+  {
+   "name": "Discovery of cosmic microwave background radiation",
+   "url": "https://en.wikipedia.org/wiki/Discovery_of_cosmic_microwave_background_radiation"
+  },
+  {
+   "name": "PBS: Penzias and Wilson discover cosmic microwave radiation",
+   "url": "https://www.pbs.org/wgbh/aso/databank/entries/dp65co.html"
+  },
+  {
+   "name": "NPR: the Big Bang's echo",
+   "url": "https://www.npr.org/2005/05/17/4655517/the-big-bangs-echo"
+  }
+ ],
+ "post": {
+  "title": "Kabootar Ki Beet Saaf Ki, Aur Nobel Mil Gaya! 🕊️🏆 #shorts",
+  "description": "Do scientists ek khar-khar aawaaz se pareshaan the. Kabootar bhagaaye, beet saaf ki. Aawaaz phir bhi nahi gayi. Kyunki wo Big Bang thi!",
+  "hashtags": [
+   "#Facts",
+   "#BigBang",
+   "#Space",
+   "#Nobel",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Kabootar Ki Beet Saaf Ki, Aur Nobel Mil Gaya! 🕊️🏆 #shorts",
+  "description": "Do scientists ek khar-khar aawaaz se pareshaan the. Kabootar bhagaaye, beet saaf ki. Aawaaz phir bhi nahi gayi. Kyunki wo Big Bang thi!",
+  "hashtags": [
+   "#Facts",
+   "#BigBang",
+   "#Space",
+   "#Nobel",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "दो वैज्ञानिकों ने, कबूतर की बीट साफ़ की। और उन्हें नोबेल मिल गया!",
+   "cap": "Do scientists ne, | kabootar ki beet saaf ki. | Aur unhe Nobel mil gaya!",
+   "pops": [
+    0.4,
+    3
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "push",
+     "d": 7.4,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0.9,
+       -0.2
+      ],
+      "do": "work",
+      "face": -25
+     }
+    ],
+    "props": [
+     {
+      "is": "pigeon",
+      "at": [
+       -1,
+       0,
+       0.5
+      ],
+      "face": 30,
+      "size": 1.3
+     },
+     {
+      "is": "pigeon",
+      "at": [
+       -0.2,
+       0,
+       0.9
+      ],
+      "face": -20,
+      "size": 1.2
+     },
+     {
+      "is": "broom",
+      "at": [
+       1.7,
+       0,
+       -0.3
+      ],
+      "tilt": -12
+     }
+    ],
+    "big": [
+     {
+      "text": "BEET SE",
+      "at": 0
+     },
+     {
+      "text": "NOBEL?!",
+      "at": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "ant",
+   "hi": "अमेरिका, उन्नीस सौ चौंसठ। पेनज़ियास और विल्सन के पास, एक बड़ा एंटीना था।",
+   "cap": "America, 1964. | Penzias aur Wilson ke paas, | ek bada antenna tha.",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "front",
+     "d": 11.5,
+     "on": [
+      0,
+      2.6,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -2,
+       1.2
+      ],
+      "do": "point",
+      "face": 40
+     },
+     {
+      "as": "boy",
+      "at": [
+       2,
+       1.2
+      ],
+      "do": "look",
+      "face": -40
+     }
+    ],
+    "props": [
+     {
+      "is": "dish",
+      "at": [
+       0,
+       0,
+       -2.4
+      ],
+      "turn": true
+     }
+    ],
+    "big": [
+     {
+      "text": "1964",
+      "at": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "noise",
+   "hi": "पर उसमें से, हर वक़्त एक खरखर आती थी। दिन हो या रात, बंद ही नहीं होती!",
+   "cap": "Par usme se, | har waqt ek khar khar aati thi. | Din ho ya raat, | band hi nahi hoti!",
+   "pops": [
+    1.2
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 7.2,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "look": "lab",
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0,
+       0
+      ],
+      "do": "tired"
+     }
+    ],
+    "props": [
+     {
+      "is": "waves",
+      "at": [
+       1.5,
+       1.7,
+       -1
+      ]
+     }
+    ],
+    "big": [
+     {
+      "text": "KHARRRR!",
+      "at": 0.2
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "पर उसमें से, हर वक़्त एक खरखर आती थी।"
+    ],
+    [
+     "uncle",
+     "दिन हो या रात, बंद ही नहीं होती!"
+    ]
+   ]
+  },
+  {
+   "id": "susp",
+   "hi": "पहला शक़, एंटीना में रहने वाले, कबूतरों पर गया! ज़रूर तुम्हारी करतूत है!",
+   "cap": "Pehla shak, | antenna mein rehne waale, | kabootaron par gaya! | Zaroor tumhari kartoot hai!",
+   "pops": [
+    1.4
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "front",
+     "d": 7.4,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -1.1,
+       0
+      ],
+      "do": "point",
+      "face": 45,
+      "angry": true
+     }
+    ],
+    "props": [
+     {
+      "is": "pigeon",
+      "at": [
+       0.6,
+       0,
+       0.3
+      ],
+      "face": -40,
+      "size": 1.4
+     },
+     {
+      "is": "pigeon",
+      "at": [
+       1.4,
+       0,
+       -0.2
+      ],
+      "face": -50,
+      "size": 1.3
+     }
+    ],
+    "big": [
+     {
+      "text": "SUSPECT!",
+      "at": 0.3
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "पहला शक़, एंटीना में रहने वाले, कबूतरों पर गया!"
+    ],
+    [
+     "uncle",
+     "ज़रूर तुम्हारी करतूत है!"
+    ]
+   ]
+  },
+  {
+   "id": "clean",
+   "hi": "तो कबूतर हटाए। सारी बीट रगड़ रगड़ कर साफ़ की।",
+   "cap": "Toh kabootar hataaye. | Saari beet | ragad ragad kar saaf ki.",
+   "pops": [
+    1
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "push",
+     "d": 7.4,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -0.8,
+       0
+      ],
+      "do": "work",
+      "face": 20
+     },
+     {
+      "as": "boy",
+      "at": [
+       1,
+       -0.2
+      ],
+      "do": "work",
+      "face": -20
+     }
+    ],
+    "props": [
+     {
+      "is": "bucket",
+      "at": [
+       0,
+       0,
+       0.7
+      ]
+     },
+     {
+      "is": "pigeon",
+      "at": [
+       2,
+       1,
+       -1
+      ],
+      "to": [
+       6,
+       7,
+       -8
+      ],
+      "face": 130,
+      "size": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "still",
+   "hi": "और आवाज़? अभी भी आ रही है!",
+   "cap": "Aur aawaaz? | Abhi bhi aa rahi hai!",
+   "pops": [
+    1.2
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "look": "lab",
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       0,
+       0
+      ],
+      "do": "shock"
+     }
+    ],
+    "props": [
+     {
+      "is": "waves",
+      "at": [
+       1.5,
+       1.7,
+       -1
+      ]
+     }
+    ],
+    "big": [
+     {
+      "text": "ABHI BHI!",
+      "at": 0.45
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "और आवाज़?"
+    ],
+    [
+     "boy",
+     "अभी भी आ रही है!"
+    ]
+   ]
+  },
+  {
+   "id": "all",
+   "hi": "और वो आवाज़, हर दिशा से, बराबर आ रही थी। यानी ये कबूतर का नहीं, आसमान का मामला था!",
+   "cap": "Aur wo aawaaz, | har disha se, barabar aa rahi thi. | Yaani ye kabootar ka nahi, | aasmaan ka maamla tha!",
+   "pops": [
+    3.4
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "low",
+     "d": 11,
+     "on": [
+      0,
+      3,
+      0
+     ]
+    },
+    "time": "night",
+    "props": [
+     {
+      "is": "dish",
+      "at": [
+       0,
+       0,
+       -1.5
+      ],
+      "turn": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "bang",
+   "hi": "वो थी, बिग बैंग की बची हुई चमक! ब्रह्मांड के बचपन की, सबसे पुरानी रोशनी।",
+   "cap": "Wo thi, | Big Bang ki bachi hui chamak! | Brahmaand ke bachpan ki, | sabse puraani roshni.",
+   "pops": [
+    1
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "pull",
+     "d": 10,
+     "on": [
+      0,
+      2,
+      0
+     ]
+    },
+    "road": false,
+    "earth": false,
+    "props": [
+     {
+      "is": "quasar",
+      "at": [
+       0,
+       2,
+       -2
+      ],
+      "size": 0.9,
+      "move": "swell"
+     }
+    ],
+    "big": [
+     {
+      "text": "BIG BANG!",
+      "at": 0.15
+     }
+    ],
+    "notes": [
+     {
+      "text": "Cosmic Microwave Background",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "prize",
+   "hi": "उन्नीस सौ अठहत्तर में, दोनों को मिला, नोबेल! और कबूतरों को?",
+   "cap": "1978 mein, | dono ko mila, Nobel! | Aur kabootaron ko?",
+   "pops": [
+    2
+   ],
+   "scene": {
+    "place": "stadium",
+    "cam": {
+     "shot": "push",
+     "d": 8,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -0.8,
+       0
+      ],
+      "do": "cheer"
+     },
+     {
+      "as": "boy",
+      "at": [
+       0.8,
+       0
+      ],
+      "do": "cheer"
+     }
+    ],
+    "confetti": true,
+    "big": [
+     {
+      "text": "NOBEL 1978",
+      "at": 0.3,
+      "size": 160
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "hi": "कुछ नहीं! सच बताओ, आपकी बालकनी के कबूतर भी, कुछ खोज रहे हैं क्या?",
+   "cap": "Kuchh nahi! Sach batao, | aapki balcony ke kabootar bhi, | kuchh khoj rahe hain kya?",
+   "pops": [
+    2
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "front",
+     "d": 7.2,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "time": "dusk",
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0.8,
+       0
+      ],
+      "do": "talk",
+      "face": -15
+     }
+    ],
+    "props": [
+     {
+      "is": "pigeon",
+      "at": [
+       -0.6,
+       0,
+       0.5
+      ],
+      "face": 25,
+      "size": 1.4,
+      "do": "eat"
+     },
+     {
+      "is": "pigeon",
+      "at": [
+       -1.5,
+       0,
+       0
+      ],
+      "face": 40,
+      "size": 1.3
+     }
+    ],
+    "big": [
+     {
+      "text": "KABOOTAR = ?",
+      "at": 0.4,
+      "size": 150
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "कुछ नहीं! सच बताओ,"
+    ],
+    [
+     "uncle",
+     "आपकी बालकनी के कबूतर भी, कुछ खोज रहे हैं क्या?"
+    ]
+   ]
+  }
+ ],
+ "first": true
+}

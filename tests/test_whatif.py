@@ -27,16 +27,20 @@ class WhatIf(unittest.TestCase):
             self.assertTrue(P.due(r, now)); up(4, 4); up(5, 5)
             self.assertFalse(P.due(r, datetime.datetime(2026, 12, 28, 7, 59))); self.assertTrue(P.due(r, datetime.datetime(2026, 12, 28, 8, 1)))  # the quota is new at 08:00 UTC in winter
 
-    def test_styles_take_turns(self):
+    def test_two_stories_for_each_what_if(self):
         with tempfile.TemporaryDirectory() as r:
             for n, st in (("W1", "whatif"), ("W2", "whatif"), ("W3", "true")):
                 os.makedirs(f"{r}/whatif/{n}"); json.dump({"approved": True, "style": st}, open(f"{r}/whatif/{n}/script.json", "w"))
-            self.assertTrue(P.next_folder(r + "/whatif").endswith("W1"))
             os.makedirs(r + "/done/W0"); json.dump({"style": "whatif"}, open(r + "/done/W0/script.json", "w")); json.dump({"uploaded_at_utc": "2026"}, open(r + "/done/W0/uploaded.json", "w"))
             self.assertTrue(P.next_folder(r + "/whatif").endswith("W3"))
             for n, e in (("W4", "2999-01-01"), ("W5", "2020-01-01")):  # news goes first; old news never goes
                 os.makedirs(f"{r}/whatif/{n}"); json.dump({"approved": True, "style": "true", "expires": e}, open(f"{r}/whatif/{n}/script.json", "w"))
             self.assertTrue(P.next_folder(r + "/whatif").endswith("W4"))
+            os.remove(r + "/whatif/W4/script.json"); os.makedirs(r + "/whatif/W6"); json.dump({"approved": True, "style": "true", "first": True}, open(r + "/whatif/W6/script.json", "w"))
+            self.assertTrue(P.next_folder(r + "/whatif").endswith("W6"))
+            for n in ("A", "B"):  # two stories in a row, then a "what if"
+                os.makedirs(r + "/done/" + n); json.dump({"style": "true"}, open(f"{r}/done/{n}/script.json", "w")); json.dump({"uploaded_at_utc": "2027" + n}, open(f"{r}/done/{n}/uploaded.json", "w"))
+            self.assertTrue(P.next_folder(r + "/whatif").endswith("W1"))
 
 
 class AfterMaking(unittest.TestCase):
@@ -70,6 +74,7 @@ class Stock(unittest.TestCase):
             os.makedirs(r + "/A"); s = {"lines": [{"hi": "x"}], "approved": False}; w = lambda: json.dump(s, open(r + "/A/script.json", "w"))
             w(); n = K.asset(r + "/A"); self.assertEqual(K.missing({}, r), ["A"]); self.assertEqual(K.missing({n: 1}, r), [])
             s["approved"] = True; w(); self.assertEqual(K.missing({n: 1}, r), [])  # approving keeps the finished video
+            self.assertNotEqual(K.asset(r + "/A", K.STYLE - 1), n); self.assertEqual(K.asset(r + "/A", K.STYLE), n)
             s["lines"][0]["hi"] = "y"; w(); self.assertEqual(K.missing({n: 1}, r), ["A"])
 
 
@@ -86,7 +91,7 @@ class Scripts(unittest.TestCase):
         import glob, re
         root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
         stage = open(root + "/video/engine3d/stage.js").read(); sets = open(root + "/video/engine3d/sets.js").read(); cast = open(root + "/video/engine3d/cast.js").read(); voice = open(root + "/video/engine/voice_fun.py").read()
-        props = set(re.findall(r"(?:^  |, |; )(\w+)(?:\(p?\) \{|: p? ?\(?\)? ?=>)", stage[stage.index("const PROPS"):stage.index("// ---------- places")], re.M)) | set(re.findall(r"(?:^  |, )(\w+)(?:\(p?\) \{|: \(\) =>)", sets[sets.index("export const props"):sets.index("const SHOPS")], re.M)); titles = set()
+        props = set(re.findall(r"(?:^  |, |; )(\w+)(?:\(p?\) \{|: p? ?\(?\)? ?=>)", stage[stage.index("const PROPS"):stage.index("// ---------- places")], re.M)) | set(re.findall(r"(?:^  |, )(\w+)(?:\(p?\) \{|: p? ?\(?\)? ?=>)", sets[sets.index("export const props"):sets.index("const SHOPS")], re.M)); titles = set()
         people = cast[cast.index("export const WHO"):]; other = dict(re.findall(r"(\w+): '(\w+)'", re.search(r"const VOICE = \{([^}]*)\}", stage).group(1)))
         for f in sorted(glob.glob(root + "/video/whatif/*/script.json")):
             s = json.load(open(f))
@@ -98,7 +103,7 @@ class Scripts(unittest.TestCase):
                     self.assertNotRegex(l["hi"], r"[0-9A-Za-z]")
                     for who, *_ in l.get("say", []): self.assertIn(f'"{who}": (', voice)
                     if os.path.exists(os.path.dirname(f) + "/scene.js"): continue
-                    c = l["scene"]; self.assertIn(f"\n  {c['place']}(s", stage)
+                    c = l["scene"]; self.assertRegex(stage + sets, rf"\n  {c['place']}(\(s|: \(?s)")
                     for p in c.get("props", []): self.assertIn(p["is"], props)
                     for a in c.get("cast", []): self.assertRegex(people, r"\b%s: " % a["as"]); self.assertFalse([k for k in a if k.startswith("say")], "words on screen must be spoken: put them in say")
                     here = {a["as"] for a in c.get("cast", [])} | {"driver" for p in c.get("props", []) if p["is"] == "auto"}; here |= {other.get(a) for a in here}

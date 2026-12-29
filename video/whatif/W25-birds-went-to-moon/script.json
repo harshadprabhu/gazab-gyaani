@@ -1,0 +1,621 @@
+{
+ "kind": "whatif",
+ "style": "true",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 2
+ },
+ "title": "Scientist Bola: Panchhi Sardiyon Mein Chaand Par Jaate Hain! 🐦🌕",
+ "approved": false,
+ "sources": [
+  {
+   "name": "Audubon: a brief history of how scientists learned about bird migration",
+   "url": "https://www.audubon.org/magazine/brief-history-how-scientists-have-learned-about-bird-migration"
+  },
+  {
+   "name": "Pfeilstorch",
+   "url": "https://en.wikipedia.org/wiki/Pfeilstorch"
+  },
+  {
+   "name": "Popular Science: when birds migrated to the moon",
+   "url": "https://www.popsci.com/story/science/when-birds-migrated-to-the-moon/"
+  }
+ ],
+ "post": {
+  "title": "Scientist Bola: Panchhi Sardiyon Mein Chaand Par Jaate Hain! 🐦🌕 #shorts",
+  "description": "Sardiyon mein panchhi kahan gaayab ho jaate hain? Pehle jawaab tha: chaand par! Phir ek stork aaya, gardan mein teer lekar.",
+  "hashtags": [
+   "#Facts",
+   "#Birds",
+   "#Science",
+   "#History",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Scientist Bola: Panchhi Sardiyon Mein Chaand Par Jaate Hain! 🐦🌕 #shorts",
+  "description": "Sardiyon mein panchhi kahan gaayab ho jaate hain? Pehle jawaab tha: chaand par! Phir ek stork aaya, gardan mein teer lekar.",
+  "hashtags": [
+   "#Facts",
+   "#Birds",
+   "#Science",
+   "#History",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "एक ज़माने में विद्वान मानते थे, कि सर्दियों में पंछी, चाँद पर चले जाते हैं!",
+   "cap": "Ek zamaane mein vidwaan maante the, | ki sardiyon mein panchhi, | chaand par chale jaate hain!",
+   "pops": [
+    0.4,
+    2.4
+   ],
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "push",
+     "d": 8,
+     "on": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "stork",
+      "at": [
+       -1,
+       0,
+       0
+      ],
+      "face": 25
+     },
+     {
+      "is": "stork",
+      "at": [
+       1.1,
+       0,
+       -0.8
+      ],
+      "face": -25
+     }
+    ],
+    "big": [
+     {
+      "text": "CHAAND PAR",
+      "at": 0
+     },
+     {
+      "text": "PANCHHI?",
+      "at": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "id": "gone",
+   "hi": "दिक़्क़त ये थी, हर साल सर्दी आते ही, पंछी ग़ायब! अरे, सब कहाँ गए?",
+   "cap": "Dikkat ye thi, | har saal sardi aate hi, | panchhi gaayab! | Arre, sab kahan gaye?",
+   "pops": [
+    1.5
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "front",
+     "d": 8,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       0.2,
+       0
+      ],
+      "do": "look"
+     }
+    ],
+    "props": [
+     {
+      "is": "stork",
+      "at": [
+       -1.5,
+       0,
+       -1
+      ],
+      "to": [
+       -5,
+       8,
+       -9
+      ],
+      "face": -140,
+      "when": 0.05,
+      "done": 0.5
+     },
+     {
+      "is": "stork",
+      "at": [
+       1.6,
+       0,
+       -1.2
+      ],
+      "to": [
+       5,
+       9,
+       -10
+      ],
+      "face": 150,
+      "when": 0.12,
+      "done": 0.55
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "दिक़्क़त ये थी, हर साल सर्दी आते ही, पंछी ग़ायब!"
+    ],
+    [
+     "dada",
+     "अरे, सब कहाँ गए?"
+    ]
+   ]
+  },
+  {
+   "id": "mud",
+   "hi": "किसी ने कहा, वो तालाब के नीचे सो जाते हैं।",
+   "cap": "Kisi ne kaha, | wo taalaab ke neeche | so jaate hain.",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "underwater",
+    "cam": {
+     "shot": "orbit",
+     "d": 7,
+     "on": [
+      0,
+      1.1,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "stork",
+      "at": [
+       -0.9,
+       -0.2,
+       0
+      ],
+      "face": 30,
+      "move": "bob"
+     },
+     {
+      "is": "stork",
+      "at": [
+       1,
+       -0.2,
+       -0.6
+      ],
+      "face": -30,
+      "move": "bob"
+     }
+    ],
+    "big": [
+     {
+      "text": "THEORY #1",
+      "at": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "mouse",
+   "hi": "किसी ने कहा, वो चूहे बन जाते हैं! मम्मी! ये चूहा उड़ता था!",
+   "cap": "Kisi ne kaha, | wo choohe ban jaate hain! | Mummy! Ye chooha udta tha!",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 7,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0,
+       0
+      ],
+      "do": "point"
+     }
+    ],
+    "big": [
+     {
+      "text": "THEORY #2",
+      "at": 0
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "किसी ने कहा, वो चूहे बन जाते हैं!"
+    ],
+    [
+     "kid",
+     "मम्मी! ये चूहा उड़ता था!"
+    ]
+   ]
+  },
+  {
+   "id": "moon",
+   "hi": "और इंग्लैंड के चार्ल्स मॉर्टन बोले, चाँद पर! एक महीना जाने का, एक महीना आने का। रास्ते में सो भी लेते हैं!",
+   "cap": "Aur England ke Charles Morton bole, | chaand par! | Ek mahina jaane ka, | ek mahina aane ka. | Raaste mein so bhi lete hain!",
+   "pops": [
+    0.4,
+    3
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       0,
+       0
+      ],
+      "do": "talk"
+     }
+    ],
+    "props": [
+     {
+      "is": "moonball",
+      "at": [
+       1.1,
+       2.9,
+       -0.8
+      ],
+      "size": 0.4,
+      "move": "spin"
+     }
+    ],
+    "big": [
+     {
+      "text": "THEORY #3",
+      "at": 0
+     }
+    ],
+    "notes": [
+     {
+      "text": "Charles Morton, 1680s",
+      "at": 0.3
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "और इंग्लैंड के चार्ल्स मॉर्टन बोले, चाँद पर! एक महीना जाने का, एक महीना आने का।"
+    ],
+    [
+     "scientist",
+     "रास्ते में सो भी लेते हैं!"
+    ]
+   ]
+  },
+  {
+   "id": "but",
+   "hi": "फिर अठारह सौ बाईस में, जर्मनी में एक स्टॉर्क उतरा। और उसकी गर्दन में, एक लंबा भाला फँसा था!",
+   "cap": "Phir 1822 mein, | Germany mein ek stork utra. | Aur uski gardan mein, | ek lamba bhaala phansa tha!",
+   "pops": [
+    0.4,
+    4.5
+   ],
+   "scene": {
+    "place": "field",
+    "cam": [
+     {
+      "shot": "front",
+      "d": 8,
+      "on": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     {
+      "shot": "close",
+      "d": 5.4,
+      "on": [
+       0,
+       1.5,
+       0
+      ],
+      "at": 0.55
+     }
+    ],
+    "props": [
+     {
+      "is": "stork",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "face": 20,
+      "arrow": true
+     }
+    ],
+    "big": [
+     {
+      "text": "1822",
+      "at": 0
+     },
+     {
+      "text": "GERMANY",
+      "at": 0.3
+     }
+    ],
+    "notes": [
+     {
+      "text": "Klutz, Germany",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "spear",
+   "hi": "भाला जर्मनी का नहीं था। वो अफ़्रीका का था!",
+   "cap": "Bhaala Germany ka nahi tha. | Wo Africa ka tha!",
+   "pops": [
+    2.2
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      0,
+      1.8,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       -1,
+       0
+      ],
+      "do": "shock",
+      "face": 20
+     }
+    ],
+    "props": [
+     {
+      "is": "spear",
+      "at": [
+       1,
+       1.9,
+       0
+      ],
+      "tilt": 25,
+      "move": "bob"
+     }
+    ],
+    "big": [
+     {
+      "text": "AFRICA KA!",
+      "at": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "so",
+   "hi": "यानी पंछी चाँद पर नहीं, अफ़्रीका जाते थे! और टिकट भी नहीं लगता!",
+   "cap": "Yaani panchhi chaand par nahi, | Africa jaate the! | Aur ticket bhi nahi lagta!",
+   "pops": [
+    2
+   ],
+   "scene": {
+    "place": "field",
+    "cam": {
+     "shot": "front",
+     "d": 8,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "time": "dusk",
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0.9,
+       0
+      ],
+      "do": "talk",
+      "face": -15
+     }
+    ],
+    "props": [
+     {
+      "is": "stork",
+      "at": [
+       -1,
+       0,
+       0
+      ],
+      "face": 25,
+      "arrow": true
+     }
+    ],
+    "confetti": true
+   },
+   "say": [
+    [
+     "narrator",
+     "यानी पंछी चाँद पर नहीं, अफ़्रीका जाते थे!"
+    ],
+    [
+     "uncle",
+     "और टिकट भी नहीं लगता!"
+    ]
+   ]
+  },
+  {
+   "id": "more",
+   "hi": "ऐसे क़रीब पच्चीस स्टॉर्क मिले। जर्मनी में इनका अलग नाम भी है, फ़ाइलश्टोर्ख़। मतलब, तीर वाला स्टॉर्क!",
+   "cap": "Aise kareeb 25 stork mile. | Germany mein inka alag naam bhi hai, | Pfeilstorch. | Matlab, teer waala stork!",
+   "pops": [
+    0.4,
+    4
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "orbit",
+     "d": 8,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "look": "study",
+    "props": [
+     {
+      "is": "stork",
+      "at": [
+       -1.7,
+       0,
+       -0.4
+      ],
+      "face": 20,
+      "arrow": true
+     },
+     {
+      "is": "stork",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "arrow": true
+     },
+     {
+      "is": "stork",
+      "at": [
+       1.7,
+       0,
+       -0.4
+      ],
+      "face": -20,
+      "arrow": true
+     }
+    ],
+    "big": [
+     {
+      "text": "PFEILSTORCH",
+      "at": 0.45,
+      "size": 140
+     }
+    ],
+    "notes": [
+     {
+      "text": "Pehla stork aaj bhi Rostock University mein rakha hai",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "hi": "अब सोचो, आज हम जो पक्का मानते हैं, उसमें से क्या ग़लत निकलेगा?",
+   "cap": "Ab socho, | aaj hum jo pakka maante hain, | usme se kya galat niklega?",
+   "pops": [
+    1.2
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       0,
+       0
+      ],
+      "do": "talk"
+     }
+    ],
+    "big": [
+     {
+      "text": "KYA GALAT HAI?",
+      "at": 0.2,
+      "size": 150
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "अब सोचो,"
+    ],
+    [
+     "scientist",
+     "आज हम जो पक्का मानते हैं, उसमें से क्या ग़लत निकलेगा?"
+    ]
+   ]
+  }
+ ],
+ "first": true
+}

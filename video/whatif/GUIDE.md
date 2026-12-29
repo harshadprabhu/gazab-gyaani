@@ -5,7 +5,7 @@ the music and the text on screen from it. Copy the newest folder and change it.
 
 `Daily video` takes the first folder (by name) with `"approved": true`, makes it and uploads it: up to 5 a day,
 and `Publish job` makes them public at 5 fixed times a day (`tools/slots.py`), on all three platforms together.
-True stories carry `"style": "true"`; the two kinds take turns. `Make videos for stock` makes every video here ahead of time, approved or not, and keeps it in the draft release
+True stories carry `"style": "true"`: two of them go out for every "what if". `"first": true` puts a script ahead of the others. `Make videos for stock` makes every video here ahead of time, approved or not, and keeps it in the draft release
 "Videos in stock" (Releases page; only people who can edit the repository see it). Watch it there, then approve it.
 A changed script is made again. To have one video made again without changing it, raise `"take"` in its `voice`.
 
@@ -16,7 +16,17 @@ A changed script is made again. To have one video made again without changing it
 4. A twist: the thing everybody forgot.
 5. End on a new question that people can answer in the comments.
 
-## The other kind: a true story ("bad news" videos, 45 to 60 seconds)
+## The main kind: a scientist's wrong guess, a mystery, an accident (9 or 10 lines, 45 to 60 seconds)
+Two of these are posted for every "what if". Few numbers, no sums. Newest examples: `W25` to `W31`.
+1. Hook: the strangest true sentence of the story ("Scientists ko space se signal mila. Wo kisi ka lunch nikla!").
+2. What everybody believed, played seriously by a character.
+3. The clue that didn't fit. Then the test, the accident or the person who found out.
+4. The answer in one line, with a reaction. Then one more thing that is even stranger.
+5. What is still unknown or not sure. A legend is called a legend, or left out.
+6. A last line that brings it home: Mummy, the balcony, the school teacher, or a question for the comments.
+Show the thing itself big in the picture (the animal, the machine). A new place at least every second line.
+
+## Another kind: a true story ("bad news" videos, 45 to 60 seconds)
 Built on one real experiment or event that proves an everyday habit wrong. Mix these with the impossible questions.
 1. Speak to the viewer's habit, then "aapke liye ek buri khabar hai!"
 2. The rule everybody believes, and why it sounds right.
@@ -39,7 +49,8 @@ For several voices use `say`: `[["narrator","भैया बोलेंगे�
 Voices: narrator, driver, uncle, mummy, aunty, boy, girl, kid, dada, fufaji, scientist.
 
 ## A scene (`at`, `when`, `end`, `done` are parts of the line: 0 = start, 1 = end)
-- `place`: town, road, field, stadium, room, sea, sky, space, moon (`"mars": true` for Mars). `time`: day, dusk, night.
+- `place`: town, road, field, forest, stadium, room, sea, underwater, sky, space, moon (`"mars": true` for Mars). `time`: day, dusk, night.
+  A room has a `look`: home, kitchen, shop, lab, class, study (old times), bedroom. Without it, it is guessed from what stands in the room.
 - `cast`: `{"as": "mummy", "at": [x, z], "do": "talk", "angry": true, "face": 30}`
   - There are no speech bubbles. Anything a character says goes in `say` of the line, so it is really spoken; that character must be in `cast`,
     and the camera goes close to whoever is speaking. Every character should speak at least once in a video.
@@ -51,7 +62,9 @@ Voices: narrator, driver, uncle, mummy, aunty, boy, girl, kid, dada, fufaji, sci
 - `props`: `{"is": "auto", "at": [x, y, z], "to": [x, y, z], "size": 1, "move": "bob"}`
   - is: auto, truck, car, cycle, train, tiffin, rocket, lift, tower, minar, roti, tawa, fire, cooker, belan, dhaniya, thela, ball, bat,
     light, signal, clock, sign, phone, globe, moonball, mars, sun, iss, horse, cow, waves, coin, note, stack, ring, cabin, plane, broom, monkey, thali, quasar, sofa, chair, bed, boat, tent,
-    bus, scooter, bike, dog, donkey, crow, fridge, crate, alarm, tree, palm, house, farm, shop, hay, oven, table, mountains, cup, biscuit, fan, trolley, counter, umbrella, sat, cat, parrot, bucket, bags, rain, drop (`ring` is a circle of cars in a jam)
+    bus, scooter, bike, dog, donkey, crow, fridge, crate, alarm, tree, palm, house, farm, shop, hay, oven, table, mountains, cup, biscuit, fan, trolley, counter, umbrella, sat, cat, parrot, bucket, bags, rain, drop, pony, platypus, stork (`"arrow": true`), pigeon, eel, dish (radio telescope, `"turn": true`),
+    microwave (`"open": 0.5`), flask, microscope, desk, bench, scissors, tongue (`"map": true`), spear (``ring` is a circle of cars in a jam)
+  - animals move by themselves; `do`: eat, yes, no, sing, dance, jump, run
   - move: fall, grow, swell, bob, spin, roll, flip, shake
 - `cam`: `{"shot": "push", "d": 8, "on": [x, y, z]}`; shot: front, low, side, pull, push, orbit, top, close, up
 - `big`: big text, at most two: `{"text": "42 DIN", "at": 0.5}`. `notes`: small text. `confetti`, `shake`: true.

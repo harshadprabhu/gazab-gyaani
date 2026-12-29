@@ -23,9 +23,10 @@ def L(id, hi, cap, sc, pops=(), **k):
     return r
 
 
-def save(name, title, desc, tags, sources, tune, lines, style="whatif", expires=None, approved=False):
+def save(name, title, desc, tags, sources, tune, lines, style="whatif", expires=None, approved=False, first=False):
     d = os.path.join(ROOT, name); os.makedirs(d, exist_ok=True)
     post = {"title": title + " #shorts", "description": desc, "hashtags": ["#Facts" if style == "true" else "#WhatIf"] + tags + ["#Comedy", "#GazabGyani"]}
     s = {"kind": "whatif", "style": style, "lang": "hi", "voice": {"engine": "fun", "gap_ms": 200}, "music": {"tune": tune}, "title": title, "approved": approved, "sources": sources, "post": post, "post_hi": post, "lines": lines}
+    if first: s["first"] = True  # posted before the older ones
     if expires: s["expires"] = expires  # "2027-01-15": news is not posted after this day
     json.dump(s, open(d + "/script.json", "w"), ensure_ascii=False, indent=1)

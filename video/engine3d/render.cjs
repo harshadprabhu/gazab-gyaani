@@ -5,7 +5,7 @@ const http = require('http'), fs = require('fs'), path = require('path'), { spaw
 const [V, B, TOTAL, NM, FONTS, OUT, A, Z] = process.argv.slice(2);
 let chromium; try { ({ chromium } = require('playwright')); } catch { ({ chromium } = require(path.join(NM, 'playwright'))); }
 const roots = { '/npm/': NM, '/fonts/': FONTS, '/video/': V, '/engine/': __dirname }, types = { '.js': 'text/javascript', '.json': 'application/json', '.html': 'text/html' };
-const data = { script: JSON.parse(fs.readFileSync(path.join(V, 'script.json'))), bounds: JSON.parse(fs.readFileSync(B)), said: fs.existsSync(B.replace('.bounds.', '.said.')) ? JSON.parse(fs.readFileSync(B.replace('.bounds.', '.said.'))) : [], total: +TOTAL, custom: fs.existsSync(path.join(V, 'scene.js')), q: +(process.env.Q || 1), sub: +(process.env.SUB || 2) };
+const data = { script: JSON.parse(fs.readFileSync(path.join(V, 'script.json'))), bounds: JSON.parse(fs.readFileSync(B)), said: fs.existsSync(B.replace('.bounds.', '.said.')) ? JSON.parse(fs.readFileSync(B.replace('.bounds.', '.said.'))) : [], total: +TOTAL, custom: fs.existsSync(path.join(V, 'scene.js')), q: +(process.env.Q || 1.4), sub: +(process.env.SUB || 1) };
 const page0 = `<!doctype html><canvas id=c></canvas><script>window.DATA=${JSON.stringify(data)}</script><script type="importmap">{"imports":{"three":"/npm/three/build/three.module.js","three/addons/":"/npm/three/examples/jsm/","kit":"/engine/kit.js"}}</script><script type="module" src="/engine/player.js"></script>`;
 const srv = http.createServer((q, s) => {
   if (q.url === '/') { s.writeHead(200, { 'content-type': 'text/html; charset=utf-8' }); return s.end(page0); }

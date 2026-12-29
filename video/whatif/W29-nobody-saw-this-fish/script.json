@@ -1,0 +1,497 @@
+{
+ "kind": "whatif",
+ "style": "true",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 4
+ },
+ "title": "Is Machhli Ke Bachche Kahan Hote Hain? Aaj Tak Kisi Ne Nahi Dekha! 🐍🌊",
+ "approved": false,
+ "sources": [
+  {
+   "name": "Wright et al. 2022, Scientific Reports: first direct evidence of adult European eels migrating to the Sargasso Sea",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562336/"
+  },
+  {
+   "name": "Eel life history",
+   "url": "https://en.wikipedia.org/wiki/Eel_life_history"
+  }
+ ],
+ "post": {
+  "title": "Is Machhli Ke Bachche Kahan Hote Hain? Aaj Tak Kisi Ne Nahi Dekha! 🐍🌊 #shorts",
+  "description": "Aristotle bole, mitti se bante hain. Freud ne saikdon kaat kar dekhe. Eel ka raaz aaj bhi poora nahi khula.",
+  "hashtags": [
+   "#Facts",
+   "#Eel",
+   "#Ocean",
+   "#Mystery",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Is Machhli Ke Bachche Kahan Hote Hain? Aaj Tak Kisi Ne Nahi Dekha! 🐍🌊 #shorts",
+  "description": "Aristotle bole, mitti se bante hain. Freud ne saikdon kaat kar dekhe. Eel ka raaz aaj bhi poora nahi khula.",
+  "hashtags": [
+   "#Facts",
+   "#Eel",
+   "#Ocean",
+   "#Mystery",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "ये मछली यूरोप की नदियों में रहती है। पर इसे अंडे देते, आज तक किसी ने नहीं देखा!",
+   "cap": "Ye machhli Europe ki nadiyon mein rehti hai. | Par ise ande dete, | aaj tak kisi ne nahi dekha!",
+   "pops": [
+    0.4,
+    4
+   ],
+   "scene": {
+    "place": "underwater",
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "eel",
+      "at": [
+       -0.3,
+       0.9,
+       1
+      ],
+      "face": 35,
+      "size": 1.1
+     }
+    ],
+    "big": [
+     {
+      "text": "KISI NE NAHI",
+      "at": 0
+     },
+     {
+      "text": "DEKHA!",
+      "at": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "name",
+   "hi": "नाम है, ईल। दिखती साँप जैसी, पर है मछली।",
+   "cap": "Naam hai, eel. | Dikhti saanp jaisi, | par hai machhli.",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "underwater",
+    "cam": {
+     "shot": "orbit",
+     "d": 6.5,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "eel",
+      "at": [
+       0.3,
+       0.9,
+       1
+      ],
+      "face": -40,
+      "size": 1.1
+     },
+     {
+      "is": "eel",
+      "at": [
+       -1.2,
+       1.7,
+       -1.4
+      ],
+      "face": 50,
+      "size": 0.8,
+      "color": 4872806
+     }
+    ],
+    "big": [
+     {
+      "text": "EEL",
+      "at": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "ari",
+   "hi": "अरस्तू भी परेशान थे। आख़िर में बोले, ये तो मिट्टी से बनती हैं!",
+   "cap": "Aristotle bhi pareshaan the. | Aakhir mein bole, | ye toh mitti se banti hain!",
+   "pops": [
+    3
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       0,
+       0
+      ],
+      "do": "talk"
+     }
+    ],
+    "big": [
+     {
+      "text": "MITTI SE?",
+      "at": 0.6
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "अरस्तू भी परेशान थे। आख़िर में बोले,"
+    ],
+    [
+     "dada",
+     "ये तो मिट्टी से बनती हैं!"
+    ]
+   ]
+  },
+  {
+   "id": "freud",
+   "hi": "फिर अठारह सौ छिहत्तर में, एक स्टूडेंट ने सैकड़ों ईल काट कर देखीं। कि नर ईल की पहचान मिल जाए।",
+   "cap": "Phir 1876 mein, | ek student ne | saikdon eel kaat kar dekhin. | Ki nar eel ki pehchaan mil jaaye.",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 7.4,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "look": "lab",
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       0,
+       0
+      ],
+      "do": "tired"
+     }
+    ],
+    "props": [
+     {
+      "is": "bucket",
+      "at": [
+       -1.3,
+       0,
+       0.3
+      ],
+      "size": 1.2
+     },
+     {
+      "is": "bucket",
+      "at": [
+       1.3,
+       0,
+       0.2
+      ],
+      "size": 1.2
+     }
+    ],
+    "big": [
+     {
+      "text": "1876",
+      "at": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "fail",
+   "hi": "कुछ नहीं मिला! मैं कुछ और पढ़ूँगा! उस स्टूडेंट का नाम था, सिगमंड फ़्रॉयड! जो बाद में, मन के डॉक्टर बने।",
+   "cap": "Kuchh nahi mila! | Main kuchh aur padhunga! | Us student ka naam tha, | Sigmund Freud! | Jo baad mein, mann ke doctor bane.",
+   "pops": [
+    4
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "look": "lab",
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       0,
+       0
+      ],
+      "do": "angry",
+      "angry": true
+     }
+    ],
+    "big": [
+     {
+      "text": "FREUD!",
+      "at": 0.62
+     }
+    ]
+   },
+   "say": [
+    [
+     "boy",
+     "कुछ नहीं मिला! मैं कुछ और पढ़ूँगा!"
+    ],
+    [
+     "narrator",
+     "उस स्टूडेंट का नाम था, सिगमंड फ़्रॉयड! जो बाद में, मन के डॉक्टर बने।"
+    ]
+   ]
+  },
+  {
+   "id": "sar",
+   "hi": "आज हमें इतना पता है। ईल हज़ारों किलोमीटर तैर कर, सारगासो सागर जाती है।",
+   "cap": "Aaj humein itna pata hai. | Eel hazaaron kilometre tair kar, | Sargasso Saagar jaati hai.",
+   "pops": [
+    3
+   ],
+   "scene": {
+    "place": "underwater",
+    "cam": {
+     "shot": "side",
+     "d": 9,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "eel",
+      "at": [
+       1,
+       1,
+       -3
+      ],
+      "to": [
+       0,
+       1.6,
+       3.4
+      ],
+      "face": -15,
+      "size": 1
+     },
+     {
+      "is": "eel",
+      "at": [
+       -1.2,
+       0.7,
+       -4
+      ],
+      "to": [
+       -1.6,
+       1.1,
+       2.4
+      ],
+      "face": -10,
+      "size": 0.85,
+      "color": 4872806
+     }
+    ],
+    "big": [
+     {
+      "text": "SARGASSO",
+      "at": 0.55
+     }
+    ]
+   }
+  },
+  {
+   "id": "tag",
+   "hi": "दो हज़ार बाईस की एक रिसर्च में, छब्बीस ईल पर ट्रैकर लगाए गए। और कुछ सच में, सारगासो तक पहुँच गईं!",
+   "cap": "2022 ki ek research mein, | 26 eel par tracker lagaaye gaye. | Aur kuchh sach mein, | Sargasso tak pahunch gayin!",
+   "pops": [
+    2,
+    5
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "orbit",
+     "d": 9,
+     "on": [
+      0,
+      2,
+      0
+     ]
+    },
+    "road": false,
+    "props": [
+     {
+      "is": "sat",
+      "at": [
+       0,
+       2.6,
+       0
+      ],
+      "face": 20,
+      "move": "bob"
+     }
+    ],
+    "big": [
+     {
+      "text": "TRACKER ON",
+      "at": 0.3,
+      "size": 150
+     }
+    ],
+    "notes": [
+     {
+      "text": "Scientific Reports, 2022",
+      "at": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "still",
+   "hi": "पर वहाँ आज तक, ना किसी को अंडा मिला, ना अंडे देती ईल!",
+   "cap": "Par wahan aaj tak, | na kisi ko anda mila, | na ande deti eel!",
+   "pops": [
+    2,
+    3.6
+   ],
+   "scene": {
+    "place": "underwater",
+    "cam": {
+     "shot": "pull",
+     "d": 8,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "eel",
+      "at": [
+       0,
+       0.9,
+       0.6
+      ],
+      "face": 20,
+      "size": 1.1
+     }
+    ],
+    "big": [
+     {
+      "text": "ANDA: 0",
+      "at": 0.35
+     },
+     {
+      "text": "EEL: 0",
+      "at": 0.7
+     }
+    ],
+    "notes": [
+     {
+      "text": "2022 ki research ke mutaabik",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "hi": "हम चाँद पर पहुँच गए। पर ईल का राज़, अभी भी, टॉप सीक्रेट है!",
+   "cap": "Hum chaand par pahunch gaye. | Par eel ka raaz, | abhi bhi, top secret hai!",
+   "pops": [
+    3.6
+   ],
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "push",
+     "d": 7.4,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       0,
+       0
+      ],
+      "do": "no"
+     }
+    ],
+    "big": [
+     {
+      "text": "TOP SECRET!",
+      "at": 0.6,
+      "size": 160
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "हम चाँद पर पहुँच गए। पर ईल का राज़,"
+    ],
+    [
+     "scientist",
+     "अभी भी, टॉप सीक्रेट है!"
+    ]
+   ]
+  }
+ ],
+ "first": true
+}

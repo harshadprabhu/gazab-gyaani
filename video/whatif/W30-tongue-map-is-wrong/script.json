@@ -1,0 +1,473 @@
+{
+ "kind": "whatif",
+ "style": "true",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 2
+ },
+ "title": "School Ne Jhooth Sikhaya! Jeebh Ka Naksha Galat Hai 👅😱",
+ "approved": false,
+ "sources": [
+  {
+   "name": "Tongue map",
+   "url": "https://en.wikipedia.org/wiki/Tongue_map"
+  },
+  {
+   "name": "McGill Office for Science and Society: the tongue map",
+   "url": "https://www.mcgill.ca/oss/node/11820"
+  }
+ ],
+ "post": {
+  "title": "School Ne Jhooth Sikhaya! Jeebh Ka Naksha Galat Hai 👅😱 #shorts",
+  "description": "Aage meetha, peeche kadwa? Ye naksha ek galatfehmi se bana. Ghar par khud test karo.",
+  "hashtags": [
+   "#Facts",
+   "#Tongue",
+   "#Myth",
+   "#School",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "School Ne Jhooth Sikhaya! Jeebh Ka Naksha Galat Hai 👅😱 #shorts",
+  "description": "Aage meetha, peeche kadwa? Ye naksha ek galatfehmi se bana. Ghar par khud test karo.",
+  "hashtags": [
+   "#Facts",
+   "#Tongue",
+   "#Myth",
+   "#School",
+   "#Comedy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "स्कूल में जीभ का ये नक़्शा देखा था? ये ग़लत है!",
+   "cap": "School mein jeebh ka | ye naksha dekha tha? | Ye galat hai!",
+   "pops": [
+    2.4
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 8,
+     "on": [
+      0,
+      2.1,
+      0
+     ],
+     "hold": true
+    },
+    "look": "class",
+    "props": [
+     {
+      "is": "tongue",
+      "at": [
+       0,
+       0.75,
+       0
+      ],
+      "map": true
+     }
+    ],
+    "big": [
+     {
+      "text": "GALAT HAI!",
+      "at": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "map",
+   "hi": "आगे मीठा, पीछे कड़वा, किनारे पर खट्टा! रट लो! जी सर!",
+   "cap": "Aage meetha, peeche kadwa, | kinaare par khatta! | Rat lo! | Ji sir!",
+   "pops": [
+    2
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 7.6,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "look": "class",
+    "cast": [
+     {
+      "as": "fufaji",
+      "at": [
+       -0.9,
+       -0.4
+      ],
+      "do": "point",
+      "face": 20
+     },
+     {
+      "as": "boy",
+      "at": [
+       1,
+       0.3
+      ],
+      "do": "yes",
+      "face": -30
+     }
+    ]
+   },
+   "say": [
+    [
+     "fufaji",
+     "आगे मीठा, पीछे कड़वा, किनारे पर खट्टा! रट लो!"
+    ],
+    [
+     "boy",
+     "जी सर!"
+    ]
+   ]
+  },
+  {
+   "id": "orig",
+   "hi": "कहानी शुरू हुई उन्नीस सौ एक में। जर्मनी के हेनिग ने, जीभ पर स्वाद नापे।",
+   "cap": "Kahani shuru hui 1901 mein. | Germany ke Hanig ne, | jeebh par swaad naape.",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 7.6,
+     "on": [
+      0,
+      1.8,
+      0
+     ],
+     "hold": true
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       -1.3,
+       0.2
+      ],
+      "do": "look",
+      "face": 30
+     }
+    ],
+    "props": [
+     {
+      "is": "tongue",
+      "at": [
+       1,
+       0,
+       -0.6
+      ],
+      "size": 0.8
+     }
+    ],
+    "big": [
+     {
+      "text": "1901",
+      "at": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "tiny",
+   "hi": "उन्हें मिला बस, ज़रा सा फ़र्क़। कोई हिस्सा, थोड़ा सा ज़्यादा तेज़। बस इतना!",
+   "cap": "Unhe mila bas, zara sa fark. | Koi hissa, thoda sa zyada tez. | Bas itna!",
+   "pops": [
+    1
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       0,
+       0
+      ],
+      "do": "show"
+     }
+    ],
+    "big": [
+     {
+      "text": "ZARA SA",
+      "at": 0.25
+     },
+     {
+      "text": "FARK",
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "book",
+   "hi": "फिर किताबों ने उसी ज़रा से फ़र्क़ को, पूरा नक़्शा बना दिया! और हमने पचास साल पढ़ाया!",
+   "cap": "Phir kitaabon ne | usi zara se fark ko, | poora naksha bana diya! | Aur humne 50 saal padhaya!",
+   "pops": [
+    2.4
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 7.6,
+     "on": [
+      0,
+      1.8,
+      0
+     ],
+     "hold": true
+    },
+    "look": "class",
+    "cast": [
+     {
+      "as": "fufaji",
+      "at": [
+       -1.3,
+       0.3
+      ],
+      "do": "shock",
+      "face": 25
+     }
+    ],
+    "props": [
+     {
+      "is": "tongue",
+      "at": [
+       1,
+       0,
+       -0.6
+      ],
+      "size": 0.8,
+      "map": true
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "फिर किताबों ने उसी ज़रा से फ़र्क़ को, पूरा नक़्शा बना दिया!"
+    ],
+    [
+     "fufaji",
+     "और हमने पचास साल पढ़ाया!"
+    ]
+   ]
+  },
+  {
+   "id": "true",
+   "hi": "सच ये है। जीभ का हर स्वाद वाला हिस्सा, सारे स्वाद पहचानता है!",
+   "cap": "Sach ye hai. | Jeebh ka har swaad waala hissa, | saare swaad pehchaanta hai!",
+   "pops": [
+    1.4
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "orbit",
+     "d": 8,
+     "on": [
+      0,
+      2.1,
+      0
+     ],
+     "hold": true
+    },
+    "look": "lab",
+    "props": [
+     {
+      "is": "tongue",
+      "at": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "big": [
+     {
+      "text": "SAB JAGAH",
+      "at": 0.3
+     },
+     {
+      "text": "SAB SWAAD!",
+      "at": 0.55
+     }
+    ],
+    "confetti": true
+   }
+  },
+  {
+   "id": "five",
+   "hi": "और पाँचवाँ स्वाद तो नक़्शे में था ही नहीं! उमामी। जैसे मशरूम, या टमाटर की गाढ़ी चटनी।",
+   "cap": "Aur 5th swaad toh | nakshe mein tha hi nahi! | Umami. | Jaise mushroom, | ya tamaatar ki gaadhi chutney.",
+   "pops": [
+    2.8
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.4,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "cast": [
+     {
+      "as": "chef",
+      "at": [
+       0,
+       0
+      ],
+      "do": "show"
+     }
+    ],
+    "big": [
+     {
+      "text": "UMAMI",
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "try",
+   "hi": "घर पर टेस्ट करो। चीनी को, जीभ के किनारे पर रखो। अरे! ये तो यहाँ भी मीठी है!",
+   "cap": "Ghar par test karo. | Cheeni ko, | jeebh ke kinaare par rakho. | Arre! Ye toh yahan bhi meethi hai!",
+   "pops": [
+    0.6,
+    4
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6.8,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0,
+       0
+      ],
+      "do": "eat"
+     }
+    ],
+    "big": [
+     {
+      "text": "TEST KARO!",
+      "at": 0.1
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "घर पर टेस्ट करो। चीनी को, जीभ के किनारे पर रखो।"
+    ],
+    [
+     "kid",
+     "अरे! ये तो यहाँ भी मीठी है!"
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "hi": "मेरी करेले की सब्ज़ी, पूरी जीभ को कड़वी लगती है!",
+   "cap": "Meri karele ki sabzi, | poori jeebh ko kadwi lagti hai!",
+   "pops": [
+    1.8
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 7,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -0.8,
+       0
+      ],
+      "do": "arms",
+      "face": 25
+     },
+     {
+      "as": "boy",
+      "at": [
+       0.8,
+       0
+      ],
+      "do": "cry",
+      "face": -25
+     }
+    ],
+    "big": [
+     {
+      "text": "KARELA = 100%",
+      "at": 0.5,
+      "size": 150
+     }
+    ]
+   },
+   "say": [
+    [
+     "mummy",
+     "मेरी करेले की सब्ज़ी,"
+    ],
+    [
+     "boy",
+     "पूरी जीभ को कड़वी लगती है!"
+    ]
+   ]
+  }
+ ],
+ "first": true
+}

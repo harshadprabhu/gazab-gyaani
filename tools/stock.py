@@ -7,13 +7,13 @@
 Needs the gh command and GH_TOKEN.
 """
 import glob, hashlib, json, os, subprocess, sys, tempfile
-STYLE = 2  # add 1 after changing the voices or the animation code, so that every waiting video is made again
+STYLE = 3  # add 1 after changing the voices or the animation code, so that every waiting video is made again
 TAG = "video-stock"; REPO = os.environ.get("GITHUB_REPOSITORY", "harshadprabhu/gazab-gyaani")
 
 
-def asset(folder):
+def asset(folder, style=None):
     """File name in stock: it changes when what is seen or heard changes, so an old version is never posted."""
-    s = json.load(open(folder + "/script.json")); h = hashlib.sha256(json.dumps([STYLE, s["lines"], s.get("voice"), s.get("music")], sort_keys=True, ensure_ascii=False).encode())
+    s = json.load(open(folder + "/script.json")); h = hashlib.sha256(json.dumps([style or STYLE, s["lines"], s.get("voice"), s.get("music")], sort_keys=True, ensure_ascii=False).encode())
     if os.path.exists(folder + "/scene.js"): h.update(open(folder + "/scene.js", "rb").read())
     return f"{os.path.basename(folder.rstrip('/'))}.{h.hexdigest()[:8]}.mp4"
 
@@ -46,7 +46,8 @@ def drop(i): run("gh", "api", "-X", "DELETE", f"repos/{REPO}/releases/assets/{i}
 
 
 def missing(have, root="video/whatif"):
-    return [os.path.basename(d) for d in sorted(os.path.dirname(p) for p in glob.glob(root + "/*/script.json")) if asset(d) not in have]
+    d = sorted((not json.load(open(p)).get("first"), os.path.dirname(p)) for p in glob.glob(root + "/*/script.json"))  # those to be posted first are made first
+    return [os.path.basename(x) for _, x in d if asset(x) not in have]
 
 
 def main(cmd, *a):
@@ -68,13 +69,13 @@ def main(cmd, *a):
             if k != n and k.rsplit(".", 2)[0] == base: drop(v)
         print("In stock:", n)
     elif cmd == "get":
-        d, out = a; i = assets().get(asset(d))
+        d, out = a; have = assets(); n = next((x for x in (asset(d), asset(d, STYLE - 1)) if x in have), None); i = have.get(n)  # until the new look is made, the last one is posted rather than nothing
         if not i: sys.exit(1)
         os.makedirs(out, exist_ok=True)
         with open(out + "/video.mp4", "wb") as f: subprocess.run(["gh", "api", "-H", "Accept: application/octet-stream", f"repos/{REPO}/releases/assets/{i}"], check=True, stdout=f)
         run("bash", "video/engine3d/handles.sh", out + "/video.mp4")  # our names on every video, also those made before this was added
         open(out + "/script.resolved.json", "w").write(open(d + "/script.json").read()); open(out + "/post.txt", "w").write(run(sys.executable, "video/engine/post_text.py", d + "/script.json"))
-        run("ffmpeg", "-y", "-loglevel", "error", "-ss", "1", "-i", out + "/video.mp4", "-frames:v", "1", "-q:v", "2", out + "/cover.jpg"); print("From stock:", asset(d))
+        run("ffmpeg", "-y", "-loglevel", "error", "-ss", "1", "-i", out + "/video.mp4", "-frames:v", "1", "-q:v", "2", out + "/cover.jpg"); print("From stock:", n)
     elif cmd == "clean":
         for k, v in assets().items():
             if glob.glob(f"video/done*/{glob.escape(k.rsplit('.', 2)[0])}/"): drop(v); print("Used:", k)
