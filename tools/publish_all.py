@@ -58,7 +58,8 @@ def credits(s, with_urls):
 
 def tags(s, keep_shorts, social=False):
     p = (s.get("post_hi") or s["post"]) if social else s["post"]
-    return " ".join(t for t in p.get("hashtags", []) if t.lower() != "#hindifacts" and (keep_shorts or t.lower() != "#shorts"))
+    t = [x for x in p.get("hashtags", []) if x.lower() not in ("#hindifacts", "#gazabgyaani", "#gazabgyani") and (keep_shorts or x.lower() != "#shorts")]
+    return " ".join(list(dict.fromkeys(t))[:4] + ["#GazabGyani"])  # at most 5: Instagram is reported to allow no more
 
 
 def captions(s):
