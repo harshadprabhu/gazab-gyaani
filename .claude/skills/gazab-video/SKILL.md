@@ -72,6 +72,8 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 | "Night" rooms bright, deep sea like the moon, fur like a hedgehog | `"dark": true`; look at the stills beside a real photo |
 | A changed engine did not remake a video in stock | Stock looks only at the script: raise `"take"` in its `voice` |
 | A post on YouTube but not on Instagram and Facebook | Check all three after each time; 0 to 5 views is a delivery problem, not a bad video |
+| Videos called failures after one day and removed | Judge a Short only after 7 days: some start hours late. A removed video can no longer be examined ("Shown in feed", "Viewed vs. swiped away"). Say this to the owner before removing anything |
+| Looking for one hidden fault behind near-zero Shorts | W02 and W06 were made, tagged and uploaded in the same way; one was hardly shown, the other was shown normally. Check blocks and settings once (`numbers.yml`, `limits`), then work on the opening and on watch time |
 | Known facts retold: hundreds of the same videos exist | Invent the situation; the fact is only the reason |
 
 ## Changing the names or the ending
