@@ -1,4 +1,17 @@
 {
- "youtube": ["#shorts", "#viral", "#trending", "#funny", "#comedy"],
- "social": ["#reels", "#viral", "#trending", "#funny", "#comedy"]
+ "measured": "29 December 2026: titles of 35 Shorts, 7 days old or newer with over a million views (tools/hot_tags.py)",
+ "youtube": [
+  "#shorts",
+  "#viral",
+  "#comedy",
+  "#funny",
+  "#trending"
+ ],
+ "social": [
+  "#reels",
+  "#viral",
+  "#comedy",
+  "#funny",
+  "#trending"
+ ]
 }

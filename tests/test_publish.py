@@ -44,6 +44,10 @@ class Publish(unittest.TestCase):
             self.assertTrue(c[k].endswith(" ".join(publish_all.VIRAL[w]))); self.assertNotIn("#Cow", c[k]); self.assertNotIn("#GazabGyani", c[k])
             self.assertLessEqual(len(publish_all.VIRAL[w]), 5)
 
+    def test_viral_hashtags_in_the_title(self):
+        t = publish_all.yt_title({"kind": "whatif", "post": {"title": "Mummy 🦇 #shorts"}}); self.assertEqual(t, "Mummy 🦇 " + " ".join(publish_all.VIRAL["youtube"]))
+        t = publish_all.yt_title({"kind": "whatif", "post": {"title": "x" * 80 + " #shorts"}}); self.assertLessEqual(len(t), 100); self.assertTrue(t.endswith("#shorts #viral"))
+
     def test_off_does_nothing(self):
         with mock.patch.dict(os.environ, {"AUTO_PUBLISH": ""}): self.run_auto()
         self.yt.assert_not_called()

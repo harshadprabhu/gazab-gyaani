@@ -34,7 +34,8 @@ When the owner gives a new rule or complains, add it here in the same piece of w
    (`youtube.yml`, `youtube_update_video`), so nothing is lost; erasing for good needs the owner's word. Never on our own because of low views: some start hours late.
    The topic may come back only as a new story with a new title and new pictures (`W35`, `W36`), never as the same file. Known facts retold do not come back.
 13. No language is named in the profile, titles or hashtags. "AI" is not advertised, but where a platform's rules ask for a label it is given.
-   Hashtags: only the viral ones in `tools/viral_tags.json`, the same on every post, nothing else (owner, 29 December 2026). They are added at posting; hashtags in a script are ignored.
+   Hashtags: only the viral ones in `tools/viral_tags.json`, the same on every post, nothing else (owner, 29 December 2026). They are added at posting, on YouTube also in the title as far as they fit;
+   hashtags in a script are ignored. `tools/hot_tags.py` measures which ones the newest booming Shorts carry; look again once a month.
 14. Always keep checked videos in stock, so that we never run out.
 15. Nothing about the owner, no keys and no view counts in this repository, its logs or commit messages: it is public. Profile, settings and logins are changed only by the owner.
 16. Anything that costs money is asked first, with the price.
@@ -73,6 +74,7 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 | A changed engine did not remake a video in stock | Stock looks only at the script: raise `"take"` in its `voice` |
 | A post on YouTube but not on Instagram and Facebook | Check all three after each time; 0 to 5 views is a delivery problem, not a bad video |
 | Videos called failures after one day and removed | Judge a Short only after 7 days: some start hours late. A removed video can no longer be examined ("Shown in feed", "Viewed vs. swiped away"). Say this to the owner before removing anything |
+| Views shoot up, then stop near one level | YouTube shows a Short to a small test group and widens only if enough of them watch instead of swiping. So work on second 1 and on watching to the end; the hour of the day and hashtags do not repair it. Never post the same file again after removing it: it can count as spam |
 | Looking for one hidden fault behind near-zero Shorts | W02 and W06 were made, tagged and uploaded in the same way; one was hardly shown, the other was shown normally. Check blocks and settings once (`numbers.yml`, `limits`), then work on the opening and on watch time |
 | Known facts retold: hundreds of the same videos exist | Invent the situation; the fact is only the reason |
 

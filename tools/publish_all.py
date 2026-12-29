@@ -59,6 +59,15 @@ def credits(s, with_urls):
 VIRAL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "viral_tags.json")))
 
 
+def yt_title(s):
+    """The title, then as many of the viral hashtags as fit in YouTube's 100 letters: the Shorts that boom carry them in the title."""
+    t = " ".join(w for w in s["post"]["title"].split() if not w.startswith("#"))
+    if s.get("kind") != "whatif": return s["post"]["title"][:100]
+    for h in VIRAL["youtube"]:
+        if len((t + " " + h).encode("utf-16-le")) // 2 <= 100: t += " " + h
+    return t
+
+
 def tags(s, keep_shorts, social=False):
     # the owner's rule (29 December 2026): only the viral ones, the same on every post; a script's own hashtags are not used
     return " ".join(VIRAL["social" if social else "youtube"])  # 5 each: Instagram is reported to allow no more
@@ -76,7 +85,7 @@ def captions(s):
           f"\n\n{tags(s, False, True)}")
     yt = (f"{ytd}\n\n{credits(s, True)}\n\nFollow on Instagram: https://www.{IG_LINK}\nFollow on Facebook: https://www.{FB_LINK}"
           f"\n\n{tags(s, True)}")
-    return {"youtube_title": s["post"]["title"][:100], "youtube_description": yt[:4900],
+    return {"youtube_title": yt_title(s), "youtube_description": yt[:4900],
             "instagram": ig[:2200], "facebook": fb}
 
 
