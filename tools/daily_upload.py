@@ -28,6 +28,9 @@ def token():
         return json.load(r)["access_token"]
 
 
+VIRAL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "viral_tags.json")))["youtube"]
+
+
 def main():
     out, q = sys.argv[1], sys.argv[2]
     rs = os.path.join(out, "script.resolved.json")
@@ -39,9 +42,9 @@ def main():
         makers = sorted({c.get("by") for c in s["clips"] if c.get("by")})
         srcs = " and ".join(sorted({c.get("source", "pexels").capitalize() for c in s["clips"]}))
         desc += "\n\nVideo clips: " + srcs + (" (" + ", ".join(makers) + ")" if makers else "")
-    desc += "\n\n" + " ".join(p.get("hashtags", []))
+    desc += "\n\n" + " ".join(VIRAL)
     meta = {"snippet": {"title": p["title"][:100], "description": desc[:4900],
-                        "tags": [t.lstrip("#") for t in p.get("hashtags", [])], "categoryId": "27",
+                        "tags": [t.lstrip("#") for t in VIRAL], "categoryId": "27",
                         "defaultLanguage": s.get("lang", "hi"), "defaultAudioLanguage": s.get("lang", "hi")},
             "status": {"privacyStatus": PRIVACY, "embeddable": True, "publicStatsViewable": True, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": not cartoon(q)}}
     assert meta["status"]["privacyStatus"] == "private" and "publishAt" not in meta["status"]

@@ -37,6 +37,13 @@ class Publish(unittest.TestCase):
 
     def record(self): return json.load(open("video/done/001-a/published.json"))
 
+    def test_only_viral_hashtags(self):
+        s = {"title": "T #shorts", "description": "d", "hashtags": ["#Cow", "#GazabGyani"]}
+        c = publish_all.captions({"post": s, "post_hi": s, "sources": []})
+        for k, w in (("youtube_description", "youtube"), ("instagram", "social"), ("facebook", "social")):
+            self.assertTrue(c[k].endswith(" ".join(publish_all.VIRAL[w]))); self.assertNotIn("#Cow", c[k]); self.assertNotIn("#GazabGyani", c[k])
+            self.assertLessEqual(len(publish_all.VIRAL[w]), 5)
+
     def test_off_does_nothing(self):
         with mock.patch.dict(os.environ, {"AUTO_PUBLISH": ""}): self.run_auto()
         self.yt.assert_not_called()

@@ -56,10 +56,12 @@ def credits(s, with_urls):
     return "\n\n".join(lines)
 
 
+VIRAL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "viral_tags.json")))
+
+
 def tags(s, keep_shorts, social=False):
-    p = (s.get("post_hi") or s["post"]) if social else s["post"]
-    t = [x for x in p.get("hashtags", []) if x.lower() not in ("#hindifacts", "#gazabgyaani", "#gazabgyani") and (keep_shorts or x.lower() != "#shorts")]
-    return " ".join(list(dict.fromkeys(t))[:4] + ["#GazabGyani"])  # at most 5: Instagram is reported to allow no more
+    # the owner's rule (29 December 2026): only the viral ones, the same on every post; a script's own hashtags are not used
+    return " ".join(VIRAL["social" if social else "youtube"])  # 5 each: Instagram is reported to allow no more
 
 
 def captions(s):
@@ -93,7 +95,7 @@ def yt_public(video_id, s, cap):
     # an update resets any status setting left out: without "embeddable" YouTube blocks link previews and embeds
     body = {"id": video_id,
             "snippet": {"title": cap["youtube_title"], "description": cap["youtube_description"],
-                        "tags": [t.lstrip("#") for t in p.get("hashtags", [])], "categoryId": "27",
+                        "tags": [t.lstrip("#") for t in VIRAL["youtube"]], "categoryId": "27",
                         "defaultLanguage": lang, "defaultAudioLanguage": lang},
             "status": {"privacyStatus": "public", "embeddable": True, "publicStatsViewable": True, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": s.get("kind") != "whatif"}}
     rq = urllib.request.Request("https://www.googleapis.com/youtube/v3/videos?part=snippet,status",

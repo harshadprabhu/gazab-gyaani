@@ -34,6 +34,7 @@ When the owner gives a new rule or complains, add it here in the same piece of w
    (`youtube.yml`, `youtube_update_video`), so nothing is lost; erasing for good needs the owner's word. Never on our own because of low views: some start hours late.
    The topic may come back only as a new story with a new title and new pictures (`W35`, `W36`), never as the same file. Known facts retold do not come back.
 13. No language is named in the profile, titles or hashtags. "AI" is not advertised, but where a platform's rules ask for a label it is given.
+   Hashtags: only the viral ones in `tools/viral_tags.json`, the same on every post, nothing else (owner, 29 December 2026). They are added at posting; hashtags in a script are ignored.
 14. Always keep checked videos in stock, so that we never run out.
 15. Nothing about the owner, no keys and no view counts in this repository, its logs or commit messages: it is public. Profile, settings and logins are changed only by the owner.
 16. Anything that costs money is asked first, with the price.
@@ -58,7 +59,7 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 - [ ] Faces visible, nothing cut off at the edges, no character through another or through a thing
 - [ ] Every fact has a source; our own guesses say so
 - [ ] Different kind, place, joke and ending than the last video
-- [ ] Title: the strange thing in the first 40 letters, true. Caption: a joke or question first, one question to answer, "send this to ...". 3 to 5 hashtags
+- [ ] Title: the strange thing in the first 40 letters, true. Caption: a joke or question first, one question to answer, "send this to ..."
 
 ## Mistakes already made (do not repeat)
 | What went wrong | What to do |
