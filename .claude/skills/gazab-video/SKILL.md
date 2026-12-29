@@ -24,6 +24,7 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 
 **Sound**
 9. Natural, expressive, funny voices, a fitting one for each character (a boy sounds like a boy). Smooth, with no gaps or cut-off words.
+   The owner compared our voices (`video/engine/voice_fun.py`) with Maya 2 Native on 29 December 2026 and chose ours. Do not change the voice engine without letting them hear both first.
 10. Every line shown on screen is spoken, by the character who says it. No speech bubbles, no missing words.
 
 **Posting**
