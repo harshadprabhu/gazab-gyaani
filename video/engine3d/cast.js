@@ -86,6 +86,9 @@ const KIND = {
   drive: ['driving', 1], sit: ['sitting-idle02', 1], sitTalk: ['sitting-talking', 1.1], nod: ['sitting-nodding', 1], floor: ['ground-sit-idle', 1], walk: ['walk', 1.05], strut: ['walk-formal', 1], carry: ['walk-carry', 1], run: ['jog-fwd', 1.1], sprint: ['sprint', 1], push: ['push', 1], fall: ['death01', 1, 1], faint: ['death01', .9, 1], hit: ['hit-knockback', 1, 1], throw: ['overhand-throw', 1], pick: ['pick-up-kneeling', 1], work: ['fixing-kneeling', 1], water: ['farm-watering', 1], dig: ['mining', 1], chop: ['tree-chopping', 1], float: ['lift-air-idle', .8], swim: ['swim-fwd', 1], fly: ['swim-idle', .8], flip: ['back-flip', 1], zombie: ['zombie-walk-fwd', 1], crawl: ['crawl-fwd', 1], jumpUp: ['jump', 1], point: ['idle', 1], sulk: ['sitting-idle', .8], cycle: ['driving', 1], step: ['dance', 1]
 };
 export const STEP = { walk: 1.25, strut: 1.2, carry: 1.1, run: 3.1, sprint: 6 }; // metres a second at normal speed
+// Clear glass: seen only at its edge and where the light shines on it, so the face behind stays bright. It writes depth, or the lens blur would smear it.
+const glass = () => new T.ShaderMaterial({ transparent: true, depthWrite: true, toneMapped: false, vertexShader: 'varying vec3 n, v; void main() { vec4 p = modelViewMatrix * vec4(position, 1.); n = normalize(normalMatrix * normal); v = normalize(-p.xyz); gl_Position = projectionMatrix * p; }',
+  fragmentShader: 'varying vec3 n, v; void main() { vec3 m = normalize(n); float e = pow(1. - abs(dot(m, normalize(v))), 3.2), g = smoothstep(.965, .985, dot(m, normalize(vec3(-.5, .62, .6)))) * .55 + smoothstep(.992, .996, dot(m, normalize(vec3(-.22, .72, .66)))) * .5; gl_FragColor = vec4(vec3(.74, .89, 1.), clamp(e * .75 + g, 0., .85)); }' });
 const GEST = ['idle-talking', 'counter-give', 'idle-talking', 'counter-show']; // hands while speaking: another way for each sentence
 const REST = { work: null, water: null, eat: 'idle', drink: 'idle' }; // what they do between two goes; null = straight on
 const OLD = { bhangra: 1, clap: 1, nagin: 1, dhol: 1, lamp: 1, ride: 1, jump: 1 };
@@ -132,7 +135,7 @@ export function named(as, a = {}) {
   const [n, o = {}] = WHO[as] || WHO.boy, p = body(n, { ...o, ...(a.angry ? { angry: true } : {}), seed: a.seed ?? ((as.length * 37 + as.charCodeAt(0) * 13) % 97) / 97, left: a.left }); return finish(p, { ...o, helmet: a.space });
 }
 function finish(p, o) {
-  if (o.hat && !o.helmet) HAT[o.hat](p.J.head, o.turban || 0xff9d1c); if (o.helmet) { const h = new T.Mesh(new T.SphereGeometry(.62, 32, 22), new T.MeshPhysicalMaterial({ color: 0xe6f6ff, transparent: true, opacity: .09, roughness: .06, metalness: 0, envMapIntensity: .5, depthWrite: false })); h.position.y = .06; p.J.head.add(h, cyl(.25, .28, .07, mat(0xe6ebf2, { roughness: .4 }), 0, -.46, -.1, 30)); }
+  if (o.hat && !o.helmet) HAT[o.hat](p.J.head, o.turban || 0xff9d1c); if (o.helmet) { const h = new T.Mesh(new T.SphereGeometry(.62, 48, 32), glass()), r = new T.Mesh(new T.TorusGeometry(.37, .05, 12, 40), mat(0xe6ebf2, { roughness: .35 })); h.position.y = .06; h.renderOrder = 5; h.userData.live = true; r.rotation.x = Math.PI / 2; r.position.set(0, -.44, -.03); p.J.head.add(h, r); }
   return p;
 }
 const MEN = ['man', 'businessman', 'man-in-t-shirt', 'teacher', 'teen-character', 'mechanic'], WOMEN = ['woman', 'woman-in-sweater', 'teen-girl'];
