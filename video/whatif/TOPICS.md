@@ -176,3 +176,7 @@ Links were found by web search on 29 December 2026; I read search summaries, not
 Reserve: octopuses throwing shells at each other (https://pubmed.ncbi.nlm.nih.gov/36350820, aim is uncertain); Australia's 'Emu War' of 1932, where the birds
 won (https://www.nationalgeographic.com/history/article/australian-emu-war-history, but birds were shot, so I left it out). Left out for deaths: Roopkund lake.
 
+
+## Judged 29 December 2026, second round (own ideas)
+Written: W32, W33, W34. FIX first: sabziwala under the sea (a chase, no speed numbers), polar bear at the door for samosas (he overheats, moves into the fridge). DROP: dhobi on Jupiter, underwater baraat, dog as wedding gatekeeper.
+Already made by others: machhar blood test, ants as movers, owl watchman, squirrel bank, parrot in court, penguin in the desert, chai on Venus, chappal to the moon, firefly house, giraffe's cough, phone charged by lightning.

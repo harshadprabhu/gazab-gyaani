@@ -51,7 +51,7 @@ function subscribe(t) { // small Subscribe button in the last seconds
 }
 const SHIFT = D.sub === 1 ? [[0, 0]] : D.sub === 2 ? [[-.25, -.25], [.25, .25]] : [[-.33, -.1], [.05, .33], [.28, -.23]]; // tiny shifts between the moments of one frame smooth the edges
 const built = {}; let mod;
-function get(k) { const id = S.lines[k].id; if (!built[id]) { for (const x in built) { built[x].scene.traverse(o => { o.geometry?.dispose(); }); delete built[x]; } built[id] = (mod.scenes ? x => mod.scenes[id](x) : x => mod.makeScene(S.lines[k], x))({ dur: ST[k + 1] - ST[k], cam, voice: VB[k][0] - ST[k], said: (D.said || []).filter(x => x.line === k).map(x => ({ ...x, a: x.a + .3 - ST[k], b: x.b + .3 - ST[k] })) }); } if (!built[id].plain) { built[id].plain = true; finish(built[id].scene); } built[id].scene.environment ||= sky; built[id].scene.environmentIntensity = .5; return built[id]; }
+function get(k) { const id = S.lines[k].id; if (!built[id]) { for (const x in built) { built[x].scene.traverse(o => { o.geometry?.dispose(); }); delete built[x]; } built[id] = (mod.scenes ? x => mod.scenes[id](x) : x => mod.makeScene(S.lines[k], x))({ dur: ST[k + 1] - ST[k], cam, voice: VB[k][0] - ST[k], said: (D.said || []).filter(x => x.line === k).map(x => ({ ...x, a: x.a + .3 - ST[k], b: x.b + .3 - ST[k] })) }); } if (!built[id].plain) { built[id].plain = true; finish(built[id].scene); } built[id].scene.environment ||= sky; built[id].scene.environmentIntensity = built[id].scene.dark ? .13 : .5; return built[id]; }
 window.renderAt = (t, quality = .93) => {
   let k = 0; while (k < S.lines.length - 1 && t >= ST[k + 1]) k++; const sc = get(k), tl = t - ST[k], dur = ST[k + 1] - ST[k];
   // motion blur: the frame is the average of D.sub moments inside half a frame's time

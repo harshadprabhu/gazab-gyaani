@@ -1,0 +1,676 @@
+{
+ "kind": "whatif",
+ "style": "whatif",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 4
+ },
+ "title": "Dadi Ne Mars Par Achaar Banaya, Aam Ubla Bhi Aur Jama Bhi! 🥭🪐",
+ "approved": false,
+ "unique": {
+  "searches": [
+   "dadi mars par achaar sukhaye",
+   "मंगल ग्रह पर अचार",
+   "mango pickle on Mars what if"
+  ],
+  "closest": "'I planted a mango seed on Mars' and 'pizza on Mars': other food, other story; nobody has the pickle or Dadi.",
+  "checked": "2026-12-29"
+ },
+ "sources": [
+  {
+   "name": "NASA Mars fact sheet: air pressure and temperature",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+  },
+  {
+   "name": "Water on Mars: it would boil or freeze",
+   "url": "https://en.wikipedia.org/wiki/Water_on_Mars"
+  },
+  {
+   "name": "Martian soil: perchlorates, found by the Phoenix lander in 2008",
+   "url": "https://en.wikipedia.org/wiki/Martian_soil"
+  },
+  {
+   "name": "Freeze-drying",
+   "url": "https://en.wikipedia.org/wiki/Freeze-drying"
+  }
+ ],
+ "post": {
+  "title": "Dadi Ne Mars Par Achaar Banaya, Aam Ubla Bhi Aur Jama Bhi! 🥭🪐 #shorts",
+  "description": "Dhoop poori, padosi zero. Dadi ko laga Mars achaar ke liye best chhat hai. Phir wahan ki mitti ne sab bigaad diya! 😂",
+  "hashtags": [
+   "#Achaar",
+   "#Mars",
+   "#Dadi",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Dadi Ne Mars Par Achaar Banaya, Aam Ubla Bhi Aur Jama Bhi! 🥭🪐 #shorts",
+  "description": "Dhoop poori, padosi zero. Dadi ko laga Mars achaar ke liye best chhat hai. Phir wahan ki mitti ne sab bigaad diya! 😂",
+  "hashtags": [
+   "#Achaar",
+   "#Mars",
+   "#Dadi",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "दादी ने मार्स पर आम सुखाए। और आम उबल भी रहा है, और जम भी रहा है!",
+   "cap": "Dadi ne Mars par aam sukhaye. | Aur aam ubal bhi raha hai, | aur jam bhi raha hai!",
+   "pops": [
+    0.2
+   ],
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "push",
+     "d": 7.5,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "mars": true,
+    "cast": [
+     {
+      "as": "dadi",
+      "at": [
+       -0.2,
+       -0.9
+      ],
+      "do": "shock"
+     }
+    ],
+    "props": [
+     {
+      "is": "aam",
+      "at": [
+       0,
+       0.05,
+       0.8
+      ],
+      "boil": true,
+      "frost": true,
+      "size": 0.95
+     }
+    ],
+    "big": [
+     {
+      "text": "UBAL + JAM?!",
+      "at": 0.5,
+      "size": 150
+     }
+    ]
+   }
+  },
+  {
+   "id": "why",
+   "hi": "दादी मार्स गई क्यों? यहाँ धूप पूरी, और पड़ोसी ज़ीरो! कोई अचार नहीं चुराएगा!",
+   "cap": "Dadi Mars gayi kyun? | Yahan dhoop poori, | aur padosi zero! | Koi achaar nahi churaayega!",
+   "pops": [
+    2
+   ],
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "front",
+     "d": 7.5,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "mars": true,
+    "cast": [
+     {
+      "as": "dadi",
+      "at": [
+       -0.4,
+       0.2
+      ],
+      "do": "strut",
+      "hold": "jar"
+     }
+    ],
+    "props": [
+     {
+      "is": "jar",
+      "at": [
+       1,
+       0.02,
+       0.5
+      ],
+      "size": 0.8
+     },
+     {
+      "is": "jar",
+      "at": [
+       1.7,
+       0.02,
+       0
+      ],
+      "size": 0.8
+     }
+    ],
+    "big": [
+     {
+      "text": "PADOSI: ZERO",
+      "at": 0.5,
+      "size": 145
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "दादी मार्स गई क्यों?"
+    ],
+    [
+     "aunty",
+     "यहाँ धूप पूरी, और पड़ोसी ज़ीरो! कोई अचार नहीं चुराएगा!"
+    ]
+   ]
+  },
+  {
+   "id": "air",
+   "hi": "पर मार्स की हवा इतनी पतली है, कि वहाँ पानी, ज़्यादा देर पानी रह ही नहीं पाता।",
+   "cap": "Par Mars ki hawa itni patli hai, | ki wahan paani, | zyada der paani | reh hi nahi paata.",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "orbit",
+     "d": 6.5,
+     "on": [
+      0,
+      0.8,
+      0
+     ]
+    },
+    "mars": true,
+    "props": [
+     {
+      "is": "aam",
+      "at": [
+       0,
+       0.05,
+       0.5
+      ],
+      "boil": true,
+      "size": 1.1
+     }
+    ],
+    "cast": [
+     {
+      "as": "dadi",
+      "at": [
+       -0.2,
+       -1.2
+      ],
+      "do": "look"
+     }
+    ]
+   }
+  },
+  {
+   "id": "both",
+   "hi": "कुछ भाप बनकर उड़ा। बाक़ी, वहीं बर्फ़! बिना गैस के उबल रहा है?",
+   "cap": "Kuch bhaap bankar uda. | Baaki, wahin baraf! | Bina gas ke ubal raha hai?",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "push",
+     "d": 7.2,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "mars": true,
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       -1,
+       -0.4
+      ],
+      "do": "point",
+      "face": 25
+     },
+     {
+      "as": "dadi",
+      "at": [
+       1,
+       -0.5
+      ],
+      "do": "nod",
+      "face": -20
+     }
+    ],
+    "props": [
+     {
+      "is": "aam",
+      "at": [
+       0,
+       0.05,
+       0.9
+      ],
+      "boil": true,
+      "frost": true,
+      "size": 0.8
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "कुछ भाप बनकर उड़ा। बाक़ी, वहीं बर्फ़!"
+    ],
+    [
+     "dada",
+     "बिना गैस के उबल रहा है?"
+    ]
+   ]
+  },
+  {
+   "id": "win",
+   "hi": "फिर धीरे धीरे, बर्फ़ भी उड़ गई। आम, बिना गरमी के सूख गया! देखा? मार्स भी हार गया!",
+   "cap": "Phir dheere dheere, | baraf bhi ud gayi. | Aam, bina garmi ke sookh gaya! | Dekha? | Mars bhi haar gaya!",
+   "pops": [
+    0.4,
+    2.6
+   ],
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "front",
+     "d": 7.5,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "mars": true,
+    "cast": [
+     {
+      "as": "dadi",
+      "at": [
+       0,
+       -0.5
+      ],
+      "do": "cheer"
+     }
+    ],
+    "props": [
+     {
+      "is": "aam",
+      "at": [
+       0,
+       0.05,
+       1
+      ],
+      "size": 0.8
+     }
+    ],
+    "big": [
+     {
+      "text": "DADI JEET GAYI",
+      "at": 0.65,
+      "size": 140
+     }
+    ],
+    "confetti": true
+   },
+   "say": [
+    [
+     "narrator",
+     "फिर धीरे धीरे, बर्फ़ भी उड़ गई। आम, बिना गरमी के सूख गया!"
+    ],
+    [
+     "aunty",
+     "देखा? मार्स भी हार गया!"
+    ]
+   ]
+  },
+  {
+   "id": "astro",
+   "hi": "इसे कहते हैं फ़्रीज़ ड्राइंग। एस्ट्रोनॉट का खाना भी, ऐसे ही सुखाया जाता है!",
+   "cap": "Ise kehte hain freeze drying. | Astronaut ka khaana bhi, | aise hi sukhaya jaata hai!",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "space",
+    "cam": {
+     "shot": "orbit",
+     "d": 8,
+     "on": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    "road": false,
+    "props": [
+     {
+      "is": "iss",
+      "at": [
+       0,
+       2.4,
+       -2.5
+      ],
+      "size": 0.8
+     },
+     {
+      "is": "jar",
+      "at": [
+       -0.6,
+       0.9,
+       1.2
+      ],
+      "size": 0.7,
+      "move": "bob"
+     },
+     {
+      "is": "tiffin",
+      "at": [
+       0.8,
+       1.1,
+       1
+      ],
+      "size": 0.6,
+      "move": "bob"
+     }
+    ]
+   }
+  },
+  {
+   "id": "dust",
+   "hi": "दादी मर्तबान भरने ही वाली थीं, कि धूल आ गई। दादी, रुको! हाथ मत लगाना!",
+   "cap": "Dadi martbaan bharne hi waali thin, | ki dhool aa gayi. | Dadi, ruko! | Haath mat lagana!",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "push",
+     "d": 7.5,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "mars": true,
+    "cast": [
+     {
+      "as": "dadi",
+      "at": [
+       -0.9,
+       0.2
+      ],
+      "do": "shock",
+      "face": 30
+     },
+     {
+      "as": "scientist",
+      "at": [
+       1,
+       -0.2
+      ],
+      "do": "run",
+      "face": -30,
+      "to": [
+       0.7,
+       0,
+       0.1
+      ],
+      "done": 0.6
+     }
+    ],
+    "props": [
+     {
+      "is": "jar",
+      "at": [
+       -1.7,
+       0.02,
+       0.6
+      ],
+      "size": 0.8
+     }
+    ],
+    "shake": true,
+    "big": [
+     {
+      "text": "RUKO!",
+      "at": 0.55
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "दादी मर्तबान भरने ही वाली थीं, कि धूल आ गई।"
+    ],
+    [
+     "scientist",
+     "दादी, रुको! हाथ मत लगाना!"
+    ]
+   ]
+  },
+  {
+   "id": "salt",
+   "hi": "इस मिट्टी में, ज़हरीला नमक है! नमक? वो तो अचार में मैं भी डालती हूँ! ये वाला नहीं, दादी!",
+   "cap": "Is mitti mein, zehreela namak hai! | Namak? | Wo toh achaar mein | main bhi daalti hoon! | Ye waala nahi, Dadi!",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "front",
+     "d": 7.2,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "mars": true,
+    "cast": [
+     {
+      "as": "dadi",
+      "at": [
+       -0.8,
+       0.2
+      ],
+      "do": "show",
+      "face": 30
+     },
+     {
+      "as": "scientist",
+      "at": [
+       0.8,
+       0.2
+      ],
+      "do": "no",
+      "face": -30
+     }
+    ]
+   },
+   "say": [
+    [
+     "scientist",
+     "इस मिट्टी में, ज़हरीला नमक है!"
+    ],
+    [
+     "aunty",
+     "नमक? वो तो अचार में मैं भी डालती हूँ!"
+    ],
+    [
+     "scientist",
+     "ये वाला नहीं, दादी!"
+    ]
+   ]
+  },
+  {
+   "id": "fact",
+   "hi": "ये सच है। नासा के एक यान ने, वहाँ की मिट्टी जाँची, तो यही नमक मिला। इंसान के लिए, नुक़सानदायक!",
+   "cap": "Ye sach hai. | NASA ke ek yaan ne, | wahan ki mitti jaanchi, | toh yahi namak mila. | Insaan ke liye, | nuksaandaayak!",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "pull",
+     "d": 8,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "mars": true,
+    "props": [
+     {
+      "is": "sat",
+      "at": [
+       0,
+       1.4,
+       0
+      ],
+      "size": 0.9
+     },
+     {
+      "is": "jar",
+      "at": [
+       1.5,
+       0.02,
+       0.9
+      ],
+      "size": 0.7
+     }
+    ],
+    "notes": [
+     "Perchlorate: Phoenix lander, 2008"
+    ]
+   }
+  },
+  {
+   "id": "back",
+   "hi": "धूप अच्छी, पड़ोसी भी नहीं। पर मिट्टी ही ख़राब! चलो, अपनी छत पर वापस!",
+   "cap": "Dhoop achhi, padosi bhi nahi. | Par mitti hi kharaab! | Chalo, apni chhat par waapas!",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "push",
+     "d": 7.5,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "mars": true,
+    "cast": [
+     {
+      "as": "dadi",
+      "at": [
+       -0.4,
+       0.3
+      ],
+      "do": "tired",
+      "hold": "jar"
+     }
+    ],
+    "props": [
+     {
+      "is": "rocket",
+      "at": [
+       1.6,
+       0,
+       -2
+      ],
+      "size": 0.8
+     }
+    ]
+   },
+   "say": [
+    [
+     "aunty",
+     "धूप अच्छी, पड़ोसी भी नहीं। पर मिट्टी ही ख़राब! चलो, अपनी छत पर वापस!"
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "hi": "वैसे सच बताओ। आपके घर में, अचार चुराता कौन है?",
+   "cap": "Waise sach batao. | Aapke ghar mein, | achaar churaata kaun hai?",
+   "pops": [
+    0.3
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.2,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       -0.8,
+       0.5
+      ],
+      "do": "eat",
+      "face": 25,
+      "hold": "jar"
+     },
+     {
+      "as": "dadi",
+      "at": [
+       1,
+       -0.3
+      ],
+      "do": "arms",
+      "face": -35,
+      "angry": true
+     }
+    ],
+    "big": [
+     {
+      "text": "ACHAAR CHOR!",
+      "at": 0.4,
+      "size": 150
+     }
+    ]
+   }
+  }
+ ]
+}
