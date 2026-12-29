@@ -46,7 +46,13 @@ function pose(k, sc, t) { // one 3D picture: scene, then camera extras (hand-hel
   cam.rotateX(Math.sin(t * .9) * .002 + Math.sin(t * .37 + 2) * .003); cam.rotateY(Math.sin(t * .53) * .003); cam.rotateZ(Math.sin(t * .47 + 1) * .003); if (sh) { cam.position.x += Math.sin(t * 71) * sh; cam.position.y += Math.sin(t * 57 + 1) * sh; }
   cam.updateProjectionMatrix(); draw(sc.scene, cam, sc.focus?.[0] ?? cam.position.distanceTo(new T.Vector3(0, 1.4, 0)), sc.focus?.[1] ?? 3);
 }
-function subscribe(t) { // small Subscribe button in the last seconds
+const BUTTONS = [['SUBSCRIBE', '#ff0033', '#d4002a', 'yt'], ['FOLLOW', '#f58529', '#c13584', 'ig'], ['FOLLOW', '#1f8bff', '#0a5fd8', 'fb']];
+function askFollow(t, k) { // the short ending: three big buttons that pop in one after the other and get "pressed"
+  const tl = t - ST[k]; BUTTONS.forEach(([s, a, b, who], i) => { const p = (tl - .12 - i * .22) / .3; if (p <= 0) return; const press = 1 - .09 * Math.max(0, Math.sin((tl - 1.1 - i * .35) * 5)) * (tl > 1.1 + i * .35 ? 1 : 0), z = lerp(.3, 1, back(p)) * press; c.save(); c.globalAlpha = clamp(p * 3); c.translate(W / 2, 285 + i * 132); c.scale(z, z); const g = c.createLinearGradient(-270, 0, 270, 0); g.addColorStop(0, a); g.addColorStop(1, b); c.shadowColor = 'rgba(0,0,0,.45)'; c.shadowBlur = 22; c.shadowOffsetY = 9; c.fillStyle = g; c.beginPath(); c.roundRect(-270, -56, 540, 112, 56); c.fill(); c.shadowColor = 'transparent'; c.lineWidth = 6; c.strokeStyle = '#fff'; c.stroke();
+    c.save(); c.translate(-196, 0); c.fillStyle = '#fff'; c.strokeStyle = '#fff'; if (who === 'yt') { c.beginPath(); c.roundRect(-40, -28, 80, 56, 16); c.fill(); c.fillStyle = a; c.beginPath(); c.moveTo(-11, -15); c.lineTo(17, 0); c.lineTo(-11, 15); c.fill(); } else if (who === 'ig') { c.lineWidth = 7; c.beginPath(); c.roundRect(-30, -30, 60, 60, 17); c.stroke(); c.beginPath(); c.arc(0, 0, 13, 0, 7); c.stroke(); c.beginPath(); c.arc(17, -17, 4.5, 0, 7); c.fill(); } else { c.beginPath(); c.arc(0, 0, 33, 0, 7); c.fill(); c.fillStyle = b; c.font = '62px PoppinsX'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('f', 1, 6); } c.restore();
+    c.fillStyle = '#fff'; c.font = '62px PoppinsX'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(s, 42, 5); c.restore(); });
+}
+function subscribe(t) { if (S.style === 'outro') return; // small Subscribe button in the last seconds
   const a = clamp((t - (D.total - 3.1)) * 4) * clamp((D.total - t) * 8); if (a <= 0) return; c.save(); c.globalAlpha = a; c.translate(540, 1740); const k = 1 + .05 * Math.sin(t * 9); c.scale(k, k); c.fillStyle = '#e8112d'; c.beginPath(); c.roundRect(-190, -48, 380, 96, 48); c.fill(); c.fillStyle = '#fff'; c.font = '46px PoppinsX'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('SUBSCRIBE', 0, 4); c.restore();
 }
 const SHIFT = D.sub === 1 ? [[0, 0]] : D.sub === 2 ? [[-.25, -.25], [.25, .25]] : [[-.33, -.1], [.05, .33], [.28, -.23]]; // tiny shifts between the moments of one frame smooth the edges
@@ -56,7 +62,7 @@ window.renderAt = (t, quality = .93) => {
   let k = 0; while (k < S.lines.length - 1 && t >= ST[k + 1]) k++; const sc = get(k), tl = t - ST[k], dur = ST[k + 1] - ST[k];
   // motion blur: the frame is the average of D.sub moments inside half a frame's time
   for (let i = 0; i < D.sub; i++) { R.shadowMap.autoUpdate = false; R.shadowMap.needsUpdate = i === 0; const j = SHIFT[i % SHIFT.length]; cam.setViewOffset(W, H, j[0], j[1], W, H); pose(k, sc, Math.min(t + i / D.sub * .5 / FPS, ST[k + 1] - .001)); c.globalAlpha = 1 / (i + 1); c.drawImage(gl, 0, 0, W, H); }
-  c.globalAlpha = 1; bloom(); overlay(k, t, sc); subscribe(t);
+  c.globalAlpha = 1; bloom(); overlay(k, t, sc); if (S.style === 'outro') askFollow(t, k); subscribe(t);
   return out.toDataURL('image/jpeg', quality);
 };
 window.renderFrame = i => window.renderAt(i / FPS);

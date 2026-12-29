@@ -1,0 +1,183 @@
+{
+ "kind": "whatif",
+ "style": "outro",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 2
+ },
+ "title": "ending",
+ "post": {
+  "title": "ending",
+  "description": "ending",
+  "hashtags": []
+ },
+ "post_hi": {
+  "title": "ending",
+  "description": "ending",
+  "hashtags": []
+ },
+ "lines": [
+  {
+   "id": "fufaji",
+   "hi": "फ़ॉलो और सब्सक्राइब नहीं किया? मैं नाराज़ हूँ!",
+   "cap": "Follow aur subscribe nahi kiya? | Main naraaz hoon!",
+   "pops": [
+    0.2
+   ],
+   "after": 0.75,
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.6,
+     "on": [
+      0,
+      1.85,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "fufaji",
+      "at": [
+       0,
+       0.3
+      ],
+      "do": "arms",
+      "angry": true
+     }
+    ],
+    "gaze": -0.02,
+    "look": "home"
+   },
+   "say": [
+    [
+     "fufaji",
+     "फ़ॉलो और सब्सक्राइब नहीं किया? मैं नाराज़ हूँ!"
+    ]
+   ]
+  },
+  {
+   "id": "mummy",
+   "hi": "फ़ॉलो और सब्सक्राइब कर लो! वरना बिस्कुट नहीं मिलेगा!",
+   "cap": "Follow aur subscribe kar lo! | Warna biscuit nahi milega!",
+   "pops": [
+    0.2
+   ],
+   "after": 0.75,
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.6,
+     "on": [
+      0,
+      1.85,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       0,
+       0.3
+      ],
+      "do": "point",
+      "hold": "biscuit"
+     }
+    ],
+    "gaze": -0.02,
+    "look": "kitchen"
+   },
+   "say": [
+    [
+     "mummy",
+     "फ़ॉलो और सब्सक्राइब कर लो! वरना बिस्कुट नहीं मिलेगा!"
+    ]
+   ]
+  },
+  {
+   "id": "kid",
+   "hi": "और कहानियाँ चाहिए? जल्दी से फ़ॉलो और सब्सक्राइब करो!",
+   "cap": "Aur kahaniyan chahiye? | Jaldi se follow aur subscribe karo!",
+   "pops": [
+    0.2
+   ],
+   "after": 0.75,
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.6,
+     "on": [
+      0,
+      1.85,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0,
+       0.3
+      ],
+      "do": "cheer"
+     }
+    ],
+    "gaze": -0.02,
+    "look": "bedroom"
+   },
+   "say": [
+    [
+     "kid",
+     "और कहानियाँ चाहिए? जल्दी से फ़ॉलो और सब्सक्राइब करो!"
+    ]
+   ]
+  },
+  {
+   "id": "dadi",
+   "hi": "बेटा, फ़ॉलो और सब्सक्राइब करके ही जाना!",
+   "cap": "Beta, follow aur subscribe | karke hi jaana!",
+   "pops": [
+    0.2
+   ],
+   "after": 0.75,
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.6,
+     "on": [
+      0,
+      1.85,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "dadi",
+      "at": [
+       0,
+       0.3
+      ],
+      "do": "show"
+     }
+    ],
+    "gaze": -0.02,
+    "look": "home"
+   },
+   "say": [
+    [
+     "aunty",
+     "बेटा, फ़ॉलो और सब्सक्राइब करके ही जाना!"
+    ]
+   ]
+  }
+ ]
+}

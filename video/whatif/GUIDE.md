@@ -15,6 +15,7 @@ A changed script is made again. To have one video made again without changing it
 3. Show it, don't count it: at most two numbers in a video.
 4. Somebody wants something and does it with their hands (`hold`). Faces close, something always moving. Nobody just stands and explains.
 5. End on a line for one certain person: "ye us dost ko bhejo jo ...". Never the same ending twice in a row.
+Do not write "follow" or "subscribe" in a script: a 3 to 4 second ending where one of our characters asks for it is put behind every video at upload (`video/engine3d/handles.sh`, `video/outro`).
 Length stays 45 to 65 seconds: the owner wants the watch time.
 
 ## Our own idea, always

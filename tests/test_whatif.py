@@ -82,6 +82,7 @@ class Names(unittest.TestCase):
         flow = open(".github/workflows/daily-video.yml").read(); stock = open("tools/stock.py").read()
         self.assertIn("handles.sh out/video.mp4", flow); self.assertIn("video/engine3d/handles.sh", stock[stock.index('cmd == "get"'):stock.index('cmd == "clean"')])
         self.assertTrue(os.path.getsize("video/engine/handles.png") > 5000)
+        for i in range(4): self.assertTrue(os.path.getsize(f"video/outro/{i}.mp4") > 100000)  # the "follow aur subscribe" endings
 
 
 class Scripts(unittest.TestCase):
