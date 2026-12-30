@@ -1,0 +1,102 @@
+name: Fast video
+
+# Makes one video quickly on 18 machines. It starts when video/fast.json changes on a work branch:
+# {"step": "voice", "name": "W37-..."} speaks the lines, {"step": "draw", ...} draws the pieces (tools/fast.py writes the file).
+# The pieces are kept as files of the run for one day; delete them after they are fetched. It posts nothing.
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["video/fast.json"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fast-video
+  cancel-in-progress: true
+
+jobs:
+  what:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      step: ${{ steps.s.outputs.step }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: s
+        run: python3 -I -c "import json;s=json.load(open('video/fast.json'))['step'];assert s in ('voice','draw');print('step='+s)" >> "$GITHUB_OUTPUT"
+  voice:
+    needs: what
+    if: needs.what.outputs.step == 'voice'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache/restore@v4
+        with:
+          path: ~/.cache/gg
+          key: voices-fun-v3
+          fail-on-cache-miss: true
+      - name: Speak these lines
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null) &
+          SKIP_NODE=1 bash video/engine3d/install.sh; wait
+          N=$(python3 -I -c "import json,re;n=json.load(open('video/fast.json'))['name'];assert re.fullmatch(r'[A-Za-z0-9-]+',n);print(n)")
+          G="$HOME/.cache/gg"; mkdir -p out; python3 video/engine/voice_fun.py "$G/supertonic3" "$G/chatterbox-v3" "$G/whisper-small" "video/whatif/$N/script.json" out/v.wav "$PART" 18 2>&1 | grep -a "^line\|Error\|error" || true
+          ls out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-${{ matrix.part }}
+          path: out/
+          retention-days: 1
+          if-no-files-found: ignore
+  draw:
+    needs: what
+    if: needs.what.outputs.step == 'draw'
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install tools
+        run: |
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null) &
+          D="$HOME/node3d"; mkdir -p "$D"; cd "$D"; npm init -y >/dev/null; npm i --silent three@0.188.0 world-atlas@2 playwright
+          wait; npx playwright install --with-deps chromium >/dev/null
+      - name: Draw this piece
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          python3 -I - <<'P' > plan.env
+          import json, os, re
+          d = json.load(open("video/fast.json")); n = 18; p = int(os.environ["PART"]); F = int(d["seconds"] * 30)
+          assert re.fullmatch(r"[A-Za-z0-9-]+", d["name"]) and re.fullmatch(r"[a-z0-9]+", d["take"])
+          a, z = F * p // n, F * (p + 1) // n; m = (a + z) // 2
+          json.dump(d["bounds"], open("/tmp/v.bounds.json", "w")); json.dump(d["said"], open("/tmp/v.said.json", "w"))
+          print(f"NAME={d['name']}\nTAKE={d['take']}\nT={float(d['seconds'])}\nA={a}\nM={m}\nZ={z}")
+          P
+          source plan.env; export SUB=2; R="node video/engine3d/render.cjs video/whatif/$NAME /tmp/v.bounds.json $T $HOME/node3d/node_modules video/fonts"
+          $R /tmp/a.mp4 $A $M & x=$!; $R /tmp/b.mp4 $M $Z & y=$!; wait $x; wait $y
+          O="$TAKE-$(printf %02d "$PART").mp4"; printf "file '/tmp/a.mp4'\nfile '/tmp/b.mp4'\n" > /tmp/l; ffmpeg -y -loglevel error -f concat -safe 0 -i /tmp/l -c copy "$O"
+          G=$(ffprobe -v error -count_frames -select_streams v -show_entries stream=nb_read_frames -of csv=p=0 "$O" | tr -cd 0-9); [ "$G" = "$((Z - A))" ] || { echo "STOP: drew $G of $((Z - A)) frames"; exit 4; }
+          mkdir out; mv "$O" out/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: piece-${{ matrix.part }}
+          path: out/
+          retention-days: 1

@@ -18,6 +18,13 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 **Picture**
 5. Real 3D, polished: soft light, full backgrounds, close faces. Nothing that looks drawn, flat, stiff or thrown together.
 6. Smooth, natural movement. Nobody walks on the spot, slides, floats or just stands and explains. Hands do something (`hold`).
+6b. **Five movement rules in every video** (owner, 30 December 2026). The engine does 1 to 4 by itself; check them in the moving clip, and never switch them off:
+    1. **Ease out**: nothing stops dead. Camera, things and texts start quickly and settle softly (`out` in `kit.js`).
+    2. **Anticipation**: a small dip or step back before every big movement and every first word (`wind`, `BIG`).
+    3. **Overlap**: the parts of a body never move together: hips, chest, arms, head, hands last (`lag` in `cast.js`).
+    4. **Stagger**: people and things start one after the other, never all at once (`late`; `"pop": true` in a crowd lets them jump in one by one).
+    5. **Match cut**: at least two in every video. A cut goes from one shape to the same shape in the same spot: a face to a face, a thing to the same thing in another place.
+       In the script: the last speaker of a line and the first of the next (`"match": true`), or `"match": "bhai"` when the narrator speaks first. Plan them while writing the story.
 7. **All three names with their logos on the video from the first to the last frame**: YouTube @gazabgyani, Instagram @gazab_gyani, Facebook Gazab Gyani.
 8. **Every video ends with a character asking to follow and subscribe**, with the three buttons.
    Both 7 and 8 are added by `video/engine3d/handles.sh`. Stock files do not have them yet: that is right, they are added at upload.
@@ -51,7 +58,7 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 1. **Idea**: invent it, run `python3 tools/unique.py` in Hinglish, in Hindi letters and in English, then let the `viewer` agent judge. Only GO is written.
 2. **Script**: a batch file in `tools/batches/` with `tools/whatif_write.py`, `approved: false`, with `"unique"` and `sources`. The viewer judges the finished script too.
 3. **Pictures**: `tools/whatif_stills.sh NAME out.jpg` and really look: anything cut off, hidden, empty, wrong size, wrong light?
-4. **Movement**: `tools/clip.sh NAME 0 5 out.mp4` for every new prop, action or place. A still cannot show bad movement.
+4. **Movement**: the five movement rules (6b), one by one, in `tools/clip.sh NAME 0 5 out.mp4` for every new prop, action or place. A still cannot show bad movement.
 5. **Tests**: `python3 -W ignore -m unittest discover -s tests`. Commit, push; GitHub makes the video (about 2 hours).
 6. **Finished video**: `tools/preview.sh NAME OUT_DIR` fetches it, measures it and adds the names and the ending. Then `tools/check_video.py` (every line heard?), and look at the sheet.
 7. **Send the owner `OUT_DIR/final.mp4`**, never the stock copy: without names and ending it looks wrong to them.
