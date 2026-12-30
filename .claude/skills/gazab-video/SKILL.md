@@ -41,6 +41,10 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 15. Nothing about the owner, no keys and no view counts in this repository, its logs or commit messages: it is public. Profile, settings and logins are changed only by the owner.
 16. Anything that costs money is asked first, with the price.
 
+**Characters**
+17. `CHARACTERS.md` (next to this page) comes before any building: first the sheet, then the build, then every check there. The owner is never sent a character with a known fault (30 December 2026).
+18. Our characters are only for us: no model files, character sheets or new building steps in this public repository, its caches or its artifacts.
+
 ## The way of working
 1. **Idea**: invent it, run `python3 tools/unique.py` in Hinglish, in Hindi letters and in English, then let the `viewer` agent judge. Only GO is written.
 2. **Script**: a batch file in `tools/batches/` with `tools/whatif_write.py`, `approved: false`, with `"unique"` and `sources`. The viewer judges the finished script too.
@@ -82,6 +86,7 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 | Owner, 30 December 2026, after W32: "no good storyline, the researchers are boring, not funny at all" | No scientist, lab, study or explanation scene. One person wants one thing, it goes wrong three times, each time worse, and the last line turns it round. If the story is not funny when told in five plain sentences, it is not made. The owner picks the story first |
 | Owner, 30 December 2026: "I hated the characters": not like modern desi parents or kids | A new desi family, designed first as pictures; no model is built and no video made before the owner likes the pictures. Feelings, eyes and lip shapes in every scene; the story like a comic: a bang at the start and at the end |
 | Owner, 30 December 2026: a blouse in loose pieces looks "torn", a stiff saree is not a saree | Clothes are whole garments in matching colours; a saree is real moving cloth (`video/blender/`, free). She must look like an Indian parent: saree, long plait, bindi, mangalsutra, bangles, jhumkas. The owner has no strong computer, so no Unreal; Blender Studio rigs are CC-BY: credit them in the description |
+| Owner, 30 December 2026: a beard down to the chest and up to the ears, all people alike, a man's shirt like a woman's: "are you doing any testing?" | Only small front pictures had been looked at. From the back every head had a hole. Build by `CHARACTERS.md`, look large and from all sides, and send nothing that fails |
 | Looking for one hidden fault behind near-zero Shorts | W02 and W06 were made, tagged and uploaded in the same way; one was hardly shown, the other was shown normally. Check blocks and settings once (`numbers.yml`, `limits`), then work on the opening and on watch time |
 | Known facts retold: hundreds of the same videos exist | Invent the situation; the fact is only the reason |
 
