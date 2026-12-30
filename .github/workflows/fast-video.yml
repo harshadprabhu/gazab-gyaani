@@ -2,7 +2,7 @@ name: Fast video
 
 # Makes one video quickly on 18 machines. It starts when video/fast.json changes on a work branch:
 # {"step": "voice", "name": "W37-..."} speaks the lines, {"step": "draw", ...} draws the pieces (see "The quick way" in SKILL.md).
-# {"step": "join", "name", "seconds", "runs": [{"run": number}, {"run": number, "only": [...]}]} puts the pieces of those drawing runs and the
+# {"step": "join", "name", "seconds", "runs": [{"run": number}, {"run": number, "only": [...]}], "bounds", "said"} puts the pieces of those drawing runs and the
 # sound (video/fast.m4a) together and keeps the video in stock. A later run wins: "only" is for frames that were drawn again.
 # The pieces are kept as files of the run for one day; delete them after they are fetched. It posts nothing.
 on:
@@ -50,7 +50,7 @@ jobs:
         env:
           PART: ${{ matrix.part }}
         run: |
-          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null) &
+          bash tools/get_ffmpeg.sh &
           SKIP_NODE=1 bash video/engine3d/install.sh; wait
           N=$(python3 -I -c "import json,re;n=json.load(open('video/fast.json'))['name'];assert re.fullmatch(r'[A-Za-z0-9-]+',n);print(n)")
           G="$HOME/.cache/gg"; mkdir -p out; python3 video/engine/voice_fun.py "$G/supertonic3" "$G/chatterbox-v3" "$G/whisper-small" "video/whatif/$N/script.json" out/v.wav "$PART" 18 2>&1 | grep -a "^line\|Error\|error" || true
@@ -99,27 +99,33 @@ jobs:
     needs: what
     if: needs.what.outputs.step == 'join'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 120
     permissions:
       contents: write
       actions: read
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install tools
+        run: bash tools/draw_tools.sh
       - name: Fetch the pieces of every run
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          python3 -I - <<'P' > plan.env
+          mkdir -p snd; python3 -I - <<'P' > plan.env
           import json, re
           d = json.load(open("video/fast.json")); assert re.fullmatch(r"[A-Za-z0-9-]+", d["name"])
+          json.dump(d["bounds"], open("snd/bounds.json", "w")); json.dump(d["said"], open("snd/said.json", "w")); open("snd/seconds", "w").write(str(float(d["seconds"])))
           print(f"NAME={d['name']}\nSEC={float(d['seconds'])}\nIDS='" + " ".join(str(int(r["run"])) for r in d["runs"]) + "'")
           print("DIRS='" + " ".join(f"p{int(r['run'])}" + ("=" + ",".join(f"{int(a)}:{int(b)}" for a, b in r["only"]) if r.get("only") else "") for r in d["runs"]) + "'")
           P
-          source plan.env; for i in $IDS; do gh run download "$i" -R "$GITHUB_REPOSITORY" -p "piece-*" -D "p$i"; done
+          source plan.env; for i in $IDS; do mkdir -p "p$i"; gh run download "$i" -R "$GITHUB_REPOSITORY" -p "piece-*" -D "p$i"; done
       - name: Put it together and keep it in stock
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          source plan.env; sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          source plan.env; for d in $DIRS; do o=""; [[ $d = *=* ]] && o="${d#*=}"; bash tools/piece.sh "$NAME" snd missing "${d%%=*}" "$o"; done   # draws what a failed machine left out
           python3 -I tools/join.py "$SEC" video/fast.m4a video.mp4 $DIRS
           python3 -I tools/stock.py put "video/whatif/$NAME" video.mp4

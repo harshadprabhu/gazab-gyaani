@@ -77,7 +77,7 @@ jobs:
         env:
           PART: ${{ matrix.part }}
         run: |
-          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null) &
+          bash tools/get_ffmpeg.sh &
           SKIP_NODE=1 bash video/engine3d/install.sh; wait
           G="$HOME/.cache/gg"; mkdir -p out; python3 video/engine/voice_fun.py "$G/supertonic3" "$G/chatterbox-v3" "$G/whisper-small" "video/whatif/$NAME/script.json" out/v.wav "$PART" 18 2>&1 | grep -a "^line\|Error\|error" || true
       - uses: actions/upload-artifact@v4
@@ -110,7 +110,7 @@ jobs:
         env:
           NAME: ${{ needs.list.outputs.name }}
         run: |
-          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null) &
+          bash tools/get_ffmpeg.sh &
           SKIP_NODE=1 bash video/engine3d/install.sh; wait
           mkdir -p snd out; bash tools/sound.sh "$NAME" snd; mv snd/sound.m4a snd/bounds.json snd/said.json snd/seconds out/
       - uses: actions/upload-artifact@v4
