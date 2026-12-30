@@ -5,7 +5,7 @@ import { loadThings } from './things.js';
 import { MODELS } from './sets.js';
 import { finish, studio } from './studio.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-const W = 1080, H = 1920, D = window.DATA, FPS = 30, S = D.script, VB = D.bounds.map(([a, b]) => [a + .3, b + .3]);
+const W = 1080, H = 1920, D = window.DATA, FPS = D.fps || 30, S = D.script, VB = D.bounds.map(([a, b]) => [a + .3, b + .3]);
 const ST = [0, ...VB.slice(1).map(b => b[0] - .12), D.total];
 const gl = document.createElement('canvas'), out = document.getElementById('c'), c = out.getContext('2d');
 const R = new T.WebGLRenderer({ canvas: gl, antialias: false, preserveDrawingBuffer: true });

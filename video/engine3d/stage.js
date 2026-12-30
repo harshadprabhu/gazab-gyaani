@@ -136,8 +136,8 @@ const DARK = { space: 1, moon: 1 };
 
 // ---------- camera: d = distance, on = what it looks at ----------
 const SHOTS = {
-  front: (p, d) => [[lerp(-.9, .7, p), .35 * d * .55 + .4, d * lerp(1, .88, p)], 1], low: (p, d) => [[lerp(1.2, -.6, p) * d / 8, .55, d * lerp(1, .9, p)], 1.2], side: (p, d) => [[d * .92, .3 * d, d * lerp(.05, .4, p)], 1], pull: (p, d) => { const q = ease(p * 1.15), e = d * lerp(.35, 1, q); return [[lerp(.5, 1.5, q), e * .34 + .6, e], 1]; }, push: (p, d) => { const q = ease(p * 1.1), e = d * lerp(1, .8, q); return [[lerp(-1.4, 0, q), e * .3 + .5, e], 1]; },
-  orbit: (p, d) => { const a = lerp(-.7, .7, p); return [[Math.sin(a) * d, .32 * d, Math.cos(a) * d], 1]; }, top: (p, d) => [[lerp(-.5, .5, p), d * .95, d * .42], 1], close: (p, d) => [[lerp(.5, -.3, p), 1.9, d * lerp(1, .88, p)], 1], up: (p, d) => [[lerp(1, -1, p), .5, d], 1]
+  front: (p, d) => [[lerp(-.5, .4, p), .35 * d * .55 + .4, d * lerp(1, .88, p)], 1], low: (p, d) => [[lerp(.8, -.3, p) * d / 8, .55, d * lerp(1, .9, p)], 1.2], side: (p, d) => [[d * .92, .3 * d, d * lerp(.05, .4, p)], 1], pull: (p, d) => { const q = ease(p * 1.15), e = d * lerp(.35, 1, q); return [[lerp(.5, 1.5, q), e * .34 + .6, e], 1]; }, push: (p, d) => { const q = ease(p * 1.1), e = d * lerp(1, .8, q); return [[lerp(-1.4, 0, q), e * .3 + .5, e], 1]; },
+  orbit: (p, d) => { const a = lerp(-.32, .32, p); return [[Math.sin(a) * d, .32 * d, Math.cos(a) * d], 1]; }, top: (p, d) => [[lerp(-.5, .5, p), d * .95, d * .42], 1], close: (p, d) => [[lerp(.5, -.3, p), 1.9, d * lerp(1, .88, p)], 1], up: (p, d) => [[lerp(1, -1, p), .5, d], 1]
 };
 const TONE = [...(globalThis.DATA?.script?.title || '')].reduce((a, x) => (a * 31 + x.codePointAt(0)) % 9973, 7); // every video gets its own colours
 const SHOP = (globalThis.DATA?.script?.lines || []).some(l => l.scene?.place === 'room' && (l.scene.props || []).some(p => /counter|trolley/.test(p.is))); // a shop stays the same shop in the whole video
