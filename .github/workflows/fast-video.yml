@@ -2,8 +2,8 @@ name: Fast video
 
 # Makes one video quickly on 18 machines. It starts when video/fast.json changes on a work branch:
 # {"step": "voice", "name": "W37-..."} speaks the lines, {"step": "draw", ...} draws the pieces (see "The quick way" in SKILL.md).
-# {"step": "join", "name": ..., "run": number of the drawing run} puts the pieces and the sound (video/fast.m4a) together and keeps the video in stock;
-# with "fix": a second drawing run that made only the frames in "only" again.
+# {"step": "join", "name", "seconds", "runs": [{"run": number}, {"run": number, "only": [...]}]} puts the pieces of those drawing runs and the
+# sound (video/fast.m4a) together and keeps the video in stock. A later run wins: "only" is for frames that were drawn again.
 # The pieces are kept as files of the run for one day; delete them after they are fetched. It posts nothing.
 on:
   push:
@@ -113,30 +113,21 @@ jobs:
       actions: read
     steps:
       - uses: actions/checkout@v4
-      - id: n
-        run: python3 -I -c "import json,re;d=json.load(open('video/fast.json'));assert re.fullmatch(r'[A-Za-z0-9-]+',d['name']);print('name='+d['name']);print('run='+str(int(d['run'])));print('fix='+str(int(d.get('fix') or 0)));print('only='+' '.join('%d:%d'%(int(a),int(b)) for a,b in d.get('only') or []))" >> "$GITHUB_OUTPUT"
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: piece-*
-          path: pieces
-          merge-multiple: true
-          run-id: ${{ steps.n.outputs.run }}
-          github-token: ${{ github.token }}
-      - uses: actions/download-artifact@v4
-        if: steps.n.outputs.fix != '0'
-        with:
-          pattern: piece-*
-          path: fixed
-          merge-multiple: true
-          run-id: ${{ steps.n.outputs.fix }}
-          github-token: ${{ github.token }}
-      - name: Put it together and keep it in stock
+      - name: Fetch the pieces of every run
         env:
-          FIX: ${{ steps.n.outputs.fix }}
-          ONLY: ${{ steps.n.outputs.only }}
-          NAME: ${{ steps.n.outputs.name }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
-          if [ "$FIX" = 0 ]; then bash tools/join.sh pieces video/fast.m4a video.mp4; else bash tools/join.sh pieces video/fast.m4a video.mp4 fixed "$ONLY"; fi
+          python3 -I - <<'P' > plan.env
+          import json, re
+          d = json.load(open("video/fast.json")); assert re.fullmatch(r"[A-Za-z0-9-]+", d["name"])
+          print(f"NAME={d['name']}\nSEC={float(d['seconds'])}\nIDS='" + " ".join(str(int(r["run"])) for r in d["runs"]) + "'")
+          print("DIRS='" + " ".join(f"p{int(r['run'])}" + ("=" + ",".join(f"{int(a)}:{int(b)}" for a, b in r["only"]) if r.get("only") else "") for r in d["runs"]) + "'")
+          P
+          source plan.env; for i in $IDS; do gh run download "$i" -R "$GITHUB_REPOSITORY" -p "piece-*" -D "p$i"; done
+      - name: Put it together and keep it in stock
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          source plan.env; sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          python3 -I tools/join.py "$SEC" video/fast.m4a video.mp4 $DIRS
           python3 -I tools/stock.py put "video/whatif/$NAME" video.mp4

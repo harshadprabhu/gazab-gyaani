@@ -68,8 +68,8 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 `.github/workflows/fast-video.yml` starts when `video/fast.json` is pushed on the work branch. Put `"hold": true` into the script first, or the stock makes the same video a second time.
 1. `{"step": "voice", "name": "W37-..."}`: 18 machines speak the lines. Fetch the files of the run, then `video/engine/tight.py`, then `voice_fun.py ... -1 0`: that gives the sound and the exact times.
 2. `{"step": "draw", "name", "take": "a1", "seconds", "bounds", "said"}`: 18 machines draw it. Meanwhile mix voice, music and effects into `video/fast.m4a` and listen to every line with Whisper.
-3. Put it together with `tools/join.sh`, add names and ending with `handles.sh`, look at it, send it to the owner.
-4. `{"step": "join", "name", "run"}` keeps exactly that video in stock. After the owner's "approved": script to main with `"approved": true`, `"first": true` and without `"hold"`.
+3. Put it together with `tools/join.py` (a mistake in one place: draw only those frames again with `"only"`), add names and ending with `handles.sh`, look at it, send it to the owner.
+4. `{"step": "join", "name", "seconds", "runs"}` keeps exactly that video in stock. After the owner's "approved": script to main with `"approved": true`, `"first": true` and without `"hold"`.
 Delete the pieces of a run once they are fetched.
 
 ## Tools the owner chose (30 December 2026)

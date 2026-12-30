@@ -111,6 +111,14 @@ class Scripts(unittest.TestCase):
                     here = {a.get("voice") or a["as"] for a in c.get("cast", [])} | {"driver" for p in c.get("props", []) if p["is"] == "auto"}; here |= {other.get(a) for a in here}
                     for w, *_ in l.get("say", []): self.assertIn(w, here | {"narrator"}, l["id"] + ": this voice is not in the picture")
 
+    def test_join_takes_the_newest_frame_and_misses_none(self):
+        import join as J
+        base = {p: f"a{p}" for p in range(18)}; again = {p: f"b{p}" for p in range(18)}
+        got = J.plan(180, [(None, base), ([(20, 38), (100, 118)], again)]); seq = [(f, i) for f, a, z in got for i in range(a, z)]
+        self.assertEqual(len(seq), 180); self.assertEqual([k for k, (f, _) in enumerate(seq) if f[0] == "b"], [*range(20, 38), *range(100, 118)]); self.assertEqual(seq[0], ("a0", 0)); self.assertEqual(seq[179], ("a17", 9))
+        del base[5]
+        with self.assertRaises(SystemExit): J.plan(180, [(None, base)])
+
 
 if __name__ == "__main__":
     unittest.main()
