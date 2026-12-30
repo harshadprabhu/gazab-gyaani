@@ -1,1 +1,1 @@
-{"step": "join", "name": "W37-bas-ghar-ke-log", "seconds": 53.98, "runs": [{"run": 52736990327}, {"run": 52740778156, "only": [[142, 283], [1264, 1418]]}, {"run": 52745028201, "only": [[449, 539], [809, 899]]}, {"run": 52747171245, "only": [[1350, 1400]]}], "try": 2}
+{"step": "voice", "name": "W34-dadi-pickle-on-mars"}
