@@ -1,8 +1,8 @@
 name: Make videos for stock
 
 # Makes the videos in video/whatif/ ahead of time, ONE AT A TIME, with 18 machines on that one video (owner, 30 December 2026):
-#   list -> voice (18 machines) -> sound (voices, music, effects) -> draw (18 machines) -> join (into the stock) -> next (starts the next video)
-# A piece that failed is made again in the following step, so one slow machine does not spoil a video. A video that fails is
+#   list -> voice (18 machines) -> sound (voices, music, effects) -> draw (18 machines, 4 parts each) -> join (into the stock) -> next (starts the next video)
+# A part that failed is made again in the following step, so one slow machine does not spoil a video. A video that fails is
 # skipped until the next timed run. The stock is the draft release "video-stock": only people who can edit this repository see it.
 # This never posts anything: the Daily video job takes approved videos from the stock.
 on:
@@ -122,7 +122,7 @@ jobs:
     needs: [list, sound]
     if: ${{ !cancelled() && needs.sound.result == 'success' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 100
     strategy:
       fail-fast: false
       matrix:
@@ -139,14 +139,17 @@ jobs:
         with:
           name: sound
           path: snd
-      - name: Draw this piece
+      - name: Draw this machine's parts
+        timeout-minutes: 80   # what is finished by then is kept, the rest is drawn in the next step
         env:
           NAME: ${{ needs.list.outputs.name }}
           PART: ${{ matrix.part }}
         run: bash tools/piece.sh "$NAME" snd "$PART" out
       - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
         with:
           name: piece-${{ matrix.part }}
+          if-no-files-found: ignore
           path: out/
           retention-days: 1
   join:
@@ -178,7 +181,7 @@ jobs:
           NAME: ${{ needs.list.outputs.name }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir -p pieces; for p in $(seq 0 17); do [ -s "pieces/x-$(printf %02d "$p").mp4" ] || { echo "Piece $p is missing, drawing it here"; bash tools/piece.sh "$NAME" snd "$p" pieces; }; done
+          mkdir -p pieces; bash tools/piece.sh "$NAME" snd missing pieces   # draws only what is not there
           python3 -I tools/join.py "$(cat snd/seconds)" snd/sound.m4a video.mp4 pieces
           python3 -I tools/stock.py put "video/whatif/$NAME" video.mp4
       - name: Remove the pieces, they are not needed any more

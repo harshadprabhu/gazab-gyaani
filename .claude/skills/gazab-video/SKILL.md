@@ -79,7 +79,7 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 ## The quick way: one video in about half an hour (30 December 2026)
 `.github/workflows/fast-video.yml` starts when `video/fast.json` is pushed on the work branch. Put `"hold": true` into the script first, or the stock makes the same video a second time.
 1. `{"step": "voice", "name": "W37-..."}`: 18 machines speak the lines. Fetch the files of the run, then `video/engine/tight.py`, then `voice_fun.py ... -1 0`: that gives the sound and the exact times.
-2. `{"step": "draw", "name", "take": "a1", "seconds", "bounds", "said"}`: 18 machines draw it. Meanwhile mix voice, music and effects into `video/fast.m4a` and listen to every line with Whisper.
+2. `{"step": "draw", "name", "seconds", "bounds", "said"}`: 18 machines draw it, each four short parts from different places (`tools/piece.sh`), so no machine waits for a slow scene. Meanwhile mix voice, music and effects into `video/fast.m4a` and listen to every line with Whisper.
 3. Put it together with `tools/join.py` (a mistake in one place: draw only those frames again with `"only"`), add names and ending with `handles.sh`, look at it, send it to the owner.
 4. `{"step": "join", "name", "seconds", "runs"}` keeps exactly that video in stock. After the owner's "approved": script to main with `"approved": true`, `"first": true` and without `"hold"`.
 Delete the pieces of a run once they are fetched.
@@ -116,6 +116,7 @@ Delete the pieces of a run once they are fetched.
 | Buttons over the heads | The camera goes close to whoever speaks; `"gaze": -0.02` in a scene puts that face lower |
 | A few frames missing after a part of the drawing ran out of memory: lips late | Count the frames; draw at most 4 parts at once |
 | "Night" rooms bright, deep sea like the moon, fur like a hedgehog | `"dark": true`; look at the stills beside a real photo |
+| One video took over two hours: a machine that got a whole forest scene ran out of time (W38) | Every machine draws four short parts from different places; one picture uses one processor, so four are drawn at once. Big scenes need about 3 GB each: never more than four |
 | A changed engine did not remake a video in stock | Stock looks only at the script: raise `"take"` in its `voice` |
 | A post on YouTube but not on Instagram and Facebook | Check all three after each time; 0 to 5 views is a delivery problem, not a bad video |
 | Videos called failures after one day and removed | Judge a Short only after 7 days: some start hours late. A removed video can no longer be examined ("Shown in feed", "Viewed vs. swiped away"). Say this to the owner before removing anything |

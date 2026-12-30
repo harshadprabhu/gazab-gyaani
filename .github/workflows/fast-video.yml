@@ -82,21 +82,15 @@ jobs:
         env:
           PART: ${{ matrix.part }}
         run: |
-          python3 -I - <<'P' > plan.env
-          import json, os, re
-          d = json.load(open("video/fast.json")); n = 18; p = int(os.environ["PART"]); F = int(d["seconds"] * 30)
-          assert re.fullmatch(r"[A-Za-z0-9-]+", d["name"]) and re.fullmatch(r"[a-z0-9]+", d["take"])
-          r = d.get("only") or [[0, F]]; k = n // len(r); s, e = r[min(p // k, len(r) - 1)]; q = p % k  # "only": draw just these frames again, for a mistake in one place
-          a, z = s + (e - s) * q // k, s + (e - s) * (q + 1) // k; m = (a + z) // 2
-          json.dump(d["bounds"], open("/tmp/v.bounds.json", "w")); json.dump(d["said"], open("/tmp/v.said.json", "w"))
-          print(f"NAME={d['name']}\nTAKE={d['take']}\nT={float(d['seconds'])}\nA={a}\nM={m}\nZ={z}")
+          mkdir -p snd; python3 -I - <<'P' > plan.env
+          import json, re
+          d = json.load(open("video/fast.json")); assert re.fullmatch(r"[A-Za-z0-9-]+", d["name"])
+          json.dump(d["bounds"], open("snd/bounds.json", "w")); json.dump(d["said"], open("snd/said.json", "w")); open("snd/seconds", "w").write(str(float(d["seconds"])))
+          print(f"NAME={d['name']}\nONLY=" + ",".join(f"{int(a)}:{int(b)}" for a, b in d.get("only") or []))
           P
-          source plan.env; export SUB=2; R="node video/engine3d/render.cjs video/whatif/$NAME /tmp/v.bounds.json $T $HOME/node3d/node_modules video/fonts"
-          $R /tmp/a.mp4 $A $M & x=$!; $R /tmp/b.mp4 $M $Z & y=$!; wait $x; wait $y
-          O="$TAKE-$(printf %02d "$PART").mp4"; printf "file '/tmp/a.mp4'\nfile '/tmp/b.mp4'\n" > /tmp/l; ffmpeg -y -loglevel error -f concat -safe 0 -i /tmp/l -c copy "$O"
-          G=$(ffprobe -v error -count_frames -select_streams v -show_entries stream=nb_read_frames -of csv=p=0 "$O" | tr -cd 0-9); [ "$G" = "$((Z - A))" ] || { echo "STOP: drew $G of $((Z - A)) frames"; exit 4; }
-          mkdir out; mv "$O" out/
+          source plan.env; bash tools/piece.sh "$NAME" snd "$PART" out "$ONLY"
       - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
         with:
           name: piece-${{ matrix.part }}
           path: out/

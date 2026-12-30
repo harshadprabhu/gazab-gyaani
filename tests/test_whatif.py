@@ -121,11 +121,16 @@ class Scripts(unittest.TestCase):
 
     def test_join_takes_the_newest_frame_and_misses_none(self):
         import join as J
-        base = {p: f"a{p}" for p in range(18)}; again = {p: f"b{p}" for p in range(18)}
-        got = J.plan(180, [(None, base), ([(20, 38), (100, 118)], again)]); seq = [(f, i) for f, a, z in got for i in range(a, z)]
-        self.assertEqual(len(seq), 180); self.assertEqual([k for k, (f, _) in enumerate(seq) if f[0] == "b"], [*range(20, 38), *range(100, 118)]); self.assertEqual(seq[0], ("a0", 0)); self.assertEqual(seq[179], ("a17", 9))
+        base = {p: f"a{p}" for p in range(72)}; again = {p: f"b{p}" for p in range(72)}
+        got = J.plan(720, [(None, base), ([(20, 38), (100, 118)], again)]); seq = [(f, i) for f, a, z in got for i in range(a, z)]
+        self.assertEqual(len(seq), 720); self.assertEqual([k for k, (f, _) in enumerate(seq) if f[0] == "b"], [*range(20, 38), *range(100, 118)]); self.assertEqual(seq[0], ("a0", 0)); self.assertEqual(seq[719], ("a71", 9))
         del base[5]
-        with self.assertRaises(SystemExit): J.plan(180, [(None, base)])
+        with self.assertRaises(SystemExit): J.plan(720, [(None, base)])
+
+    def test_the_18_machines_share_all_parts(self):
+        import join as J
+        got = sorted(x for m in range(18) for x in J.share(2181, str(m))); self.assertEqual([p for p, *_ in got], [*range(72)]); self.assertEqual([f for _, a, z in got for f in range(a, z)], [*range(2181)])
+        self.assertEqual([p for p, *_ in J.share(2181, "missing", {p: "" for p in range(72) if p not in (4, 22)})], [4, 22]); self.assertEqual(J.number("p/x-07of72.mp4"), 7)
 
 
 if __name__ == "__main__":

@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """Drawn pieces and the finished sound become one video.
 usage: join.py SECONDS SOUND.m4a OUT.mp4 DIR[=142:283,1264:1418] [DIR=... ...]
-Each DIR holds the pieces of one drawing run (<take>-00.mp4 to -17.mp4), each =part the frames that run drew ("only" in video/fast.json).
+       join.py parts SECONDS MACHINE|missing DIR [142:283,...]      says which parts (number, first frame, last + 1) that machine draws, for tools/piece.sh
+Each DIR holds the parts of one drawing run (x-00of72.mp4 to x-71of72.mp4), each =part the frames that run drew ("only" in video/fast.json).
 A later DIR wins over an earlier one; a frame nobody drew stops the work. Needs ffmpeg."""
 import glob, os, re, subprocess, sys
-N = 18
+N = 72; MACHINES = 18
 
 
 def spans(total, only=None):
-    """Frames (first, last + 1) of each of the 18 pieces: the same sum as in .github/workflows/fast-video.yml."""
+    """Frames (first, last + 1) of each of the 72 parts."""
     r = only or [(0, total)]; k = N // len(r)
     return [(s + (e - s) * (p % k) // k, s + (e - s) * (p % k + 1) // k) for p in range(N) for s, e in [r[min(p // k, len(r) - 1)]]]
 
@@ -29,10 +30,21 @@ def plan(total, runs):
     return [tuple(x) for x in out]
 
 
+def frames(o): return [tuple(map(int, x.split(":"))) for x in o.split(",")] if o else None
+def number(f): return int(re.search(r"-(\d+)of%d\.mp4$" % N, f)[1])
+def found(d): return {number(f): f for f in glob.glob(d + "/**/*of%d.mp4" % N, recursive=True)}
+
+
+def share(total, machine, have=(), only=None):
+    """The parts one machine draws ("missing": any), without those that are there already."""
+    want = [p for p in (range(N) if machine == "missing" else range(int(machine), N, MACHINES)) if p not in have]
+    return [(p, *spans(total, only)[p]) for p in want]
+
+
 def main(sec, sound, out, *dirs):
     total = int(float(sec) * 30); runs = []
     for d in dirs:
-        d, _, o = d.partition("="); runs.append(([tuple(map(int, x.split(":"))) for x in o.split(",")] if o else None, {int(re.search(r"-(\d+)\.mp4$", f)[1]): f for f in glob.glob(d + "/**/*.mp4", recursive=True)}))
+        d, _, o = d.partition("="); runs.append((frames(o), found(d)))
     P = plan(total, runs); cmd = ["ffmpeg", "-nostdin", "-y", "-loglevel", "error"]
     for f, _, _ in P: cmd += ["-i", f]
     g = "".join(f"[{i}:v]settb=1/30,setpts=N,trim=start_frame={a}:end_frame={z},setpts=PTS-STARTPTS[p{i}];" for i, (_, a, z) in enumerate(P)) + "".join(f"[p{i}]" for i in range(len(P))) + f"concat=n={len(P)}:v=1,settb=1/30,setpts=N,tpad=stop=3:stop_mode=clone,fps=30,format=yuv420p[v]"  # older ffmpeg versions lose the last frame without the padding
@@ -42,4 +54,6 @@ def main(sec, sound, out, *dirs):
     print(f"Joined {len(P)} parts, {n} frames")
 
 
-if __name__ == "__main__": main(*sys.argv[1:])
+if __name__ == "__main__":
+    if sys.argv[1] == "parts": [print(*x) for x in share(int(float(sys.argv[2]) * 30), sys.argv[3], found(sys.argv[4]), frames((sys.argv + [""])[5]))]
+    else: main(*sys.argv[1:])
