@@ -205,8 +205,8 @@
   },
   {
    "id": "west",
-   "hi": "भैया सीधे पश्चिम चले। रुके ही नहीं! भैया, नुक्कड़ पीछे छूट गया!",
-   "cap": "Bhaiya seedhe pashchim chale. | Ruke hi nahi! | Bhaiya, | nukkad peeche chhoot gaya!",
+   "hi": "भैया सीधे पश्चिम चले। भैया, नुक्कड़ पीछे छूट गया!",
+   "cap": "Bhaiya seedhe pashchim chale. | Bhaiya, | nukkad peeche chhoot gaya!",
    "pops": [],
    "scene": {
     "place": "road",
@@ -246,7 +246,7 @@
    "say": [
     [
      "narrator",
-     "भैया सीधे पश्चिम चले। रुके ही नहीं!"
+     "भैया सीधे पश्चिम चले।"
     ],
     [
      "kid",
@@ -323,8 +323,8 @@
   },
   {
    "id": "diary",
-   "hi": "बच्चा रोज़ सुबह, कॉपी में एक दिन काटता रहा। कल इतवार! पूरा दिन क्रिकेट!",
-   "cap": "Baccha roz subah, | copy mein ek din kaatta raha. | Kal Itvaar! | Poora din cricket!",
+   "hi": "बच्चा कॉपी में एक दिन काटता रहा। कल इतवार! पूरा दिन क्रिकेट!",
+   "cap": "Baccha copy mein ek din kaatta raha. | Kal Itvaar! | Poora din cricket!",
    "pops": [],
    "scene": {
     "place": "sea",
@@ -397,7 +397,7 @@
    "say": [
     [
      "narrator",
-     "बच्चा रोज़ सुबह, कॉपी में एक दिन काटता रहा।"
+     "बच्चा कॉपी में एक दिन काटता रहा।"
     ],
     [
      "kid",
