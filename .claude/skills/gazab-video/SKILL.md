@@ -42,6 +42,8 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 16. Anything that costs money is asked first, with the price.
 
 **Characters**
+16b. Owner, 30 December 2026: no new characters in Blender. We use the people of `video/engine3d/cast.js` (`WHO`), and each one is clearly different: skin, hair, face, height, width, clothes.
+    Nothing home-made is put on a person (caps, turbans, plaits of balls: "what the hell is that"). Stories are our own and told like Baraat (W01): one ordinary family thing that gets madder step by step.
 17. `CHARACTERS.md` (next to this page) comes before any building: first the sheet, then the build, then every check there. The owner is never sent a character with a known fault (30 December 2026).
 18. Our characters are only for us: no model files, character sheets or new building steps in this public repository, its caches or its artifacts.
 

@@ -69,6 +69,7 @@ Voices: narrator, driver, uncle, mummy, aunty, boy, girl, kid, dada, fufaji, sci
   - There are no speech bubbles. Anything a character says goes in `say` of the line, so it is really spoken; that character must be in `cast`,
     and the camera goes close to whoever is speaking. Every character should speak at least once in a video.
   - as: uncle, aunty, mummy, boy, girl, kid, driver, dabbawala, sabziwala, fufaji, dada, dadi, chef, scientist (a woman), cop, batsman, sardar, drummer, kisaan, bhai
+    `sardar` is not used in new stories until we have a proper pagri. dabbawala and drummer share one body, so do sabziwala, bhai and batsman, also girl and mummy (a daughter), fufaji and sardar: only one of each group speaks in a video, girl and mummy excepted
   - do: stand, walk, bhangra, clap, nagin, jump, point, shock, sulk (sits on a chair or sofa, else folds arms), sleep, ride, dhol, look, talk, phone, arms, no, yes, tired, cry, cheer, angry, give,
     show, eat, drink, drive, sit, sitTalk, nod, floor, strut, carry, run, sprint, push, fall, faint, hit (gets hit and falls), throw, pick, work, water, dig, chop, float, swim,
     fly, flip, zombie, crawl. `then`: `{"at": 0.5, "do": "bhangra"}`

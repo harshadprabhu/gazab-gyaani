@@ -11,7 +11,7 @@ const tex = (w, h, f) => { const c = document.createElement('canvas'); c.width =
 
 // ---------- people ----------
 const VOICE = { dadi: 'aunty', dabbawala: 'driver', sabziwala: 'driver', chef: 'uncle', cop: 'fufaji', batsman: 'boy', sardar: 'uncle', bhai: 'boy', kisaan: 'aunty' }; // people who borrow a voice
-const CROWD = ['uncle', 'aunty', 'boy', 'sardar', 'girl', 'sabziwala', 'mummy', 'driver', 'kid', 'drummer'];
+const CROWD = ['uncle', 'aunty', 'boy', 'dabbawala', 'girl', 'sabziwala', 'mummy', 'driver', 'kid', 'drummer'];
 function actor(a) { // the people themselves are in cast.js
   const p = named(a.as || 'boy', a); if (WHO[a.as]?.[1]?.dhol) dhol(p); if (a.size) p.scale.multiplyScalar(a.size); if (a.batEars) for (const e of [1, -1]) { const E = mesh(new T.ConeGeometry(.17, .55, 24), mat(0x4a3a4a, { roughness: .9 }), e * .27, .5, -.05), I = mesh(new T.ConeGeometry(.105, .4, 22), mat(0xe09aa6, { roughness: .8 }), e * .27, .47, .02); for (const k of [E, I]) { k.rotation.z = -e * .32; k.scale.z = .45; p.J.head.add(k); } } return p;
 }
