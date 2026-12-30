@@ -23,6 +23,7 @@ def next_folder(root="video/whatif"):
     ok = [(d.rstrip("/"), json.load(open(d + "script.json"))) for d in sorted(glob.glob(root + "/*/")) if os.path.exists(d + "script.json")]
     today = datetime.date.today().isoformat()
     ok = [(d, s) for d, s in ok if s.get("approved") is True and s.get("expires", "9") >= today]
+    ok = [(d, s) for d, s in ok if s.get("kind") != "whatif" or s.get("sources")]  # the owner's rule (30 December 2026): no science source, no video
     want = "whatif" if last_styles(os.path.dirname(root)) == ["true", "true"] else "true"  # two stories, then one "what if" with sums
     # news goes first, the one that gets old soonest; then scripts marked "first"; then by name
     ok.sort(key=lambda x: (x[1].get("expires", "9"), not x[1].get("first"), x[0]))

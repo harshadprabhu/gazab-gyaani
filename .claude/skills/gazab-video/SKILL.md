@@ -10,6 +10,12 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 
 ## The owner's rules (only the owner changes these)
 **Idea**
+0. **The channel is funny SCIENCE stories** (owner, 30 December 2026, after "Bas Ghar Ke Log" had no science in it: "funny science stories are theme, not any random thing"). No science fact, no video.
+   - Every video is built on one true, surprising science fact. The fact is what makes the story happen and what solves it, not a line stuck on at the end: take the fact away and the story must fall apart.
+   - A character says the fact out loud in plain words, so a viewer can tell it to a friend. The family, the jokes and the "madder step by step" are how it is told.
+   - Write it in the script: `"science": "the fact in one sentence"`, and in `sources` the name and link of every place it was checked (a study, a museum, a university, NASA, ISRO; not only Wikipedia).
+   - **The sources stand in the description of every video, on all three platforms** (name and link on YouTube, names on Instagram and Facebook; the posting job adds them from `sources`), with one line that tells the fact.
+   - When an idea is sent to the owner for a yes, the first line is the fact and its source, then the story.
 1. Our own, unique idea. Not a known fact retold, not another channel's idea, lines, scenes or jokes. `tools/unique.py` must find nobody who made it.
 2. Funny and surprising, not a maths class: at most two numbers, no sums on screen. True science decides what happens, every fact checked at its source.
 3. Mixed topics: "what if", strange but true, animals, space, body, food, history. Never the same kind twice in a row.
@@ -18,6 +24,13 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 **Picture**
 5. Real 3D, polished: soft light, full backgrounds, close faces. Nothing that looks drawn, flat, stiff or thrown together.
 6. Smooth, natural movement. Nobody walks on the spot, slides, floats or just stands and explains. Hands do something (`hold`).
+6b. **Five movement rules in every video** (owner, 30 December 2026). The engine does 1 to 4 by itself; check them in the moving clip, and never switch them off:
+    1. **Ease out**: nothing stops dead. Camera, things and texts start quickly and settle softly (`out` in `kit.js`).
+    2. **Anticipation**: a small dip or step back before every big movement and every first word (`wind`, `BIG`).
+    3. **Overlap**: the parts of a body never move together: hips, chest, arms, head, hands last (`lag` in `cast.js`).
+    4. **Stagger**: people and things start one after the other, never all at once (`late`; `"pop": true` in a crowd lets them jump in one by one).
+    5. **Match cut**: at least two in every video. A cut goes from one shape to the same shape in the same spot: a face to a face, a thing to the same thing in another place.
+       In the script: the last speaker of a line and the first of the next (`"match": true`), or `"match": "bhai"` when the narrator speaks first. Plan them while writing the story.
 7. **All three names with their logos on the video from the first to the last frame**: YouTube @gazabgyani, Instagram @gazab_gyani, Facebook Gazab Gyani.
 8. **Every video ends with a character asking to follow and subscribe**, with the three buttons.
    Both 7 and 8 are added by `video/engine3d/handles.sh`. Stock files do not have them yet: that is right, they are added at upload.
@@ -41,15 +54,39 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 15. Nothing about the owner, no keys and no view counts in this repository, its logs or commit messages: it is public. Profile, settings and logins are changed only by the owner.
 16. Anything that costs money is asked first, with the price.
 
+**Characters**
+16b. Owner, 30 December 2026: no new characters in Blender. We use the people of `video/engine3d/cast.js` (`WHO`), and each one is clearly different: skin, hair, face, height, width, clothes.
+    Nothing home-made is put on a person (caps, turbans, plaits of balls: "what the hell is that"). Stories are our own and told like Baraat (W01): one ordinary family thing that gets madder step by step, because of a true science fact (rule 0).
+17. `CHARACTERS.md` (next to this page) comes before any building: first the sheet, then the build, then every check there. The owner is never sent a character with a known fault (30 December 2026).
+18. Our characters are only for us: no model files, character sheets or new building steps in this public repository, its caches or its artifacts.
+
 ## The way of working
-1. **Idea**: invent it, run `python3 tools/unique.py` in Hinglish, in Hindi letters and in English, then let the `viewer` agent judge. Only GO is written.
+1. **Idea**: first the science fact and its source (rule 0), then the story it causes: invent it, run `python3 tools/unique.py` in Hinglish, in Hindi letters and in English, then let the `viewer` agent judge. Only GO is written.
 2. **Script**: a batch file in `tools/batches/` with `tools/whatif_write.py`, `approved: false`, with `"unique"` and `sources`. The viewer judges the finished script too.
 3. **Pictures**: `tools/whatif_stills.sh NAME out.jpg` and really look: anything cut off, hidden, empty, wrong size, wrong light?
-4. **Movement**: `tools/clip.sh NAME 0 5 out.mp4` for every new prop, action or place. A still cannot show bad movement.
+4. **Movement**: the five movement rules (6b), one by one, in `tools/clip.sh NAME 0 5 out.mp4` for every new prop, action or place. A still cannot show bad movement.
 5. **Tests**: `python3 -W ignore -m unittest discover -s tests`. Commit, push; GitHub makes the video (about 2 hours).
 6. **Finished video**: `tools/preview.sh NAME OUT_DIR` fetches it, measures it and adds the names and the ending. Then `tools/check_video.py` (every line heard?), and look at the sheet.
 7. **Send the owner `OUT_DIR/final.mp4`**, never the stock copy: without names and ending it looks wrong to them.
 8. **Approve one**, chosen by the `manager` agent. After its time, check that it is public on all three, with names and ending. Then numbers after 2, 24 and 72 hours.
+
+## The quick way: one video in about half an hour (30 December 2026)
+`.github/workflows/fast-video.yml` starts when `video/fast.json` is pushed on the work branch. Put `"hold": true` into the script first, or the stock makes the same video a second time.
+1. `{"step": "voice", "name": "W37-..."}`: 18 machines speak the lines. Fetch the files of the run, then `video/engine/tight.py`, then `voice_fun.py ... -1 0`: that gives the sound and the exact times.
+2. `{"step": "draw", "name", "take": "a1", "seconds", "bounds", "said"}`: 18 machines draw it. Meanwhile mix voice, music and effects into `video/fast.m4a` and listen to every line with Whisper.
+3. Put it together with `tools/join.py` (a mistake in one place: draw only those frames again with `"only"`), add names and ending with `handles.sh`, look at it, send it to the owner.
+4. `{"step": "join", "name", "seconds", "runs"}` keeps exactly that video in stock. After the owner's "approved": script to main with `"approved": true`, `"first": true` and without `"hold"`.
+Delete the pieces of a run once they are fetched.
+
+## Tools the owner chose (30 December 2026)
+| Tool | What it does for us |
+|---|---|
+| FFmpeg | cuts, joins, loudness, names and ending |
+| Whisper | hears every spoken line again before a video is sent |
+| Earshot (MIT) | sound effects: `earshot make "a crowd cheering, 4 seconds" -o x.wav`; one for each thing that happens, none without a reason |
+| Remotion (free for up to 3 people) | animated titles and flat graphics; our 3D people are drawn by our own engine, which follows the same rules |
+| Openverse | free pictures and sounds; only CC0 or public domain, note where they come from |
+| ShotCraft, MotionMaxxing | camera moves and smooth movement: not installed yet; what they stand for is rule 6b |
 
 ## Before a video is approved or sent: every point must be yes
 - [ ] Something strange happens in the first second, and the first words are the hook
@@ -80,6 +117,9 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 | A lesson between second 5 and 20: on YouTube about half of the viewers left there, although nearly all were still there at second 5 (Banana, Venus) | The second joke comes before second 10, and up to second 20 something happens in every line. The explanation comes later and is one line long |
 | Asking the owner for numbers we can read | `numbers.yml` gives views, engaged views (who stayed), watch time and the second where people leave. YouTube is 2 to 3 days late with them: wait and read, do not send the owner to Studio |
 | Owner, 30 December 2026, after W32: "no good storyline, the researchers are boring, not funny at all" | No scientist, lab, study or explanation scene. One person wants one thing, it goes wrong three times, each time worse, and the last line turns it round. If the story is not funny when told in five plain sentences, it is not made. The owner picks the story first |
+| Owner, 30 December 2026: "I hated the characters": not like modern desi parents or kids | A new desi family, designed first as pictures; no model is built and no video made before the owner likes the pictures. Feelings, eyes and lip shapes in every scene; the story like a comic: a bang at the start and at the end |
+| Owner, 30 December 2026: a blouse in loose pieces looks "torn", a stiff saree is not a saree | Clothes are whole garments in matching colours; a saree is real moving cloth (`video/blender/`, free). She must look like an Indian parent: saree, long plait, bindi, mangalsutra, bangles, jhumkas. The owner has no strong computer, so no Unreal; Blender Studio rigs are CC-BY: credit them in the description |
+| Owner, 30 December 2026: a beard down to the chest and up to the ears, all people alike, a man's shirt like a woman's: "are you doing any testing?" | Only small front pictures had been looked at. From the back every head had a hole. Build by `CHARACTERS.md`, look large and from all sides, and send nothing that fails |
 | Looking for one hidden fault behind near-zero Shorts | W02 and W06 were made, tagged and uploaded in the same way; one was hardly shown, the other was shown normally. Check blocks and settings once (`numbers.yml`, `limits`), then work on the opening and on watch time |
 | Known facts retold: hundreds of the same videos exist | Invent the situation; the fact is only the reason |
 
