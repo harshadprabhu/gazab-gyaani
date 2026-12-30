@@ -1,0 +1,794 @@
+{
+ "kind": "whatif",
+ "style": "whatif",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 3
+ },
+ "title": "Andhere Mein Bhi Mummy Ne Biscuit Chor Pakad Liya! 🦇🍪",
+ "approved": true,
+ "first": true,
+ "unique": {
+  "searches": [
+   "mummy chamgadar ki tarah andhere mein sun kar dekhe",
+   "मम्मी को चमगादड़ जैसी शक्ति",
+   "mom gets bat echolocation catches kid stealing biscuits"
+  ],
+  "closest": "Only plain echolocation facts and a few 'what if you had bat hearing' clips; nobody has the mother, the thief or the moth blanket.",
+  "checked": "2026-12-29"
+ },
+ "sources": [
+  {
+   "name": "Neil et al. 2020, Journal of the Royal Society Interface: moth fur absorbs about two thirds of bat sound",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7061704/"
+  },
+  {
+   "name": "2024, Cerebral Cortex: blind and sighted adults learned click-based echolocation in 10 weeks",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11186672/"
+  }
+ ],
+ "post": {
+  "title": "Andhere Mein Bhi Mummy Ne Biscuit Chor Pakad Liya! 🦇🍪 #shorts",
+  "description": "Ghup andhera, aankhein band, phir bhi mummy ko sab pata! 🦇🍪\n\nKuch patangon ke royen chamgadar ki kareeb do tihaai awaaz pee jaate hain.\n\nAapke ghar ka biscuit chor kaun hai? 👇\nYe us chor ko bhejo!",
+  "hashtags": [
+   "#Mummy",
+   "#Bats",
+   "#FunnyScience",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Andhere Mein Bhi Mummy Ne Biscuit Chor Pakad Liya! 🦇🍪 #shorts",
+  "description": "Ghup andhera, aankhein band, phir bhi mummy ko sab pata! 🦇🍪\n\nKuch patangon ke royen chamgadar ki kareeb do tihaai awaaz pee jaate hain.\n\nAapke ghar ka biscuit chor kaun hai? 👇\nYe us chor ko bhejo!",
+  "hashtags": [
+   "#Mummy",
+   "#Bats",
+   "#FunnyScience",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "घुप अँधेरा। मम्मी की आँखें बंद। फिर भी... बिस्कुट नीचे रख!",
+   "cap": "Ghup andhera. | Mummy ki aankhein band. | Phir bhi... | Biscuit neeche rakh!",
+   "pops": [
+    0.2
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "time": "night",
+    "dark": true,
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -1,
+       0.1
+      ],
+      "do": "arms",
+      "batEars": true,
+      "face": 35,
+      "angry": true
+     },
+     {
+      "as": "kid",
+      "at": [
+       0.95,
+       0.7
+      ],
+      "do": "shock",
+      "face": -30,
+      "hold": "biscuit"
+     }
+    ],
+    "big": [
+     {
+      "text": "PAKDA GAYA!",
+      "at": 0.62,
+      "size": 150
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "घुप अँधेरा। मम्मी की आँखें बंद। फिर भी..."
+    ],
+    [
+     "mummy",
+     "बिस्कुट नीचे रख!"
+    ]
+   ]
+  },
+  {
+   "id": "how",
+   "hi": "इन्हें दिखा कैसे? क्योंकि आज सुबह, मम्मी को चमगादड़ वाले कान मिल गए!",
+   "cap": "Inhe dikha kaise? | Kyunki aaj subah, | Mummy ko | chamgadar wale kaan mil gaye!",
+   "pops": [
+    2
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 7,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0.9,
+       0.6
+      ],
+      "do": "shock",
+      "face": -25
+     },
+     {
+      "as": "mummy",
+      "at": [
+       -0.7,
+       0.2
+      ],
+      "do": "strut",
+      "batEars": true,
+      "face": 20
+     }
+    ],
+    "big": [
+     {
+      "text": "CHAMGADAR EARS",
+      "at": 0.5,
+      "size": 130
+     }
+    ]
+   },
+   "say": [
+    [
+     "kid",
+     "इन्हें दिखा कैसे?"
+    ],
+    [
+     "narrator",
+     "क्योंकि आज सुबह, मम्मी को चमगादड़ वाले कान मिल गए!"
+    ]
+   ]
+  },
+  {
+   "id": "hide",
+   "hi": "बच्चा सोफ़े के पीछे छुपा। पर सिर बाहर है, दिख रहे हो!",
+   "cap": "Baccha sofe ke peeche chhupa. | Par sir baahar hai, | dikh rahe ho!",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "look": "home",
+    "time": "night",
+    "dark": true,
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0.7,
+       -1.35
+      ],
+      "do": "look"
+     },
+     {
+      "as": "mummy",
+      "at": [
+       -1.1,
+       0.5
+      ],
+      "do": "arms",
+      "batEars": true,
+      "face": 30
+     }
+    ],
+    "props": [
+     {
+      "is": "sofa",
+      "at": [
+       0.7,
+       0,
+       -0.5
+      ]
+     }
+    ],
+    "big": [
+     {
+      "text": "FAIL!",
+      "at": 0.5
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "बच्चा सोफ़े के पीछे छुपा।"
+    ],
+    [
+     "mummy",
+     "पर सिर बाहर है, दिख रहे हो!"
+    ]
+   ]
+  },
+  {
+   "id": "call",
+   "hi": "चमगादड़ मुँह से आवाज़ निकालता है। इतनी ऊँची, कि हम सुन ही नहीं पाते।",
+   "cap": "Chamgadar munh se | awaaz nikaalta hai. | Itni oonchi, | ki hum sun hi nahi paate.",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "forest",
+    "cam": {
+     "shot": "orbit",
+     "d": 8,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "time": "night",
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -0.95,
+       -0.2
+      ],
+      "do": "look",
+      "face": 25,
+      "batEars": true
+     }
+    ],
+    "props": [
+     {
+      "is": "chamgadar",
+      "at": [
+       0.55,
+       1.9,
+       0.5
+      ],
+      "face": -20,
+      "size": 1.25,
+      "move": "bob"
+     },
+     {
+      "is": "waves",
+      "at": [
+       0.55,
+       2.2,
+       -0.3
+      ],
+      "face": -10,
+      "size": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "map",
+   "hi": "आवाज़ चीज़ों से टकराकर लौटती है। और अँधेरे में, पूरा घर दिख जाता है! सोफ़ा, पंखा, और मेरा चोर बेटा!",
+   "cap": "Awaaz cheezon se | takraakar lautti hai. | Aur andhere mein, | poora ghar dikh jaata hai! | Sofa, pankha, | aur mera chor beta!",
+   "pops": [
+    0.4,
+    3
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "orbit",
+     "d": 8,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "home",
+    "time": "night",
+    "dark": true,
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -1.1,
+       0.5
+      ],
+      "do": "point",
+      "batEars": true,
+      "face": 45
+     },
+     {
+      "as": "kid",
+      "at": [
+       1.6,
+       0.5
+      ],
+      "do": "look",
+      "face": -40
+     }
+    ],
+    "props": [
+     {
+      "is": "sofa",
+      "at": [
+       0.9,
+       0,
+       -1.4
+      ]
+     },
+     {
+      "is": "fan",
+      "at": [
+       0.2,
+       3.6,
+       -0.6
+      ],
+      "size": 0.9
+     },
+     {
+      "is": "waves",
+      "at": [
+       -0.5,
+       1.6,
+       0.6
+      ],
+      "face": 70,
+      "size": 0.45
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "आवाज़ चीज़ों से टकराकर लौटती है। और अँधेरे में, पूरा घर दिख जाता है!"
+    ],
+    [
+     "mummy",
+     "सोफ़ा, पंखा, और मेरा चोर बेटा!"
+    ]
+   ]
+  },
+  {
+   "id": "moth",
+   "hi": "तब उसे याद आया, चमगादड़ का सबसे चालाक शिकार। पतंगा!",
+   "cap": "Tab use yaad aaya, | chamgadar ka | sabse chaalaak shikaar. | Patanga!",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "forest",
+    "cam": {
+     "shot": "push",
+     "d": 7,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "time": "night",
+    "props": [
+     {
+      "is": "patanga",
+      "at": [
+       0.55,
+       2.1,
+       0.4
+      ],
+      "face": -25,
+      "size": 1.3,
+      "move": "bob"
+     }
+    ],
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       -0.8,
+       0.3
+      ],
+      "do": "cheer",
+      "face": 25
+     }
+    ],
+    "big": [
+     {
+      "text": "PATANGA!",
+      "at": 0.7,
+      "size": 165
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "तब उसे याद आया, चमगादड़ का सबसे चालाक शिकार।"
+    ],
+    [
+     "kid",
+     "पतंगा!"
+    ]
+   ]
+  },
+  {
+   "id": "fur",
+   "hi": "कुछ पतंगों के बदन पर, मुलायम रोएँ होते हैं। वो चमगादड़ की क़रीब दो तिहाई आवाज़, पी जाते हैं!",
+   "cap": "Kuch patangon ke badan par, | mulaayam royen hote hain. | Wo chamgadar ki | kareeb do tihaai awaaz, | pee jaate hain!",
+   "pops": [
+    0.4,
+    3.4
+   ],
+   "scene": {
+    "place": "forest",
+    "cam": {
+     "shot": "orbit",
+     "d": 5.5,
+     "on": [
+      0,
+      1.7,
+      0
+     ]
+    },
+    "time": "night",
+    "props": [
+     {
+      "is": "patanga",
+      "at": [
+       0,
+       1.6,
+       0.5
+      ],
+      "face": 15,
+      "size": 1.7,
+      "move": "bob"
+     }
+    ],
+    "notes": [
+     "Royal Society Interface, 2020"
+    ]
+   }
+  },
+  {
+   "id": "blanket",
+   "hi": "तो उसने ओढ़ा, घर का सबसे रोएँदार कम्बल! अब पकड़ के दिखाओ!",
+   "cap": "Toh usne odha, | ghar ka sabse royendaar kambal! | Ab pakad ke dikhao!",
+   "pops": [
+    0.3
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 6.5,
+     "on": [
+      0,
+      1,
+      0
+     ]
+    },
+    "look": "bedroom",
+    "time": "night",
+    "dark": true,
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0,
+       0.5
+      ],
+      "do": "stand"
+     }
+    ],
+    "props": [
+     {
+      "is": "kambal",
+      "at": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ],
+    "big": [
+     {
+      "text": "KAMBAL MODE",
+      "at": 0.55,
+      "size": 140
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "तो उसने ओढ़ा, घर का सबसे रोएँदार कम्बल!"
+    ],
+    [
+     "kid",
+     "अब पकड़ के दिखाओ!"
+    ]
+   ]
+  },
+  {
+   "id": "lost",
+   "hi": "मम्मी ने आवाज़ निकाली। गूँज, बहुत हल्की आई। अरे, कहाँ गया?",
+   "cap": "Mummy ne awaaz nikaali. | Goonj, | bahut halki aayi. | Arre, kahan gaya?",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 8,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "home",
+    "time": "night",
+    "dark": true,
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -1,
+       0.3
+      ],
+      "do": "look",
+      "batEars": true,
+      "face": 10
+     },
+     {
+      "as": "kid",
+      "at": [
+       1.1,
+       0.7
+      ],
+      "do": "look",
+      "face": -10
+     }
+    ],
+    "props": [
+     {
+      "is": "kambal",
+      "at": [
+       1.1,
+       0,
+       0.7
+      ]
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "मम्मी ने आवाज़ निकाली। गूँज, बहुत हल्की आई।"
+    ],
+    [
+     "mummy",
+     "अरे, कहाँ गया?"
+    ]
+   ]
+  },
+  {
+   "id": "kurr",
+   "hi": "बच गया! कम्बल ने गूँज छुपाई। बिस्कुट की, कुर्र नहीं!",
+   "cap": "Bach gaya! | Kambal ne goonj chhupayi. | Biscuit ki, | kurr nahi!",
+   "pops": [
+    1.2
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "time": "night",
+    "dark": true,
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0.9,
+       0.8
+      ],
+      "do": "eat",
+      "face": -20,
+      "hold": "biscuit"
+     },
+     {
+      "as": "mummy",
+      "at": [
+       -0.9,
+       0.1
+      ],
+      "do": "point",
+      "batEars": true,
+      "face": 40,
+      "angry": true
+     }
+    ],
+    "big": [
+     {
+      "text": "KURRR!",
+      "at": 0.3,
+      "end": 0.55
+     }
+    ]
+   },
+   "say": [
+    [
+     "kid",
+     "बच गया!"
+    ],
+    [
+     "mummy",
+     "कम्बल ने गूँज छुपाई। बिस्कुट की, कुर्र नहीं!"
+    ]
+   ]
+  },
+  {
+   "id": "true",
+   "hi": "और ये पूरा मज़ाक नहीं है। दस हफ़्ते की ट्रेनिंग में, लोगों ने सच में सीखा, मुँह की क्लिक सुनकर, चीज़ें पहचानना!",
+   "cap": "Aur ye poora mazaak nahi hai. | Das hafte ki training mein, | logon ne sach mein seekha, | munh ki click sunkar, | cheezein pehchaanna!",
+   "pops": [
+    0.4
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5,
+     "on": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    "look": "lab",
+    "cast": [
+     {
+      "as": "scientist",
+      "at": [
+       -0.9,
+       0
+      ],
+      "do": "show",
+      "face": 20
+     },
+     {
+      "as": "boy",
+      "at": [
+       0.9,
+       0.5
+      ],
+      "do": "point",
+      "face": -20
+     }
+    ],
+    "props": [
+     {
+      "is": "waves",
+      "at": [
+       0.5,
+       1.6,
+       0.8
+      ],
+      "face": -60,
+      "size": 0.5
+     }
+    ],
+    "big": [
+     {
+      "text": "SACH MEIN!",
+      "at": 0.3
+     }
+    ],
+    "notes": [
+     "Cerebral Cortex, 2024"
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "hi": "ये उस चोर को भेजो, जो रात को चुपके से फ़्रिज खोलता है।",
+   "cap": "Ye us chor ko bhejo, | jo raat ko | chupke se fridge kholta hai.",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 7.5,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "time": "night",
+    "dark": true,
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       -0.3,
+       0.8
+      ],
+      "do": "walk",
+      "face": 60
+     }
+    ],
+    "props": [
+     {
+      "is": "fridge",
+      "at": [
+       1.3,
+       0,
+       -0.6
+      ]
+     },
+     {
+      "is": "kambal",
+      "at": [
+       -0.9,
+       0,
+       -0.6
+      ],
+      "size": 0.8
+     }
+    ],
+    "big": [
+     {
+      "text": "KAUN HAI WO?",
+      "at": 0.4,
+      "size": 145
+     }
+    ]
+   }
+  }
+ ]
+}
