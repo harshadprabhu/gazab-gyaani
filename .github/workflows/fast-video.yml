@@ -76,11 +76,12 @@ jobs:
         with:
           node-version: "22"
       - name: Install tools
-        timeout-minutes: 6   # two machines once took 15 and 34 minutes here: better fail at once and run those again
+        timeout-minutes: 12   # a slow download is stopped and tried again
         run: |
-          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null) &
-          D="$HOME/node3d"; mkdir -p "$D"; cd "$D"; npm init -y >/dev/null; npm i --silent three@0.188.0 world-atlas@2 playwright
-          wait; npx playwright install --with-deps chromium >/dev/null
+          go() { for k in 1 2 3; do timeout -k 5 "$@" && return 0; echo "slow or failed, once more: $2 $3"; sleep 3; done; return 1; }
+          go 60 sudo apt-get update -qq; go 120 sudo apt-get install -y -qq ffmpeg >/dev/null
+          D="$HOME/node3d"; mkdir -p "$D"; cd "$D"; npm init -y >/dev/null; go 60 npm i --silent three@0.188.0 world-atlas@2 playwright
+          go 120 npx playwright install --with-deps chromium >/dev/null
       - name: Draw this piece
         env:
           PART: ${{ matrix.part }}
