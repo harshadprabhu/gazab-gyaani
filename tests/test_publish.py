@@ -56,6 +56,12 @@ class Publish(unittest.TestCase):
         self.run_auto(); self.run_auto()
         self.assertEqual((self.yt.call_count, self.pub.call_count, self.fb.call_count), (2, 1, 1))
 
+    def test_held_video_is_not_posted(self):
+        for d in ("video/done", "video/done_long"):
+            for n in os.listdir(d) if os.path.isdir(d) else []:
+                p = f"{d}/{n}/script.json"; x = json.load(open(p)); x["hold"] = "no"; json.dump(x, open(p, "w"))
+        self.assertIn("no new videos", self.run_auto()); self.yt.assert_not_called(); self.pub.assert_not_called(); self.fb.assert_not_called()
+
     def test_one_new_video_per_slot_and_none_without(self):
         with mock.patch.dict(os.environ, {"SLOT": ""}): self.run_auto()
         self.yt.assert_not_called()
