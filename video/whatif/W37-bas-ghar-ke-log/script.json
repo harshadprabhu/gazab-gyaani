@@ -803,6 +803,7 @@
    "hi": "मैंने कहा था ना, किसी को भूल रहे हैं!",
    "cap": "Maine kaha tha na, | kisi ko bhool rahe hain!",
    "pops": [],
+   "after": 1.1,
    "scene": {
     "place": "stadium",
     "cam": {
@@ -832,7 +833,7 @@
       ],
       "do": "shock",
       "then": {
-       "at": 0.55,
+       "at": 0.62,
        "do": "faint"
       }
      }

@@ -25,7 +25,7 @@ save("W37-bas-ghar-ke-log", "Shaadi Mein Sab Aa Gaye... Dulha Kahan Hai?! 😂�
  L("groom", [("narrator", "और दूल्हा? घर पर, चाय पी रहा था!"), ("driver", "शादी? किसकी? मुझे तो किसी ने बुलाया ही नहीं!")], "Aur dulha? | Ghar par, | chai pee raha tha! | Shaadi? Kiski? | Mujhe toh kisi ne | bulaya hi nahi!",
    scene("room", cam("pull", 7, [0, 1.2, 0]), match="bhai", look=H, props=[P("sofa", at=[0, 0, -.6])], cast=[C("bhai", [0, .05], "sit", voice="driver", hold="cup", holdSize=.3, then={"at": .42, "do": "sitTalk"})])),
  L("dadi", [("aunty", "मैंने कहा था ना, किसी को भूल रहे हैं!")], "Maine kaha tha na, | kisi ko bhool rahe hain!",
-   scene("stadium", cam("front", 7.4, [0, 1.3, 0]), cast=[C("dadi", [-.8, 1.0], "point", face=20), C("uncle", [.9, .6], "shock", then={"at": .55, "do": "faint"})], crowd={"n": 8, "do": "shock", "z": -1.6, "wide": 4, "who": ["dada", "cop", "kid", "drummer", "driver", "girl", "boy", "fufaji"]})),
+   scene("stadium", cam("front", 7.4, [0, 1.3, 0]), cast=[C("dadi", [-.8, 1.0], "point", face=20), C("uncle", [.9, .6], "shock", then={"at": .62, "do": "faint"})], crowd={"n": 8, "do": "shock", "z": -1.6, "wide": 4, "who": ["dada", "cop", "kid", "drummer", "driver", "girl", "boy", "fufaji"]}), after=1.1),
  L("end", "ये उसे भेजो, जिसका नाम हर लिस्ट में रह जाता है!", "Ye use bhejo, | jiska naam | har list mein reh jaata hai!",
    scene("town", cam("push", 8.5, [0, 1.4, 0]), props=[P("list", at=[-.9, 0, -9], l=11, **{"from": .5})], cast=[C("bhai", [.6, .8], "cry", face=-15, voice="driver")], crowd={"n": 8, "do": "bhangra", "z": -2.6, "wide": 4, "who": ["dada", "girl", "cop", "kid", "driver", "aunty", "boy", "drummer"]}, confetti=True)),
 ])
