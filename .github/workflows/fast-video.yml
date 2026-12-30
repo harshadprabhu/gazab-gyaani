@@ -1,7 +1,8 @@
 name: Fast video
 
 # Makes one video quickly on 18 machines. It starts when video/fast.json changes on a work branch:
-# {"step": "voice", "name": "W37-..."} speaks the lines, {"step": "draw", ...} draws the pieces (tools/fast.py writes the file).
+# {"step": "voice", "name": "W37-..."} speaks the lines, {"step": "draw", ...} draws the pieces (see "The quick way" in SKILL.md).
+# {"step": "join", "name": ..., "run": number of the drawing run} puts the pieces and the sound (video/fast.m4a) together and keeps the video in stock.
 # The pieces are kept as files of the run for one day; delete them after they are fetched. It posts nothing.
 on:
   push:
@@ -12,7 +13,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: fast-video
+  group: fast-video-${{ github.sha }}
   cancel-in-progress: true
 
 jobs:
@@ -24,7 +25,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: s
-        run: python3 -I -c "import json;s=json.load(open('video/fast.json'))['step'];assert s in ('voice','draw');print('step='+s)" >> "$GITHUB_OUTPUT"
+        run: python3 -I -c "import json;s=json.load(open('video/fast.json'))['step'];assert s in ('voice','draw','join');print('step='+s)" >> "$GITHUB_OUTPUT"
   voice:
     needs: what
     if: needs.what.outputs.step == 'voice'
@@ -86,7 +87,8 @@ jobs:
           import json, os, re
           d = json.load(open("video/fast.json")); n = 18; p = int(os.environ["PART"]); F = int(d["seconds"] * 30)
           assert re.fullmatch(r"[A-Za-z0-9-]+", d["name"]) and re.fullmatch(r"[a-z0-9]+", d["take"])
-          a, z = F * p // n, F * (p + 1) // n; m = (a + z) // 2
+          r = d.get("only") or [[0, F]]; k = n // len(r); s, e = r[min(p // k, len(r) - 1)]; q = p % k  # "only": draw just these frames again, for a mistake in one place
+          a, z = s + (e - s) * q // k, s + (e - s) * (q + 1) // k; m = (a + z) // 2
           json.dump(d["bounds"], open("/tmp/v.bounds.json", "w")); json.dump(d["said"], open("/tmp/v.said.json", "w"))
           print(f"NAME={d['name']}\nTAKE={d['take']}\nT={float(d['seconds'])}\nA={a}\nM={m}\nZ={z}")
           P
@@ -100,3 +102,30 @@ jobs:
           name: piece-${{ matrix.part }}
           path: out/
           retention-days: 1
+  join:
+    needs: what
+    if: needs.what.outputs.step == 'join'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - id: n
+        run: python3 -I -c "import json,re;d=json.load(open('video/fast.json'));assert re.fullmatch(r'[A-Za-z0-9-]+',d['name']);print('name='+d['name']);print('run='+str(int(d['run'])))" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: piece-*
+          path: pieces
+          merge-multiple: true
+          run-id: ${{ steps.n.outputs.run }}
+          github-token: ${{ github.token }}
+      - name: Put it together and keep it in stock
+        env:
+          NAME: ${{ steps.n.outputs.name }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          bash tools/join.sh pieces video/fast.m4a video.mp4
+          python3 -I tools/stock.py put "video/whatif/$NAME" video.mp4

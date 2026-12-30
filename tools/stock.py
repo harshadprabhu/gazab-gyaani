@@ -64,6 +64,7 @@ def main(cmd, *a):
         d, f = a; i = json.loads(run("ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type,width,height", "-of", "json", f)); sec = float(i["format"]["duration"])
         if not 20 <= sec <= 175 or {s["codec_type"] for s in i["streams"]} != {"video", "audio"}: sys.exit(f"STOP: bad video ({sec:.0f} s)")
         n = asset(d); base = n.rsplit(".", 2)[0]; tmp = os.path.join(os.path.dirname(os.path.abspath(f)), n); os.replace(f, tmp)
+        if n in (old := assets()): drop(old[n])  # made again on purpose
         upload(n, tmp)
         for k, v in assets().items():
             if k != n and k.rsplit(".", 2)[0] == base: drop(v)

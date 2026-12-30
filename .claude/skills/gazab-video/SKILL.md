@@ -64,6 +64,24 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 7. **Send the owner `OUT_DIR/final.mp4`**, never the stock copy: without names and ending it looks wrong to them.
 8. **Approve one**, chosen by the `manager` agent. After its time, check that it is public on all three, with names and ending. Then numbers after 2, 24 and 72 hours.
 
+## The quick way: one video in about half an hour (30 December 2026)
+`.github/workflows/fast-video.yml` starts when `video/fast.json` is pushed on the work branch. Put `"hold": true` into the script first, or the stock makes the same video a second time.
+1. `{"step": "voice", "name": "W37-..."}`: 18 machines speak the lines. Fetch the files of the run, then `video/engine/tight.py`, then `voice_fun.py ... -1 0`: that gives the sound and the exact times.
+2. `{"step": "draw", "name", "take": "a1", "seconds", "bounds", "said"}`: 18 machines draw it. Meanwhile mix voice, music and effects into `video/fast.m4a` and listen to every line with Whisper.
+3. Put it together with `tools/join.sh`, add names and ending with `handles.sh`, look at it, send it to the owner.
+4. `{"step": "join", "name", "run"}` keeps exactly that video in stock. After the owner's "approved": script to main with `"approved": true`, `"first": true` and without `"hold"`.
+Delete the pieces of a run once they are fetched.
+
+## Tools the owner chose (30 December 2026)
+| Tool | What it does for us |
+|---|---|
+| FFmpeg | cuts, joins, loudness, names and ending |
+| Whisper | hears every spoken line again before a video is sent |
+| Earshot (MIT) | sound effects: `earshot make "a crowd cheering, 4 seconds" -o x.wav`; one for each thing that happens, none without a reason |
+| Remotion (free for up to 3 people) | animated titles and flat graphics; our 3D people are drawn by our own engine, which follows the same rules |
+| Openverse | free pictures and sounds; only CC0 or public domain, note where they come from |
+| ShotCraft, MotionMaxxing | camera moves and smooth movement: not installed yet; what they stand for is rule 6b |
+
 ## Before a video is approved or sent: every point must be yes
 - [ ] Something strange happens in the first second, and the first words are the hook
 - [ ] A second joke before second 10; no explanation before second 20
