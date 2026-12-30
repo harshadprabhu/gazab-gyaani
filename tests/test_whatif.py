@@ -8,6 +8,11 @@ class WhatIf(unittest.TestCase):
     def make(self, root, name, **s):
         d = os.path.join(root, name); os.makedirs(d); json.dump(s, open(d + "/script.json", "w")); open(d + "/scene.js", "w").close()
 
+    def test_no_science_source_no_video(self):
+        with tempfile.TemporaryDirectory() as r:
+            self.make(r, "W01", approved=True, kind="whatif", sources=[]); self.make(r, "W02", approved=True, kind="whatif", sources=[{"name": "NASA", "url": "https://nasa.gov"}])
+            self.assertEqual(P.next_folder(r), r + "/W02")
+
     def test_only_approved_and_in_order(self):
         with tempfile.TemporaryDirectory() as r:
             self.make(r, "W01", approved=False); self.make(r, "W03", approved=True); self.make(r, "W02", approved=True); self.make(r, "W00")
@@ -99,6 +104,9 @@ class Scripts(unittest.TestCase):
             s = json.load(open(f))
             with self.subTest(f):
                 self.assertEqual(s.get("kind"), "whatif"); self.assertIsInstance(s.get("approved"), bool)
+                if s["approved"]:  # the owner's rule: funny science stories, sources in every description
+                    self.assertTrue(s.get("science"), "say the science fact"); self.assertTrue(s.get("sources"), "a source is needed")
+                    for x in s["sources"]: self.assertTrue(x["name"]); self.assertTrue(x["url"].startswith("https://"))
                 self.assertLessEqual(len(s["post"]["title"]), 100); self.assertNotIn(s["title"], titles); titles.add(s["title"])
                 for l in s["lines"]:
                     self.assertTrue(l["hi"] and l["cap"])

@@ -10,6 +10,12 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 
 ## The owner's rules (only the owner changes these)
 **Idea**
+0. **The channel is funny SCIENCE stories** (owner, 30 December 2026, after "Bas Ghar Ke Log" had no science in it: "funny science stories are theme, not any random thing"). No science fact, no video.
+   - Every video is built on one true, surprising science fact. The fact is what makes the story happen and what solves it, not a line stuck on at the end: take the fact away and the story must fall apart.
+   - A character says the fact out loud in plain words, so a viewer can tell it to a friend. The family, the jokes and the "madder step by step" are how it is told.
+   - Write it in the script: `"science": "the fact in one sentence"`, and in `sources` the name and link of every place it was checked (a study, a museum, a university, NASA, ISRO; not only Wikipedia).
+   - **The sources stand in the description of every video, on all three platforms** (name and link on YouTube, names on Instagram and Facebook; the posting job adds them from `sources`), with one line that tells the fact.
+   - When an idea is sent to the owner for a yes, the first line is the fact and its source, then the story.
 1. Our own, unique idea. Not a known fact retold, not another channel's idea, lines, scenes or jokes. `tools/unique.py` must find nobody who made it.
 2. Funny and surprising, not a maths class: at most two numbers, no sums on screen. True science decides what happens, every fact checked at its source.
 3. Mixed topics: "what if", strange but true, animals, space, body, food, history. Never the same kind twice in a row.
@@ -50,12 +56,12 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 
 **Characters**
 16b. Owner, 30 December 2026: no new characters in Blender. We use the people of `video/engine3d/cast.js` (`WHO`), and each one is clearly different: skin, hair, face, height, width, clothes.
-    Nothing home-made is put on a person (caps, turbans, plaits of balls: "what the hell is that"). Stories are our own and told like Baraat (W01): one ordinary family thing that gets madder step by step.
+    Nothing home-made is put on a person (caps, turbans, plaits of balls: "what the hell is that"). Stories are our own and told like Baraat (W01): one ordinary family thing that gets madder step by step, because of a true science fact (rule 0).
 17. `CHARACTERS.md` (next to this page) comes before any building: first the sheet, then the build, then every check there. The owner is never sent a character with a known fault (30 December 2026).
 18. Our characters are only for us: no model files, character sheets or new building steps in this public repository, its caches or its artifacts.
 
 ## The way of working
-1. **Idea**: invent it, run `python3 tools/unique.py` in Hinglish, in Hindi letters and in English, then let the `viewer` agent judge. Only GO is written.
+1. **Idea**: first the science fact and its source (rule 0), then the story it causes: invent it, run `python3 tools/unique.py` in Hinglish, in Hindi letters and in English, then let the `viewer` agent judge. Only GO is written.
 2. **Script**: a batch file in `tools/batches/` with `tools/whatif_write.py`, `approved: false`, with `"unique"` and `sources`. The viewer judges the finished script too.
 3. **Pictures**: `tools/whatif_stills.sh NAME out.jpg` and really look: anything cut off, hidden, empty, wrong size, wrong light?
 4. **Movement**: the five movement rules (6b), one by one, in `tools/clip.sh NAME 0 5 out.mp4` for every new prop, action or place. A still cannot show bad movement.
