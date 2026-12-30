@@ -64,6 +64,7 @@ def main(cmd, *a):
         d, f = a; i = json.loads(run("ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type,width,height", "-of", "json", f)); sec = float(i["format"]["duration"])
         if not 20 <= sec <= 175 or {s["codec_type"] for s in i["streams"]} != {"video", "audio"}: sys.exit(f"STOP: bad video ({sec:.0f} s)")
         n = asset(d); base = n.rsplit(".", 2)[0]; tmp = os.path.join(os.path.dirname(os.path.abspath(f)), n); os.replace(f, tmp)
+        if n in (old := assets()): drop(old[n])  # made again on purpose
         upload(n, tmp)
         for k, v in assets().items():
             if k != n and k.rsplit(".", 2)[0] == base: drop(v)
@@ -73,7 +74,7 @@ def main(cmd, *a):
         if not i: sys.exit(1)
         os.makedirs(out, exist_ok=True)
         with open(out + "/video.mp4", "wb") as f: subprocess.run(["gh", "api", "-H", "Accept: application/octet-stream", f"repos/{REPO}/releases/assets/{i}"], check=True, stdout=f)
-        run("bash", "video/engine3d/handles.sh", out + "/video.mp4")  # our names on every video, also those made before this was added
+        o = json.load(open(d + "/script.json")).get("outro"); run("bash", "video/engine3d/handles.sh", out + "/video.mp4", env={**os.environ, **({"OUTRO": str(int(o))} if o is not None else {})})  # our names on every video, also those made before this was added
         open(out + "/script.resolved.json", "w").write(open(d + "/script.json").read()); open(out + "/post.txt", "w").write(run(sys.executable, "video/engine/post_text.py", d + "/script.json"))
         run("ffmpeg", "-y", "-loglevel", "error", "-ss", "1", "-i", out + "/video.mp4", "-frames:v", "1", "-q:v", "2", out + "/cover.jpg"); print("From stock:", n)
     elif cmd == "clean":

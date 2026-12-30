@@ -1,0 +1,936 @@
+{
+ "kind": "whatif",
+ "style": "whatif",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 1
+ },
+ "title": "Shaadi Mein Sab Aa Gaye... Dulha Kahan Hai?! 😂💍",
+ "approved": true,
+ "sources": [],
+ "post": {
+  "title": "Shaadi Mein Sab Aa Gaye... Dulha Kahan Hai?! 😂💍 #shorts",
+  "description": "\"Bas ghar ke log\" se poora stadium bhar gaya... aur sabse zaroori aadmi ka naam hi reh gaya! 😂\n\nAapki family mein list kaun lambi karta hai? 👇",
+  "hashtags": [
+   "#Shaadi",
+   "#Family",
+   "#Mummy",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Shaadi Mein Sab Aa Gaye... Dulha Kahan Hai?! 😂💍 #shorts",
+  "description": "\"Bas ghar ke log\" se poora stadium bhar gaya... aur sabse zaroori aadmi ka naam hi reh gaya! 😂\n\nAapki family mein list kaun lambi karta hai? 👇",
+  "hashtags": [
+   "#Shaadi",
+   "#Family",
+   "#Mummy",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "शादी में बुलाने थे पचास लोग, और आ गया पूरा इंडिया! इतने लोग?!",
+   "cap": "Shaadi mein bulaane the pachaas log, | aur aa gaya poora India! | Itne log?!",
+   "pops": [
+    0.3
+   ],
+   "scene": {
+    "place": "stadium",
+    "cam": {
+     "shot": "front",
+     "d": 9,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0,
+       1.7
+      ],
+      "do": "shock"
+     }
+    ],
+    "crowd": {
+     "n": 10,
+     "do": "bhangra",
+     "z": -0.6,
+     "wide": 5,
+     "pop": true,
+     "who": [
+      "drummer",
+      "girl",
+      "cop",
+      "kid",
+      "aunty",
+      "dada",
+      "batsman",
+      "mummy",
+      "driver",
+      "boy"
+     ]
+    },
+    "confetti": true,
+    "big": [
+     {
+      "text": "SIRF 50 LOG?!",
+      "at": 0.1,
+      "size": 150
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "शादी में बुलाने थे पचास लोग, और आ गया पूरा इंडिया!"
+    ],
+    [
+     "uncle",
+     "इतने लोग?!"
+    ]
+   ]
+  },
+  {
+   "id": "small",
+   "hi": "सिर्फ़ पचास लोग, पक्का ना? हाँ हाँ! छोटी सी शादी। बस घर के लोग!",
+   "cap": "Sirf pachaas log, | pakka na? | Haan haan! | Chhoti si shaadi. | Bas ghar ke log!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 7.2,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "home",
+    "props": [
+     {
+      "is": "sofa",
+      "at": [
+       0,
+       0,
+       -1.3
+      ]
+     },
+     {
+      "is": "list",
+      "at": [
+       0,
+       0,
+       0.5
+      ],
+      "l": 1.6,
+      "from": 0.2
+     }
+    ],
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -0.95,
+       0.3
+      ],
+      "do": "talk",
+      "face": 25
+     },
+     {
+      "as": "mummy",
+      "at": [
+       0.95,
+       0.3
+      ],
+      "do": "talk",
+      "face": -25
+     }
+    ],
+    "match": true
+   },
+   "say": [
+    [
+     "uncle",
+     "सिर्फ़ पचास लोग, पक्का ना?"
+    ],
+    [
+     "mummy",
+     "हाँ हाँ! छोटी सी शादी। बस घर के लोग!"
+    ]
+   ]
+  },
+  {
+   "id": "toffee",
+   "hi": "कानपुर वाले मौसाजी को लिखा? कौन मौसाजी? जिन्होंने तुझे बचपन में, एक टॉफ़ी दी थी!",
+   "cap": "Kanpur waale mausaji ko likha? | Kaun mausaji? | Jinhone tujhe bachpan mein, | ek toffee di thi!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 7,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "home",
+    "props": [
+     {
+      "is": "sofa",
+      "at": [
+       0,
+       0,
+       -1.3
+      ]
+     },
+     {
+      "is": "list",
+      "at": [
+       0,
+       0,
+       0.3
+      ],
+      "l": 2.6,
+      "from": 0.5
+     }
+    ],
+    "cast": [
+     {
+      "as": "dadi",
+      "at": [
+       -0.95,
+       0.3
+      ],
+      "do": "point",
+      "face": 30
+     },
+     {
+      "as": "uncle",
+      "at": [
+       0.95,
+       0.3
+      ],
+      "do": "look",
+      "face": -30
+     }
+    ]
+   },
+   "say": [
+    [
+     "aunty",
+     "कानपुर वाले मौसाजी को लिखा?"
+    ],
+    [
+     "uncle",
+     "कौन मौसाजी?"
+    ],
+    [
+     "aunty",
+     "जिन्होंने तुझे बचपन में, एक टॉफ़ी दी थी!"
+    ]
+   ]
+  },
+  {
+   "id": "colony",
+   "hi": "अच्छा! हमें नहीं बुलाया? बस, लिस्ट में आ गई पूरी कॉलोनी!",
+   "cap": "Achha! | Humein nahi bulaya? | Bas, list mein aa gayi | poori colony!",
+   "pops": [],
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "front",
+     "d": 8,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "list",
+      "at": [
+       0,
+       0,
+       -1.6
+      ],
+      "l": 5,
+      "from": 0.3
+     }
+    ],
+    "cast": [
+     {
+      "as": "aunty",
+      "at": [
+       -1.0,
+       0.7
+      ],
+      "do": "arms",
+      "face": 20,
+      "angry": true,
+      "voice": "scientist"
+     }
+    ],
+    "crowd": {
+     "n": 5,
+     "do": "cheer",
+     "pop": true,
+     "z": -2.6,
+     "wide": 5,
+     "who": [
+      "dada",
+      "girl",
+      "cop",
+      "kid",
+      "drummer"
+     ]
+    }
+   },
+   "say": [
+    [
+     "scientist",
+     "अच्छा! हमें नहीं बुलाया?"
+    ],
+    [
+     "narrator",
+     "बस, लिस्ट में आ गई पूरी कॉलोनी!"
+    ]
+   ]
+  },
+  {
+   "id": "auto",
+   "hi": "पापा, ऑटो वाले भैया भी तो घर जैसे हैं! अब लिस्ट दरवाज़े से निकली, और सड़क पर दौड़ने लगी!",
+   "cap": "Papa, | auto waale bhaiya bhi toh | ghar jaise hain! | Ab list darwaaze se nikli, | aur sadak par daudne lagi!",
+   "pops": [],
+   "scene": {
+    "place": "town",
+    "cam": [
+     {
+      "shot": "front",
+      "d": 8,
+      "on": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     {
+      "shot": "pull",
+      "d": 11,
+      "on": [
+       0,
+       1.2,
+       -3
+      ],
+      "at": 0.45
+     }
+    ],
+    "props": [
+     {
+      "is": "list",
+      "at": [
+       0,
+       0,
+       -24
+      ],
+      "l": 23,
+      "from": 0.1
+     },
+     {
+      "is": "auto",
+      "at": [
+       1.9,
+       0,
+       -4
+      ],
+      "face": 20
+     }
+    ],
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       -1.3,
+       0.8
+      ],
+      "do": "point",
+      "face": 25,
+      "then": {
+       "at": 0.5,
+       "do": "jump"
+      }
+     }
+    ]
+   },
+   "say": [
+    [
+     "boy",
+     "पापा, ऑटो वाले भैया भी तो घर जैसे हैं!"
+    ],
+    [
+     "narrator",
+     "अब लिस्ट दरवाज़े से निकली, और सड़क पर दौड़ने लगी!"
+    ]
+   ]
+  },
+  {
+   "id": "venue",
+   "hi": "हॉल छोटा पड़ा, तो स्टेडियम बुक किया। स्टेडियम भी छोटा पड़ गया! चाँद ख़ाली है क्या?",
+   "cap": "Hall chhota pada, | toh stadium book kiya. | Stadium bhi chhota pad gaya! | Chaand khaali hai kya?",
+   "pops": [
+    2.2
+   ],
+   "scene": {
+    "place": "stadium",
+    "cam": {
+     "shot": "orbit",
+     "d": 11,
+     "on": [
+      0,
+      2.2,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       0,
+       1.4
+      ],
+      "do": "talk"
+     }
+    ],
+    "crowd": {
+     "n": 10,
+     "do": "cheer",
+     "z": -1.4,
+     "wide": 5,
+     "who": [
+      "girl",
+      "dada",
+      "cop",
+      "kid",
+      "drummer",
+      "driver",
+      "sabziwala",
+      "aunty",
+      "boy",
+      "fufaji"
+     ]
+    },
+    "big": [
+     {
+      "text": "STADIUM BHI FULL!",
+      "at": 0.35,
+      "size": 130
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "हॉल छोटा पड़ा, तो स्टेडियम बुक किया। स्टेडियम भी छोटा पड़ गया!"
+    ],
+    [
+     "uncle",
+     "चाँद ख़ाली है क्या?"
+    ]
+   ]
+  },
+  {
+   "id": "fufa",
+   "hi": "मेरा नाम सत्तानवे नंबर पर? मैं नहीं आऊँगा! चलो, एक प्लेट बची!",
+   "cap": "Mera naam | sattanve number par? | Main nahi aaunga! | Chalo, | ek plate bachi!",
+   "pops": [],
+   "after": 0.15,
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 7,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "home",
+    "props": [
+     {
+      "is": "sofa",
+      "at": [
+       0,
+       0,
+       -1.3
+      ]
+     },
+     {
+      "is": "list",
+      "at": [
+       0,
+       0,
+       -0.4
+      ],
+      "l": 4,
+      "from": 0.8
+     }
+    ],
+    "cast": [
+     {
+      "as": "fufaji",
+      "at": [
+       -1.0,
+       0.3
+      ],
+      "do": "arms",
+      "face": 25,
+      "angry": true
+     },
+     {
+      "as": "uncle",
+      "at": [
+       1.0,
+       0.3
+      ],
+      "do": "clap",
+      "face": -25
+     }
+    ]
+   },
+   "say": [
+    [
+     "fufaji",
+     "मेरा नाम सत्तानवे नंबर पर? मैं नहीं आऊँगा!"
+    ],
+    [
+     "uncle",
+     "चलो, एक प्लेट बची!"
+    ]
+   ]
+  },
+  {
+   "id": "paneer",
+   "hi": "शादी वाले दिन, पनीर की लाइन अगले शहर तक पहुँच गई! भैया, पनीर बचा है ना?!",
+   "cap": "Shaadi waale din, | paneer ki line | agle shahar tak pahunch gayi! | Bhaiya, | paneer bacha hai na?!",
+   "pops": [],
+   "scene": {
+    "place": "road",
+    "cam": {
+     "shot": "front",
+     "d": 10,
+     "on": [
+      0,
+      1.5,
+      -1
+     ]
+    },
+    "props": [
+     {
+      "is": "thali",
+      "at": [
+       -0.85,
+       0.9,
+       1.5
+      ],
+      "size": 0.5
+     }
+    ],
+    "cast": [
+     {
+      "as": "aunty",
+      "at": [
+       -0.6,
+       1.0
+      ],
+      "do": "give",
+      "face": 15,
+      "voice": "scientist"
+     }
+    ],
+    "crowd": {
+     "n": 16,
+     "do": "look",
+     "x": -0.1,
+     "z": 0.1,
+     "wide": 1,
+     "slant": 0.24,
+     "gap": 1.5,
+     "who": [
+      "driver",
+      "girl",
+      "cop",
+      "kid",
+      "drummer",
+      "dada",
+      "sabziwala",
+      "boy",
+      "fufaji"
+     ]
+    },
+    "big": [
+     {
+      "text": "PANEER QUEUE",
+      "at": 0.1,
+      "size": 150
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "शादी वाले दिन, पनीर की लाइन अगले शहर तक पहुँच गई!"
+    ],
+    [
+     "scientist",
+     "भैया, पनीर बचा है ना?!"
+    ]
+   ]
+  },
+  {
+   "id": "ready",
+   "hi": "सब आ गए। खाना तैयार। दुल्हन तैयार। बस, एक आदमी नहीं आया। मुझे भूख लगी है!",
+   "cap": "Sab aa gaye. | Khaana taiyaar. | Dulhan taiyaar. | Bas, | ek aadmi nahi aaya. | Mujhe bhookh lagi hai!",
+   "pops": [],
+   "mute": true,
+   "after": 0.2,
+   "scene": {
+    "place": "stadium",
+    "cam": {
+     "shot": "push",
+     "d": 9,
+     "on": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "chair",
+      "at": [
+       0.95,
+       0,
+       0.2
+      ],
+      "size": 1
+     },
+     {
+      "is": "chair",
+      "at": [
+       -0.55,
+       0,
+       0.2
+      ],
+      "size": 1
+     }
+    ],
+    "cast": [
+     {
+      "as": "girl",
+      "at": [
+       -0.55,
+       0.75
+      ],
+      "do": "arms",
+      "face": 10
+     }
+    ],
+    "crowd": {
+     "n": 10,
+     "do": "look",
+     "z": -2.2,
+     "wide": 5,
+     "who": [
+      "dada",
+      "cop",
+      "kid",
+      "drummer",
+      "driver",
+      "sabziwala",
+      "boy",
+      "fufaji",
+      "aunty",
+      "dabbawala"
+     ]
+    }
+   },
+   "say": [
+    [
+     "narrator",
+     "सब आ गए। खाना तैयार। दुल्हन तैयार। बस, एक आदमी नहीं आया।"
+    ],
+    [
+     "girl",
+     "मुझे भूख लगी है!"
+    ]
+   ]
+  },
+  {
+   "id": "where",
+   "hi": "दूल्हा कहाँ है?!",
+   "cap": "Dulha kahan hai?!",
+   "pops": [
+    0.1
+   ],
+   "scene": {
+    "place": "stadium",
+    "cam": {
+     "shot": "push",
+     "d": 6,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -0.05,
+       1.4
+      ],
+      "do": "shock"
+     }
+    ],
+    "crowd": {
+     "n": 10,
+     "do": "shock",
+     "z": -1.2,
+     "wide": 5,
+     "who": [
+      "dada",
+      "cop",
+      "kid",
+      "drummer",
+      "driver",
+      "sabziwala",
+      "boy",
+      "fufaji",
+      "aunty",
+      "girl"
+     ]
+    },
+    "shake": true,
+    "big": [
+     {
+      "text": "DULHA?!",
+      "at": 0.1,
+      "size": 210
+     }
+    ]
+   },
+   "say": [
+    [
+     "mummy",
+     "दूल्हा कहाँ है?!"
+    ]
+   ]
+  },
+  {
+   "id": "groom",
+   "hi": "और दूल्हा? घर पर, चाय पी रहा था! शादी? किसकी? मुझे तो किसी ने बुलाया ही नहीं!",
+   "cap": "Aur dulha? | Ghar par, | chai pee raha tha! | Shaadi? Kiski? | Mujhe toh kisi ne | bulaya hi nahi!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "pull",
+     "d": 7,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "match": "bhai",
+    "look": "home",
+    "props": [
+     {
+      "is": "sofa",
+      "at": [
+       0,
+       0,
+       -0.6
+      ]
+     }
+    ],
+    "cast": [
+     {
+      "as": "bhai",
+      "at": [
+       0,
+       0.05
+      ],
+      "do": "sit",
+      "voice": "driver",
+      "hold": "cup",
+      "holdSize": 0.3,
+      "then": {
+       "at": 0.42,
+       "do": "sitTalk"
+      }
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "और दूल्हा? घर पर, चाय पी रहा था!"
+    ],
+    [
+     "driver",
+     "शादी? किसकी? मुझे तो किसी ने बुलाया ही नहीं!"
+    ]
+   ]
+  },
+  {
+   "id": "dadi",
+   "hi": "मैंने कहा था ना, किसी को भूल रहे हैं!",
+   "cap": "Maine kaha tha na, | kisi ko bhool rahe hain!",
+   "pops": [],
+   "after": 1.1,
+   "scene": {
+    "place": "stadium",
+    "cam": {
+     "shot": "front",
+     "d": 7.4,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "dadi",
+      "at": [
+       -0.8,
+       1.0
+      ],
+      "do": "point",
+      "face": 20
+     },
+     {
+      "as": "uncle",
+      "at": [
+       0.9,
+       0.6
+      ],
+      "do": "shock",
+      "then": {
+       "at": 0.62,
+       "do": "faint"
+      }
+     }
+    ],
+    "crowd": {
+     "n": 8,
+     "do": "shock",
+     "z": -1.6,
+     "wide": 4,
+     "who": [
+      "dada",
+      "cop",
+      "kid",
+      "drummer",
+      "driver",
+      "girl",
+      "boy",
+      "fufaji"
+     ]
+    }
+   },
+   "say": [
+    [
+     "aunty",
+     "मैंने कहा था ना, किसी को भूल रहे हैं!"
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "hi": "ये उसे भेजो, जिसका नाम हर लिस्ट में रह जाता है!",
+   "cap": "Ye use bhejo, | jiska naam | har list mein reh jaata hai!",
+   "pops": [],
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "push",
+     "d": 8.5,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "props": [
+     {
+      "is": "list",
+      "at": [
+       -0.9,
+       0,
+       -9
+      ],
+      "l": 11,
+      "from": 0.5
+     }
+    ],
+    "cast": [
+     {
+      "as": "bhai",
+      "at": [
+       0.6,
+       0.8
+      ],
+      "do": "cry",
+      "face": -15,
+      "voice": "driver"
+     }
+    ],
+    "crowd": {
+     "n": 8,
+     "do": "bhangra",
+     "z": -2.6,
+     "wide": 4,
+     "who": [
+      "dada",
+      "girl",
+      "cop",
+      "kid",
+      "driver",
+      "aunty",
+      "boy",
+      "drummer"
+     ]
+    },
+    "confetti": true
+   }
+  }
+ ],
+ "unique": {
+  "searches": [
+   "shaadi mein bas ghar ke log guest list badhti gayi dulhe ko card dena bhool gaye",
+   "शादी में दूल्हे को ही बुलाना भूल गए कार्ड मज़ेदार कहानी",
+   "family forgot to invite the groom to his own wedding funny animation"
+  ],
+  "closest": "Short clips of a groom who forgets his own wedding or loses his way; nobody has the guest list that grows until the groom himself is left out.",
+  "checked": "2026-12-30"
+ },
+ "outro": 0,
+ "first": true
+}
