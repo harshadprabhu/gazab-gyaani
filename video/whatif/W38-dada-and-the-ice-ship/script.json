@@ -1,0 +1,941 @@
+{
+ "kind": "whatif",
+ "style": "true",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 1
+ },
+ "title": "Dada Bole: Main America Se Baraf Laaya Tha! 🧊🚢",
+ "approved": false,
+ "sources": [
+  {
+   "name": "American Heritage: Cold Mine (Peabody Museum of Salem)",
+   "url": "https://www.americanheritage.com/cold-mine"
+  },
+  {
+   "name": "ThePrint: how Tudor Ice Co brought ice to India",
+   "url": "https://theprint.in/feature/history-of-the-clinking-glasses-how-tudor-ice-co-brought-ice-to-india/573953/"
+  },
+  {
+   "name": "National Geographic: Frederic Tudor, the Ice King",
+   "url": "https://www.nationalgeographic.com/culture/article/frederic-tudor-king-ice"
+  }
+ ],
+ "post": {
+  "title": "Dada Bole: Main America Se Baraf Laaya Tha! 🧊🚢 #shorts",
+  "description": "Sachchi kahani: 1833 mein America se ek jahaz, 4 mahine samundar mein chalkar, Kolkata mein 100 ton baraf laaya. Bina fridge ke! 😲 Raaz tha lakdi ka buraada: usmein phansi hawa garmi ko rok leti hai. Dada kehte hain wo bhi jahaz par the... 😂\n\nAapke ghar mein saari ice cream kaun kha jaata hai? 👇",
+  "hashtags": [
+   "#Kolkata",
+   "#Baraf",
+   "#Dada",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Dada Bole: Main America Se Baraf Laaya Tha! 🧊🚢 #shorts",
+  "description": "Sachchi kahani: 1833 mein America se ek jahaz, 4 mahine samundar mein chalkar, Kolkata mein 100 ton baraf laaya. Bina fridge ke! 😲 Raaz tha lakdi ka buraada: usmein phansi hawa garmi ko rok leti hai. Dada kehte hain wo bhi jahaz par the... 😂\n\nAapke ghar mein saari ice cream kaun kha jaata hai? 👇",
+  "hashtags": [
+   "#Kolkata",
+   "#Baraf",
+   "#Dada",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "कोलकाता की गर्मी। और जहाज़ से उतरी, सौ टन बर्फ़! भागो! पत्थर से धुआँ निकल रहा है! डरो मत! ये मैं लाया हूँ! दादा! ये अठारह सौ तैंतीस की बात है! हाँ, तब मैं छोटा था!",
+   "cap": "Kolkata ki garmi. | Aur jahaz se utri, | sau ton baraf! | Bhaago! | Patthar se dhuaan | nikal raha hai! | Daro mat! | Ye main laaya hoon! | Dada! | Ye 1833 ki baat hai! | Haan, | tab main chhota tha!",
+   "pops": [
+    0.3
+   ],
+   "scene": {
+    "place": "ghat",
+    "cam": {
+     "shot": "front",
+     "d": 6.4,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "dabbawala",
+      "at": [
+       0.1,
+       -0.7
+      ],
+      "do": "shock"
+     },
+     {
+      "as": "dada",
+      "at": [
+       -1.05,
+       0.7
+      ],
+      "do": "talk",
+      "face": 20
+     },
+     {
+      "as": "kid",
+      "at": [
+       1.0,
+       0.8
+      ],
+      "do": "shock",
+      "face": -25
+     }
+    ],
+    "props": [
+     {
+      "is": "jahaz",
+      "at": [
+       0,
+       -1.7,
+       -12.5
+      ],
+      "face": 8
+     },
+     {
+      "is": "baraf",
+      "at": [
+       0,
+       0,
+       0.5
+      ],
+      "size": 0.55,
+      "n": 6
+     }
+    ],
+    "big": [
+     {
+      "text": "100 TON BARAF!",
+      "at": 0.05,
+      "end": 0.25,
+      "size": 140
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "कोलकाता की गर्मी। और जहाज़ से उतरी, सौ टन बर्फ़!"
+    ],
+    [
+     "driver",
+     "भागो! पत्थर से धुआँ निकल रहा है!"
+    ],
+    [
+     "dada",
+     "डरो मत! ये मैं लाया हूँ!"
+    ],
+    [
+     "kid",
+     "दादा! ये अठारह सौ तैंतीस की बात है!"
+    ],
+    [
+     "dada",
+     "हाँ, तब मैं छोटा था!"
+    ]
+   ]
+  },
+  {
+   "id": "nofridge",
+   "hi": "उस ज़माने में, फ़्रिज था ही नहीं। पंखा भी, हाथ से चलता था! थोड़ा और तेज़! हाथ मेरा, हवा आपकी?!",
+   "cap": "Us zamaane mein, | fridge tha hi nahi. | Pankha bhi, | haath se chalta tha! | Thoda aur tez! | Haath mera, | hawa aapki?!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -0.8,
+       -0.1
+      ],
+      "do": "sit",
+      "face": 20,
+      "then": {
+       "at": 0.55,
+       "do": "sitTalk"
+      }
+     },
+     {
+      "as": "mummy",
+      "at": [
+       0.75,
+       0.3
+      ],
+      "do": "water",
+      "face": -30,
+      "then": {
+       "at": 0.72,
+       "do": "give"
+      },
+      "angry": true
+     }
+    ],
+    "props": [
+     {
+      "is": "chair",
+      "at": [
+       -0.8,
+       0,
+       -0.25
+      ],
+      "face": 20
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "उस ज़माने में, फ़्रिज था ही नहीं। पंखा भी, हाथ से चलता था!"
+    ],
+    [
+     "uncle",
+     "थोड़ा और तेज़!"
+    ],
+    [
+     "mummy",
+     "हाथ मेरा, हवा आपकी?!"
+    ]
+   ]
+  },
+  {
+   "id": "idea",
+   "hi": "तब अमेरिका के एक व्यापारी को, एक पागल आइडिया आया। हमारी झील की बर्फ़, इंडिया में बेचेंगे! बर्फ़ मुफ़्त, गर्मी मुफ़्त! बस बीच में, थोड़ा सा समंदर है!",
+   "cap": "Tab America ke | ek vyapaari ko, | ek paagal idea aaya. | Hamari jheel ki baraf, | India mein bechenge! | Baraf muft, | garmi muft! | Bas beech mein, | thoda sa samundar hai!",
+   "pops": [],
+   "scene": {
+    "place": "forest",
+    "cam": {
+     "shot": "push",
+     "d": 6.2,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "fufaji",
+      "at": [
+       -0.2,
+       0.1
+      ],
+      "do": "show",
+      "then": {
+       "at": 0.5,
+       "do": "talk"
+      }
+     }
+    ],
+    "props": [
+     {
+      "is": "baraf",
+      "at": [
+       1.15,
+       0,
+       -0.3
+      ],
+      "size": 0.6,
+      "n": 6
+     },
+     {
+      "is": "baraf",
+      "at": [
+       -1.7,
+       0,
+       -1.4
+      ],
+      "size": 0.6,
+      "n": 9,
+      "seed": 8
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "तब अमेरिका के एक व्यापारी को, एक पागल आइडिया आया।"
+    ],
+    [
+     "fufaji",
+     "हमारी झील की बर्फ़, इंडिया में बेचेंगे! बर्फ़ मुफ़्त, गर्मी मुफ़्त! बस बीच में, थोड़ा सा समंदर है!"
+    ]
+   ]
+  },
+  {
+   "id": "laugh",
+   "hi": "लोगों को लगा, मज़ाक है। महीनों का सफ़र, और सिर पर सूरज! वहाँ पहुँचेगा क्या? ठंडा पानी!",
+   "cap": "Logon ko laga, | mazaak hai. | Mahinon ka safar, | aur sir par sooraj! | Wahan pahunchega kya? | Thanda paani!",
+   "pops": [],
+   "scene": {
+    "place": "ghat",
+    "cam": {
+     "shot": "front",
+     "d": 6.4,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "match": "fufaji",
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -0.75,
+       0.3
+      ],
+      "do": "yes",
+      "face": 20,
+      "then": {
+       "at": 0.55,
+       "do": "point"
+      }
+     },
+     {
+      "as": "fufaji",
+      "at": [
+       0.8,
+       0.2
+      ],
+      "do": "arms",
+      "face": -25,
+      "angry": true
+     }
+    ],
+    "props": [
+     {
+      "is": "jahaz",
+      "at": [
+       1,
+       -1.7,
+       -12.5
+      ],
+      "face": -6
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "लोगों को लगा, मज़ाक है। महीनों का सफ़र, और सिर पर सूरज!"
+    ],
+    [
+     "uncle",
+     "वहाँ पहुँचेगा क्या? ठंडा पानी!"
+    ]
+   ]
+  },
+  {
+   "id": "dust",
+   "hi": "पर उसके पास था, एक ग़ज़ब का कंबल। लकड़ी का बुरादा! बुरादे में हवा फँसी रहती है, और वो हवा, गर्मी को अंदर नहीं आने देती। जैसे मेरा स्वेटर? बिल्कुल! हमने बर्फ़ को, स्वेटर पहना दिया!",
+   "cap": "Par uske paas tha, | ek gazab ka kambal. | Lakdi ka buraada! | Buraade mein hawa | phansi rehti hai, | aur wo hawa, | garmi ko andar | nahi aane deti. | Jaise mera sweater? | Bilkul! | Humne baraf ko, | sweater pehna diya!",
+   "pops": [],
+   "scene": {
+    "place": "ghat",
+    "cam": {
+     "shot": "push",
+     "d": 5.6,
+     "on": [
+      0,
+      1.15,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       -0.95,
+       0.4
+      ],
+      "do": "show",
+      "face": 25
+     },
+     {
+      "as": "kid",
+      "at": [
+       0.95,
+       0.6
+      ],
+      "do": "look",
+      "face": -25
+     }
+    ],
+    "props": [
+     {
+      "is": "jahaz",
+      "at": [
+       0,
+       -1.7,
+       -12.5
+      ]
+     },
+     {
+      "is": "baraf",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "size": 0.7,
+      "n": 6,
+      "burada": true
+     }
+    ],
+    "big": [
+     {
+      "text": "BARAF KA SWEATER",
+      "at": 0.12,
+      "end": 0.5,
+      "size": 125
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "पर उसके पास था, एक ग़ज़ब का कंबल। लकड़ी का बुरादा! बुरादे में हवा फँसी रहती है, और वो हवा, गर्मी को अंदर नहीं आने देती।"
+    ],
+    [
+     "kid",
+     "जैसे मेरा स्वेटर?"
+    ],
+    [
+     "dada",
+     "बिल्कुल! हमने बर्फ़ को, स्वेटर पहना दिया!"
+    ]
+   ]
+  },
+  {
+   "id": "voyage",
+   "hi": "मई में जहाज़ चला। रास्ते में, बर्फ़ थोड़ी थोड़ी कम होती गई। बर्फ़ कम क्यों हो रही है?! मैंने तो बस, चखी थी!",
+   "cap": "May mein jahaz chala. | Raaste mein, | baraf thodi thodi | kam hoti gayi. | Baraf kam kyun | ho rahi hai?! | Maine toh bas, | chakhi thi!",
+   "pops": [],
+   "scene": {
+    "place": "ghat",
+    "cam": {
+     "shot": "front",
+     "d": 7,
+     "on": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    "match": "dada",
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -0.85,
+       0.3
+      ],
+      "do": "point",
+      "face": 30,
+      "angry": true
+     },
+     {
+      "as": "dada",
+      "at": [
+       0.8,
+       0.3
+      ],
+      "do": "eat",
+      "face": -25,
+      "hold": "cup",
+      "holdSize": 0.5,
+      "then": {
+       "at": 0.75,
+       "do": "shock"
+      }
+     }
+    ],
+    "props": [
+     {
+      "is": "jahaz",
+      "at": [
+       -4,
+       -1.7,
+       -12
+      ],
+      "to": [
+       3,
+       -1.7,
+       -12
+      ],
+      "face": 0
+     },
+     {
+      "is": "baraf",
+      "at": [
+       0,
+       0,
+       -0.6
+      ],
+      "size": 0.5,
+      "n": 6,
+      "burada": true
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "मई में जहाज़ चला। रास्ते में, बर्फ़ थोड़ी थोड़ी कम होती गई।"
+    ],
+    [
+     "uncle",
+     "बर्फ़ कम क्यों हो रही है?!"
+    ],
+    [
+     "dada",
+     "मैंने तो बस, चखी थी!"
+    ]
+   ]
+  },
+  {
+   "id": "arrive",
+   "hi": "और सितंबर में, जहाज़ कोलकाता पहुँच गया! आधी से ज़्यादा बर्फ़, बची हुई थी! बोलो! कौन हँस रहा था?!",
+   "cap": "Aur September mein, | jahaz Kolkata | pahunch gaya! | Aadhi se zyaada baraf, | bachi hui thi! | Bolo! | Kaun hans raha tha?!",
+   "pops": [],
+   "scene": {
+    "place": "ghat",
+    "cam": {
+     "shot": "front",
+     "d": 7,
+     "on": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "fufaji",
+      "at": [
+       0,
+       0.3
+      ],
+      "do": "cheer",
+      "then": {
+       "at": 0.7,
+       "do": "talk"
+      }
+     }
+    ],
+    "crowd": {
+     "n": 4,
+     "do": "cheer",
+     "z": -2.2,
+     "wide": 3.4,
+     "who": [
+      "girl",
+      "sabziwala",
+      "aunty",
+      "batsman"
+     ],
+     "pop": true
+    },
+    "props": [
+     {
+      "is": "jahaz",
+      "at": [
+       0,
+       -1.7,
+       -12.5
+      ],
+      "face": 5
+     },
+     {
+      "is": "baraf",
+      "at": [
+       1.4,
+       0,
+       -0.2
+      ],
+      "size": 0.55,
+      "n": 9
+     }
+    ],
+    "confetti": true,
+    "notes": [
+     "12 May to 10 September 1833: 100 tons arrived"
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "और सितंबर में, जहाज़ कोलकाता पहुँच गया! आधी से ज़्यादा बर्फ़, बची हुई थी!"
+    ],
+    [
+     "fufaji",
+     "बोलो! कौन हँस रहा था?!"
+    ]
+   ]
+  },
+  {
+   "id": "party",
+   "hi": "उस दिन दोपहर तक, शहर का सारा काम रुक गया! सब एक दूसरे को, ठंडा पानी पिलाने लगे। भाईसाहब, थोड़ी बर्फ़ और? दावत है! खाने में क्या है? बर्फ़!",
+   "cap": "Us din dopahar tak, | sheher ka saara kaam | ruk gaya! | Sab ek doosre ko, | thanda paani | pilaane lage. | Bhaisahab, | thodi baraf aur? | Daawat hai! | Khaane mein kya hai? | Baraf!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6.2,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       -0.8,
+       0.3
+      ],
+      "do": "talk",
+      "face": 25
+     },
+     {
+      "as": "uncle",
+      "at": [
+       0.8,
+       0.3
+      ],
+      "do": "drink",
+      "face": -25,
+      "hold": "cup",
+      "holdSize": 0.5,
+      "then": {
+       "at": 0.7,
+       "do": "talk"
+      }
+     }
+    ],
+    "props": [
+     {
+      "is": "baraf",
+      "at": [
+       0,
+       0,
+       -0.9
+      ],
+      "size": 0.5,
+      "n": 6
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "उस दिन दोपहर तक, शहर का सारा काम रुक गया! सब एक दूसरे को, ठंडा पानी पिलाने लगे।"
+    ],
+    [
+     "mummy",
+     "भाईसाहब, थोड़ी बर्फ़ और?"
+    ],
+    [
+     "uncle",
+     "दावत है! खाने में क्या है? बर्फ़!"
+    ]
+   ]
+  },
+  {
+   "id": "servant",
+   "hi": "एक साहब ने, दादा को बर्फ़ लाने भेजा। दादा लाए, आधी! बाक़ी आधी कहाँ गई? पिघल गई, साहब! कपड़े में क्यों नहीं लपेटी?! कपड़े से तो, गर्मी लगती है ना, साहब!",
+   "cap": "Ek sahab ne, | Dada ko | baraf laane bheja. | Dada laaye, aadhi! | Baaki aadhi | kahaan gayi? | Pighal gayi, sahab! | Kapde mein | kyun nahi lapeti?! | Kapde se toh, | garmi lagti hai na, sahab!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -0.8,
+       0.3
+      ],
+      "do": "arms",
+      "face": 25,
+      "angry": true
+     },
+     {
+      "as": "dada",
+      "at": [
+       0.8,
+       0.3
+      ],
+      "do": "stand",
+      "face": -25,
+      "hold": "bucket",
+      "holdSize": 0.7,
+      "then": {
+       "at": 0.5,
+       "do": "talk"
+      }
+     }
+    ],
+    "match": "uncle"
+   },
+   "say": [
+    [
+     "narrator",
+     "एक साहब ने, दादा को बर्फ़ लाने भेजा। दादा लाए, आधी!"
+    ],
+    [
+     "uncle",
+     "बाक़ी आधी कहाँ गई?"
+    ],
+    [
+     "dada",
+     "पिघल गई, साहब!"
+    ],
+    [
+     "uncle",
+     "कपड़े में क्यों नहीं लपेटी?!"
+    ],
+    [
+     "dada",
+     "कपड़े से तो, गर्मी लगती है ना, साहब!"
+    ]
+   ]
+  },
+  {
+   "id": "twist",
+   "hi": "ये बात सच में, एक किताब में लिखी है! पर कपड़ा गर्मी देता नहीं, रोकता है! मतलब आइसक्रीम को, स्वेटर पहनाऊँ, तो वो देर से पिघलेगी? हाँ! बस, मम्मी को मत बताना!",
+   "cap": "Ye baat sach mein, | ek kitaab mein | likhi hai! | Par kapda | garmi deta nahi, | rokta hai! | Matlab ice cream ko, | sweater pehnaaun, | toh wo der se pighlegi? | Haan! Bas, | Mummy ko mat bataana!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       -0.7,
+       0.3
+      ],
+      "do": "talk",
+      "face": 20
+     },
+     {
+      "as": "kid",
+      "at": [
+       0.8,
+       0.5
+      ],
+      "do": "point",
+      "face": -25
+     }
+    ],
+    "big": [
+     {
+      "text": "KAPDA = BLANKET",
+      "at": 0.2,
+      "end": 0.5,
+      "size": 125
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "ये बात सच में, एक किताब में लिखी है! पर कपड़ा गर्मी देता नहीं, रोकता है!"
+    ],
+    [
+     "kid",
+     "मतलब आइसक्रीम को, स्वेटर पहनाऊँ, तो वो देर से पिघलेगी?"
+    ],
+    [
+     "dada",
+     "हाँ! बस, मम्मी को मत बताना!"
+    ]
+   ]
+  },
+  {
+   "id": "sweater",
+   "hi": "मेरा नया स्वेटर कहाँ है?! मम्मी, आइसक्रीम को, गर्मी लग रही थी! किसने सिखाया ये?! मैं तो, अठारह सौ तैंतीस में था!",
+   "cap": "Mera naya sweater | kahaan hai?! | Mummy, ice cream ko, | garmi lag rahi thi! | Kisne sikhaaya ye?! | Main toh, | 1833 mein tha!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6.2,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       0,
+       -0.2
+      ],
+      "do": "angry",
+      "angry": true
+     },
+     {
+      "as": "kid",
+      "at": [
+       0.95,
+       0.6
+      ],
+      "do": "shock",
+      "face": -25
+     },
+     {
+      "as": "dada",
+      "at": [
+       -1.0,
+       0.6
+      ],
+      "do": "no",
+      "face": 25
+     }
+    ],
+    "match": "kid",
+    "shake": true,
+    "props": [
+     {
+      "is": "kambal",
+      "at": [
+       0.3,
+       0,
+       1.2
+      ],
+      "size": 0.45
+     }
+    ]
+   },
+   "say": [
+    [
+     "mummy",
+     "मेरा नया स्वेटर कहाँ है?!"
+    ],
+    [
+     "kid",
+     "मम्मी, आइसक्रीम को, गर्मी लग रही थी!"
+    ],
+    [
+     "mummy",
+     "किसने सिखाया ये?!"
+    ],
+    [
+     "dada",
+     "मैं तो, अठारह सौ तैंतीस में था!"
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "hi": "आपके घर में, सारी आइसक्रीम कौन खा जाता है? उसे ये भेजो! अगली बार सुनाऊँगा, जब मैंने, बिना तार के घंटी बजाई थी!",
+   "cap": "Aapke ghar mein, | saari ice cream | kaun kha jaata hai? | Use ye bhejo! | Agli baar sunaaunga, | jab maine, | bina taar ke | ghanti bajaayi thi!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 5.8,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       -0.3,
+       0.4
+      ],
+      "do": "talk",
+      "face": 10
+     },
+     {
+      "as": "kid",
+      "at": [
+       1.0,
+       0.2
+      ],
+      "do": "no",
+      "face": -25
+     }
+    ],
+    "match": "dada"
+   },
+   "say": [
+    [
+     "narrator",
+     "आपके घर में, सारी आइसक्रीम कौन खा जाता है? उसे ये भेजो!"
+    ],
+    [
+     "dada",
+     "अगली बार सुनाऊँगा, जब मैंने, बिना तार के घंटी बजाई थी!"
+    ]
+   ]
+  }
+ ],
+ "series": "Dada ke kisse",
+ "science": "Sawdust, cloth and wool are full of trapped air, which lets heat through only slowly; packed in sawdust, about 100 tons of lake ice survived four months at sea from Boston to Calcutta in 1833.",
+ "unique": {
+  "searches": [
+   "America se baraf jahaz mein Kolkata aayi thi",
+   "अमेरिका से बर्फ़ जहाज़ में कोलकाता आई"
+  ],
+  "closest": "The fact itself is told by others. Ours: Dada says 'I was there', the grandchild catches the lies, and the story is a family comedy with our own lines and scenes. The owner asked for known history (30 December 2026).",
+  "checked": "2026-12-30"
+ },
+ "outro": 1
+}

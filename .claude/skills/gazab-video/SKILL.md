@@ -15,11 +15,16 @@ When the owner gives a new rule or complains, add it here in the same piece of w
    - A character says the fact out loud in plain words, so a viewer can tell it to a friend. The family, the jokes and the "madder step by step" are how it is told.
    - Write it in the script: `"science": "the fact in one sentence"`, and in `sources` the name and link of every place it was checked (a study, a museum, a university, NASA, ISRO; not only Wikipedia).
    - **The sources stand in the description of every video, on all three platforms** (name and link on YouTube, names on Instagram and Facebook; the posting job adds them from `sources`), with one line that tells the fact.
+   - **True history stories belong to the theme too** (owner, 30 December 2026, with a reel on the secret desert test of 1998: "I want to add such historical facts and a little lengthy videos as well").
+     Recipe, "Dada ke kisse" (`tools/batches/2026-12-30c.py`, W38 to W41): Dada says he was there, the grandchild catches every lie, but the fact itself is true and has science in it.
+     A mystery in the first 3 seconds; then two to four tricks or steps, each with its name in big letters; one joke by a character after each; one scene pulls into the next;
+     a line at the end that makes people wait for the next story. Not about religion, war dead or a living person. Nobody poor or in service is the fool of a joke: Dada is.
+     Write "official", "about" or "as he wrote" where the source does. The fact may be known; the way we tell it must be ours.
    - When an idea is sent to the owner for a yes, the first line is the fact and its source, then the story.
 1. Our own, unique idea. Not a known fact retold, not another channel's idea, lines, scenes or jokes. `tools/unique.py` must find nobody who made it.
-2. Funny and surprising, not a maths class: at most two numbers, no sums on screen. True science decides what happens, every fact checked at its source.
+2. Funny and surprising, not a maths class: at most two numbers (three in a history story), no sums on screen. True science decides what happens, every fact checked at its source.
 3. Mixed topics: "what if", strange but true, animals, space, body, food, history. Never the same kind twice in a row.
-4. 45 to 65 seconds. Do not make them shorter.
+4. 45 to 65 seconds; history stories 75 to 110. Do not make them shorter.
 
 **Picture**
 5. Real 3D, polished: soft light, full backgrounds, close faces. Nothing that looks drawn, flat, stiff or thrown together.

@@ -1,0 +1,897 @@
+{
+ "kind": "whatif",
+ "style": "true",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 2
+ },
+ "title": "Dada Bole: Bina Taar Ke Ghanti Maine Bajaayi Thi! 🔔👻",
+ "approved": false,
+ "sources": [
+  {
+   "name": "D. T. Emerson, NRAO: The Work of Jagadis Chandra Bose",
+   "url": "https://www.cv.nrao.edu/~demerson/bose/bose.pdf"
+  },
+  {
+   "name": "IEEE Milestone: first millimeter-wave experiments by J. C. Bose",
+   "url": "https://ethw.org/Milestones:First_Millimeter-wave_Communication_Experiments_by_J.C._Bose,_1894-96"
+  },
+  {
+   "name": "Physics Today: Jagadish Chandra Bose",
+   "url": "https://physicstoday.aip.org/news/jagadish-chandra-bose"
+  },
+  {
+   "name": "R. Kochhar: J. C. Bose in scientific and national contexts (the Governor at the Town Hall)",
+   "url": "https://www.slideshare.net/RajeshKochhar4/j-c-bosein-scientific-and-national-contexts"
+  }
+ ],
+ "post": {
+  "title": "Dada Bole: Bina Taar Ke Ghanti Maine Bajaayi Thi! 🔔👻 #shorts",
+  "description": "Sachchi kahani: 130 saal pehle Kolkata mein Jagadish Chandra Bose ne bina taar ke, teen deewaron ke paar, ghanti baja di. Bose ne khud likha ki lehar Governor sahab ke bhi aar paar nikal gayi thi! 😲 Dada kehte hain wo bhi wahin the... 😂\n\nAapke ghar mein ghanti bajte hi kaun so jaata hai? 👇",
+  "hashtags": [
+   "#Radio",
+   "#Kolkata",
+   "#Dada",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Dada Bole: Bina Taar Ke Ghanti Maine Bajaayi Thi! 🔔👻 #shorts",
+  "description": "Sachchi kahani: 130 saal pehle Kolkata mein Jagadish Chandra Bose ne bina taar ke, teen deewaron ke paar, ghanti baja di. Bose ne khud likha ki lehar Governor sahab ke bhi aar paar nikal gayi thi! 😲 Dada kehte hain wo bhi wahin the... 😂\n\nAapke ghar mein ghanti bajte hi kaun so jaata hai? 👇",
+  "hashtags": [
+   "#Radio",
+   "#Kolkata",
+   "#Dada",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "ना तार, ना किसी का हाथ। और घंटी, अपने आप बज गई! भूत! भूत! भूत नहीं! मैं था! दादा! ये एक सौ तीस साल पुरानी बात है! तभी तो, अब सुनाई कम देता है!",
+   "cap": "Na taar, | na kisi ka haath. | Aur ghanti, | apne aap baj gayi! | Bhoot! Bhoot! | Bhoot nahi! Main tha! | Dada! | Ye 130 saal | puraani baat hai! | Tabhi toh, | ab sunaai kam deta hai!",
+   "pops": [
+    0.2
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6.2,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "dabbawala",
+      "at": [
+       0.45,
+       -0.8
+      ],
+      "do": "shock"
+     },
+     {
+      "as": "dada",
+      "at": [
+       -1.05,
+       0.7
+      ],
+      "do": "talk",
+      "face": 20
+     },
+     {
+      "as": "kid",
+      "at": [
+       1.0,
+       0.8
+      ],
+      "do": "shock",
+      "face": -25
+     }
+    ],
+    "props": [
+     {
+      "is": "ghanti",
+      "at": [
+       -0.35,
+       0,
+       -2.2
+      ],
+      "size": 1.05,
+      "ring": true
+     }
+    ],
+    "big": [
+     {
+      "text": "BHOOT?!",
+      "at": 0.22,
+      "end": 0.42,
+      "size": 170
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "ना तार, ना किसी का हाथ। और घंटी, अपने आप बज गई!"
+    ],
+    [
+     "driver",
+     "भूत! भूत!"
+    ],
+    [
+     "dada",
+     "भूत नहीं! मैं था!"
+    ],
+    [
+     "kid",
+     "दादा! ये एक सौ तीस साल पुरानी बात है!"
+    ],
+    [
+     "dada",
+     "तभी तो, अब सुनाई कम देता है!"
+    ]
+   ]
+  },
+  {
+   "id": "prof",
+   "hi": "कोलकाता। एक प्रोफ़ेसर ने, शहर के बड़े लोगों को बुलाया। नाम था, जगदीश चंद्र बोस। आज मैं, बिना तार के घंटी बजाऊँगा! बिना तार के? तो बिल भी, बिना पैसे के आएगा?",
+   "cap": "Kolkata. | Ek professor ne, | sheher ke bade logon | ko bulaaya. | Naam tha, | Jagadish Chandra Bose. | Aaj main, | bina taar ke | ghanti bajaaunga! | Bina taar ke? | Toh bill bhi, | bina paise ke aayega?",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6.4,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -0.75,
+       0.3
+      ],
+      "do": "show",
+      "face": 20
+     },
+     {
+      "as": "fufaji",
+      "at": [
+       0.95,
+       0.2
+      ],
+      "do": "arms",
+      "face": -25,
+      "then": {
+       "at": 0.75,
+       "do": "talk"
+      }
+     }
+    ],
+    "props": [
+     {
+      "is": "yantra",
+      "at": [
+       -0.1,
+       0,
+       -1.3
+      ],
+      "size": 1
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "कोलकाता। एक प्रोफ़ेसर ने, शहर के बड़े लोगों को बुलाया। नाम था, जगदीश चंद्र बोस।"
+    ],
+    [
+     "uncle",
+     "आज मैं, बिना तार के घंटी बजाऊँगा!"
+    ],
+    [
+     "fufaji",
+     "बिना तार के? तो बिल भी, बिना पैसे के आएगा?"
+    ]
+   ]
+  },
+  {
+   "id": "walls",
+   "hi": "मशीन इस कमरे में। और घंटी? तीन दीवारों के पार, दूसरे कमरे में! इतनी दूर तो, हमारा वाई फ़ाई भी नहीं जाता!",
+   "cap": "Machine is kamre mein. | Aur ghanti? | Teen deewaron ke paar, | doosre kamre mein! | Itni door toh, | hamara WiFi bhi | nahi jaata!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "side",
+     "d": 6.4,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0.95,
+       0.7
+      ],
+      "do": "point",
+      "face": -20
+     }
+    ],
+    "props": [
+     {
+      "is": "yantra",
+      "at": [
+       -0.5,
+       0,
+       -0.4
+      ],
+      "size": 0.95
+     },
+     {
+      "is": "ghanti",
+      "at": [
+       1.5,
+       0,
+       -2.4
+      ],
+      "size": 0.6
+     }
+    ],
+    "big": [
+     {
+      "text": "3 DEEWAREIN",
+      "at": 0.3,
+      "end": 0.62,
+      "size": 145
+     }
+    ],
+    "notes": [
+     "about 75 feet"
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "मशीन इस कमरे में। और घंटी? तीन दीवारों के पार, दूसरे कमरे में!"
+    ],
+    [
+     "kid",
+     "इतनी दूर तो, हमारा वाई फ़ाई भी नहीं जाता!"
+    ]
+   ]
+  },
+  {
+   "id": "governor",
+   "hi": "पर बीच में, एक और दीवार थी। बंगाल के, लेफ़्टिनेंट गवर्नर साहब! मैं तो, यहीं बैठूँगा! सर, लहर आपके अंदर से जाएगी! अंदर से?! अभी तो खाना खाया है!",
+   "cap": "Par beech mein, | ek aur deewar thi. | Bengal ke, | Lieutenant Governor sahab! | Main toh, | yahin baithunga! | Sir, lehar aapke | andar se jaayegi! | Andar se?! | Abhi toh khaana | khaaya hai!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6,
+     "on": [
+      0,
+      1.25,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "fufaji",
+      "at": [
+       0.5,
+       0.1
+      ],
+      "do": "sitTalk",
+      "then": {
+       "at": 0.82,
+       "do": "shock"
+      }
+     },
+     {
+      "as": "uncle",
+      "at": [
+       -1.0,
+       0.3
+      ],
+      "do": "talk",
+      "face": 30
+     }
+    ],
+    "match": "kid",
+    "props": [
+     {
+      "is": "chair",
+      "at": [
+       0.5,
+       0,
+       -0.05
+      ]
+     },
+     {
+      "is": "yantra",
+      "at": [
+       -1.2,
+       0,
+       -1.5
+      ],
+      "size": 0.9
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "पर बीच में, एक और दीवार थी। बंगाल के, लेफ़्टिनेंट गवर्नर साहब!"
+    ],
+    [
+     "fufaji",
+     "मैं तो, यहीं बैठूँगा!"
+    ],
+    [
+     "uncle",
+     "सर, लहर आपके अंदर से जाएगी!"
+    ],
+    [
+     "fufaji",
+     "अंदर से?! अभी तो खाना खाया है!"
+    ]
+   ]
+  },
+  {
+   "id": "press",
+   "hi": "बोस ने मशीन चालू की। चिंगारी निकली। और फिर... मैं... ज़िंदा हूँ?",
+   "cap": "Bose ne | machine chaalu ki. | Chingaari nikli. | Aur phir... | Main... | zinda hoon?",
+   "pops": [],
+   "after": 0.35,
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 5.2,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -0.85,
+       -0.7
+      ],
+      "do": "show",
+      "face": 15
+     },
+     {
+      "as": "fufaji",
+      "at": [
+       1.0,
+       0.5
+      ],
+      "do": "sit",
+      "face": -20
+     }
+    ],
+    "props": [
+     {
+      "is": "yantra",
+      "at": [
+       -0.4,
+       0,
+       -0.1
+      ],
+      "size": 0.72,
+      "on": true,
+      "from": 0.3
+     },
+     {
+      "is": "chair",
+      "at": [
+       1.0,
+       0,
+       0.35
+      ],
+      "face": -20
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "बोस ने मशीन चालू की। चिंगारी निकली। और फिर..."
+    ],
+    [
+     "fufaji",
+     "मैं... ज़िंदा हूँ?"
+    ]
+   ]
+  },
+  {
+   "id": "through",
+   "hi": "लहर निकली! गवर्नर साहब के आर पार! दीवारों के आर पार! मुझे तो, गुदगुदी भी नहीं हुई!",
+   "cap": "Lehar nikli! | Governor sahab | ke aar paar! | Deewaron ke aar paar! | Mujhe toh, | gudgudi bhi nahi hui!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "fufaji",
+      "at": [
+       0.2,
+       0.3
+      ],
+      "do": "shock",
+      "then": {
+       "at": 0.6,
+       "do": "look"
+      }
+     }
+    ],
+    "match": "fufaji",
+    "props": [
+     {
+      "is": "waves",
+      "at": [
+       0.2,
+       1.3,
+       -0.6
+      ],
+      "r": 3.4,
+      "color": 16761370
+     },
+     {
+      "is": "yantra",
+      "at": [
+       -1.3,
+       0,
+       -1.4
+      ],
+      "size": 0.9,
+      "on": true
+     }
+    ],
+    "big": [
+     {
+      "text": "AAR PAAR!",
+      "at": 0.08,
+      "end": 0.6,
+      "size": 165
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "लहर निकली! गवर्नर साहब के आर पार! दीवारों के आर पार!"
+    ],
+    [
+     "fufaji",
+     "मुझे तो, गुदगुदी भी नहीं हुई!"
+    ]
+   ]
+  },
+  {
+   "id": "ring",
+   "hi": "और दूर वाले कमरे में, टन टन टन! घंटी बज उठी! दरवाज़ा कौन खोलेगा?!",
+   "cap": "Aur door waale | kamre mein, | tan tan tan! | Ghanti baj uthi! | Darwaaza kaun kholega?!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 5.8,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "dabbawala",
+      "at": [
+       1.0,
+       0.1
+      ],
+      "do": "shock",
+      "face": -25
+     }
+    ],
+    "props": [
+     {
+      "is": "ghanti",
+      "at": [
+       -0.35,
+       0,
+       0
+      ],
+      "size": 0.9,
+      "ring": true
+     }
+    ],
+    "shake": true,
+    "big": [
+     {
+      "text": "TAN TAN TAN!",
+      "at": 0.25,
+      "end": 0.62,
+      "size": 150
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "और दूर वाले कमरे में, टन टन टन! घंटी बज उठी!"
+    ],
+    [
+     "driver",
+     "दरवाज़ा कौन खोलेगा?!"
+    ]
+   ]
+  },
+  {
+   "id": "bang",
+   "hi": "उसी लहर ने, रखे हुए बारूद को भी उड़ा दिया। धड़ाम! साहब, घंटी ही काफ़ी थी!",
+   "cap": "Usi lehar ne, | rakhe hue baarood | ko bhi uda diya. | Dhadaam! | Sahab, | ghanti hi kaafi thi!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6.2,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "dabbawala",
+      "at": [
+       0.75,
+       0.3
+      ],
+      "do": "look",
+      "face": -20,
+      "then": {
+       "at": 0.55,
+       "do": "tired"
+      }
+     }
+    ],
+    "match": "dabbawala",
+    "props": [
+     {
+      "is": "dhamaka",
+      "at": [
+       -0.7,
+       0.1,
+       -0.3
+      ],
+      "size": 0.9,
+      "len": 6,
+      "from": 0.5
+     },
+     {
+      "is": "bucket",
+      "at": [
+       -0.7,
+       0,
+       -0.4
+      ],
+      "size": 0.8
+     }
+    ],
+    "shake": true,
+    "big": [
+     {
+      "text": "DHADAAM!",
+      "at": 0.52,
+      "end": 0.75,
+      "size": 170
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "उसी लहर ने, रखे हुए बारूद को भी उड़ा दिया। धड़ाम!"
+    ],
+    [
+     "driver",
+     "साहब, घंटी ही काफ़ी थी!"
+    ]
+   ]
+  },
+  {
+   "id": "why",
+   "hi": "राज़? रेडियो की लहर! आँखों को दिखती नहीं, पर दीवार के पार निकल जाती है। तो मेरे फ़ोन में भी, यही लहर है? हाँ! और उसमें से भी, मेरी ही आवाज़ आती है!",
+   "cap": "Raaz? | Radio ki lehar! | Aankhon ko | dikhti nahi, | par deewar ke paar | nikal jaati hai. | Toh mere phone mein bhi, | yahi lehar hai? | Haan! | Aur usmein se bhi, | meri hi aawaaz aati hai!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "home",
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       -0.7,
+       0.3
+      ],
+      "do": "talk",
+      "face": 20
+     },
+     {
+      "as": "kid",
+      "at": [
+       0.8,
+       0.5
+      ],
+      "do": "phone",
+      "face": -25,
+      "hold": "phone"
+     }
+    ],
+    "props": [
+     {
+      "is": "waves",
+      "at": [
+       0.8,
+       1.4,
+       -0.4
+      ],
+      "r": 2.2,
+      "color": 6279423
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "राज़? रेडियो की लहर! आँखों को दिखती नहीं, पर दीवार के पार निकल जाती है।"
+    ],
+    [
+     "kid",
+     "तो मेरे फ़ोन में भी, यही लहर है?"
+    ],
+    [
+     "dada",
+     "हाँ! और उसमें से भी, मेरी ही आवाज़ आती है!"
+    ]
+   ]
+  },
+  {
+   "id": "marconi",
+   "hi": "बाद में, मारकोनी का रेडियो मशहूर हो गया। पर बोस को, अपनी खोज से पैसा नहीं कमाना था! और हमारे यहाँ, रिचार्ज के भी पैसे माँगते हैं!",
+   "cap": "Baad mein, | Marconi ka radio | mashhoor ho gaya. | Par Bose ko, | apni khoj se paisa | nahi kamaana tha! | Aur hamare yahan, | recharge ke bhi | paise maangte hain!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "uncle",
+      "at": [
+       -0.8,
+       0.2
+      ],
+      "do": "no",
+      "face": 20
+     },
+     {
+      "as": "mummy",
+      "at": [
+       0.8,
+       0.4
+      ],
+      "do": "arms",
+      "face": -25
+     }
+    ],
+    "props": [
+     {
+      "is": "yantra",
+      "at": [
+       0,
+       0,
+       -1.4
+      ],
+      "size": 0.95
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "बाद में, मारकोनी का रेडियो मशहूर हो गया। पर बोस को, अपनी खोज से पैसा नहीं कमाना था!"
+    ],
+    [
+     "mummy",
+     "और हमारे यहाँ, रिचार्ज के भी पैसे माँगते हैं!"
+    ]
+   ]
+  },
+  {
+   "id": "door",
+   "hi": "दादा! घंटी बजी! देखा? मेरी लहर! लहर नहीं, दूध वाला है! दरवाज़ा खोलिए!",
+   "cap": "Dada! Ghanti baji! | Dekha? Meri lehar! | Lehar nahi, | doodh waala hai! | Darwaaza kholiye!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6.2,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "home",
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       -0.95,
+       0.4
+      ],
+      "do": "strut",
+      "face": 20
+     },
+     {
+      "as": "kid",
+      "at": [
+       0.95,
+       0.7
+      ],
+      "do": "point",
+      "face": -25
+     },
+     {
+      "as": "mummy",
+      "at": [
+       0.1,
+       -0.5
+      ],
+      "do": "point",
+      "angry": true
+     }
+    ],
+    "match": "mummy"
+   },
+   "say": [
+    [
+     "kid",
+     "दादा! घंटी बजी!"
+    ],
+    [
+     "dada",
+     "देखा? मेरी लहर!"
+    ],
+    [
+     "mummy",
+     "लहर नहीं, दूध वाला है! दरवाज़ा खोलिए!"
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "hi": "आपके घर में, घंटी बजते ही, कौन सोने का नाटक करता है? उसे ये भेजो! अगली बार सुनाऊँगा, जब मैं, दुनिया का पहला, हवाई डाकिया था!",
+   "cap": "Aapke ghar mein, | ghanti bajte hi, | kaun sone ka | naatak karta hai? | Use ye bhejo! | Agli baar sunaaunga, | jab main, | duniya ka pehla, | hawaai daakiya tha!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 5.8,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "look": "home",
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       -0.3,
+       0.4
+      ],
+      "do": "talk",
+      "face": 10
+     },
+     {
+      "as": "kid",
+      "at": [
+       1.0,
+       0.2
+      ],
+      "do": "no",
+      "face": -25
+     }
+    ],
+    "match": "dada"
+   },
+   "say": [
+    [
+     "narrator",
+     "आपके घर में, घंटी बजते ही, कौन सोने का नाटक करता है? उसे ये भेजो!"
+    ],
+    [
+     "dada",
+     "अगली बार सुनाऊँगा, जब मैं, दुनिया का पहला, हवाई डाकिया था!"
+    ]
+   ]
+  }
+ ],
+ "series": "Dada ke kisse",
+ "science": "Radio waves are light's invisible relatives and pass through walls and people; around 1895 Jagadish Chandra Bose rang a bell and set off gunpowder without any wire, through three walls, in Calcutta.",
+ "unique": {
+  "searches": [
+   "Jagadish Chandra Bose ghanti deewar ke paar bina taar governor",
+   "जगदीश चंद्र बोस ने गवर्नर के शरीर से रेडियो वेव भेजी घंटी बजी"
+  ],
+  "closest": "The fact itself is told by others. Ours: Dada says 'I was there', the grandchild catches the lies, and the story is a family comedy with our own lines and scenes. The owner asked for known history (30 December 2026).",
+  "checked": "2026-12-30"
+ },
+ "outro": 1
+}

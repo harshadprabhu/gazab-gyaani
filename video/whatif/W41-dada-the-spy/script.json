@@ -1,0 +1,930 @@
+{
+ "kind": "whatif",
+ "style": "true",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 3
+ },
+ "title": "Dada Bole: Main Jasoos Tha! Kadam Ginkar Tibet Naap Liya 🕵️👣",
+ "approved": false,
+ "sources": [
+  {
+   "name": "The Himalayan Journal: The Survey of India and the Pundits",
+   "url": "https://www.himalayanclub.org/hj/55/10/the-survey-of-india-and-the-pundits/"
+  },
+  {
+   "name": "Whipple Museum, University of Cambridge: Pundits and the Great Game",
+   "url": "https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/astronomy-and-empire/local-knowledge/pundits-and-great-game"
+  },
+  {
+   "name": "The Spectator, 5 May 1877: the gold medal",
+   "url": "https://archive.spectator.co.uk/article/5th-may-1877/3/we-are-happy-to-perceive-that-the-royal-geographic"
+  }
+ ],
+ "post": {
+  "title": "Dada Bole: Main Jasoos Tha! Kadam Ginkar Tibet Naap Liya 🕵️👣 #shorts",
+  "description": "Sachchi kahani: 1865 mein Nain Singh ne chhupkar, sirf kadam ginkar, Tibet ka raasta naap liya. Kareeb 25 lakh kadam! 😲 Aur paani ubaalkar pahaad ki oonchai bhi pata ki. Dada kehte hain wo bhi wahin the... 😂\n\nAapke ghar mein sabse lambi kaun phenkta hai? 👇",
+  "hashtags": [
+   "#Jasoos",
+   "#Tibet",
+   "#Dada",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Dada Bole: Main Jasoos Tha! Kadam Ginkar Tibet Naap Liya 🕵️👣 #shorts",
+  "description": "Sachchi kahani: 1865 mein Nain Singh ne chhupkar, sirf kadam ginkar, Tibet ka raasta naap liya. Kareeb 25 lakh kadam! 😲 Aur paani ubaalkar pahaad ki oonchai bhi pata ki. Dada kehte hain wo bhi wahin the... 😂\n\nAapke ghar mein sabse lambi kaun phenkta hai? 👇",
+  "hashtags": [
+   "#Jasoos",
+   "#Tibet",
+   "#Dada",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "इस माला में, एक राज़ छुपा है! ये आदमी, जासूस है! और इसका गुरु, मैं था! दादा! ये अठारह सौ पैंसठ की बात है! तो? मैं जल्दी उठता था!",
+   "cap": "Is mala mein, | ek raaz chhupa hai! | Ye aadmi, jasoos hai! | Aur iska guru, main tha! | Dada! | Ye 1865 ki baat hai! | Toh? | Main jaldi uthta tha!",
+   "pops": [
+    0.3
+   ],
+   "scene": {
+    "place": "pahaad",
+    "cam": {
+     "shot": "front",
+     "d": 6.4,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "bhai",
+      "at": [
+       0,
+       -1.7
+      ],
+      "do": "walk",
+      "hold": "mala"
+     },
+     {
+      "as": "dada",
+      "at": [
+       -1.0,
+       0.6
+      ],
+      "do": "talk",
+      "face": 20
+     },
+     {
+      "as": "kid",
+      "at": [
+       0.95,
+       0.8
+      ],
+      "do": "shock",
+      "face": -25
+     }
+    ],
+    "props": [
+     {
+      "is": "mala",
+      "at": [
+       0,
+       2.95,
+       -0.4
+      ],
+      "size": 0.95
+     }
+    ],
+    "big": [
+     {
+      "text": "JASOOS!",
+      "at": 0.08,
+      "end": 0.3,
+      "size": 170
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "इस माला में, एक राज़ छुपा है! ये आदमी, जासूस है!"
+    ],
+    [
+     "dada",
+     "और इसका गुरु, मैं था!"
+    ],
+    [
+     "kid",
+     "दादा! ये अठारह सौ पैंसठ की बात है!"
+    ],
+    [
+     "dada",
+     "तो? मैं जल्दी उठता था!"
+    ]
+   ]
+  },
+  {
+   "id": "closed",
+   "hi": "उस ज़माने में, तिब्बत का सही नक़्शा नहीं था। और अंग्रेज़ों का अंदर जाना, मना था! रुको! कौन हो तुम? मैं? मैं तो बस, मामूली व्यापारी हूँ!",
+   "cap": "Us zamaane mein, | Tibet ka sahi naksha | nahi tha. | Aur angrezon ka | andar jaana, | mana tha! | Ruko! Kaun ho tum? | Main? | Main toh bas, | maamooli vyapaari hoon!",
+   "pops": [],
+   "scene": {
+    "place": "pahaad",
+    "cam": {
+     "shot": "front",
+     "d": 6.6,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "match": "bhai",
+    "cast": [
+     {
+      "as": "cop",
+      "at": [
+       -0.95,
+       0.2
+      ],
+      "do": "no",
+      "voice": "driver",
+      "face": 30,
+      "angry": true
+     },
+     {
+      "as": "bhai",
+      "at": [
+       0.9,
+       0.3
+      ],
+      "do": "stand",
+      "face": -30,
+      "hold": "chakri",
+      "holdSize": 0.6,
+      "then": {
+       "at": 0.6,
+       "do": "yes"
+      }
+     }
+    ],
+    "props": [
+     {
+      "is": "tent",
+      "at": [
+       -3.4,
+       0,
+       -4
+      ]
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "उस ज़माने में, तिब्बत का सही नक़्शा नहीं था। और अंग्रेज़ों का अंदर जाना, मना था!"
+    ],
+    [
+     "driver",
+     "रुको! कौन हो तुम?"
+    ],
+    [
+     "boy",
+     "मैं? मैं तो बस, मामूली व्यापारी हूँ!"
+    ]
+   ]
+  },
+  {
+   "id": "name",
+   "hi": "असल में वो थे, नैन सिंह। पहाड़ के एक स्कूल के, हेडमास्टर! और अब, सीक्रेट एजेंट! हेडमास्टर? जासूस?! तभी तो, होमवर्क ना करो, तो पकड़ लेते हैं!",
+   "cap": "Asal mein wo the, | Nain Singh. | Pahaad ke ek school ke, | headmaster! | Aur ab, secret agent! | Headmaster? Jasoos?! | Tabhi toh, | homework na karo, | toh pakad lete hain!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "look": "class",
+    "cast": [
+     {
+      "as": "bhai",
+      "at": [
+       0,
+       -1.4
+      ],
+      "do": "point"
+     },
+     {
+      "as": "dada",
+      "at": [
+       -0.95,
+       0.5
+      ],
+      "do": "yes",
+      "face": 20
+     },
+     {
+      "as": "kid",
+      "at": [
+       0.95,
+       0.6
+      ],
+      "do": "shock",
+      "face": -25
+     }
+    ],
+    "big": [
+     {
+      "text": "SECRET AGENT",
+      "at": 0.3,
+      "end": 0.55,
+      "size": 140
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "असल में वो थे, नैन सिंह। पहाड़ के एक स्कूल के, हेडमास्टर! और अब, सीक्रेट एजेंट!"
+    ],
+    [
+     "kid",
+     "हेडमास्टर? जासूस?!"
+    ],
+    [
+     "dada",
+     "तभी तो, होमवर्क ना करो, तो पकड़ लेते हैं!"
+    ]
+   ]
+  },
+  {
+   "id": "steps",
+   "hi": "पहली चाल, कदम! हर कदम बराबर। ना छोटा, ना बड़ा! एक, दो, तीन, चार... भैया, टाइम क्या हुआ है? पाँच बजे हैं! पाँच, छह, सात... अरे! गिनती गड़बड़!",
+   "cap": "Pehli chaal, kadam! | Har kadam baraabar. | Na chhota, na bada! | Ek, do, teen, chaar... | Bhaiya, | time kya hua hai? | Paanch baje hain! | Paanch, chhe, saat... | Arre! Ginti gadbad!",
+   "pops": [],
+   "scene": {
+    "place": "pahaad",
+    "cam": {
+     "shot": "front",
+     "d": 6.6,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "match": "kid",
+    "cast": [
+     {
+      "as": "bhai",
+      "at": [
+       0.6,
+       0.2
+      ],
+      "do": "walk",
+      "then": {
+       "at": 0.82,
+       "do": "shock"
+      }
+     },
+     {
+      "as": "aunty",
+      "at": [
+       -0.9,
+       0.3
+      ],
+      "do": "stand",
+      "face": 25
+     }
+    ],
+    "props": [],
+    "big": [
+     {
+      "text": "CHAAL 1: KADAM",
+      "at": 0,
+      "end": 0.4,
+      "size": 130
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "पहली चाल, कदम! हर कदम बराबर। ना छोटा, ना बड़ा!"
+    ],
+    [
+     "boy",
+     "एक, दो, तीन, चार..."
+    ],
+    [
+     "aunty",
+     "भैया, टाइम क्या हुआ है?"
+    ],
+    [
+     "boy",
+     "पाँच बजे हैं! पाँच, छह, सात... अरे! गिनती गड़बड़!"
+    ]
+   ]
+  },
+  {
+   "id": "beads",
+   "hi": "दूसरी चाल, माला! आम माला में, एक सौ आठ मोती। इनकी माला में, सिर्फ़ सौ! हर सौ कदम पर, एक मोती। बाक़ी आठ मोती कहाँ गए? माला मैंने बनाई थी! मुझे गिनती, सौ तक ही आती थी!",
+   "cap": "Doosri chaal, mala! | Aam mala mein, | 108 moti. | Inki mala mein, sirf sau! | Har sau kadam par, | ek moti. | Baaki aath moti | kahaan gaye? | Mala maine banaayi thi! | Mujhe ginti, | sau tak hi aati thi!",
+   "pops": [],
+   "scene": {
+    "place": "pahaad",
+    "cam": {
+     "shot": "push",
+     "d": 5.4,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "bhai",
+      "at": [
+       0,
+       -0.9
+      ],
+      "do": "talk"
+     },
+     {
+      "as": "dada",
+      "at": [
+       -1.0,
+       0.7
+      ],
+      "do": "talk",
+      "face": 20
+     },
+     {
+      "as": "kid",
+      "at": [
+       0.95,
+       0.8
+      ],
+      "do": "show",
+      "face": -25
+     }
+    ],
+    "props": [
+     {
+      "is": "mala",
+      "at": [
+       0.05,
+       1.75,
+       0.15
+      ],
+      "size": 0.8
+     }
+    ],
+    "big": [
+     {
+      "text": "CHAAL 2: MALA",
+      "at": 0,
+      "end": 0.35,
+      "size": 130
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "दूसरी चाल, माला! आम माला में, एक सौ आठ मोती। इनकी माला में, सिर्फ़ सौ! हर सौ कदम पर, एक मोती।"
+    ],
+    [
+     "kid",
+     "बाक़ी आठ मोती कहाँ गए?"
+    ],
+    [
+     "dada",
+     "माला मैंने बनाई थी! मुझे गिनती, सौ तक ही आती थी!"
+    ]
+   ]
+  },
+  {
+   "id": "wheel",
+   "hi": "तीसरी चाल, पूजा का चक्र! अंदर छुपे थे, नक़्शे के नोट्स। और साथ में, एक छोटा सा कंपास! इसके अंदर क्या है? मेरी... प्रार्थना! बहुत लंबी है!",
+   "cap": "Teesri chaal, | pooja ka chakra! | Andar chhupe the, | nakshe ke notes. | Aur saath mein, | ek chhota sa compass! | Iske andar kya hai? | Meri... praarthana! | Bahut lambi hai!",
+   "pops": [],
+   "scene": {
+    "place": "pahaad",
+    "cam": {
+     "shot": "front",
+     "d": 5.8,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "cop",
+      "at": [
+       -0.95,
+       0.2
+      ],
+      "do": "point",
+      "voice": "driver",
+      "face": 30,
+      "angry": true
+     },
+     {
+      "as": "bhai",
+      "at": [
+       0.9,
+       0.3
+      ],
+      "do": "stand",
+      "face": -30,
+      "hold": "chakri",
+      "holdSize": 0.6,
+      "then": {
+       "at": 0.62,
+       "do": "shock"
+      }
+     }
+    ],
+    "props": [
+     {
+      "is": "chakri",
+      "at": [
+       0,
+       0.55,
+       0.3
+      ],
+      "size": 0.62
+     }
+    ],
+    "big": [
+     {
+      "text": "CHAAL 3: CHAKRA",
+      "at": 0,
+      "end": 0.35,
+      "size": 125
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "तीसरी चाल, पूजा का चक्र! अंदर छुपे थे, नक़्शे के नोट्स। और साथ में, एक छोटा सा कंपास!"
+    ],
+    [
+     "driver",
+     "इसके अंदर क्या है?"
+    ],
+    [
+     "boy",
+     "मेरी... प्रार्थना! बहुत लंबी है!"
+    ]
+   ]
+  },
+  {
+   "id": "boil",
+   "hi": "और चौथी चाल सबसे मज़ेदार, उबलता पानी! जितना ऊँचा पहाड़, उतनी कम गर्मी में पानी उबलता है। थर्मामीटर डालो, ऊँचाई पता! मतलब, चाय बनाते बनाते, पहाड़ नाप लिया?! और चाय, मैंने बनाई थी!",
+   "cap": "Aur chauthi chaal | sabse mazedaar, | ubalta paani! | Jitna ooncha pahaad, | utni kam garmi mein | paani ubalta hai. | Thermometer daalo, | oonchai pata! | Matlab, | chai banaate banaate, | pahaad naap liya?! | Aur chai, | maine banaayi thi!",
+   "pops": [],
+   "scene": {
+    "place": "pahaad",
+    "cam": {
+     "shot": "push",
+     "d": 5.6,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "bhai",
+      "at": [
+       0,
+       -0.9
+      ],
+      "do": "show"
+     },
+     {
+      "as": "dada",
+      "at": [
+       -1.05,
+       0.7
+      ],
+      "do": "talk",
+      "face": 20
+     },
+     {
+      "as": "kid",
+      "at": [
+       1.0,
+       0.8
+      ],
+      "do": "shock",
+      "face": -25
+     }
+    ],
+    "props": [
+     {
+      "is": "fire",
+      "at": [
+       0,
+       0.02,
+       0.5
+      ],
+      "size": 0.45
+     },
+     {
+      "is": "cooker",
+      "at": [
+       0,
+       0.3,
+       0.5
+      ],
+      "size": 0.55
+     }
+    ],
+    "big": [
+     {
+      "text": "CHAAL 4: PAANI",
+      "at": 0.02,
+      "end": 0.3,
+      "size": 130
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "और चौथी चाल सबसे मज़ेदार, उबलता पानी! जितना ऊँचा पहाड़, उतनी कम गर्मी में पानी उबलता है। थर्मामीटर डालो, ऊँचाई पता!"
+    ],
+    [
+     "kid",
+     "मतलब, चाय बनाते बनाते, पहाड़ नाप लिया?!"
+    ],
+    [
+     "dada",
+     "और चाय, मैंने बनाई थी!"
+    ]
+   ]
+  },
+  {
+   "id": "lhasa",
+   "hi": "और एक दिन, नैन सिंह ल्हासा पहुँच गए! पहरेदार को, शक तक नहीं हुआ। कितना सीधा आदमी है! और पूरा रास्ता, माला में गिना जा चुका था!",
+   "cap": "Aur ek din, | Nain Singh | Lhasa pahunch gaye! | Pehredaar ko, | shak tak nahi hua. | Kitna seedha aadmi hai! | Aur poora raasta, | mala mein | gina ja chuka tha!",
+   "pops": [],
+   "scene": {
+    "place": "pahaad",
+    "cam": {
+     "shot": "front",
+     "d": 6.4,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "match": "bhai",
+    "cast": [
+     {
+      "as": "bhai",
+      "at": [
+       0.7,
+       0.4
+      ],
+      "do": "strut",
+      "hold": "mala"
+     },
+     {
+      "as": "cop",
+      "at": [
+       -0.95,
+       0.2
+      ],
+      "do": "yes",
+      "voice": "driver",
+      "face": 25
+     }
+    ],
+    "props": [
+     {
+      "is": "house",
+      "at": [
+       3.6,
+       0,
+       -8
+      ]
+     },
+     {
+      "is": "house",
+      "at": [
+       -4,
+       0,
+       -10
+      ],
+      "face": 20
+     }
+    ],
+    "big": [
+     {
+      "text": "LHASA!",
+      "at": 0.1,
+      "end": 0.4,
+      "size": 170
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "और एक दिन, नैन सिंह ल्हासा पहुँच गए! पहरेदार को, शक तक नहीं हुआ।"
+    ],
+    [
+     "driver",
+     "कितना सीधा आदमी है!"
+    ],
+    [
+     "narrator",
+     "और पूरा रास्ता, माला में गिना जा चुका था!"
+    ]
+   ]
+  },
+  {
+   "id": "count",
+   "hi": "कुल कदम? क़रीब पच्चीस लाख! सब के सब, गिने हुए। मुझसे तो, सीढ़ियाँ भी नहीं गिनी जातीं!",
+   "cap": "Kul kadam? | Kareeb pachees lakh! | Sab ke sab, | gine hue. | Mujhse toh, | seedhiyan bhi | nahi gini jaati!",
+   "pops": [],
+   "scene": {
+    "place": "pahaad",
+    "cam": {
+     "shot": "front",
+     "d": 6,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "bhai",
+      "at": [
+       -0.45,
+       -1.0
+      ],
+      "do": "walk",
+      "hold": "mala"
+     },
+     {
+      "as": "kid",
+      "at": [
+       0.8,
+       0.6
+      ],
+      "do": "tired",
+      "face": -15
+     }
+    ],
+    "props": [],
+    "big": [
+     {
+      "text": "25 LAKH KADAM",
+      "at": 0.1,
+      "end": 0.6,
+      "size": 140
+     }
+    ],
+    "notes": [
+     "Whipple Museum, Cambridge: 2½ million paces"
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "कुल कदम? क़रीब पच्चीस लाख! सब के सब, गिने हुए।"
+    ],
+    [
+     "kid",
+     "मुझसे तो, सीढ़ियाँ भी नहीं गिनी जातीं!"
+    ]
+   ]
+  },
+  {
+   "id": "medal",
+   "hi": "फिर लंदन ने उन्हें दिया, सोने का मेडल! शाबाश, नैन सिंह! कुछ और चाहिए? जी सर। नए जूते!",
+   "cap": "Phir London ne | unhe diya, | sone ka medal! | Shaabaash, Nain Singh! | Kuch aur chahiye? | Ji sir. | Naye joote!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "look": "study",
+    "cast": [
+     {
+      "as": "fufaji",
+      "at": [
+       -0.8,
+       0.3
+      ],
+      "do": "give",
+      "face": 25
+     },
+     {
+      "as": "bhai",
+      "at": [
+       0.8,
+       0.3
+      ],
+      "do": "stand",
+      "face": -25,
+      "then": {
+       "at": 0.75,
+       "do": "talk"
+      }
+     }
+    ],
+    "confetti": true,
+    "notes": [
+     "Royal Geographical Society, 1877"
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "फिर लंदन ने उन्हें दिया, सोने का मेडल!"
+    ],
+    [
+     "fufaji",
+     "शाबाश, नैन सिंह! कुछ और चाहिए?"
+    ],
+    [
+     "boy",
+     "जी सर। नए जूते!"
+    ]
+   ]
+  },
+  {
+   "id": "remote",
+   "hi": "दादा, आप सच में, पच्चीस लाख कदम चले थे? बिल्कुल! तो रिमोट लेने, दो कदम क्यों नहीं उठते?! वो... वो सीक्रेट मिशन है!",
+   "cap": "Dada, aap sach mein, | 25 lakh kadam chale the? | Bilkul! | Toh remote lene, | do kadam kyun nahi uthte?! | Wo... | wo secret mission hai!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6,
+     "on": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    "look": "home",
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       -0.75,
+       -0.2
+      ],
+      "do": "sitTalk",
+      "face": 15,
+      "then": {
+       "at": 0.75,
+       "do": "shock"
+      }
+     },
+     {
+      "as": "kid",
+      "at": [
+       0.85,
+       0.5
+      ],
+      "do": "arms",
+      "face": -25
+     }
+    ],
+    "props": [
+     {
+      "is": "chair",
+      "at": [
+       -0.75,
+       0,
+       -0.35
+      ],
+      "face": 15
+     }
+    ]
+   },
+   "say": [
+    [
+     "kid",
+     "दादा, आप सच में, पच्चीस लाख कदम चले थे?"
+    ],
+    [
+     "dada",
+     "बिल्कुल!"
+    ],
+    [
+     "kid",
+     "तो रिमोट लेने, दो कदम क्यों नहीं उठते?!"
+    ],
+    [
+     "dada",
+     "वो... वो सीक्रेट मिशन है!"
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "hi": "आपके घर में, सबसे लंबी कौन फेंकता है? उसे ये भेजो! दादा, अगली बार, सच बोलना! सच? वो क्या होता है?",
+   "cap": "Aapke ghar mein, | sabse lambi | kaun phenkta hai? | Use ye bhejo! | Dada, agli baar, | sach bolna! | Sach? | Wo kya hota hai?",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 5.8,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "look": "home",
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       -0.3,
+       0.4
+      ],
+      "do": "talk",
+      "face": 10
+     },
+     {
+      "as": "kid",
+      "at": [
+       1.0,
+       0.2
+      ],
+      "do": "no",
+      "face": -25
+     }
+    ],
+    "match": "dada"
+   },
+   "say": [
+    [
+     "narrator",
+     "आपके घर में, सबसे लंबी कौन फेंकता है? उसे ये भेजो!"
+    ],
+    [
+     "kid",
+     "दादा, अगली बार, सच बोलना!"
+    ],
+    [
+     "dada",
+     "सच? वो क्या होता है?"
+    ]
+   ]
+  }
+ ],
+ "series": "Dada ke kisse",
+ "science": "Water boils at a lower temperature the higher you are, so a thermometer in boiling water tells the height of a mountain; Nain Singh measured Tibet that way in 1865-66, and the distances by counting equal steps.",
+ "unique": {
+  "searches": [
+   "jasoos pandit kadam gin kar Tibet naap liya Nain Singh",
+   "नैन सिंह रावत जासूस माला कदम तिब्बत नक्शा"
+  ],
+  "closest": "The fact itself is told by others. Ours: Dada says 'I was there', the grandchild catches the lies, and the story is a family comedy with our own lines and scenes. The owner asked for known history (30 December 2026).",
+  "checked": "2026-12-30"
+ },
+ "outro": 0
+}
