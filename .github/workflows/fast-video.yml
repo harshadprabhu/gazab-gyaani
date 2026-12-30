@@ -65,7 +65,7 @@ jobs:
     needs: what
     if: needs.what.outputs.step == 'draw'
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 100
     strategy:
       fail-fast: false
       matrix:
@@ -78,7 +78,8 @@ jobs:
       - name: Install tools
         timeout-minutes: 12   # a slow download is stopped and tried again
         run: bash tools/draw_tools.sh
-      - name: Draw this piece
+      - name: Draw this machine's parts
+        timeout-minutes: 75   # what is finished by then is kept, the step "join" draws the rest
         env:
           PART: ${{ matrix.part }}
         run: |
