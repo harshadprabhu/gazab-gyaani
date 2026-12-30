@@ -60,6 +60,7 @@ def main():
         return difflib.SequenceMatcher(None, plain(text), plain(" ".join(a.text for a in s))).ratio()
     todo = [(i, j, p) for i, l in enumerate(S["lines"]) for j, p in enumerate(parts(l))]
     for i, j, (who, text, feel) in todo[PART::PARTS]:
+        if os.environ.get("KEEP") and os.path.exists(f"{OUT}.{i}.{j}.npy"): continue  # said already
         sid, ex, _ = WHO[who]; best = (-1, None); ex = feel or ex
         for k in range(3):
             torch.manual_seed(100 * i + 10 * j + k)
