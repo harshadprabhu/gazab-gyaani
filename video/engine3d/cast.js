@@ -27,24 +27,24 @@ export async function loadCast(names = Object.keys(FACE), base = '/engine/people
 
 // ---------- the face: mouth, eyelids, brows and bindi are drawn on the skin itself ----------
 const HEAD = `
-uniform mat4 fB, fI; uniform vec4 fM; uniform vec4 fE; uniform float fH; uniform vec4 fS; varying vec3 vR;`; // fM: x, y, half width, open; fE: left x, right x, y, half width; fS: blink, brow, wide, smile
+uniform mat4 fB, fI; uniform vec4 fM; uniform vec4 fE; uniform float fH; uniform vec4 fS; uniform vec3 fV; varying vec3 vR;`; // fM: x, y, half width, open; fE: left x, right x, y, half width; fS: blink, brow, wide, smile
 function face(m, U) {
   m.onBeforeCompile = s => {
     Object.assign(s.uniforms, U);
     s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>' + HEAD).replace('#include <begin_vertex>', `#include <begin_vertex>
       vR = (fB * vec4(position, 1.)).xyz; if (vR.z > 1. && vR.y > fM.y - 9. && vR.y < fE.z + 9.) { vec3 d = vec3(0.); float front = smoothstep(1., 5., vR.z);
         float jaw = smoothstep(fM.y + .15, fM.y - .7, vR.y) * smoothstep(fM.y - 9., fM.y - 4., vR.y) * exp(-pow((vR.x - fM.x) / (fM.z * 2.1), 2.)); d.y -= jaw * fM.w * fM.z * .42; d.z -= jaw * fM.w * .25;
-        float cor = exp(-pow((abs(vR.x - fM.x) - fM.z) / 1.1, 2.) - pow((vR.y - fM.y) / 1.2, 2.)); d.y += cor * fS.w * .7; d.x += sign(vR.x - fM.x) * cor * abs(fS.w) * .25;
+        float cor = exp(-pow((abs(vR.x - fM.x) - fM.z) / 1.1, 2.) - pow((vR.y - fM.y) / 1.2, 2.)); d.y += cor * fS.w * .7; d.x += sign(vR.x - fM.x) * cor * (abs(fS.w) * .25 + fV.x * .5); d.z += exp(-pow((vR.x - fM.x) / (fM.z * .9), 2.) - pow((vR.y - fM.y) / 1.5, 2.)) * max(-fV.x, 0.) * .55;
         for (int i = 0; i < 2; i++) { vec2 c = vec2(i == 0 ? fE.x : fE.y, fE.z), q = vR.xy - c; float g = exp(-dot(q / vec2(fE.w * 1.5, fH * 1.9), q / vec2(fE.w * 1.5, fH * 1.9))); d.xy += q * g * fS.z * .32;
           float up = q.y - fH * 2.1, b = exp(-pow(q.x / (fE.w * 1.5), 2.) - pow(up / 1.7, 2.)); float inner = i == 0 ? q.x : -q.x; d.y += b * (max(fS.y, 0.) * 1.0 + min(fS.y, 0.) * (.45 + .4 * inner / fE.w)); }
         transformed += (fI * vec4(d * front, 0.)).xyz; }`);
-    s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nuniform vec4 fM, fE, fS; uniform float fH, fBi, fD; uniform vec3 fC; varying vec3 vR;').replace('#include <map_fragment>', `#include <map_fragment>
+    s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nuniform vec4 fM, fE, fS; uniform float fH, fBi, fD; uniform vec3 fC, fV; varying vec3 vR;').replace('#include <map_fragment>', `#include <map_fragment>
       if (vR.z > 2.) { vec3 k = diffuseColor.rgb;
-        if (fD > .5) for (int i = 0; i < 2; i++) { vec2 q = (vR.xy - vec2(i == 0 ? fE.x : fE.y, fE.z)) / vec2(fE.w, fH); float r = length(q); k = mix(k, vec3(.93), smoothstep(1.04, .96, r)); vec2 p = vR.xy - vec2(i == 0 ? fE.x + .3 : fE.y - .3, fE.z - .1); float o = length(p) / fH; k = mix(k, vec3(.13, .06, .03), smoothstep(.68, .6, o)); k = mix(k, vec3(.005), smoothstep(.36, .3, o)); k = mix(k, vec3(1.), smoothstep(.2, .14, length(p / fH - vec2(.22, .25)))); }
-        for (int i = 0; i < 2; i++) { vec2 q = (vR.xy - vec2(i == 0 ? fE.x : fE.y, fE.z)) / vec2(fE.w * 1.12, fH * 1.25); float in1 = smoothstep(1.06, .92, length(q)), lid = mix(1.15, -.72, fS.x) + .22 * (1. - q.x * q.x) * (1. - 2. * fS.x) ; float cover = smoothstep(lid - .06, lid + .06, q.y); k = mix(k, fC * (.86 + .14 * q.y), in1 * cover); float ln = smoothstep(.17, .05, abs(q.y - lid)) * smoothstep(1.05, .9, abs(q.x)) * step(.12, fS.x); k = mix(k, vec3(.02, .012, .01), ln * step(length(q), 1.1)); }
-        float op = fM.w; if (op > .03) { float hw = fM.z * (.98 - .2 * op), hh = fM.z * .62 * op; vec2 q = vec2((vR.x - fM.x) / hw, (vR.y - fM.y + hh * .55) / hh); q.y += .28 * (q.x * q.x - .35) * -1.; float r = length(vec2(q.x, q.y)); float aa = .1 / max(op, .15);
+        if (fD > .5) for (int i = 0; i < 2; i++) { vec2 q = (vR.xy - vec2(i == 0 ? fE.x : fE.y, fE.z)) / vec2(fE.w, fH); float r = length(q); k = mix(k, vec3(.93), smoothstep(1.04, .96, r)); k = mix(k, k * mix(.62, 1., smoothstep(1., .35, q.y + .1)), smoothstep(1.02, .98, r)); vec2 p = vR.xy - vec2((i == 0 ? fE.x + .14 : fE.y - .14) + fV.y * fE.w * .42, fE.z - .06 * fH + fV.z * fH * .4); float o = length(p) / (min(fH, fE.w * .8) * 1.12); if (r < 1.) { k = mix(k, vec3(.13, .06, .03), smoothstep(.68, .6, o)); k = mix(k, vec3(.005), smoothstep(.36, .3, o)); k = mix(k, vec3(1.), smoothstep(.24, .17, length((vR.xy - vec2(i == 0 ? fE.x : fE.y, fE.z)) / fH - vec2(.3 + fV.y * .2, .3)))); } float lash = smoothstep(.13, .03, abs(r - 1.03)) * smoothstep(-.15, .35, q.y); k = mix(k, vec3(.025, .012, .01), lash); }
+        for (int i = 0; i < 2; i++) { vec2 q = (vR.xy - vec2(i == 0 ? fE.x : fE.y, fE.z)) / vec2(fE.w * 1.12, fH * 1.25); float in1 = smoothstep(1.06, .92, length(q)), lid = mix(.52 + .5 * clamp(fS.z, 0., 1.) - .3 * clamp(-fS.z, 0., 1.), -.72, fS.x) + .22 * (1. - q.x * q.x) * (1. - 2. * fS.x) ; float cover = smoothstep(lid - .06, lid + .06, q.y); k = mix(k, fC * (.86 + .14 * q.y), in1 * cover); float ln = smoothstep(.17, .05, abs(q.y - lid)) * smoothstep(1.05, .9, abs(q.x)) ; k = mix(k, vec3(.02, .012, .01), ln * step(length(q), 1.1)); }
+        float op = fM.w; if (op > .03) { float hw = fM.z * (.98 - .2 * op) * (1. + .3 * fV.x), hh = fM.z * .62 * op * (1. - .22 * fV.x); vec2 q = vec2((vR.x - fM.x) / hw, (vR.y - fM.y + hh * .55) / hh); q.y += .28 * (q.x * q.x - .35) * -1.; float r = length(vec2(q.x, q.y)); float aa = .1 / max(op, .15);
           float in2 = smoothstep(1. + aa * .5, 1. - aa * .5, r); vec3 mo = mix(vec3(.10, .012, .018), vec3(.20, .03, .035), smoothstep(-.2, .7, q.y)); float to = smoothstep(1., .82, length(vec2(q.x / .62, (q.y + .86) / .55))); mo = mix(mo, vec3(.62, .14, .15), to);
-          float te = smoothstep(.40, .47, q.y + .10 * q.x * q.x) * smoothstep(.9, .82, abs(q.x)); mo = mix(mo, vec3(.88, .85, .79), te); float lip = smoothstep(1. + .42, 1.06, r); k = mix(k, mix(k, vec3(.40, .10, .09), .55), lip * smoothstep(.03, .2, op)); k = mix(k, mo, in2); }
+          float te = smoothstep(.50, .57, q.y + .12 * q.x * q.x) * smoothstep(.9, .82, abs(q.x)); mo = mix(mo, vec3(.80, .76, .70), te); float lip = smoothstep(1. + .42, 1.06, r); k = mix(k, mix(k, vec3(.40, .10, .09), .55), lip * smoothstep(.03, .2, op)); k = mix(k, mo, in2); }
         if (fBi > -50.) { float r = length(vec2(vR.x - (fE.x + fE.y) * .5, vR.y - fBi)); k = mix(k, vec3(.55, .008, .02), smoothstep(.48, .4, r)); }
         diffuseColor.rgb = k; }`);
   };
@@ -55,7 +55,7 @@ export function body(n, o = {}) {
   mdl.traverse(x => { if (x.isBone) b[x.name] = x; }); const bones = B.map(k => b[BONE[k]]), rest = bones.map(k => k.getWorldQuaternion(Q())), pos = bones.map(k => k.getWorldPosition(V())), box3 = new T.Box3(); let mesh;
   mdl.traverse(x => { if (x.isSkinnedMesh) { mesh = x; x.frustumCulled = false; x.castShadow = x.receiveShadow = true; } });
   const hi = mesh.skeleton.bones.indexOf(b.Head), hp = b.Head.getWorldPosition(V()), cm = new T.Matrix4().makeScale(100, 100, 100).multiply(new T.Matrix4().makeTranslation(-hp.x, -hp.y, -hp.z)).multiply(b.Head.matrixWorld).multiply(mesh.skeleton.boneInverses[hi]);
-  const U = { fB: { value: cm }, fI: { value: cm.clone().invert() }, fM: { value: new T.Vector4(...F.m, 0) }, fE: { value: new T.Vector4(...F.e.slice(0, 4)) }, fH: { value: F.e[4] }, fS: { value: new T.Vector4() }, fC: { value: new T.Color(F.s) }, fBi: { value: o.bindi === false || !F.b ? -99 : F.b }, fD: { value: F.draw || 0 } };
+  const U = { fB: { value: cm }, fI: { value: cm.clone().invert() }, fM: { value: new T.Vector4(...F.m, 0) }, fE: { value: new T.Vector4(...F.e.slice(0, 4)) }, fH: { value: F.e[4] }, fS: { value: new T.Vector4() }, fV: { value: new T.Vector3() }, fC: { value: new T.Color(F.s) }, fBi: { value: o.bindi === false || !F.b ? -99 : F.b }, fD: { value: F.draw ?? 1 } };
   const m = mesh.material = mesh.material.clone(); m.metalness = Math.min(m.metalness, .1); m.envMapIntensity = .6; face(m, U);
   // hats sit on a head group: 1 unit there = the old head size (radius .25)
   const top = o.headTop ?? hp.y + .115, head = new T.Group(); const hold = new T.Group(); b.Head.add(hold); const wq = b.Head.getWorldQuaternion(Q()), ws = b.Head.getWorldScale(V()); hold.quaternion.copy(wq).invert(); hold.scale.setScalar(1 / ws.x); hold.add(head); head.position.set(0, (F.e[2] + .5) / 100, .0); head.scale.setScalar(.42);
@@ -116,10 +116,16 @@ export function act(p, kind, t, ph = 0, talk = { on: 0, open: 0 }) {
 }
 function low(p) { let y = 9; const v = V(); for (const n of ['LeftFoot', 'RightFoot']) { let m = new T.Matrix4(), b = p.rig.b[n]; const chain = []; for (let x = b; x && x !== p.inner; x = x.parent) chain.push(x); for (const x of chain.reverse()) { x.updateMatrix(); m.multiply(x.matrix); } y = Math.min(y, v.setFromMatrixPosition(m).y); } return y; }
 function mood(p, kind, H, t, w, talk) {
-  const base = k => { const m = [...DEF]; (MOOD[k] || []).forEach((x, i) => m[i] = x); if (p.o.angry) { m[0] = Math.min(m[0], -.8); m[2] = -.6; } return m; }, a = base(kind), z = H.prev ? base(H.prev) : a, m = a.map((x, i) => lerp(z[i], x, w)), U = p.rig.U;
+  const base = k => { const m = [...DEF]; (MOOD[k] || []).forEach((x, i) => m[i] = x); const E = moodAt(p, t); if (E) for (let i = 0; i < 5; i++) m[i] = lerp(m[i], E[0][i], E[1]); if (p.o.angry) { m[0] = Math.min(m[0], -.8); m[2] = -.6; } return m; }, a = base(kind), z = H.prev ? base(H.prev) : a, m = a.map((x, i) => lerp(z[i], x, w)), U = p.rig.U;
   const bt = (t * .31 + p.seed * 7) % 1, bl = bt < .045 ? Math.sin(bt / .045 * Math.PI) : 0, sq = talk.on * talk.open * .12;
   U.fS.value.set(clamp(Math.max(m[3], bl)), m[0] + talk.on * .35 * talk.open, m[1], m[2] * (1 - .5 * talk.on)); const idle = m[4] * (.75 + .25 * Math.sin(t * 5 + p.seed * 9)) * (1 - talk.on); U.fM.value.w = clamp(Math.max(idle, talk.open), 0, 1);
+  const g = p.eye || [0, 0], n = Math.floor(t * .9 + p.seed * 17), r = k => ((Math.sin((n + k) * 78.23 + p.seed * 50) * 43758.5) % 1) * .3, f = ease(clamp((t * .9 + p.seed * 17 - n) * 9)); // small quick eye jumps, as real eyes make
+  U.fV.value.set((talk.wide || 0) * talk.on, clamp(g[0] + lerp(r(0), r(1), f), -1, 1), clamp(g[1] + lerp(r(40), r(41), f) * .4, -1, 1));
 }
+
+// feelings a script can name for an actor: "mood": "scared", or [["happy"], ["scared", .6]] = from that part of the line on
+const FEEL = { happy: [.4, .1, 1, .05, .2], laugh: [.6, 0, 1.2, .45, .5], scared: [1.1, 1, -.7, 0, .3], angry: [-1.2, .25, -.9, .08, 0], sad: [.9, 0, -1.1, .3, 0], shocked: [1.3, 1.2, -.3, 0, .7], smug: [-.35, -.2, .9, .32, 0], doubt: [-.8, -.2, -.5, .36, 0], tired: [.1, 0, -.6, .5, .1], calm: [.1, 0, .35, 0, 0] };
+function moodAt(p, t) { const M = p.o.mood; if (!M) return null; if (typeof M === 'string') return [FEEL[M] || FEEL.calm, 1]; const u = t / (p.o.dur || 4); let i = 0; while (i < M.length - 1 && u >= (M[i + 1][1] || 0)) i++; const a = FEEL[M[i][0]] || FEEL.calm, z = i ? FEEL[M[i - 1][0]] || FEEL.calm : a, w = i ? smooth((u - M[i][1]) * (p.o.dur || 4) / .22) : 1; return [a.map((x, j) => lerp(z[j], x, w)), 1]; }
 
 // ---------- who is who, and what they wear on their head ----------
 const HAT = {
@@ -132,7 +138,7 @@ export const WHO = {
   chef: ['chef'], scientist: ['scientist'], cop: ['police-officer'], batsman: ['man', { hat: 'cricket' }], sardar: ['businessman', { hat: 'turban', turban: 0xff5a7a }], drummer: ['man-in-t-shirt', { hat: 'turban', turban: 0xd91e36, dhol: true }], kisaan: ['farmer-woman'], bhai: ['man']
 };
 export function named(as, a = {}) {
-  const [n, o = {}] = WHO[as] || WHO.boy, p = body(n, { ...o, ...(a.angry ? { angry: true } : {}), seed: a.seed ?? ((as.length * 37 + as.charCodeAt(0) * 13) % 97) / 97, left: a.left }); return finish(p, { ...o, helmet: a.space });
+  const [n, o = {}] = WHO[as] || WHO.boy, p = body(n, { ...o, ...(a.angry ? { angry: true } : {}), seed: a.seed ?? ((as.length * 37 + as.charCodeAt(0) * 13) % 97) / 97, left: a.left, mood: a.mood }); return finish(p, { ...o, helmet: a.space });
 }
 function finish(p, o) {
   if (o.hat && !o.helmet) HAT[o.hat](p.J.head, o.turban || 0xff9d1c); if (o.helmet) { const h = new T.Mesh(new T.SphereGeometry(.62, 48, 32), glass()), r = new T.Mesh(new T.TorusGeometry(.37, .05, 12, 40), mat(0xe6ebf2, { roughness: .35 })); h.position.y = .06; h.renderOrder = 5; h.userData.live = true; r.rotation.x = Math.PI / 2; r.position.set(0, -.44, -.03); p.J.head.add(h, r); }
