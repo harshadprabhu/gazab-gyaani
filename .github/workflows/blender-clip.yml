@@ -1,0 +1,87 @@
+# Draws one Blender scene on many computers at once. Nothing is posted: the finished clip is only an artifact of this run.
+name: Blender clip
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["video/blender/**", "!video/blender/*.md", ".github/workflows/blender-clip.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: blender-clip-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  SCENE: scold
+  FRAMES: "171"
+  SIZE: "720 1280 16"
+  BPY: bpy==5.3.1
+  LIBS: libx11-6 libxi6 libxfixes3 libxrender1 libxxf86vm1 libxkbcommon0 libsm6 libice6 libgl1 libegl1 libgomp1
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        uses: actions/cache@v4
+        with:
+          path: |
+            bl/mummy.blend
+            bl/saree.npz
+          key: mummy-${{ hashFiles('video/blender/mum.py', 'video/blender/act.py', 'video/blender/sim.py', 'video/blender/scold.py', 'video/blender/scenes/scold/said.json') }}
+      - if: steps.c.outputs.cache-hit != 'true'
+        uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - if: steps.c.outputs.cache-hit != 'true'
+        run: |
+          set -eo pipefail
+          sudo apt-get update -qq; sudo apt-get install -y -qq $LIBS >/dev/null; pip install -q "$BPY"
+          export BL_DIR="$PWD/bl"; mkdir -p bl/rigs/rain bl/v1; cp video/blender/scenes/$SCENE/said.json bl/v1/
+          curl -sSfL --retry 3 -o bl/rigs/rain/f.blend https://studio.blender.org/download-source/files/ec/a3/eca33a5611bd4ac174e6e03c4e5f4c7d-4.blend
+          echo "b146bdfe74ead7d80468325a4fb410eb785b6a7c880ad39a69eafb52bf32784d  bl/rigs/rain/f.blend" | sha256sum -c
+          python video/blender/mum.py | tail -3; python video/blender/sim.py $SCENE $FRAMES | tail -2
+          ls -la bl/mummy.blend bl/saree.npz
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mummy
+          path: |
+            bl/mummy.blend
+            bl/saree.npz
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+  draw:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix: { part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/download-artifact@v4
+        with: { name: mummy, path: bl }
+      - run: |
+          set -e
+          sudo apt-get update -qq; sudo apt-get install -y -qq $LIBS >/dev/null; pip install -q "$BPY"
+          export BL_DIR="$PWD/bl"; mkdir -p bl/v1; cp video/blender/scenes/$SCENE/said.json bl/v1/; P=""
+          for k in 1 2 3 4; do python video/blender/film.py $SCENE $SIZE $(( ${{ matrix.part }} * 4 + k )) 64 "$PWD/fr" 1 > log$k.txt 2>&1 & P="$P $!"; done
+          for p in $P; do wait $p || { tail -n 20 log*.txt; exit 1; }; done; grep -h "secs each" log*.txt; ls fr
+      - uses: actions/upload-artifact@v4
+        with: { name: "fr-${{ matrix.part }}", path: fr, retention-days: 1, compression-level: 0, if-no-files-found: error }
+  join:
+    needs: draw
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: "fr-*", path: fr, merge-multiple: true }
+      - run: |
+          set -e
+          test "$(ls fr/*.png | wc -l)" = "$FRAMES"
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; }
+          ffmpeg -y -loglevel error -framerate 30 -i fr/%04d.png -i video/blender/scenes/$SCENE/sound.m4a -c:v libx264 -crf 16 -preset slow -pix_fmt yuv420p -c:a copy -movflags +faststart -shortest clip.mp4; ls -la clip.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: clip, path: clip.mp4, retention-days: 7, if-no-files-found: error }
