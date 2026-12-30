@@ -180,3 +180,13 @@ won (https://www.nationalgeographic.com/history/article/australian-emu-war-histo
 ## Judged 29 December 2026, second round (own ideas)
 Written: W32, W33, W34. FIX first: sabziwala under the sea (a chase, no speed numbers), polar bear at the door for samosas (he overheats, moves into the fridge). DROP: dhobi on Jupiter, underwater baraat, dog as wedding gatekeeper.
 Already made by others: machhar blood test, ants as movers, owl watchman, squirrel bank, parrot in court, penguin in the desert, chai on Venus, chappal to the moon, firefly house, giraffe's cough, phone charged by lightning.
+
+
+## History stories for Dada (30 December 2026, asked for by the owner)
+Written: W38 ice ship (Kolkata 1833), W39 ghost bell (J. C. Bose), W40 first official airmail (Prayagraj 1911), W41 the walking spy (Nain Singh, 1865).
+Ideas only, nothing checked yet. Look up every fact at its source before writing:
+- How the height of Mount Everest was measured from far away, without going near it (Radhanath Sikdar and the big survey).
+- The first rocket launch at Thumba: a church as the office, parts carried on a cycle.
+- C. V. Raman on the ship, asking why the sea is blue.
+- Hot air, lamps and the first phones or first train in the country, told by what people feared about them.
+Too often told already: Taj Mahal covered in the war, Bhuj runway, the 1998 desert test.
