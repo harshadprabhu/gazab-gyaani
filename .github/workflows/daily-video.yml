@@ -66,7 +66,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           NEXT: ${{ steps.pick.outputs.next }}
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          bash tools/get_ffmpeg.sh
           if python3 -I tools/stock.py get "$NEXT" out; then cp -r out out_hi; echo "ready=yes" >> "$GITHUB_OUTPUT"; else rm -rf out; echo "Not in stock: it is made now"; fi
       - uses: actions/setup-python@v5
         if: steps.pick.outputs.next != ''
@@ -75,7 +75,7 @@ jobs:
       - name: Install tools
         if: steps.pick.outputs.next != '' && steps.stock.outputs.ready != 'yes'
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libfribidi0 libraqm0 >/dev/null
+          bash tools/get_ffmpeg.sh; timeout -k 5 90 sudo apt-get install -y -qq libfribidi0 libraqm0 >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq libfribidi0 libraqm0 >/dev/null)
           python -m pip install --quiet "sherpa-onnx==2.0.4" soundfile numpy pillow
           if [[ "${{ steps.pick.outputs.next }}" == video/whatif/* ]]; then bash video/engine3d/install.sh; fi
       - name: Cache voice model

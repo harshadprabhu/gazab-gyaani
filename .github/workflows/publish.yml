@@ -76,7 +76,7 @@ jobs:
           python-version: "3.12"
       - name: Get ffprobe
         if: ${{ env.MODE != 'preview' }}
-        run: command -v ffprobe || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+        run: bash tools/get_ffmpeg.sh
       - name: Run
         env:
           GG_YT_CLIENT_ID: ${{ secrets.GG_YT_CLIENT_ID }}
