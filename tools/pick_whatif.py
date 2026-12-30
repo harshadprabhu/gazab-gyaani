@@ -29,11 +29,15 @@ def next_folder(root="video/whatif"):
     return next((d for d, s in ok if style(s) == want), ok[0][0] if ok else "")
 
 
+def held(p):
+    return os.path.exists(p) and bool(json.load(open(p)).get("hold"))
+
+
 def due(root="video", now=None, a_day=3, ahead=1):
     now = now or datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None); recent = waiting = 0; pt = zoneinfo.ZoneInfo("America/Los_Angeles")
     day = lambda t: t.replace(tzinfo=datetime.timezone.utc).astimezone(pt).date()
     for f in glob.glob(root + "/done*/*/uploaded.json"):
-        t = json.load(open(f)).get("uploaded_at_utc"); waiting += not os.path.exists(os.path.dirname(f) + "/published.json")
+        t = json.load(open(f)).get("uploaded_at_utc"); waiting += not os.path.exists(os.path.dirname(f) + "/published.json") and not held(os.path.dirname(f) + "/script.json")
         recent += bool(t) and day(datetime.datetime.fromisoformat(t).replace(tzinfo=None)) == day(now)
     return recent < a_day and waiting < ahead
 
