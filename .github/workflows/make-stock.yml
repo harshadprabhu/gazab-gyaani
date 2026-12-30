@@ -1,18 +1,24 @@
 name: Make videos for stock
 
-# Makes the "what if" videos in video/whatif/ ahead of time, several at once, and keeps them in the draft release
-# "video-stock". Only people who can edit this repository can see a draft release. This never posts anything:
-# the Daily video job takes approved videos from the stock, up to 3 a day.
+# Makes the videos in video/whatif/ ahead of time, ONE AT A TIME, with 18 machines on that one video (owner, 30 December 2026):
+#   list -> voice (18 machines) -> sound (voices, music, effects) -> draw (18 machines) -> join (into the stock) -> next (starts the next video)
+# A piece that failed is made again in the following step, so one slow machine does not spoil a video. A video that fails is
+# skipped until the next timed run. The stock is the draft release "video-stock": only people who can edit this repository see it.
+# This never posts anything: the Daily video job takes approved videos from the stock.
 on:
   schedule:
     - cron: "23 */3 * * *"
   workflow_dispatch:
+    inputs:
+      skip:
+        description: "Videos to leave out for now (names with commas between)"
+        default: ""
   push:
     branches: ["main", "claude/**"]
     paths: ["video/whatif/**", "video/engine3d/**", "video/engine/voice_fun.py", "tools/stock.py", "!video/whatif/*.md", ".github/workflows/make-stock.yml"]
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: make-stock
@@ -22,55 +28,178 @@ jobs:
   list:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: write
     outputs:
-      names: ${{ steps.l.outputs.names }}
+      name: ${{ steps.l.outputs.name }}
+      left: ${{ steps.l.outputs.left }}
+      skip: ${{ steps.l.outputs.skip }}
     steps:
       - uses: actions/checkout@v4
       - id: l
         env:
           GH_TOKEN: ${{ github.token }}
+          SKIP: ${{ inputs.skip }}
         run: |
           python3 -I tools/stock.py open
-          NAMES=$(python3 -I tools/stock.py missing 20); echo "To make: $NAMES"; echo "names=$NAMES" >> "$GITHUB_OUTPUT"
-  make:
+          python3 -I tools/stock.py missing 500 > missing.json
+          python3 -I - <<'P' >> "$GITHUB_OUTPUT"
+          import json, os, re, sys
+          skip = [x for x in os.environ["SKIP"].split(",") if re.fullmatch(r"[A-Za-z0-9-]+", x)]; have = json.load(open("missing.json"))
+          names = [x for x in have if re.fullmatch(r"[A-Za-z0-9-]+", x) and x not in skip]
+          print("Waiting:", names, "left out:", skip, file=sys.stderr)
+          print(f"name={names[0] if names else ''}\nleft={max(0, len(names) - 1)}\nskip={','.join(skip)}")
+          P
+  voice:
     needs: list
-    if: needs.list.outputs.names != '[]'
+    if: needs.list.outputs.name != ''
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 45
     strategy:
       fail-fast: false
-      max-parallel: 12
       matrix:
-        name: ${{ fromJSON(needs.list.outputs.names) }}
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+    env:
+      NAME: ${{ needs.list.outputs.name }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "22"
-      - name: Cache voice models
-        uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         with:
           path: ~/.cache/gg
           key: voices-fun-v3
-      - name: Install tools
-        run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
-          bash video/engine3d/install.sh
-      - name: Make the video and keep it in stock
+          fail-on-cache-miss: true
+      - name: Speak these lines
+        timeout-minutes: 30   # what is missing is spoken in the next step
+        continue-on-error: true
         env:
-          NAME: ${{ matrix.name }}
+          PART: ${{ matrix.part }}
+        run: |
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null) &
+          SKIP_NODE=1 bash video/engine3d/install.sh; wait
+          G="$HOME/.cache/gg"; mkdir -p out; python3 video/engine/voice_fun.py "$G/supertonic3" "$G/chatterbox-v3" "$G/whisper-small" "video/whatif/$NAME/script.json" out/v.wav "$PART" 18 2>&1 | grep -a "^line\|Error\|error" || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-${{ matrix.part }}
+          path: out/*.npy
+          retention-days: 1
+          if-no-files-found: ignore
+  sound:
+    needs: [list, voice]
+    if: ${{ !cancelled() && needs.list.result == 'success' && needs.list.outputs.name != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache/restore@v4
+        with:
+          path: ~/.cache/gg
+          key: voices-fun-v3
+          fail-on-cache-miss: true
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: voice-*
+          path: snd
+          merge-multiple: true
+      - name: Voices, music and effects
+        env:
+          NAME: ${{ needs.list.outputs.name }}
+        run: |
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null) &
+          SKIP_NODE=1 bash video/engine3d/install.sh; wait
+          mkdir -p snd out; bash tools/sound.sh "$NAME" snd; mv snd/sound.m4a snd/bounds.json snd/said.json snd/seconds out/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sound
+          path: out/
+          retention-days: 1
+  draw:
+    needs: [list, sound]
+    if: ${{ !cancelled() && needs.sound.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install tools
+        timeout-minutes: 12
+        run: bash tools/draw_tools.sh
+      - uses: actions/download-artifact@v4
+        with:
+          name: sound
+          path: snd
+      - name: Draw this piece
+        env:
+          NAME: ${{ needs.list.outputs.name }}
+          PART: ${{ matrix.part }}
+        run: bash tools/piece.sh "$NAME" snd "$PART" out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: piece-${{ matrix.part }}
+          path: out/
+          retention-days: 1
+  join:
+    needs: [list, sound, draw]
+    if: ${{ !cancelled() && needs.sound.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install tools
+        run: bash tools/draw_tools.sh
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: piece-*
+          path: pieces
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: sound
+          path: snd
+      - name: Put it together and keep it in stock
+        env:
+          NAME: ${{ needs.list.outputs.name }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          bash video/engine3d/make3d.sh "video/whatif/$NAME" out
-          python3 -I tools/stock.py put "video/whatif/$NAME" out/video.mp4
-      - name: Keep the work if a last step failed
-        if: failure()
-        uses: actions/upload-artifact@v4
-        with:
-          name: failed-${{ matrix.name }}
-          path: out/
-          retention-days: 2
-          if-no-files-found: ignore
+          mkdir -p pieces; for p in $(seq 0 17); do [ -s "pieces/x-$(printf %02d "$p").mp4" ] || { echo "Piece $p is missing, drawing it here"; bash tools/piece.sh "$NAME" snd "$p" pieces; }; done
+          python3 -I tools/join.py "$(cat snd/seconds)" snd/sound.m4a video.mp4 pieces
+          python3 -I tools/stock.py put "video/whatif/$NAME" video.mp4
+      - name: Remove the pieces, they are not needed any more
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" -q '.artifacts[].id' | while read -r i; do gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/artifacts/$i" || true; done
+  next:
+    needs: [list, join]
+    if: ${{ !cancelled() && needs.list.outputs.name != '' && needs.list.outputs.left != '0' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: Start the next video
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NAME: ${{ needs.list.outputs.name }}
+          SKIP: ${{ needs.list.outputs.skip }}
+          DONE: ${{ needs.join.result }}
+          REF: ${{ github.ref_name }}
+        run: |
+          [ "$DONE" = success ] || SKIP="${SKIP:+$SKIP,}$NAME"
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/make-stock.yml/dispatches" -f ref="$REF" -f "inputs[skip]=$SKIP"

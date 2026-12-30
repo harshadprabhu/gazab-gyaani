@@ -70,7 +70,8 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 2. **Script**: a batch file in `tools/batches/` with `tools/whatif_write.py`, `approved: false`, with `"unique"` and `sources`. The viewer judges the finished script too.
 3. **Pictures**: `tools/whatif_stills.sh NAME out.jpg` and really look: anything cut off, hidden, empty, wrong size, wrong light?
 4. **Movement**: the five movement rules (6b), one by one, in `tools/clip.sh NAME 0 5 out.mp4` for every new prop, action or place. A still cannot show bad movement.
-5. **Tests**: `python3 -W ignore -m unittest discover -s tests`. Commit, push; GitHub makes the video (about 2 hours).
+5. **Tests**: `python3 -W ignore -m unittest discover -s tests`. Commit, push. GitHub makes the waiting videos **one at a time, 18 machines on that one** (owner, 30 December 2026: "one video at a time"):
+   voices, sound, drawing, stock, then it starts the next by itself (`make-stock.yml`). Never several side by side. What goes first: `"first": true`, then by number.
 6. **Finished video**: `tools/preview.sh NAME OUT_DIR` fetches it, measures it and adds the names and the ending. Then `tools/check_video.py` (every line heard?), and look at the sheet.
 7. **Send the owner `OUT_DIR/final.mp4`**, never the stock copy: without names and ending it looks wrong to them.
 8. **Approve one**, chosen by the `manager` agent. After its time, check that it is public on all three, with names and ending. Then numbers after 2, 24 and 72 hours.

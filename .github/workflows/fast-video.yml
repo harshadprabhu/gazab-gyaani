@@ -77,11 +77,7 @@ jobs:
           node-version: "22"
       - name: Install tools
         timeout-minutes: 12   # a slow download is stopped and tried again
-        run: |
-          go() { for k in 1 2 3; do timeout -k 5 "$@" && return 0; echo "slow or failed, once more: $2 $3"; sleep 3; done; return 1; }
-          go 60 sudo apt-get update -qq; go 120 sudo apt-get install -y -qq ffmpeg >/dev/null
-          D="$HOME/node3d"; mkdir -p "$D"; cd "$D"; npm init -y >/dev/null; go 60 npm i --silent three@0.188.0 world-atlas@2 playwright
-          go 120 npx playwright install --with-deps chromium >/dev/null
+        run: bash tools/draw_tools.sh
       - name: Draw this piece
         env:
           PART: ${{ matrix.part }}
