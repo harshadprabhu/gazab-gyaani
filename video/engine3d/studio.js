@@ -29,7 +29,7 @@ export function skyDome(s, top, low) { // colours of the sky from the horizon up
 }
 const VS = 'varying vec2 v; void main() { v = uv; gl_Position = vec4(position.xy, 0., 1.); }', DEPTH = 'uniform sampler2D tD; uniform vec2 nf; float dz(vec2 p) { float d = texture2D(tD, p).r; return nf.x * nf.y / (nf.y - d * (nf.y - nf.x)); }';
 export function studio(R, w, h) {
-  const rt = new T.WebGLRenderTarget(w, h, { type: T.HalfFloatType, depthTexture: new T.DepthTexture(w, h, T.UnsignedIntType) }), hw = w >> 1, hh = h >> 1, ao = new T.WebGLRenderTarget(hw, hh), soft = new T.WebGLRenderTarget(hw, hh, { type: T.HalfFloatType, generateMipmaps: true, minFilter: T.LinearMipmapLinearFilter }), flat = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1);
+  const rt = new T.WebGLRenderTarget(w, h, { type: T.HalfFloatType, depthTexture: new T.DepthTexture(w, h, T.UnsignedIntType) }), hw = w >> 1, hh = h >> 1, ao = new T.WebGLRenderTarget(hw, hh), shade = new T.WebGLRenderTarget(hw, hh), blur = new T.WebGLRenderTarget(hw, hh, { type: T.HalfFloatType }), soft = new T.WebGLRenderTarget(hw, hh, { type: T.HalfFloatType, generateMipmaps: true, minFilter: T.LinearMipmapLinearFilter }), flat = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1);
   const nf = { value: new T.Vector2() }, fo = { value: new T.Vector2() }, foc = { value: new T.Vector2(6, 1) }, tD = { value: rt.depthTexture }, S = (u, f) => new T.ShaderMaterial({ uniforms: u, depthTest: false, depthWrite: false, toneMapped: false, vertexShader: VS, fragmentShader: 'varying vec2 v;' + DEPTH + f });
   // shade: how much of the small space around a point is filled by other things
   const A = S({ tD, nf, fo }, `uniform vec2 fo; vec3 at(vec2 p) { float z = dz(p); return vec3((p * 2. - 1.) * fo * z, -z); }
@@ -38,17 +38,23 @@ export function studio(R, w, h) {
       for (int i = 0; i < 12; i++) { float k = (float(i) + .5) / 12., g = a + float(i) * 2.39996; vec3 q = at(v + vec2(cos(g), sin(g)) * k * sc / fo * .5) - p; float dd = dot(q, q); s += max(0., dot(q, n) - .012 * -p.z * .25) / (dd + .02) * smoothstep(R1 * R1 * 1.6, 0., dd); }
       gl_FragColor = vec4(vec3(clamp(1. - s * .115, 0., 1.)), 1.); }`);
   const C = S({ tC: { value: rt.texture }, tD, nf }, 'uniform sampler2D tC; void main() { gl_FragColor = vec4(min(texture2D(tC, v).rgb, vec3(6.)), 1.); }');
-  const F = S({ tC: { value: rt.texture }, tA: { value: ao.texture }, tS: { value: soft.texture }, tD, nf, foc }, `uniform sampler2D tC, tA, tS; uniform vec2 foc; vec2 px = vec2(${(1 / hw).toFixed(8)}, ${(1 / hh).toFixed(8)});
-    vec3 film(vec3 x) { x *= .62; return clamp((x * (2.51 * x + .03)) / (x * (2.43 * x + .59) + .14), 0., 1.); }
+  // the soft shade smoothed and the background blur, both at half size: they are soft anyway, and this halves the time for a picture
+  const G = S({ tA: { value: ao.texture }, tD, nf }, `uniform sampler2D tA; vec2 px = vec2(${(1 / hw).toFixed(8)}, ${(1 / hh).toFixed(8)});
+    void main() { float z = dz(v), oa = 0., ow = 0.; for (int x = -2; x < 3; x++) for (int y = -2; y < 3; y++) { vec2 q = v + vec2(x, y) * px; float k = exp(-abs(dz(q) - z) / (.03 * z) - float(x * x + y * y) * .12); oa += texture2D(tA, q).r * k; ow += k; } gl_FragColor = vec4(vec3(oa / ow), 1.); }`);
+  const B = S({ tS: { value: soft.texture }, tD, nf, foc }, `uniform sampler2D tS; uniform vec2 foc; vec2 px = vec2(${(1 / hw).toFixed(8)}, ${(1 / hh).toFixed(8)});
+    float far(vec2 p) { float z = dz(p); return z > 400. ? .6 : clamp((z - foc.x - foc.y) / (foc.x * 3.2), 0., 1.); }
     vec3 lens(float r) { vec3 s = vec3(0.); float w = 0., l = max(0., log2(r * .55)); for (int i = 0; i < 14; i++) { float k = sqrt((float(i) + .5) / 14.), g = float(i) * 2.39996; vec2 o = vec2(cos(g), sin(g)) * k * r * px; float z = dz(v + o), m = smoothstep(foc.x + foc.y * .35, foc.x + foc.y, z) + .02; vec3 c = textureLod(tS, v + o, l).rgb; m *= 1. + dot(c, vec3(.33)); s += c * m; w += m; } return s / w; }
-    void main() { float z = dz(v), oa = 0., ow = 0.; for (int x = -2; x < 3; x++) for (int y = -2; y < 3; y++) { vec2 q = v + vec2(x, y) * px; float k = exp(-abs(dz(q) - z) / (.03 * z) - float(x * x + y * y) * .12); oa += texture2D(tA, q).r * k; ow += k; } float a = oa / ow;
+    void main() { float b = far(v); for (int i = 0; i < 4; i++) b = max(b, far(v + vec2(i < 2 ? -1. : 1., i % 2 == 0 ? -1. : 1.) * px)); gl_FragColor = vec4(b > .02 && foc.y <= 50. ? lens(1.5 + b * 8.5 * float(${hw}) / 756.) : vec3(0.), 1.); }`);
+  const F = S({ tC: { value: rt.texture }, tA: { value: shade.texture }, tB: { value: blur.texture }, tS: { value: soft.texture }, tD, nf, foc }, `uniform sampler2D tC, tA, tB, tS; uniform vec2 foc; vec2 px = vec2(${(1 / hw).toFixed(8)}, ${(1 / hh).toFixed(8)});
+    vec3 film(vec3 x) { x *= .62; return clamp((x * (2.51 * x + .03)) / (x * (2.43 * x + .59) + .14), 0., 1.); }
+    void main() { float z = dz(v), oa = 0., ow = 0.; vec2 g0 = v / px - .5, g1 = fract(g0); for (int x = 0; x < 2; x++) for (int y = 0; y < 2; y++) { vec2 e = vec2(x, y), q = (floor(g0) + e + .5) * px, w = mix(1. - g1, g1, e); float k = exp(-abs(dz(q) - z) / (.03 * z)) * w.x * w.y + 1e-5; oa += texture2D(tA, q).r * k; ow += k; } float a = oa / ow;
       vec3 c = texture2D(tC, v).rgb; float b = clamp((z - foc.x - foc.y) / (foc.x * 3.2), 0., 1.); if (z > 400.) b = .6; b *= foc.y > 50. ? 0. : 1.;
-      if (b > .02) c = mix(c, lens(1.5 + b * 8.5 * float(${hw}) / 756.), smoothstep(.02, .16, b));
+      if (b > .02) c = mix(c, texture2D(tB, v).rgb, smoothstep(.02, .16, b));
       c *= mix(vec3(.36, .29, .42), vec3(1.), mix(a, 1., smoothstep(30., 80., z)));
       vec3 g = textureLod(tS, v, 4.).rgb * .5 + textureLod(tS, v, 5.5).rgb * .5; c += max(vec3(0.), g - .8) * .22;
       c = film(c); c = mix(c * 12.92, 1.055 * pow(max(c, 1e-5), vec3(1. / 2.4)) - .055, step(.0031308, c));
       float L = dot(c, vec3(.3, .59, .11)); c = mix(vec3(L), c, 1.16); c = mix(c * vec3(.93, .94, 1.07) + vec3(.008, .004, .018), c, smoothstep(0., .45, L)); c = mix(c, c * vec3(1.02, 1.005, .965), smoothstep(.5, .95, L));
       gl_FragColor = vec4(c + (fract(sin(dot(gl_FragCoord.xy, vec2(12.9898, 78.233))) * 43758.5453) - .5) / 255., 1.); }`);
   const q = new T.Scene(), f = new T.Mesh(new T.PlaneGeometry(2, 2)); f.frustumCulled = false; q.add(f); const go = (m, to) => { f.material = m; R.setRenderTarget(to); R.render(q, flat); };
-  return (scene, c, focus = 6, deep = 3) => { nf.value.set(c.near, c.far); const k = Math.tan(c.fov * Math.PI / 360); fo.value.set(k * c.aspect, k); foc.value.set(focus, deep); R.setRenderTarget(rt); R.render(scene, c); const u = R.shadowMap.needsUpdate; R.shadowMap.needsUpdate = false; go(A, ao); go(C, soft); go(F, null); R.shadowMap.needsUpdate = u; };
+  return (scene, c, focus = 6, deep = 3) => { nf.value.set(c.near, c.far); const k = Math.tan(c.fov * Math.PI / 360); fo.value.set(k * c.aspect, k); foc.value.set(focus, deep); R.setRenderTarget(rt); R.render(scene, c); const u = R.shadowMap.needsUpdate; R.shadowMap.needsUpdate = false; go(A, ao); go(G, shade); go(C, soft); go(B, blur); go(F, null); R.shadowMap.needsUpdate = u; };
 }
