@@ -76,6 +76,7 @@ jobs:
         with:
           node-version: "22"
       - name: Install tools
+        timeout-minutes: 6   # two machines once took 15 and 34 minutes here: better fail at once and run those again
         run: |
           (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null) &
           D="$HOME/node3d"; mkdir -p "$D"; cd "$D"; npm init -y >/dev/null; npm i --silent three@0.188.0 world-atlas@2 playwright
