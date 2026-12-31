@@ -105,7 +105,7 @@ When the check says no, repair the script or the engine; never switch a check of
 
 **Posting**
 11. One video at a time, then look at how it did. At most 2 or 3 a day, only at the times in `tools/slots.py`, on all three platforms. **The best video of the day goes out at 19:00 India time** (31 December 2026: studies and our history compared); a second one at 13:00, a third at 21:30.
-    So a video for 19:00 is uploaded only after 13:00 has passed, or it goes out at 13:00. The idea and the watch time decide, not the hour: the same hour gave us our best and our worst. Never more than one approved.
+    A video meant for 19:00 gets `"not_before": "2027-01-01T19:00"` (India time) in its script; without it, it goes out at the next time, for example 13:00. The idea and the watch time decide, not the hour: the same hour gave us our best and our worst. Never more than one approved.
     On 30 December 2026 the owner asked for all three times with three videos: then three are approved, two of a kind never one after the other (`"first": true` puts one ahead; test the order with `pick_whatif.next_folder`).
 12. A posted video is not changed (except its hashtags, `retag.yml`, when the owner asks) or posted again, and mistakes are put right in the next one. The owner may have a weak one taken down (29 December 2026: four on YouTube).
    Only when the owner asks, only the videos they mean, and platform by platform: a video can be weak on YouTube and strong on Instagram. Take down = set to private
@@ -144,7 +144,7 @@ When the check says no, repair the script or the engine; never switch a check of
 `.github/workflows/fast-video.yml` starts when `video/fast.json` is pushed on the work branch. Put `"hold": true` into the script first, or the stock makes the same video a second time.
 1. `{"step": "voice", "name": "W37-..."}`: 18 machines speak the lines. Fetch the files of the run, then `video/engine/tight.py`, then `voice_fun.py ... -1 0`: that gives the sound and the exact times.
 2. `{"step": "draw", "name", "seconds", "bounds", "said"}`: 18 machines draw it, each four short parts from different places (`tools/piece.sh`), so no machine waits for a slow scene. Meanwhile mix voice, music and effects into `video/fast.m4a` and listen to every line with Whisper.
-3. Put it together with `tools/join.py` (a mistake in one place: draw only those frames again with `"only"`; a scene is on screen from 0.18 s after its line starts in `bounds` to 0.18 s after the next one starts, so frames `round((start + .18) * 30)`; then look at the pictures around both ends), add names and ending with `handles.sh`, look at it, send it to the owner.
+3. Put it together with `tools/join.py` (a mistake in one place: draw only those frames again with `"only"`; a scene is on screen from 0.18 s after its line starts in `bounds` to 0.18 s after the next one starts, so from frame `ceil((start + .18) * 30)` on (rounded down it is one picture of the scene before); then look at the pictures around both ends), add names and ending with `handles.sh`, look at it, send it to the owner.
 4. `{"step": "join", "name", "seconds", "runs"}` keeps exactly that video in stock. A video made shorter: draw only the changed scenes (`"only"`) and take the others from the first drawing with `"seconds"` (its length) and `"moves": [[first, last + 1, new first]]` in that run. After the owner's "approved": script to main with `"approved": true`, `"first": true` and without `"hold"`.
 Delete the pieces of a run once they are fetched.
 

@@ -62,6 +62,14 @@ class Publish(unittest.TestCase):
                 p = f"{d}/{n}/script.json"; x = json.load(open(p)); x["hold"] = "no"; json.dump(x, open(p, "w"))
         self.assertIn("no new videos", self.run_auto()); self.yt.assert_not_called(); self.pub.assert_not_called(); self.fb.assert_not_called()
 
+    def test_the_time_the_owner_chose(self):  # approved for 19:00: not at 13:00 of the same day, but at 19:00
+        for d in ("done/001-a", "done_long/L01"):
+            json.dump({**SCRIPT, "not_before": "2026-12-28T19:00"}, open(f"video/{d}/script.json", "w"))
+        with mock.patch.dict(os.environ, {"SLOT": "2026-12-28T13:00"}): self.assertIn("no new videos", self.run_auto())
+        self.yt.assert_not_called(); self.fb.assert_not_called()
+        with mock.patch.dict(os.environ, {"SLOT": "2026-12-28T19:00"}): self.run_auto()
+        self.assertEqual(self.record()["slot"], "2026-12-28T19:00")
+
     def test_one_new_video_per_slot_and_none_without(self):
         with mock.patch.dict(os.environ, {"SLOT": ""}): self.run_auto()
         self.yt.assert_not_called()

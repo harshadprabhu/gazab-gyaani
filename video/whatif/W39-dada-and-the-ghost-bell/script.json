@@ -1,5 +1,4 @@
 {
- "hold": true,
  "kind": "whatif",
  "style": "true",
  "lang": "hi",
@@ -11,7 +10,7 @@
   "tune": 2
  },
  "title": "Agar Signal Pet Ke Aar Paar Jaaye Toh?! 😳📡😂",
- "approved": false,
+ "approved": true,
  "sources": [
   {
    "name": "D. T. Emerson, NRAO: The Work of Jagadis Chandra Bose",
@@ -45,10 +44,10 @@
   ]
  },
  "post_hi": {
-  "title": "Sir, Aapke Pet Se Ghanti Bajegi! 😳🔔😂 #shorts",
-  "description": "Sach mein hua tha: 130 saal pehle Kolkata mein Jagadish Chandra Bose ne bina taar ke, teen deewaron ke paar, ghanti baja di. Aur lehar Lieutenant Governor sahab ke bhi aar paar nikal gayi! 😲\n\nWajah: roshni deewar se ruk jaati hai, par radio ki lehar aar paar nikal jaati hai. Isi se aaj aapka phone chalta hai. 📱\n\nUs dost ko bhejo jo TV ke saamne deewar bankar khada ho jaata hai 😂👇",
+  "title": "Agar Signal Pet Ke Aar Paar Jaaye Toh?! 😳📡😂 #shorts",
+  "description": "Aapka mobile bina taar ke kaise chalta hai? Kahaani shuru hoti hai ek Governor sahab ke pet se! 😂📡\n\nSach mein hua tha: lagbhag 130 saal pehle Kolkata mein Jagadish Chandra Bose ne bina taar ke, teen deewaron ke paar, ghanti baja di. Aur signal Lieutenant Governor sahab ke bhi aar paar nikal gaya! 😲\n\nWajah: roshni deewar se ruk jaati hai, par radio ki lehar aar paar nikal jaati hai. Mobile aur WiFi aaj isi se chalte hain. 📱\n\nUs dost ko bhejo jo phone nahi uthaata aur kehta hai \"network nahi tha\" 😂👇",
   "hashtags": [
-   "#Radio",
+   "#Wireless",
    "#Kolkata",
    "#Dada",
    "#GazabGyani"
@@ -773,5 +772,7 @@
  "about": [
   "वायरलेस",
   "मोबाइल"
- ]
+ ],
+ "first": true,
+ "not_before": "2027-01-01T19:00"
 }
