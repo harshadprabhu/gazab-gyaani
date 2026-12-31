@@ -44,7 +44,7 @@ function pose(k, sc, t) { // one 3D picture: scene, then camera extras (hand-hel
   const tl = t - ST[k], dur = ST[k + 1] - ST[k]; cam.up.set(0, 1, 0); cam.fov = 50; const sh = sc.update(Math.max(0, tl), dur, t) || 0;
   if (k && !S.lines[k].scene?.match) cam.fov *= 1 + .07 * (1 - glide(tl / .5)); // a soft settle after each cut
   const pu = S.lines[k].scene?.punch; if (pu !== undefined) { const w = (D.said || []).filter(x => x.line === k)[pu]; if (w) { const x = (tl + ST[k] - (w.a + .3 + (w.b - w.a) * .45)) / .2; if (x > 0) cam.fov *= 1 - .15 * (x < 1 ? 1.1 * x * x * (3 - 2 * x) : 1 + .1 * Math.exp(-(x - 1) * 2.2)); } } // "punch": the camera jumps closer in six pictures on the joke and settles back a little
-  cam.rotateX(Math.sin(t * .9) * .002 + Math.sin(t * .37 + 2) * .003); cam.rotateY(Math.sin(t * .53) * .003); cam.rotateZ(Math.sin(t * .47 + 1) * .003); if (sh) { cam.position.x += Math.sin(t * 71) * sh; cam.position.y += Math.sin(t * 57 + 1) * sh; }
+  cam.rotateX(Math.sin(t * .9) * .002 + Math.sin(t * .37 + 2) * .003); cam.rotateY(Math.sin(t * .53) * .003); cam.rotateZ(Math.sin(t * .47 + 1) * .003); if (sh && tl < .7) { const q = sh * (1 - tl / .7) ** 2; cam.position.x += Math.sin(tl * 26) * q; cam.position.y += Math.sin(tl * 21 + 1) * q; } // one short, soft shake: a long, fast one doubles every edge
   cam.updateProjectionMatrix(); draw(sc.scene, cam, sc.focus?.[0] ?? cam.position.distanceTo(new T.Vector3(0, 1.4, 0)), sc.focus?.[1] ?? 3);
 }
 const BUTTONS = [['SUBSCRIBE', '#ff0033', '#d4002a', 'yt'], ['FOLLOW', '#f58529', '#c13584', 'ig'], ['FOLLOW', '#1f8bff', '#0a5fd8', 'fb']];

@@ -3,7 +3,7 @@
 usage: join.py SECONDS SOUND.m4a OUT.mp4 DIR[=142:283,1264:1418] [DIR=... ...]
        join.py parts SECONDS MACHINE|missing DIR [142:283,...]      says which parts (number, first frame, last + 1) that machine draws, for tools/piece.sh
 Each DIR holds the parts of one drawing run (x-00of72.mp4 to x-71of72.mp4), each =part the frames that run drew ("only" in video/fast.json).
-A later DIR wins over an earlier one; a frame nobody drew stops the work. Needs ffmpeg."""
+DIR may also be one finished video (.mp4), to change only some frames of it. A later DIR wins over an earlier one; a frame nobody drew stops the work. Needs ffmpeg."""
 import glob, os, re, subprocess, sys
 N = 72; MACHINES = 18
 
@@ -18,6 +18,7 @@ def plan(total, runs):
     """runs: [(only, {piece number: file})]. Returns [(file, first frame inside it, last + 1)]."""
     own = [None] * total
     for only, files in runs:
+        if isinstance(files, str): own = [(files, f) for f in range(total)]; continue  # a whole finished video
         for p, (a, z) in enumerate(spans(total, only)):
             if p in files:
                 for f in range(a, z): own[f] = (files[p], f - a)
@@ -44,7 +45,7 @@ def share(total, machine, have=(), only=None):
 def main(sec, sound, out, *dirs):
     total = int(float(sec) * 30); runs = []
     for d in dirs:
-        d, _, o = d.partition("="); runs.append((frames(o), found(d)))
+        d, _, o = d.partition("="); runs.append((frames(o), d if d.endswith(".mp4") else found(d)))
     P = plan(total, runs); cmd = ["ffmpeg", "-nostdin", "-y", "-loglevel", "error"]
     for f, _, _ in P: cmd += ["-i", f]
     g = "".join(f"[{i}:v]settb=1/30,setpts=N,trim=start_frame={a}:end_frame={z},setpts=PTS-STARTPTS[p{i}];" for i, (_, a, z) in enumerate(P)) + "".join(f"[p{i}]" for i in range(len(P))) + f"concat=n={len(P)}:v=1,settb=1/30,setpts=N,tpad=stop=3:stop_mode=clone,format=yuv420p[v]"  # older ffmpeg versions lose a frame without the padding, and with fps or a frame rate here

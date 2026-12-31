@@ -132,12 +132,14 @@ jobs:
           python3 -I tools/stock.py put "video/whatif/$NAME" video.mp4
   sound:
     # {"step": "sound", "name", "seconds"}: the video in stock keeps its pictures and gets the sound of video/fast.m4a
+    # with "runs": [{"run": number, "only": [...]}] also the frames which those drawing runs made again
     needs: what
     if: needs.what.outputs.step == 'sound'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     permissions:
       contents: write
+      actions: read
     steps:
       - uses: actions/checkout@v4
       - name: New sound for the video in stock
@@ -147,7 +149,8 @@ jobs:
           bash tools/get_ffmpeg.sh
           python3 -I - <<'P' > plan.env
           import json, re
-          d = json.load(open("video/fast.json")); assert re.fullmatch(r"[A-Za-z0-9-]+", d["name"]); print(f"NAME={d['name']}\nSEC={float(d['seconds'])}")
+          d = json.load(open("video/fast.json")); assert re.fullmatch(r"[A-Za-z0-9-]+", d["name"]); print(f"NAME={d['name']}\nSEC={float(d['seconds'])}"); r = d.get("runs") or []
+          print("IDS='" + " ".join(str(int(x["run"])) for x in r) + "'"); print("DIRS='" + " ".join(f"p{int(x['run'])}=" + ",".join(f"{int(a)}:{int(b)}" for a, b in x["only"]) for x in r) + "'")
           P
           source plan.env
           python3 - "$NAME" <<'P'
@@ -157,5 +160,8 @@ jobs:
           P
           a=$(ffprobe -v error -show_entries format=duration -of csv=p=0 old.mp4); b=$(ffprobe -v error -show_entries format=duration -of csv=p=0 video/fast.m4a)
           python3 -I -c "import sys; a, b, c = map(float, sys.argv[1:]); assert abs(a - b) < .15 and abs(a - c) < .15, ('lengths differ', a, b, c)" "$a" "$b" "$SEC"
-          ffmpeg -nostdin -y -loglevel error -i old.mp4 -i video/fast.m4a -map 0:v -map 1:a -c copy -movflags +faststart video.mp4
+          if [ -n "$IDS" ]; then
+            for i in $IDS; do mkdir -p "p$i"; gh run download "$i" -R "$GITHUB_REPOSITORY" -p "piece-*" -D "p$i"; done
+            python3 -I tools/join.py "$SEC" video/fast.m4a video.mp4 old.mp4 $DIRS
+          else ffmpeg -nostdin -y -loglevel error -i old.mp4 -i video/fast.m4a -map 0:v -map 1:a -c copy -movflags +faststart video.mp4; fi
           python3 -I tools/stock.py put "video/whatif/$NAME" video.mp4
