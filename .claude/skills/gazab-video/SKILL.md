@@ -100,7 +100,8 @@ When the check says no, repair the script or the engine; never switch a check of
 10. Every line shown on screen is spoken, by the character who says it. No speech bubbles, no missing words.
 
 **Posting**
-11. One video at a time, then look at how it did. At most 2 or 3 a day, only at the times in `tools/slots.py`, on all three platforms. Never more than one approved.
+11. One video at a time, then look at how it did. At most 2 or 3 a day, only at the times in `tools/slots.py`, on all three platforms. **The best video of the day goes out at 19:00 India time** (31 December 2026: studies and our history compared); a second one at 13:00, a third at 21:30.
+    So a video for 19:00 is uploaded only after 13:00 has passed, or it goes out at 13:00. The idea and the watch time decide, not the hour: the same hour gave us our best and our worst. Never more than one approved.
     On 30 December 2026 the owner asked for all three times with three videos: then three are approved, two of a kind never one after the other (`"first": true` puts one ahead; test the order with `pick_whatif.next_folder`).
 12. A posted video is not changed (except its hashtags, `retag.yml`, when the owner asks) or posted again, and mistakes are put right in the next one. The owner may have a weak one taken down (29 December 2026: four on YouTube).
    Only when the owner asks, only the videos they mean, and platform by platform: a video can be weak on YouTube and strong on Instagram. Take down = set to private

@@ -3,8 +3,8 @@
 1. **Make videos for stock** makes every video in `video/whatif/` ahead of time and keeps it in a private draft release.
 2. **Daily video** takes the next approved one, uploads it to YouTube as **private** and moves its folder to `video/done/`:
    up to 5 a day, with up to 3 waiting.
-3. **Publish job** makes one public at each posting time, on YouTube, Instagram and Facebook together: 9:00, 13:00, 17:30,
-   19:30 and 21:30 India time (`tools/slots.py`), while the repository variable `AUTO_PUBLISH` is `true`.
+3. **Publish job** makes one public at each posting time, on YouTube, Instagram and Facebook together: 19:00 (the main one),
+   13:00 and 21:30 India time (`tools/slots.py`), while the repository variable `AUTO_PUBLISH` is `true`.
 
 The older fact videos in `queue/` and `queue_long/` are only made by hand.
 
