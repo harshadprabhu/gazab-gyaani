@@ -49,11 +49,15 @@ def problems(s, name, body=None):
     if not s.get("science"): out.append("no science fact (\"science\")")
     if n >= 42 and not s.get("hold"):  # the recipe of W42 (.claude/skills/gazab-video/RECIPE.md)
         P = [p for l in s["lines"] for p in l.get("say") or [["narrator", l.get("hi", "")]]]; X = [x for l in s["lines"] for x in l.get("fx", [])]
-        if P[0][0] == "narrator" or len(P[0][1]) > 45: out.append("the first words belong to a character and are short (at most 45 letters)")
-        if not any(x["is"] in LAUGH and x.get("on") == 0 for x in s["lines"][0].get("fx", [])): out.append("no laugh right after the first joke")
+        if n == 42 and (P[0][0] == "narrator" or len(P[0][1]) > 45): out.append("the first words belong to a character and are short (at most 45 letters)")
+        if n == 42 and not any(x["is"] in LAUGH and x.get("on") == 0 for x in s["lines"][0].get("fx", [])): out.append("no laugh right after the first joke")
         if sum(p[0] == "narrator" for p in P) * 2 > len(P): out.append("the narrator speaks more than half: let the characters say it")
         if sum(bool(x.get("react")) for x in X) < 3: out.append("show the face the joke hits (\"react\") in at least 3 laughs")
         if sum(x["is"] == "laughbig" for x in X) > 3: out.append("more than 3 big laughs")
+    if n >= 39 and n != 42 and not s.get("hold"):  # the what-if question first (owner, 31 December 2026: "you have totally forgot the initial line of what if videos")
+        first = (s["lines"][0].get("say") or [["narrator", s["lines"][0].get("hi", "")]])[0][1]
+        if not first.startswith("अगर") or not first.rstrip().endswith("?") or len(first) > 75: out.append("the first line is the what-if question: \"Agar ..., toh ...?\" (at most 75 letters)")
+        if not any(x["is"] in LAUGH and x.get("on", 9) <= 1 for x in s["lines"][0].get("fx", [])): out.append("no laugh right after the what-if question or the first answer to it")
     if n >= 39 and n != 42 and not s.get("hold"):  # under a minute, the ending of 3.5 s included (owner, 31 December 2026); measured on W39: 17.6 letters a second
         P = [p for l in s["lines"] for p in l.get("say") or [["narrator", l.get("hi", "")]]]; laughs = sum({"laugh": 1.7, "laughbig": 2.6}.get(x["is"], 0) for l in s["lines"] for x in l.get("fx", []))
         if (sec := sum(len(p[1]) for p in P) / 18 + laughs + .15 * len(P)) > 58: out.append(f"about {sec + 3.5:.0f} s: every video stays under 60 s, take out whole jokes or scenes (about 800 letters, 18 spoken parts, 5 or 6 laughs)")
