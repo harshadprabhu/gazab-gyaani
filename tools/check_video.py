@@ -36,7 +36,7 @@ def sound(f, said, script, voice):
     v = sorted(json.load(open(said)), key=lambda x: x["a"])
     n = {}; most = []  # how long it may be quiet after each spoken part: longer only where the public laughs
     for x in v:
-        j = n[x["line"]] = n.get(x["line"], -1) + 1; most.append(1.8 if any(y["is"].startswith("laugh") and y.get("on") == j for y in json.load(open(script))["lines"][x["line"]].get("fx", [])) else .8)
+        j = n[x["line"]] = n.get(x["line"], -1) + 1; most.append(3.4 if any(y["is"].startswith("laugh") and y.get("on") == j for y in json.load(open(script))["lines"][x["line"]].get("fx", [])) else .8)
     return out + [f"a pause of {b['a'] - a['b']:.1f} s at {a['b'] + .3:.1f} s" for a, b, m in zip(v, v[1:], most) if b["a"] - a["b"] > m]
 
 

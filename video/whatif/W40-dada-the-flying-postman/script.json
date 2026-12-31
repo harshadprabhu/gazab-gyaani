@@ -1,0 +1,1028 @@
+{
+ "kind": "whatif",
+ "style": "true",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 1
+ },
+ "title": "Dada Bole: Pehli Sarkaari Hawaai Daak Maine Udaayi! ✈️💌",
+ "approved": false,
+ "sources": [
+  {
+   "name": "Guinness World Records: first airmail flight",
+   "url": "https://www.guinnessworldrecords.com/world-records/106718-first-airmail-flight"
+  },
+  {
+   "name": "Ministry of Communications, Government of India (PIB): 114 years of the first airmail",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2104087"
+  },
+  {
+   "name": "NASA Glenn Research Center: lift from flow turning",
+   "url": "https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/right2.html"
+  }
+ ],
+ "post": {
+  "title": "Dada Bole: Pehli Sarkaari Hawaai Daak Maine Udaayi! ✈️💌 #shorts",
+  "description": "Sachchi kahani: duniya ki pehli sarkari hawaai daak 18 February 1911 ko Prayagraj se udi thi. 6,500 chitthiyan, aur jahaz utra jail ke paas! 😲 Udaan ka raaz: pankh hawa ko neeche dhakelte hain, toh hawa jahaz ko upar. Dada kehte hain wo bhi wahin the... 😂\n\nAapke ghar mein 'maine toh pehle hi kaha tha' kaun bolta hai? 👇",
+  "hashtags": [
+   "#Prayagraj",
+   "#Plane",
+   "#Dada",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Dada Bole: Pehli Sarkaari Hawaai Daak Maine Udaayi! ✈️💌 #shorts",
+  "description": "Sachchi kahani: duniya ki pehli sarkari hawaai daak 18 February 1911 ko Prayagraj se udi thi. 6,500 chitthiyan, aur jahaz utra jail ke paas! 😲 Udaan ka raaz: pankh hawa ko neeche dhakelte hain, toh hawa jahaz ko upar. Dada kehte hain wo bhi wahin the... 😂\n\nAapke ghar mein 'maine toh pehle hi kaha tha' kaun bolta hai? 👇",
+  "hashtags": [
+   "#Prayagraj",
+   "#Plane",
+   "#Dada",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "hands": 2,
+   "id": "hook",
+   "hi": "दुनिया की पहली सरकारी हवाई डाक, उतरी कहाँ? जेल के पास! हाथ ऊपर! कौन है?! डाकिया! दादा! उन्नीस सौ ग्यारह में, आप पैदा भी नहीं हुए थे! मैं पार्सल में था!",
+   "cap": "Duniya ki pehli | sarkaari hawaai daak, | utri kahaan? | Jail ke paas! | Haath upar! Kaun hai?! | Daakiya! | Dada! 1911 mein, | aap paida bhi | nahi hue the! | Main parcel mein tha!",
+   "pops": [
+    0.3
+   ],
+   "scene": {
+    "place": "mela",
+    "cam": {
+     "shot": "front",
+     "d": 6.6,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "cop",
+      "at": [
+       0.15,
+       -1.0
+      ],
+      "do": "point",
+      "voice": "driver",
+      "angry": true
+     },
+     {
+      "as": "dada",
+      "at": [
+       -1.05,
+       0.7
+      ],
+      "do": "cheer",
+      "face": 20
+     },
+     {
+      "as": "kid",
+      "at": [
+       1.0,
+       0.8
+      ],
+      "do": "shock",
+      "face": -25
+     }
+    ],
+    "props": [
+     {
+      "is": "jail",
+      "at": [
+       0,
+       0,
+       -4.2
+      ],
+      "text": "JAIL",
+      "size": 0.8
+     },
+     {
+      "is": "chitthi",
+      "at": [
+       -0.1,
+       0,
+       0.6
+      ],
+      "size": 0.6,
+      "n": 90
+     }
+    ],
+    "big": [
+     {
+      "text": "JAIL MEIN DAAK?!",
+      "at": 0.06,
+      "end": 0.3,
+      "size": 125
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "दुनिया की पहली सरकारी हवाई डाक, उतरी कहाँ? जेल के पास!"
+    ],
+    [
+     "driver",
+     "हाथ ऊपर! कौन है?!"
+    ],
+    [
+     "dada",
+     "डाकिया!"
+    ],
+    [
+     "kid",
+     "दादा! उन्नीस सौ ग्यारह में, आप पैदा भी नहीं हुए थे!"
+    ],
+    [
+     "dada",
+     "मैं पार्सल में था!"
+    ]
+   ],
+   "fx": [
+    {
+     "is": "motor",
+     "on": 0,
+     "vol": 0.25,
+     "cut": 3.2
+    },
+    {
+     "is": "land",
+     "on": 0,
+     "plus": -0.6,
+     "vol": 0.6,
+     "after": true
+    },
+    {
+     "is": "stamp",
+     "on": 2,
+     "plus": 0.1,
+     "vol": 0.5
+    },
+    {
+     "is": "laugh",
+     "on": 4,
+     "after": true
+    }
+   ]
+  },
+  {
+   "id": "bird",
+   "hi": "प्रयागराज। लोगों ने हवाई जहाज़, पहली बार देखा! ये उड़ेगा? ये तो लकड़ी और कपड़े का है! गिरेगी! मैं लिख के देता हूँ!",
+   "cap": "Prayagraj. | Logon ne hawaai jahaz, | pehli baar dekha! | Ye udega? | Ye toh lakdi aur | kapde ka hai! | Giregi! | Main likh ke deta hoon!",
+   "pops": [],
+   "scene": {
+    "place": "mela",
+    "cam": {
+     "shot": "front",
+     "d": 6.6,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "aunty",
+      "at": [
+       -0.85,
+       0.4
+      ],
+      "do": "look",
+      "face": 20
+     },
+     {
+      "as": "fufaji",
+      "at": [
+       0.85,
+       0.3
+      ],
+      "do": "arms",
+      "face": -25,
+      "then": {
+       "at": 0.65,
+       "do": "point"
+      }
+     }
+    ],
+    "props": [
+     {
+      "is": "biplane",
+      "at": [
+       0,
+       0,
+       -4.6
+      ],
+      "size": 0.9,
+      "off": true
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "प्रयागराज। लोगों ने हवाई जहाज़, पहली बार देखा!"
+    ],
+    [
+     "aunty",
+     "ये उड़ेगा? ये तो लकड़ी और कपड़े का है!"
+    ],
+    [
+     "fufaji",
+     "गिरेगी! मैं लिख के देता हूँ!"
+    ]
+   ],
+   "fx": [
+    {
+     "is": "motor",
+     "on": 0,
+     "plus": 0.3,
+     "vol": 0.22,
+     "cut": 3
+    },
+    {
+     "is": "laugh",
+     "on": 2,
+     "after": true
+    }
+   ]
+  },
+  {
+   "id": "letters",
+   "hi": "ऐलान हुआ, चिट्ठी अब उड़कर जाएगी! और आ गईं, साढ़े छह हज़ार चिट्ठियाँ! ये मेरी सास को भेजनी है। नदी के उस पार! जवाब भी लाऊँ? ना ना! बिल्कुल नहीं!",
+   "cap": "Ailaan hua, | chitthi ab | udkar jaayegi! | Aur aa gayin, | saadhe chhe hazaar | chitthiyan! | Ye meri saas ko | bhejni hai. | Nadi ke us paar! | Jawaab bhi laaun? | Na na! | Bilkul nahi!",
+   "pops": [],
+   "scene": {
+    "place": "town",
+    "cam": {
+     "shot": "front",
+     "d": 6.2,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "match": "fufaji",
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       0.8,
+       0.3
+      ],
+      "do": "give",
+      "face": -25,
+      "then": {
+       "at": 0.85,
+       "do": "no"
+      }
+     },
+     {
+      "as": "dada",
+      "at": [
+       -0.8,
+       0.3
+      ],
+      "do": "stand",
+      "face": 25,
+      "then": {
+       "at": 0.6,
+       "do": "talk"
+      }
+     }
+    ],
+    "props": [
+     {
+      "is": "chitthi",
+      "at": [
+       0,
+       0,
+       -0.6
+      ],
+      "size": 0.62,
+      "bag": true,
+      "high": 1.3
+     },
+     {
+      "is": "sign",
+      "at": [
+       -2.2,
+       0,
+       -2.6
+      ],
+      "text": "HAWAAI DAAK",
+      "size": 0.75
+     }
+    ],
+    "big": [
+     {
+      "text": "6,500 CHITTHIYAN",
+      "at": 0.2,
+      "end": 0.42,
+      "size": 125
+     }
+    ],
+    "punch": 3
+   },
+   "say": [
+    [
+     "narrator",
+     "ऐलान हुआ, चिट्ठी अब उड़कर जाएगी! और आ गईं, साढ़े छह हज़ार चिट्ठियाँ!"
+    ],
+    [
+     "mummy",
+     "ये मेरी सास को भेजनी है। नदी के उस पार!"
+    ],
+    [
+     "dada",
+     "जवाब भी लाऊँ?"
+    ],
+    [
+     "mummy",
+     "ना ना! बिल्कुल नहीं!"
+    ]
+   ],
+   "fx": [
+    {
+     "is": "paper",
+     "on": 0,
+     "plus": 0.5,
+     "vol": 0.5
+    },
+    {
+     "is": "stamp",
+     "on": 1,
+     "plus": 0.1,
+     "vol": 0.45
+    },
+    {
+     "is": "laughbig",
+     "on": 3,
+     "after": true
+    }
+   ]
+  },
+  {
+   "id": "brake",
+   "hi": "पायलट थे फ़्रांस के, आँरी पेके। बिल्कुल जवान लड़का! बेटा, इसमें ब्रेक कहाँ है? ब्रेक? वो तो, उतरते टाइम सोचेंगे!",
+   "cap": "Pilot the France ke, | Henri Pequet. | Bilkul jawaan ladka! | Beta, | ismein brake kahaan hai? | Brake? | Wo toh, | utarte time sochenge!",
+   "pops": [],
+   "scene": {
+    "place": "mela",
+    "cam": {
+     "shot": "front",
+     "d": 6.4,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "match": "dada",
+    "cast": [
+     {
+      "as": "boy",
+      "at": [
+       0.75,
+       0.3
+      ],
+      "do": "stand",
+      "face": -20,
+      "then": {
+       "at": 0.7,
+       "do": "talk"
+      }
+     },
+     {
+      "as": "dada",
+      "at": [
+       -0.8,
+       0.4
+      ],
+      "do": "point",
+      "face": 25
+     }
+    ],
+    "props": [
+     {
+      "is": "biplane",
+      "at": [
+       0,
+       0,
+       -4.4
+      ],
+      "size": 0.9,
+      "off": true
+     }
+    ],
+    "punch": 2
+   },
+   "say": [
+    [
+     "narrator",
+     "पायलट थे फ़्रांस के, आँरी पेके। बिल्कुल जवान लड़का!"
+    ],
+    [
+     "dada",
+     "बेटा, इसमें ब्रेक कहाँ है?"
+    ],
+    [
+     "boy",
+     "ब्रेक? वो तो, उतरते टाइम सोचेंगे!"
+    ]
+   ],
+   "fx": [
+    {
+     "is": "creak",
+     "on": 1,
+     "plus": 0.2,
+     "vol": 0.25,
+     "cut": 1.4
+    },
+    {
+     "is": "laugh",
+     "on": 2,
+     "after": true
+    }
+   ]
+  },
+  {
+   "id": "crowd",
+   "hi": "और देखने के लिए, पूरा मेला लग गया! गिरेगी! पक्का गिरेगी!",
+   "cap": "Aur dekhne ke liye, | poora mela lag gaya! | Giregi! | Pakka giregi!",
+   "pops": [],
+   "scene": {
+    "place": "mela",
+    "cam": {
+     "shot": "crane",
+     "d": 7,
+     "on": [
+      0,
+      1.5,
+      0
+     ],
+     "hold": true
+    },
+    "cast": [
+     {
+      "as": "fufaji",
+      "at": [
+       0,
+       0.6
+      ],
+      "do": "point"
+     }
+    ],
+    "crowd": {
+     "n": 5,
+     "do": "cheer",
+     "z": -1.4,
+     "wide": 3.8,
+     "who": [
+      "kisaan",
+      "sabziwala",
+      "aunty",
+      "driver",
+      "uncle"
+     ],
+     "pop": true
+    },
+    "props": [
+     {
+      "is": "biplane",
+      "at": [
+       0,
+       0,
+       -7
+      ],
+      "size": 0.9
+     },
+     {
+      "is": "tent",
+      "at": [
+       -4.2,
+       0,
+       -5
+      ]
+     },
+     {
+      "is": "tent",
+      "at": [
+       4.2,
+       0,
+       -5.5
+      ]
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "और देखने के लिए, पूरा मेला लग गया!"
+    ],
+    [
+     "fufaji",
+     "गिरेगी! पक्का गिरेगी!"
+    ]
+   ]
+  },
+  {
+   "id": "fly",
+   "hi": "और जहाज़ उड़ गया! नीचे यमुना, ऊपर चिट्ठियाँ! डाकिया आया! अरे! मेरी चप्पल भी, डाक में चली गई!",
+   "cap": "Aur jahaz ud gaya! | Neeche Yamuna, | upar chitthiyan! | Daakiya aaya! | Arre! | Meri chappal bhi, | daak mein chali gayi!",
+   "pops": [],
+   "scene": {
+    "place": "sky",
+    "cam": {
+     "shot": "low",
+     "d": 6.6,
+     "on": [
+      0,
+      1.9,
+      0
+     ]
+    },
+    "faces": false,
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       0,
+       0.98,
+       0.5
+      ],
+      "do": "sit",
+      "size": 0.85
+     }
+    ],
+    "props": [
+     {
+      "is": "biplane",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "size": 1
+     }
+    ],
+    "big": [
+     {
+      "text": "UD GAYA!",
+      "at": 0.1,
+      "end": 0.45,
+      "size": 170
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "और जहाज़ उड़ गया! नीचे यमुना, ऊपर चिट्ठियाँ!"
+    ],
+    [
+     "dada",
+     "डाकिया आया! अरे! मेरी चप्पल भी, डाक में चली गई!"
+    ]
+   ],
+   "fx": [
+    {
+     "is": "motor",
+     "on": 0,
+     "vol": 0.38,
+     "cut": 4
+    },
+    {
+     "is": "laugh",
+     "on": 1,
+     "after": true
+    }
+   ]
+  },
+  {
+   "id": "lift",
+   "hi": "पर इतना भारी जहाज़, हवा में टिकता कैसे है? पंख, हवा को नीचे धकेलते हैं। और हवा, जहाज़ को ऊपर! जैसे मम्मी मुझे धक्का दें, तो मैं स्कूल पहुँच जाता हूँ!",
+   "cap": "Par itna bhaari jahaz, | hawa mein | tikta kaise hai? | Pankh, hawa ko | neeche dhakelte hain. | Aur hawa, | jahaz ko upar! | Jaise Mummy mujhe | dhakka dein, | toh main school | pahunch jaata hoon!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 5.8,
+     "on": [
+      0,
+      1.25,
+      0
+     ]
+    },
+    "look": "home",
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0.55,
+       0.5
+      ],
+      "do": "show",
+      "face": -15,
+      "then": {
+       "at": 0.7,
+       "do": "talk"
+      }
+     },
+     {
+      "as": "dada",
+      "at": [
+       -0.85,
+       0.2
+      ],
+      "do": "yes",
+      "face": 20
+     }
+    ],
+    "props": [
+     {
+      "is": "biplane",
+      "at": [
+       -0.1,
+       2.2,
+       -1.2
+      ],
+      "size": 0.24,
+      "move": "bob"
+     }
+    ],
+    "big": [
+     {
+      "text": "HAWA NEECHE, JAHAZ UPAR",
+      "at": 0.3,
+      "end": 0.62,
+      "size": 100
+     }
+    ]
+   },
+   "say": [
+    [
+     "kid",
+     "पर इतना भारी जहाज़, हवा में टिकता कैसे है?"
+    ],
+    [
+     "narrator",
+     "पंख, हवा को नीचे धकेलते हैं। और हवा, जहाज़ को ऊपर!"
+    ],
+    [
+     "kid",
+     "जैसे मम्मी मुझे धक्का दें, तो मैं स्कूल पहुँच जाता हूँ!"
+    ]
+   ],
+   "fx": [
+    {
+     "is": "whoosh",
+     "on": 1,
+     "vol": 0.35,
+     "cut": 3.5
+    },
+    {
+     "is": "laugh",
+     "on": 2,
+     "after": true
+    }
+   ]
+  },
+  {
+   "id": "jail",
+   "hi": "थोड़ी ही देर में, जहाज़ उतरा। नैनी जेल के पास! यहाँ से लोग, भागते हैं! ये पहला आदमी है, जो उड़कर आया!",
+   "cap": "Thodi hi der mein, | jahaz utra. | Naini jail ke paas! | Yahan se log, | bhaagte hain! | Ye pehla aadmi hai, | jo udkar aaya!",
+   "pops": [],
+   "scene": {
+    "place": "mela",
+    "cam": {
+     "shot": "front",
+     "d": 6.4,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "cast": [
+     {
+      "as": "cop",
+      "at": [
+       0.5,
+       0.3
+      ],
+      "do": "shock",
+      "voice": "driver",
+      "face": -15,
+      "then": {
+       "at": 0.55,
+       "do": "talk"
+      }
+     }
+    ],
+    "props": [
+     {
+      "is": "biplane",
+      "at": [
+       -9,
+       7,
+       -9
+      ],
+      "to": [
+       6,
+       5.2,
+       -7
+      ],
+      "done": 0.5,
+      "size": 0.6
+     },
+     {
+      "is": "jail",
+      "at": [
+       0,
+       0,
+       -3.4
+      ],
+      "text": "NAINI JAIL",
+      "size": 0.8
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "थोड़ी ही देर में, जहाज़ उतरा। नैनी जेल के पास!"
+    ],
+    [
+     "driver",
+     "यहाँ से लोग, भागते हैं! ये पहला आदमी है, जो उड़कर आया!"
+    ]
+   ],
+   "fx": [
+    {
+     "is": "land",
+     "on": 0,
+     "plus": -0.4,
+     "vol": 0.55,
+     "after": true
+    },
+    {
+     "is": "switch",
+     "on": 1,
+     "plus": -0.1,
+     "vol": 0.3,
+     "cut": 1
+    }
+   ]
+  },
+  {
+   "id": "record",
+   "hi": "बस! दुनिया की पहली सरकारी हवाई डाक, भारत के नाम हो गई! देखा? मैंने तो पहले ही कहा था, उड़ेगी! आपने कहा था, गिरेगी!",
+   "cap": "Bas! Duniya ki pehli | sarkaari hawaai daak, | Bharat ke naam | ho gayi! | Dekha? | Maine toh pehle hi | kaha tha, udegi! | Aapne kaha tha, giregi!",
+   "pops": [],
+   "scene": {
+    "place": "mela",
+    "cam": {
+     "shot": "front",
+     "d": 6.4,
+     "on": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "match": "cop",
+    "cast": [
+     {
+      "as": "fufaji",
+      "at": [
+       0.8,
+       0.3
+      ],
+      "do": "cheer",
+      "face": -20,
+      "then": {
+       "at": 0.55,
+       "do": "talk"
+      }
+     },
+     {
+      "as": "aunty",
+      "at": [
+       -0.85,
+       0.4
+      ],
+      "do": "arms",
+      "face": 20
+     }
+    ],
+    "props": [
+     {
+      "is": "biplane",
+      "at": [
+       0,
+       0,
+       -4.8
+      ],
+      "size": 0.9,
+      "off": true
+     }
+    ],
+    "confetti": true,
+    "notes": [
+     "18 February 1911, Prayagraj to Naini"
+    ],
+    "punch": 2
+   },
+   "say": [
+    [
+     "narrator",
+     "बस! दुनिया की पहली सरकारी हवाई डाक, भारत के नाम हो गई!"
+    ],
+    [
+     "fufaji",
+     "देखा? मैंने तो पहले ही कहा था, उड़ेगी!"
+    ],
+    [
+     "aunty",
+     "आपने कहा था, गिरेगी!"
+    ]
+   ],
+   "fx": [
+    {
+     "is": "stamp",
+     "on": 0,
+     "plus": 0.2,
+     "vol": 0.6
+    },
+    {
+     "is": "laughbig",
+     "on": 2,
+     "after": true
+    }
+   ]
+  },
+  {
+   "id": "online",
+   "hi": "दादा, मेरा ऑनलाइन वाला पार्सल, पाँच दिन से नहीं आया! चल! जहाज़ निकाल! पहले चश्मा ढूँढ लो, फिर जहाज़!",
+   "cap": "Dada, mera online | waala parcel, | paanch din se | nahi aaya! | Chal! | Jahaz nikaal! | Pehle chashma | dhoondh lo, | phir jahaz!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6.2,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "home",
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       -0.9,
+       0.4
+      ],
+      "do": "cheer",
+      "face": 20
+     },
+     {
+      "as": "kid",
+      "at": [
+       0.95,
+       0.7
+      ],
+      "do": "phone",
+      "face": -25,
+      "hold": "phone"
+     },
+     {
+      "as": "mummy",
+      "at": [
+       0.1,
+       -0.5
+      ],
+      "do": "arms",
+      "angry": true
+     }
+    ]
+   },
+   "say": [
+    [
+     "kid",
+     "दादा, मेरा ऑनलाइन वाला पार्सल, पाँच दिन से नहीं आया!"
+    ],
+    [
+     "dada",
+     "चल! जहाज़ निकाल!"
+    ],
+    [
+     "mummy",
+     "पहले चश्मा ढूँढ लो, फिर जहाज़!"
+    ]
+   ],
+   "fx": [
+    {
+     "is": "door",
+     "on": 0,
+     "plus": -0.5,
+     "vol": 0.3,
+     "cut": 1.3
+    },
+    {
+     "is": "laugh",
+     "on": 2,
+     "after": true
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "hi": "आपके घर में, मैंने तो पहले ही कहा था, कौन बोलता है? उसे ये भेजो! अगली बार सुनाऊँगा, जब मैं जासूस था!",
+   "cap": "Aapke ghar mein, | maine toh pehle hi | kaha tha, | kaun bolta hai? | Use ye bhejo! | Agli baar sunaaunga, | jab main | jasoos tha!",
+   "pops": [],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "push",
+     "d": 5.8,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "look": "home",
+    "cast": [
+     {
+      "as": "dada",
+      "at": [
+       -0.3,
+       0.4
+      ],
+      "do": "talk",
+      "face": 10
+     },
+     {
+      "as": "kid",
+      "at": [
+       1.0,
+       0.2
+      ],
+      "do": "no",
+      "face": -25
+     }
+    ],
+    "match": "mummy"
+   },
+   "say": [
+    [
+     "narrator",
+     "आपके घर में, मैंने तो पहले ही कहा था, कौन बोलता है? उसे ये भेजो!"
+    ],
+    [
+     "dada",
+     "अगली बार सुनाऊँगा, जब मैं जासूस था!"
+    ]
+   ],
+   "fx": [
+    {
+     "is": "page",
+     "on": 1,
+     "vol": 0.35
+    }
+   ]
+  }
+ ],
+ "series": "Dada ke kisse",
+ "science": "A wing pushes air down, so the air pushes the wing up; the first official airmail flew that way on 18 February 1911 from Allahabad to Naini, with about 6,500 letters, landing near the jail.",
+ "unique": {
+  "searches": [
+   "duniya ki pehli airmail Prayagraj se jail tak plane chitthi",
+   "दुनिया की पहली हवाई डाक इलाहाबाद नैनी 1911"
+  ],
+  "closest": "The fact itself is told by others. Ours: Dada says 'I was there', the grandchild catches the lies, and the story is a family comedy with our own lines and scenes. The owner asked for known history (30 December 2026).",
+  "checked": "2026-12-30"
+ },
+ "outro": 0,
+ "hold": true,
+ "about": [
+  "डाक",
+  "जहाज़"
+ ]
+}
