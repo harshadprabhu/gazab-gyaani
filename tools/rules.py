@@ -47,6 +47,13 @@ def problems(s, name, body=None):
     if twins: out.append("two people with the same body: " + ", ".join(sorted(x for x in who if body.get(x, x) in twins)))
     if n < 38: return out
     if not s.get("science"): out.append("no science fact (\"science\")")
+    if n >= 42 and not s.get("hold"):  # the recipe of W42 (.claude/skills/gazab-video/RECIPE.md)
+        P = [p for l in s["lines"] for p in l.get("say") or [["narrator", l.get("hi", "")]]]; X = [x for l in s["lines"] for x in l.get("fx", [])]
+        if P[0][0] == "narrator" or len(P[0][1]) > 45: out.append("the first words belong to a character and are short (at most 45 letters)")
+        if not any(x["is"] in LAUGH and x.get("on") == 0 for x in s["lines"][0].get("fx", [])): out.append("no laugh right after the first joke")
+        if sum(p[0] == "narrator" for p in P) * 2 > len(P): out.append("the narrator speaks more than half: let the characters say it")
+        if sum(bool(x.get("react")) for x in X) < 3: out.append("show the face the joke hits (\"react\") in at least 3 laughs")
+        if sum(x["is"] == "laughbig" for x in X) > 3: out.append("more than 3 big laughs")
     if n >= 39:
         early = " ".join(l.get("hi", "") for l in s["lines"][:2]); about = s.get("about") or []
         if len(about) < 2: out.append("say in \"about\" what the story is about and the thing from everybody's life it belongs to (two words, as they are spoken)")

@@ -8,6 +8,13 @@ class WhatIf(unittest.TestCase):
     def make(self, root, name, **s):
         d = os.path.join(root, name); os.makedirs(d); json.dump(s, open(d + "/script.json", "w")); open(d + "/scene.js", "w").close()
 
+    def test_the_recipe_of_baraat_to_the_sun(self):
+        import copy, glob; sys.path.insert(0, "tools"); import rules
+        s = json.load(open(glob.glob("video/*/W42-baraat-to-the-sun/script.json")[0], encoding="utf-8")); self.assertEqual(rules.problems(s, "W42-x"), [])
+        for word, change in (("first words", lambda s: s["lines"][0]["say"][0].__setitem__(0, "narrator")), ("right after the first joke", lambda s: s["lines"][0].update(fx=[x for x in s["lines"][0]["fx"] if x["on"]])),
+                             ("face the joke hits", lambda s: [x.pop("react", 0) for l in s["lines"] for x in l["fx"]]), ("big laughs", lambda s: [x.update({"is": "laughbig"}) for l in s["lines"] for x in l["fx"] if x["is"] == "laugh"])):
+            a = copy.deepcopy(s); change(a); self.assertTrue(any(word in p for p in rules.problems(a, "W42-x")), word)
+
     def test_the_last_word_of_every_line_must_be_heard(self):
         sys.path.insert(0, "video/engine"); from tail import ended
         t = "आगे, लोहा पिघलाने वाली गर्मी। पीछे, कमरे जैसी ठंडक!"
@@ -54,7 +61,7 @@ class WhatIf(unittest.TestCase):
         for p in sorted(glob.glob(ROOT + "/video/whatif/W*/script.json")):
             n = os.path.basename(os.path.dirname(p))
             with self.subTest(n): self.assertEqual(R.problems(json.load(open(p, encoding="utf-8")), n), [])
-        l = lambda k: {"id": f"l{k}", "cap": "Ek! | Do!", "say": [["dada", "x"], ["kid", "y"]], "fx": [{"is": "ting"}, {"is": "laugh", "on": 0, "after": True}], "scene": {"cast": [{"as": "dada", "hold": "mala"}, {"as": "kid"}], "match": True, "punch": 0}}
+        l = lambda k: {"id": f"l{k}", "cap": "Ek! | Do!", "say": [["dada", "x"], ["kid", "y"]], "fx": [{"is": "ting"}, {"is": "laugh", "on": 0, "after": True, "react": "kid"}], "scene": {"cast": [{"as": "dada", "hold": "mala"}, {"as": "kid"}], "match": True, "punch": 0}}
         good = {"science": "x", "about": ["a", "b"], "sources": [{"name": "NASA", "url": "https://nasa.gov"}], "lines": [{**l(k), "hi": "a b"} for k in range(5)]}; self.assertEqual(R.problems(good, "W99"), [])
         def broken(change, word):
             s = copy.deepcopy(good); change(s, s["lines"][0]); got = R.problems(s, "W99-x"); self.assertTrue(any(word in x for x in got), (word, got))

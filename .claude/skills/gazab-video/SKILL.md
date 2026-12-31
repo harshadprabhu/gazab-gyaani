@@ -8,6 +8,8 @@ This page holds the owner's rules and the way of working. Details: `video/whatif
 (the daily job), `video/whatif/QUEUE.md` (what goes next), `.claude/agents/viewer.md` and `manager.md`. If they disagree, this page wins; then correct the other one.
 When the owner gives a new rule or complains, add it here in the same piece of work.
 
+**Every new story is written after `RECIPE.md` (next to this page): the pattern of "Baraat to the Sun", which the owner called very good on 31 December 2026.**
+
 ## Do and don't, in short (owner, 31 December 2026: "part of skill and do and dont for git hub as well")
 "GitHub" in the last column: GitHub checks it by itself and does not make a video that breaks it. "Look": no machine can see it, so look and listen before the owner gets the video.
 
@@ -127,6 +129,11 @@ When the check says no, repair the script or the engine; never switch a check of
 6. **Finished video**: `tools/preview.sh NAME OUT_DIR` fetches it, measures it and adds the names and the ending. Then `tools/check_video.py` (every line heard?), and look at the sheet.
 7. **Send the owner `OUT_DIR/final.mp4`**, never the stock copy: without names and ending it looks wrong to them.
 8. **Approve one**, chosen by the `manager` agent. After its time, check that it is public on all three, with names and ending. Then numbers after 2, 24 and 72 hours.
+
+## What runs by itself, and what waits for the owner (31 December 2026: "we make automatic videos using all these skills")
+- By itself, every day: one new story after `RECIPE.md` is written and checked, and pushed; GitHub (`make-stock.yml`) checks the rules, speaks, mixes, listens for hiss and for every last word, draws on 18 machines, checks the picture and keeps the video.
+- By a person or Claude: the look and the listening from start to end that no machine can do. Then the owner gets the finished video.
+- The owner's yes stays: nothing is posted without a clear yes to that very video. After it, uploading and posting on all three platforms run by themselves (`daily-video.yml`, `publish.yml`).
 
 ## The quick way: one video in about half an hour (30 December 2026)
 `.github/workflows/fast-video.yml` starts when `video/fast.json` is pushed on the work branch. Put `"hold": true` into the script first, or the stock makes the same video a second time.
