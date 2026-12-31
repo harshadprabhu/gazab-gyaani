@@ -526,7 +526,7 @@
       "do": "stand",
       "face": -30,
       "hold": "chakri",
-      "holdSize": 1.25,
+      "holdSize": 0.85,
       "then": {
        "at": 0.62,
        "do": "shock"
