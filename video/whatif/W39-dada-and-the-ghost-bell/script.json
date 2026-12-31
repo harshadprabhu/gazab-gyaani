@@ -1,4 +1,5 @@
 {
+ "hold": true,
  "kind": "whatif",
  "style": "true",
  "lang": "hi",
@@ -745,7 +746,7 @@
        0.8,
        0.5
       ],
-      "do": "phone",
+      "do": "talk",
       "face": -25,
       "hold": "phone"
      }

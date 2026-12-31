@@ -75,7 +75,7 @@ When the check says no, repair the script or the engine; never switch a check of
    - **Call back**: an early joke returns when nobody expects it (the Governor has just eaten; then the gunpowder goes off: "Maaf karna! Abhi toh, khaana khaaya tha!").
    - At most three big laughs (`laughbig`); the biggest one near the end.
 6i. **Whoever holds something really holds it** (owner, 31 December 2026: "it is floating in the video"). The bodies have no finger bones: `fist` in `cast.js` bends the fingers round the thing, as thick as it is measured there, and puts the thumb on its other side; `HOLD` in `stage.js` lists every thing with its true size and the place where it is gripped.
-    A cup goes to the lips and tips there (`"do": "drink"`), a bucket and a tiffin hang from their handles. A new thing: add it to `HOLD` and look at it large in the hand of a man, a woman and the child, from three sides.
+    A cup goes to the lips and tips there (`"do": "drink"`), a bucket and a tiffin hang from their handles, a phone shows its screen to the viewer (`"do": "talk"`; only `"do": "phone"` puts it to the ear, where nobody sees it). A new thing: add it to `HOLD` and look at it large in the hand of a man, a woman and the child, from three sides.
 7. **All three names with their logos on the video from the first to the last frame**: YouTube @gazabgyani, Instagram @gazab_gyani, Facebook Gazab Gyani.
 8. **Every video ends with a character asking to follow and subscribe**, with the three buttons.
    Both 7 and 8 are added by `video/engine3d/handles.sh`. Stock files do not have them yet: that is right, they are added at upload.
