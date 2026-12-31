@@ -6,7 +6,7 @@
 import difflib, json, os, re, sys, tempfile, unicodedata
 import numpy as np, soundfile as sf, librosa, torch
 ST, CB, WH, SJ, OUT = sys.argv[1:6]; PART, PARTS = (int(sys.argv[6]), int(sys.argv[7])) if len(sys.argv) > 7 else (0, 1)
-S = json.load(open(SJ)); SR = 24000; V = S.get("voice", {}); GAP = min(.09, float(V.get("gap_ms", 90)) / 1000)  # between lines; the voice's own fading end comes on top
+S = json.load(open(SJ)); SR = 24000; V = S.get("voice", {}); GAP = min(.15, float(V.get("gap_ms", 150)) / 1000)  # between lines; the voice's own fading end comes on top
 # who: (Supertonic speaker, how expressive, how much younger (+) or older (-) the starting clip is made, in semitones)
 WHO = {"narrator": (7, .75, 0), "driver": (8, .9, 0), "uncle": (6, .9, 0), "mummy": (1, .95, 0), "aunty": (3, .9, 0), "boy": (8, .65, 2), "kid": (3, .9, 3.5), "dada": (9, .8, -1), "fufaji": (6, 1.0, -1.5), "scientist": (2, .8, 0), "girl": (4, .85, 1)}
 PROMPT = {"m": "अरे वाह! ये तो कमाल हो गया! सुनो सुनो, आज मैं तुम्हें एक मज़ेदार बात बताता हूँ। क्या तुमने कभी सोचा है, ऐसा भी हो सकता है?", "f": "अरे वाह! ये तो कमाल हो गया! सुनो सुनो, आज मैं तुम्हें एक मज़ेदार बात बताती हूँ। क्या तुमने कभी सोचा है, ऐसा भी हो सकता है?"}
@@ -84,7 +84,7 @@ def join():
         a = t; P = parts(l)
         for j in range(len(P)):
             x = np.load(f"{OUT}.{i}.{j}.npy"); out.append(x); said.append({"line": i, "who": P[j][0], "text": P[j][1], "a": round(t, 3), "b": round(t + len(x) / SR, 3), "open": mouth(x)}); t += len(x) / SR
-            if j < len(P) - 1: z = np.zeros(int(.05 * SR), np.float32); out.append(z); t += len(z) / SR
+            if j < len(P) - 1: z = np.zeros(int(.1 * SR), np.float32); out.append(z); t += len(z) / SR
         B.append([t0 := round(a, 3), round(t, 3)]); z = np.zeros(int(SR * ((GAP if i < n - 1 else .6) + float(l.get("after", 0)))), np.float32); out.append(z); t += len(z) / SR
     sf.write(OUT, np.concatenate(out), SR); json.dump(B, open(OUT + ".bounds.json", "w")); json.dump(said, open(OUT + ".said.json", "w"), ensure_ascii=False); print("voice seconds", round(t, 2), "lines", n)
 

@@ -11,7 +11,7 @@ Y
 }
 N=$(gone); [ "$N" = 0 ] || { echo "$N pieces are missing, speaking them here"; KEEP=1 say 0 1 2>&1 | grep -a "^line\|Error" || true; }
 [ "$(gone)" = 0 ] || { echo "STOP: some lines have no voice"; exit 4; }
-"$P" "$H/video/engine/tight.py" "$D/v.wav"; say -1 0
+"$P" "$H/video/engine/tail.py" "$G/whisper-small" "$S" "$D/v.wav"; "$P" "$H/video/engine/tight.py" "$D/v.wav"; say -1 0
 mv "$D/v.wav.bounds.json" "$D/bounds.json"; mv "$D/v.wav.said.json" "$D/said.json"
 T=$("$P" -c "import json,sys;print(round(json.load(open(sys.argv[1]))[-1][1]+.9,2))" "$D/bounds.json"); echo "$T" > "$D/seconds"
 ffmpeg -nostdin -y -loglevel error -i "$D/v.wav" -ar 48000 "$D/v48.wav"

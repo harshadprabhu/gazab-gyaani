@@ -18,6 +18,7 @@ if python3 -c "import json,sys;sys.exit(json.load(open(sys.argv[1])).get('voice'
   for f in config.json model.bin tokenizer.json vocabulary.txt; do get "Systran/faster-whisper-small/resolve/main/$f" "$WH/$f"; done
   VP="${VOICE_PYTHON:-python3}"  # one at a time: the voice model needs about 5 GB of memory
   "$VP" "$G/engine/voice_fun.py" "$MODEL" "$CB" "$WH" "$S" "$W/v.wav" 0 1 > "$W/voice" 2>&1 || { tail -n15 "$W/voice"; exit 4; }; grep "^line" "$W/voice"
+  "$VP" "$G/engine/tail.py" "$WH" "$S" "$W/v.wav"  # nothing after the last word of a line
   "$VP" "$G/engine/tight.py" "$W/v.wav"  # no long pauses inside a line, all voices equally loud
   "$VP" "$G/engine/voice_fun.py" "$MODEL" "$CB" "$WH" "$S" "$W/v.wav" -1 0
 else python3 "$G/engine/voice.py" "$MODEL" "$S" "$W/v.wav"; fi
