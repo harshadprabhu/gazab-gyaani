@@ -8,6 +8,12 @@ class WhatIf(unittest.TestCase):
     def make(self, root, name, **s):
         d = os.path.join(root, name); os.makedirs(d); json.dump(s, open(d + "/script.json", "w")); open(d + "/scene.js", "w").close()
 
+    def test_only_things_a_hand_can_grip_are_held(self):
+        import rules
+        self.assertTrue({"cup", "phone", "belan", "jar", "bucket", "tiffin", "microscope"} <= rules.holdable()); self.assertNotIn("umbrella", rules.holdable())
+        s = {"lines": [{"id": "a", "cap": "Ek!", "scene": {"cast": [{"as": "dada", "hold": "umbrella"}]}}]}
+        self.assertTrue(any("real grip" in x for x in rules.problems(s, "W99-x"))); s["lines"][0]["scene"]["cast"][0]["hold"] = "cup"; self.assertFalse(any("real grip" in x for x in rules.problems(s, "W99-x")))
+
     def test_a_face_reacts_only_when_it_is_in_the_picture_and_the_public_laughs(self):
         import rules
         s = {"lines": [{"id": "a", "cap": "Ek! | Do!", "say": [["dada", "x"], ["kid", "y"]], "fx": [{"is": "laugh", "on": 1, "after": True, "react": "mummy"}], "scene": {"cast": [{"as": "dada"}, {"as": "kid"}]}}]}

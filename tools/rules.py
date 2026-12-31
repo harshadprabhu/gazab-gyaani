@@ -15,6 +15,11 @@ def bodies():
     return dict(re.findall(r"(\w+): \['([\w-]+)'", src))
 
 
+def holdable():
+    """What a hand can really close round (HOLD in stage.js): everything else would float."""
+    src = open(ROOT + "/video/engine3d/stage.js", encoding="utf-8").read(); src = src[src.index("const HOLD = {") + 14:]; return set(re.findall(r"(\w+): \{[^{}]*\}", src[:src.index("} };") + 1]))
+
+
 def problems(s, name, body=None):
     n = re.match(r"W(\d+)", name); n = int(n[1]) if n else 0; body = body or bodies(); out = []; who = set()
     if n < 33: return out
@@ -27,6 +32,8 @@ def problems(s, name, body=None):
         if ends < parts: out.append(at + f"{parts} voices but only {ends} caption parts end with . ! or ?: words would stay on another face")
         both = {a.get("hold") for a in sc.get("cast", [])} & {p["is"] for p in sc.get("props", [])}
         if both: out.append(at + "in the hand and a second time in the picture: " + ", ".join(sorted(both)))
+        for a in sc.get("cast", []):
+            if a.get("hold") and a["hold"] not in holdable(): out.append(at + f"nobody can hold this in a real grip yet: {a['hold']}")
         for x in l.get("fx", []):
             if not os.path.exists(f"{ROOT}/video/sounds/{x['is']}{1 if x['is'] in LAUGH else ''}.ogg"): out.append(at + f"no such sound: {x['is']}")
             if x["is"] in CROWD and not x.get("after"): out.append(at + f"crowd voices ({x['is']}) over somebody's words")
