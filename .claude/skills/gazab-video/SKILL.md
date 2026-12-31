@@ -36,6 +36,7 @@ When the owner gives a new rule or complains, add it here in the same piece of w
     4. **Stagger**: people and things start one after the other, never all at once (`late`; `"pop": true` in a crowd lets them jump in one by one).
     5. **Match cut**: at least two in every video. A cut goes from one shape to the same shape in the same spot: a face to a face, a thing to the same thing in another place.
        In the script: the last speaker of a line and the first of the next (`"match": true`), or `"match": "bhai"` when the narrator speaks first. Plan them while writing the story.
+6c. **Nobody appears twice** (owner, 31 December 2026). Never the same person twice in one picture, crowds included, and never two people with the same body in one video (Mummy and `girl`, `bhai` and `sabziwala`, Fufaji and `sardar`, `dabbawala` and `drummer`): they look like twins. In a crowd, name everybody in `who`. The tests stop a script that breaks this.
 7. **All three names with their logos on the video from the first to the last frame**: YouTube @gazabgyani, Instagram @gazab_gyani, Facebook Gazab Gyani.
 8. **Every video ends with a character asking to follow and subscribe**, with the three buttons.
    Both 7 and 8 are added by `video/engine3d/handles.sh`. Stock files do not have them yet: that is right, they are added at upload.
@@ -118,7 +119,7 @@ Delete the pieces of a run once they are fetched.
 | "Night" rooms bright, deep sea like the moon, fur like a hedgehog | `"dark": true`; look at the stills beside a real photo |
 | One video took over two hours: a machine that got a whole forest scene ran out of time (W38) | Every machine draws four short parts from different places; one picture uses one processor, so four are drawn at once. Big scenes need about 3 GB each: never more than four |
 | A cup or bucket stuck to a waving wrist (W38) | Whoever holds something keeps that arm quiet (`grip` in `cast.js`), only the free hand moves; look at every held thing large, also in movement |
-| Steam from the pot covered the hero's face (W41) | Nobody stands behind steam, smoke or fire: put the pot to one side and the person on the other, and look at that scene large |
+| Steam covered the hero's face (W41, W34) | Nobody stands behind steam, smoke or fire: put the pot to one side and the person on the other, and look at that scene large |
 | Everybody's hands were turned the wrong way, bent at the wrist and always in front of the belly (all videos up to W41) | The hands are now measured on each body (`PAWS` in `cast.js`). Standing: arms hang loosely, thumbs to the front, fingers a little bent. Talking: a new gesture every one to two seconds, mostly one hand (`SAY`). Listening: the arms rest. A thing sits in the fist, the right way up. In every new video look at the hands LARGE, of each person: standing, talking, holding. A new body goes through the same look first |
 | An old script of the same name on `main` replaced a finished video in the stock (W34) | While a new version is on a work branch, the copy on `main` has `"hold": true` |
 | A changed engine did not remake a video in stock | Stock looks only at the script: raise `"take"` in its `voice` |

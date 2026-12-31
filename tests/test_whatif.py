@@ -1,4 +1,4 @@
-import datetime, glob, json, os, sys, tempfile, unittest
+import datetime, glob, json, os, re, sys, tempfile, unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "tools"))
 import pick_whatif as P
@@ -7,6 +7,20 @@ import pick_whatif as P
 class WhatIf(unittest.TestCase):
     def make(self, root, name, **s):
         d = os.path.join(root, name); os.makedirs(d); json.dump(s, open(d + "/script.json", "w")); open(d + "/scene.js", "w").close()
+
+    def test_nobody_twice(self):
+        """The owner's rule (31 December 2026): no person twice in a picture, and no two people with the same body in one video."""
+        src = open(ROOT + "/video/engine3d/cast.js", encoding="utf-8").read(); src = src[src.index("export const WHO = {"):src.index("export function named")]
+        body = dict(re.findall(r"(\w+): \['([\w-]+)'", src)); self.assertGreater(len(body), 15)
+        for f in sorted(glob.glob(ROOT + "/video/whatif/W*/script.json")):
+            s = json.load(open(f, encoding="utf-8")); n = os.path.basename(os.path.dirname(f))
+            if int(n[1:3]) < 33: continue  # older ones: seen to before they are made again
+            who = set()
+            for l in s["lines"]:
+                sc = l.get("scene", {}); c = [a["as"] for a in sc.get("cast", [])] + (sc.get("crowd") or {}).get("who", []); who |= set(c)
+                self.assertEqual(len(c), len({body[x] for x in c}), f"{n}, {l['id']}: the same person twice: {c}")
+                if sc.get("crowd"): self.assertGreaterEqual(len(sc["crowd"].get("who", [])), sc["crowd"].get("n", 9), f"{n}, {l['id']}: name everybody in the crowd")
+            self.assertEqual(len(who), len({body[x] for x in who}), f"{n}: two people with the same body: {sorted(who, key=body.get)}")
 
     def test_no_science_source_no_video(self):
         with tempfile.TemporaryDirectory() as r:
