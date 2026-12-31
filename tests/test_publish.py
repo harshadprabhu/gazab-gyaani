@@ -48,6 +48,17 @@ class Publish(unittest.TestCase):
         t = publish_all.yt_title({"kind": "whatif", "post": {"title": "Mummy 🦇 #shorts"}}); self.assertEqual(t, "Mummy 🦇 " + " ".join(publish_all.VIRAL["youtube"]))
         t = publish_all.yt_title({"kind": "whatif", "post": {"title": "x" * 80 + " #shorts"}}); self.assertLessEqual(len(t), 100); self.assertTrue(t.endswith("#shorts #viral"))
 
+    def test_each_platform_gets_its_own_copy(self):  # owner, 1 January 2027: no other platform's name in the video or the caption
+        os.remove("ready/ready/001-a.mp4"); open("ready/ready/001-a.instagram.mp4", "w").close(); self.run_auto(); self.up.assert_not_called()  # one copy is missing: wait
+        open("ready/ready/001-a.facebook.mp4", "w").close(); urls = []
+        self.up.side_effect = self.fb.side_effect = lambda v, t: urls.append((os.path.basename(v), os.environ["GG_VIDEO_URL"].rsplit("/", 1)[1])) or {"url": "u", "kind": "reel"}
+        self.run_auto(); self.assertEqual(urls, [("001-a.instagram.mp4",) * 2, ("001-a.facebook.mp4",) * 2])
+
+    def test_captions_name_no_other_platform(self):
+        c = publish_all.captions(SCRIPT)
+        for k, others in (("instagram", ("youtube", "facebook", "http")), ("facebook", ("youtube", "instagram", "http"))):
+            for o in others: self.assertNotIn(o, c[k].lower())
+
     def test_off_does_nothing(self):
         with mock.patch.dict(os.environ, {"AUTO_PUBLISH": ""}): self.run_auto()
         self.yt.assert_not_called()
