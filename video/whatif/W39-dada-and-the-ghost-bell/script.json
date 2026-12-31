@@ -58,7 +58,7 @@
   {
    "hands": 2,
    "id": "hook",
-   "hi": "मेरे पेट से, सिग्नल जाएगा?! जी सर! बिना तार के, आपके आर पार! आर पार?! अभी तो, खाना खाया है! ये सच में हुआ था! और इसी वायरलेस से, आज आपका मोबाइल चलता है!",
+   "hi": "मेरे पेट से, सिगनल जाएगा?! जी सर! बिना तार के, आपके आर पार! आर पार?! अभी तो, खाना खाया है! ये सच में हुआ था! और इसी वायरलेस से, आज आपका मोबाइल चलता है!",
    "cap": "Mere pet se, | signal jaayega?! | Ji sir! | Bina taar ke, | aapke aar paar! | Aar paar?! | Abhi toh, | khaana khaaya hai! | Ye sach mein | hua tha! | Aur isi wireless se, | aaj aapka mobile | chalta hai!",
    "pops": [
     0.2
@@ -135,7 +135,7 @@
    "say": [
     [
      "fufaji",
-     "मेरे पेट से, सिग्नल जाएगा?!"
+     "मेरे पेट से, सिगनल जाएगा?!"
     ],
     [
      "uncle",
@@ -247,11 +247,11 @@
     ],
     [
      "narrator",
-     "सच! एक सौ तीस साल पहले, दूर बात करनी हो, तो तार चाहिए था।"
+     "सच! एक सौ तीस साल पहले, दूर बात करनी हो, तो तार लगता था।"
     ]
    ],
-   "hi": "दादा! आपके टाइम पे, मोबाइल नहीं था? तार वाला था! बात करते करते, तार ख़त्म, तो बात ख़त्म! सच! एक सौ तीस साल पहले, दूर बात करनी हो, तो तार चाहिए था।",
-   "cap": "Dada! | Aapke time pe, | mobile nahi tha? | Taar waala tha! | Baat karte karte, | taar khatam, | toh baat khatam! | Sach! | 130 saal pehle, | door baat karni ho, | toh taar chahiye tha.",
+   "hi": "दादा! आपके टाइम पे, मोबाइल नहीं था? तार वाला था! बात करते करते, तार ख़त्म, तो बात ख़त्म! सच! एक सौ तीस साल पहले, दूर बात करनी हो, तो तार लगता था।",
+   "cap": "Dada! | Aapke time pe, | mobile nahi tha? | Taar waala tha! | Baat karte karte, | taar khatam, | toh baat khatam! | Sach! | 130 saal pehle, | door baat karni ho, | toh taar lagta tha.",
    "fx": [
     {
      "is": "ting",
@@ -630,8 +630,8 @@
   },
   {
    "id": "ring",
-   "hi": "और दूर वाले कमरे में, टन टन टन! घंटी बज उठी! भूत आया है! दरवाज़ा मत खोलना! भूत नहीं! वायरलेस!",
-   "cap": "Aur door waale | kamre mein, | tan tan tan! | Ghanti baj uthi! | Bhoot aaya hai! | Darwaaza mat kholna! | Bhoot nahi! | Wireless!",
+   "hi": "और दूर वाले कमरे में, टन टन टन! घंटी बज उठी! भूत आया है! दरवाज़ा मत खोलना! ये भूत नहीं है! ये वायरलेस है!",
+   "cap": "Aur door waale | kamre mein, | tan tan tan! | Ghanti baj uthi! | Bhoot aaya hai! | Darwaaza mat kholna! | Ye bhoot nahi hai! | Ye wireless hai!",
    "pops": [],
    "scene": {
     "place": "room",
@@ -695,7 +695,7 @@
     ],
     [
      "narrator",
-     "भूत नहीं! वायरलेस!"
+     "ये भूत नहीं है! ये वायरलेस है!"
     ]
    ],
    "fx": [

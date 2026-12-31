@@ -9,19 +9,19 @@ def say(i, lines, cap, **k):
     l = L[i]; assert len(lines) <= sum(x.strip()[-1] in ".!?" for x in cap.split("|")), i
     l["say"] = [list(x) for x in lines]; l["hi"] = " ".join(t for _, t in lines); l["cap"] = cap; l.update(k)
 
-say("hook", [(F, "मेरे पेट से, सिग्नल जाएगा?!"), (U, "जी सर! बिना तार के, आपके आर पार!"), (F, "आर पार?! अभी तो, खाना खाया है!"), (N, "ये सच में हुआ था! और इसी वायरलेस से, आज आपका मोबाइल चलता है!")],
+say("hook", [(F, "मेरे पेट से, सिगनल जाएगा?!"), (U, "जी सर! बिना तार के, आपके आर पार!"), (F, "आर पार?! अभी तो, खाना खाया है!"), (N, "ये सच में हुआ था! और इसी वायरलेस से, आज आपका मोबाइल चलता है!")],
     "Mere pet se, | signal jaayega?! | Ji sir! | Bina taar ke, | aapke aar paar! | Aar paar?! | Abhi toh, | khaana khaaya hai! | Ye sach mein | hua tha! | Aur isi wireless se, | aaj aapka mobile | chalta hai!")
 L["hook"]["scene"]["big"] = [{"text": "PET SE SIGNAL?!", "at": .02, "end": .27, "size": 125}, {"text": "WIRELESS KI KAHAANI", "at": .74, "end": .99, "size": 105}]
 L["taar"] = {"id": "taar", "pops": [.2], "scene": {"place": "room", "look": "home", "cam": {"shot": "front", "d": 6, "on": [0, 1.3, 0]},
     "cast": [{"as": "dada", "at": [-.75, .3], "do": "talk", "face": 20}, {"as": "kid", "at": [.8, .55], "do": "talk", "face": -25, "hold": "phone"}],
     "props": [{"is": "landline", "at": [-.2, 0, -.5], "size": .8}], "match": "kid", "big": [{"text": "TAAR KHATAM, BAAT KHATAM!", "at": .36, "end": .62, "size": 90}]}}
-say("taar", [(K, "दादा! आपके टाइम पे, मोबाइल नहीं था?"), (D, "तार वाला था! बात करते करते, तार ख़त्म, तो बात ख़त्म!"), (N, "सच! एक सौ तीस साल पहले, दूर बात करनी हो, तो तार चाहिए था।")],
-    "Dada! | Aapke time pe, | mobile nahi tha? | Taar waala tha! | Baat karte karte, | taar khatam, | toh baat khatam! | Sach! | 130 saal pehle, | door baat karni ho, | toh taar chahiye tha.",
+say("taar", [(K, "दादा! आपके टाइम पे, मोबाइल नहीं था?"), (D, "तार वाला था! बात करते करते, तार ख़त्म, तो बात ख़त्म!"), (N, "सच! एक सौ तीस साल पहले, दूर बात करनी हो, तो तार लगता था।")],
+    "Dada! | Aapke time pe, | mobile nahi tha? | Taar waala tha! | Baat karte karte, | taar khatam, | toh baat khatam! | Sach! | 130 saal pehle, | door baat karni ho, | toh taar lagta tha.",
     fx=[fx("ting", 0, -.1, .35), fx("laugh", 1, react="kid", face="doubt")], beat={"1": .1})
 say("bet", [(N, "फिर कोलकाता में, जगदीश चंद्र बोस ने कहा, बिना तार के, दूर की घंटी बजाऊँगा!"), *L["bet"]["say"][1:]],
     "Phir Kolkata mein, | Jagadish Chandra Bose ne kaha, | bina taar ke, | door ki ghanti bajaaunga! | " + L["bet"]["cap"].split("ghanti bajaaunga! | ", 1)[1])
 say("through", [(N, "सिग्नल निकला! कोई तार नहीं! गवर्नर साहब के आर पार! दीवारों के आर पार!")], "Signal nikla! | Koi taar nahi! | Governor sahab | ke aar paar! | Deewaron ke aar paar!")
-say("ring", [*L["ring"]["say"][:2], (N, "भूत नहीं! वायरलेस!")], L["ring"]["cap"] + " | Bhoot nahi! | Wireless!", beat={"2": .15})
+say("ring", [*L["ring"]["say"][:2], (N, "ये भूत नहीं है! ये वायरलेस है!")], L["ring"]["cap"] + " | Ye bhoot nahi hai! | Ye wireless hai!", beat={"2": .15})
 for x in L["ring"]["fx"]:
     if x["is"] == "laugh": x["on"] = 2
 L["ring"]["scene"]["big"] = [{"text": "TAN TAN TAN!", "at": .2, "end": .45, "size": 150}, {"text": "WIRELESS!", "at": .8, "end": .99, "size": 165}]
