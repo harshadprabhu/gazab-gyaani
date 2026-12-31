@@ -19,5 +19,5 @@ ffmpeg -nostdin -y -loglevel error -i "$D/v.wav" -ar 48000 "$D/v48.wav"
 "$P" "$H/video/engine/mix.py" "$D/v48.wav" "$D/music.wav" "$T" "$D/raw0.wav" "$D/sfx.wav"
 "$P" "$H/video/engine/effects.py" "$S" "$D/bounds.json" "$D/said.json" "$T" "$D/raw0.wav" "$D/raw.wav"
 ffmpeg -nostdin -y -loglevel error -i "$D/raw.wav" -af "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,apad" -t "$T" -c:a aac -b:a 192k "$D/sound.m4a"
-"$P" "$H/tools/check_video.py" sound "$D/sound.m4a" "$D/said.json"   # the owner's rules: no hiss, no holes
+"$P" "$H/tools/check_video.py" sound "$D/sound.m4a" "$D/said.json" "$S" "$D/v.wav"   # the owner's rules: no hiss, no holes
 echo "Sound ready: $T s"

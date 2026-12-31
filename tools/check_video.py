@@ -2,7 +2,7 @@
 Prints what was measured, then OK or PROBLEM. Needs ffmpeg, and faster-whisper with the model in ~/.cache/gg/whisper-small (WHISPER=dir).
 A person or Claude must still look at the sheet: this can't see a wrong picture.
 GitHub uses two short forms by itself; exit code 1 stops the video:
-  check_video.py sound SOUND.m4a SAID.json   before the drawing: hiss, loudness, a pause that is too long
+  check_video.py sound SOUND.m4a SAID.json SCRIPT.json VOICE.wav   before the drawing: hiss, loudness, a pause that is too long
   check_video.py picture VIDEO.mp4           before the stock: size, black or frozen parts
 """
 import difflib, json, os, re, subprocess, sys
@@ -28,13 +28,16 @@ def noise(video, sr=24000):
     return out
 
 
-def sound(f, said):
-    """What is wrong with a finished sound."""
-    out = []; h = noise(f); e = ff("-i", f, "-af", "ebur128", "-f", "null", "-"); loud = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", e)[-1])
+def sound(f, said, script, voice):
+    """What is wrong with a finished sound. Hiss is looked for in the voices alone: in the whole sound a laughing public would look like hiss."""
+    out = []; h = noise(voice); e = ff("-i", f, "-af", "ebur128", "-f", "null", "-"); loud = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", e)[-1])
     if h: out.append("hiss or noise at " + ", ".join(map(str, h[:8])) + " s")
     if not -17 <= loud <= -12: out.append(f"loudness {loud}")
     v = sorted(json.load(open(said)), key=lambda x: x["a"])
-    return out + [f"a pause of {b['a'] - a['b']:.1f} s at {a['b'] + .3:.1f} s" for a, b in zip(v, v[1:]) if b["a"] - a["b"] > .8]
+    n = {}; most = []  # how long it may be quiet after each spoken part: longer only where the public laughs
+    for x in v:
+        j = n[x["line"]] = n.get(x["line"], -1) + 1; most.append(1.8 if any(y["is"].startswith("laugh") and y.get("on") == j for y in json.load(open(script))["lines"][x["line"]].get("fx", [])) else .8)
+    return out + [f"a pause of {b['a'] - a['b']:.1f} s at {a['b'] + .3:.1f} s" for a, b, m in zip(v, v[1:], most) if b["a"] - a["b"] > m]
 
 
 def picture(f):
@@ -59,7 +62,7 @@ def main(script, video, sheet):
     for w in ("black_start", "freeze_start", "silence_start"):
         t = re.findall(w + r":\s*([\d.]+)", e)
         if t: bad.append(f"{w[:-6]} at {', '.join(t[:5])} s")
-    h = noise(video)
+    h = [] if any(x["is"].startswith("laugh") for l in s["lines"] for x in l.get("fx", [])) else noise(video)  # with a laughing public: tools/sound.sh has looked at the voices alone
     if h: bad.append("hiss or noise at " + ", ".join(map(str, h[:8])) + " s")
     if not -17 <= loud <= -12: bad.append(f"loudness {loud}")
     said = [{"id": l["id"] + (f"/{p[0]}{n}" if l.get("say") else ""), "hi": p[1] if l.get("say") else l["hi"]} for l in s["lines"] for n, p in enumerate(l.get("say") or [[None, l["hi"]]])]  # every voice by itself

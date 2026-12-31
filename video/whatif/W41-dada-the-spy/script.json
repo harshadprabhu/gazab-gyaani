@@ -134,6 +134,11 @@
      "on": 0,
      "vol": 0.3,
      "cut": 4
+    },
+    {
+     "is": "laugh",
+     "on": 3,
+     "after": true
     }
    ]
   },
@@ -303,6 +308,11 @@
      "on": 1,
      "plus": -0.12,
      "vol": 0.3
+    },
+    {
+     "is": "laugh",
+     "on": 2,
+     "after": true
     }
    ]
   },
@@ -387,6 +397,11 @@
      "on": 1,
      "vol": 0.35,
      "cut": 2
+    },
+    {
+     "is": "laugh",
+     "on": 3,
+     "after": true
     }
    ]
   },
@@ -476,6 +491,11 @@
      "plus": 0.4,
      "vol": 0.5,
      "cut": 2.8
+    },
+    {
+     "is": "laugh",
+     "on": 2,
+     "after": true
     }
    ]
   },
@@ -560,6 +580,11 @@
      "on": 0,
      "plus": 2,
      "vol": 0.4
+    },
+    {
+     "is": "laugh",
+     "on": 2,
+     "after": true
     }
    ]
   },
@@ -665,6 +690,11 @@
      "plus": -0.1,
      "vol": 0.3,
      "cut": 2
+    },
+    {
+     "is": "laugh",
+     "on": 2,
+     "after": true
     }
    ]
   },
@@ -831,6 +861,11 @@
      "on": 0,
      "vol": 0.35,
      "cut": 2.6
+    },
+    {
+     "is": "laugh",
+     "on": 1,
+     "after": true
     }
    ]
   },
@@ -900,6 +935,11 @@
      "on": 0,
      "plus": 0.8,
      "vol": 0.45
+    },
+    {
+     "is": "laugh",
+     "on": 2,
+     "after": true
     }
    ]
   },
@@ -977,10 +1017,9 @@
    ],
    "fx": [
     {
-     "is": "boing",
+     "is": "laughbig",
      "on": 3,
-     "plus": -0.12,
-     "vol": 0.4
+     "after": true
     }
    ]
   },

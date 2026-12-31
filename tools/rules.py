@@ -5,7 +5,8 @@ usage: rules.py NAME [NAME ...]     says what is wrong; exit code 1 when somethi
 Videos before W38 were made under older rules: for them only "nobody twice" (from W33 on) is checked."""
 import collections, glob, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CROWD = {"cheer", "laugh"}  # voices of a crowd: never over somebody's words
+CROWD = {"cheer", "laugh", "laughbig"}  # voices of a crowd: never over somebody's words
+LAUGH = {"laugh", "laughbig"}  # the public after a joke: voice_fun.py leaves room for it, effects.py chooses which laugh
 
 
 def bodies():
@@ -27,8 +28,9 @@ def problems(s, name, body=None):
         both = {a.get("hold") for a in sc.get("cast", [])} & {p["is"] for p in sc.get("props", [])}
         if both: out.append(at + "in the hand and a second time in the picture: " + ", ".join(sorted(both)))
         for x in l.get("fx", []):
-            if not os.path.exists(f"{ROOT}/video/sounds/{x['is']}.ogg"): out.append(at + f"no such sound: {x['is']}")
+            if not os.path.exists(f"{ROOT}/video/sounds/{x['is']}{1 if x['is'] in LAUGH else ''}.ogg"): out.append(at + f"no such sound: {x['is']}")
             if x["is"] in CROWD and not x.get("after"): out.append(at + f"crowd voices ({x['is']}) over somebody's words")
+        if "punch" in sc and not any(x["is"] in LAUGH and x.get("on") == sc["punch"] for x in l.get("fx", [])): out.append(at + "a punch without the public laughing after it")
     twins = [b for b, k in collections.Counter(body.get(x, x) for x in who).items() if k > 1]
     if twins: out.append("two people with the same body: " + ", ".join(sorted(x for x in who if body.get(x, x) in twins)))
     if n < 38: return out
@@ -36,6 +38,7 @@ def problems(s, name, body=None):
     if not s.get("sources") or not all(x.get("name") and x.get("url", "").startswith("https://") for x in s["sources"]): out.append("every source needs a name and an https link")
     if sum(len(l.get("fx", [])) for l in s["lines"]) < 8: out.append("fewer than 8 sound effects")
     if not any("punch" in (l.get("scene") or {}) for l in s["lines"]): out.append("no punch on the best joke")
+    if not 5 <= sum(x["is"] in LAUGH for l in s["lines"] for x in l.get("fx", [])) <= 10: out.append("the public should laugh after 5 to 10 jokes")
     if sum("match" in (l.get("scene") or {}) for l in s["lines"]) < 3: out.append("fewer than 3 match cuts")
     return out
 

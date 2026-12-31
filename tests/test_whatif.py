@@ -25,12 +25,12 @@ class WhatIf(unittest.TestCase):
         for p in sorted(glob.glob(ROOT + "/video/whatif/W*/script.json")):
             n = os.path.basename(os.path.dirname(p))
             with self.subTest(n): self.assertEqual(R.problems(json.load(open(p, encoding="utf-8")), n), [])
-        l = lambda k: {"id": f"l{k}", "cap": "Ek! | Do!", "say": [["dada", "x"], ["kid", "y"]], "fx": [{"is": "ting"}, {"is": "bell"}], "scene": {"cast": [{"as": "dada", "hold": "mala"}, {"as": "kid"}], "match": True, "punch": 0}}
-        good = {"science": "x", "sources": [{"name": "NASA", "url": "https://nasa.gov"}], "lines": [l(k) for k in range(4)]}; self.assertEqual(R.problems(good, "W99"), [])
+        l = lambda k: {"id": f"l{k}", "cap": "Ek! | Do!", "say": [["dada", "x"], ["kid", "y"]], "fx": [{"is": "ting"}, {"is": "laugh", "on": 0, "after": True}], "scene": {"cast": [{"as": "dada", "hold": "mala"}, {"as": "kid"}], "match": True, "punch": 0}}
+        good = {"science": "x", "sources": [{"name": "NASA", "url": "https://nasa.gov"}], "lines": [l(k) for k in range(5)]}; self.assertEqual(R.problems(good, "W99"), [])
         def broken(change, word):
             s = copy.deepcopy(good); change(s, s["lines"][0]); got = R.problems(s, "W99-x"); self.assertTrue(any(word in x for x in got), (word, got))
         broken(lambda s, a: a["scene"]["cast"].append({"as": "kid"}), "twice"); broken(lambda s, a: a.update(cap="Ek | Do!"), "caption"); broken(lambda s, a: a["scene"].update(props=[{"is": "mala"}]), "second time")
-        broken(lambda s, a: a["fx"].append({"is": "cheer"}), "crowd voices"); broken(lambda s, a: a["fx"].append({"is": "nope"}), "no such sound"); broken(lambda s, a: s.pop("science"), "science"); broken(lambda s, a: s.pop("sources"), "source")
+        broken(lambda s, a: a["fx"].append({"is": "cheer"}), "crowd voices"); broken(lambda s, a: a["fx"].append({"is": "nope"}), "no such sound"); broken(lambda s, a: a["fx"].pop(), "without the public"); broken(lambda s, a: a["fx"][1].pop("after"), "crowd voices"); broken(lambda s, a: s.pop("science"), "science"); broken(lambda s, a: s.pop("sources"), "source")
         stock = open(ROOT + "/.github/workflows/make-stock.yml").read(); fast = open(ROOT + "/.github/workflows/fast-video.yml").read()
         self.assertIn("rules.py pick", stock); self.assertIn("rules.py", fast); self.assertIn("check_video.py\" sound", open(ROOT + "/tools/sound.sh").read())
         for t in (stock, fast): self.assertEqual(t.count("check_video.py picture video.mp4\n"), t.count("stock.py put"))
@@ -43,7 +43,7 @@ class WhatIf(unittest.TestCase):
             for l in s["lines"]:
                 parts = len(l.get("say") or [1])
                 for x in l.get("fx", []):
-                    self.assertTrue(os.path.exists(f"{root}/video/sounds/{x['is']}.ogg"), x["is"]); self.assertLess(x.get("on", 0), parts); self.assertLessEqual(x.get("vol", .4), 1)
+                    self.assertTrue(os.path.exists(f"{root}/video/sounds/{x['is']}{1 if x['is'].startswith('laugh') else ''}.ogg"), x["is"]); self.assertLess(x.get("on", 0), parts); self.assertLessEqual(x.get("vol", .4), 1)
                 if "punch" in l["scene"]: self.assertLess(l["scene"]["punch"], parts)
             if n < 38: continue
             with self.subTest(f):

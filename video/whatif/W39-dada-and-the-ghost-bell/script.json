@@ -153,6 +153,11 @@
      "on": 1,
      "plus": -0.15,
      "vol": 0.4
+    },
+    {
+     "is": "laugh",
+     "on": 4,
+     "after": true
     }
    ]
   },
@@ -230,6 +235,11 @@
      "plus": 0.2,
      "vol": 0.3,
      "cut": 1.2
+    },
+    {
+     "is": "laugh",
+     "on": 2,
+     "after": true
     }
    ]
   },
@@ -309,6 +319,11 @@
      "on": 0,
      "plus": 1.2,
      "vol": 0.35
+    },
+    {
+     "is": "laugh",
+     "on": 1,
+     "after": true
     }
    ]
   },
@@ -401,10 +416,9 @@
      "cut": 1.6
     },
     {
-     "is": "boing",
+     "is": "laugh",
      "on": 3,
-     "plus": -0.15,
-     "vol": 0.35
+     "after": true
     }
    ]
   },
@@ -494,6 +508,11 @@
      "plus": -0.1,
      "vol": 0.5,
      "after": true
+    },
+    {
+     "is": "laugh",
+     "on": 1,
+     "after": true
     }
    ]
   },
@@ -576,6 +595,11 @@
      "on": 0,
      "plus": 0.2,
      "vol": 0.4
+    },
+    {
+     "is": "laugh",
+     "on": 1,
+     "after": true
     }
    ]
   },
@@ -736,6 +760,11 @@
      "plus": -0.75,
      "vol": 0.75,
      "after": true
+    },
+    {
+     "is": "laughbig",
+     "on": 1,
+     "after": true
     }
    ]
   },
@@ -878,6 +907,11 @@
      "on": 1,
      "plus": 0.6,
      "vol": 0.4
+    },
+    {
+     "is": "laugh",
+     "on": 1,
+     "after": true
     }
    ]
   },
@@ -958,6 +992,11 @@
      "plus": -0.2,
      "vol": 0.3,
      "cut": 1.4,
+     "after": true
+    },
+    {
+     "is": "laughbig",
+     "on": 2,
      "after": true
     }
    ]
