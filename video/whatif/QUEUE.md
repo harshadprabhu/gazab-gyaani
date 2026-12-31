@@ -1,5 +1,8 @@
 # What goes out next
 
+**Since 31 December 2026: nothing goes out without the owner's yes to that very video.** Order: W39 (wireless bell, waits for the yes), then W40 (flying postman) and W41 (spy), both to be written again after
+`RECIPE.md`, then the new daily stories. Everything below is older: those videos were made before the recipe and are not used unless the owner asks for one.
+
 Chosen by the `manager` agent on 29 December 2026. ONE is approved at a time, then we look at the numbers. The manager may change the order.
 
 1. W26 microwave  2. W22 dog and cat (before 15 February)  3. W19 cricket on the moon  4. W28 horse  5. W07 jam  6. W27 platypus

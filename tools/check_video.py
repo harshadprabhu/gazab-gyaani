@@ -30,7 +30,7 @@ def noise(video, sr=24000):
 
 def sound(f, said, script, voice):
     """What is wrong with a finished sound. Hiss is looked for in the voices alone: in the whole sound a laughing public would look like hiss."""
-    out = []; h = noise(voice); e = ff("-i", f, "-af", "ebur128", "-f", "null", "-"); loud = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", e)[-1])
+    out = last_words(f, said); h = noise(voice); e = ff("-i", f, "-af", "ebur128", "-f", "null", "-"); loud = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", e)[-1])
     if h: out.append("hiss or noise at " + ", ".join(map(str, h[:8])) + " s")
     if not -17 <= loud <= -12: out.append(f"loudness {loud}")
     v = sorted(json.load(open(said)), key=lambda x: x["a"])
@@ -38,6 +38,17 @@ def sound(f, said, script, voice):
     for x in v:
         j = n[x["line"]] = n.get(x["line"], -1) + 1; most.append(3.4 if any(y["is"].startswith("laugh") and y.get("on") == j for y in json.load(open(script))["lines"][x["line"]].get("fx", [])) else .8)
     return out + [f"a pause of {b['a'] - a['b']:.1f} s at {a['b'] + .3:.1f} s" for a, b, m in zip(v, v[1:], most) if b["a"] - a["b"] > m]
+
+
+def last_words(f, said, sr=16000):
+    """The spoken parts whose last word nobody can hear, although the caption shows it. Heard twice, the second time slower, before it counts."""
+    import numpy as np; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "video", "engine")); from tail import ended; from faster_whisper import WhisperModel
+    from concurrent.futures import ThreadPoolExecutor
+    x = np.frombuffer(subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-i", f, "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"], capture_output=True).stdout, np.float32); m = WhisperModel(os.environ.get("WHISPER", os.path.expanduser("~/.cache/gg/whisper-small")), device="cpu", compute_type="int8", cpu_threads=1, num_workers=4)
+    def there(y):
+        c = x[int((y["a"] + .25) * sr):int((y["b"] + .4) * sr)]
+        return any(ended(y["text"], " ".join(z.text for z in m.transcribe(q(), language="hi", beam_size=3, condition_on_previous_text=False)[0])) for q in (lambda: c, lambda: np.interp(np.arange(0, len(c), .8), np.arange(len(c)), c).astype(np.float32)))
+    v = json.load(open(said)); return [f"the last word is not heard: \"{y['text'][-20:]}\" at {y['b']:.1f} s" for y, ok in zip(v, ThreadPoolExecutor(4).map(there, v)) if not ok]
 
 
 def picture(f):

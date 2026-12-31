@@ -15,6 +15,20 @@ SOFT = str.maketrans("खघछझठढथधफभषशणईऊँं", "क
 def like(a, b): return difflib.SequenceMatcher(None, plain(a).translate(SOFT), plain(b).translate(SOFT), autojunk=False).ratio()
 
 
+SOUNDS = {c: str(i) for i, g in enumerate(("कखगघ", "चछजझशषस", "टठडढतथदध", "पफबभव", "नणमङञ", "रल", "य")) for c in g}  # letters the ear mixes up count as one
+
+
+def bones(s): return "".join(SOUNDS.get(c, "") for c in unicodedata.normalize("NFD", s))
+
+
+def ended(text, heard):
+    """Is the last word of the text really there at the end of what was heard? (Owner, 31 December 2026: "thandak" was cut away as if it were noise.)"""
+    w = re.findall(r"[\u0900-\u0963]+", text); b = "" if w else "-"
+    while w and len(b) < 2: b = bones(w.pop()) + b
+    h = bones(heard)[-len(b) - 3:]
+    return b == "-" or max([difflib.SequenceMatcher(None, b, h[i:i + n], autojunk=False).ratio() for i in range(len(h)) for n in range(1, len(b) + 2)] or [0]) >= .6
+
+
 def last_word(words, text):
     """Second at which the script's last word ends. words: [(word, end)]. Words that the script does not have come after it and do not count."""
     best = max(range(1, len(words) + 1), key=lambda k: (round(like(text, "".join(w for w, _ in words[:k])), 3), -k)); return words[best - 1][1]
@@ -42,6 +56,7 @@ def main(wh, script, out):
             if not w: print(f"{i}.{j} heard nothing, left as it is"); continue
             q = like(text, "".join(a for a, _ in w)); y = cut(x, last_word(w, text)); d = (len(x) - len(y)) / SR
             if q < .5: print(f"{i}.{j} not clear ({q:.2f}), left as it is"); continue
+            if d > .03 and not ended(text, "".join(a for a, _ in w)): print(f"{i}.{j} last word not heard, nothing cut: {text[-22:]} | {''.join(a for a, _ in w)[-22:]}"); continue
             if d > .03: gone += d; np.save(f, y * (.11 / np.sqrt(np.mean(y ** 2)))); print(f"{i}.{j} {len(x) / SR:.2f} -> {len(y) / SR:.2f}  {text[-22:]} | {''.join(a for a, _ in w)[-22:]}", flush=True)
     print(f"noise after words taken away: {gone:.1f} s")
 

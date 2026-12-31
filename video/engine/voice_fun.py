@@ -5,6 +5,7 @@
 # usage: voice_fun.py SUPERTONIC_DIR CHATTERBOX_DIR WHISPER_DIR script.json out.wav [part parts]
 import difflib, json, os, re, sys, tempfile, unicodedata
 import numpy as np, soundfile as sf, librosa, torch
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from tail import ended
 ST, CB, WH, SJ, OUT = sys.argv[1:6]; PART, PARTS = (int(sys.argv[6]), int(sys.argv[7])) if len(sys.argv) > 7 else (0, 1)
 S = json.load(open(SJ)); SR = 24000; V = S.get("voice", {}); GAP = min(.15, float(V.get("gap_ms", 150)) / 1000)  # between lines; the voice's own fading end comes on top
 # who: (Supertonic speaker, how expressive, how much younger (+) or older (-) the starting clip is made, in semitones)
@@ -57,7 +58,7 @@ def main():
 
     def score(x, text):
         s, _ = ear.transcribe(librosa.resample(x, orig_sr=SR, target_sr=16000), language="hi", beam_size=2, condition_on_previous_text=False)
-        return difflib.SequenceMatcher(None, plain(text), plain(" ".join(a.text for a in s))).ratio()
+        h = " ".join(a.text for a in s); return difflib.SequenceMatcher(None, plain(text), plain(h)).ratio() - (0 if ended(text, h) else .3)  # a take without its last word is said again
     todo = [(i, j, p) for i, l in enumerate(S["lines"]) for j, p in enumerate(parts(l))]
     for i, j, (who, text, feel) in todo[PART::PARTS]:
         if os.environ.get("KEEP") and os.path.exists(f"{OUT}.{i}.{j}.npy"): continue  # said already

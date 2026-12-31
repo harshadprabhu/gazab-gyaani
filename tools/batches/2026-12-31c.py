@@ -9,7 +9,7 @@ def say(i, lines, cap, **k):
     l = L[i]; assert len(lines) <= sum(x.strip()[-1] in ".!?" for x in cap.split("|")), i
     l["say"] = [list(x) for x in lines]; l["hi"] = " ".join(t for _, t in lines); l["cap"] = cap; l.update(k)
 
-say("hook", [(F, "मेरे पेट से, सिगनल जाएगा?!"), (U, "जी सर! बिना तार के, आपके आर पार!"), (F, "आर पार?! अभी तो, खाना खाया है!"), (N, "ये सच में हुआ था! और इसी वायरलेस से, आज आपका मोबाइल चलता है!")],
+say("hook", [(F, "मेरे पेट से, सिग्नल जाएगा?!"), (U, "जी सर! बिना तार के, आपके आर पार!"), (F, "आर पार?! अभी तो, खाना खाया है!"), (N, "ये सच में हुआ था! और इसी वायरलेस से, आज आपका मोबाइल चलता है!")],
     "Mere pet se, | signal jaayega?! | Ji sir! | Bina taar ke, | aapke aar paar! | Aar paar?! | Abhi toh, | khaana khaaya hai! | Ye sach mein | hua tha! | Aur isi wireless se, | aaj aapka mobile | chalta hai!")
 L["hook"]["scene"]["big"] = [{"text": "PET SE SIGNAL?!", "at": .02, "end": .27, "size": 125}, {"text": "WIRELESS KI KAHAANI", "at": .74, "end": .99, "size": 105}]
 L["taar"] = {"id": "taar", "pops": [.2], "scene": {"place": "room", "look": "home", "cam": {"shot": "front", "d": 6, "on": [0, 1.3, 0]},

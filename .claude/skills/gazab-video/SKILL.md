@@ -8,6 +8,8 @@ This page holds the owner's rules and the way of working. Details: `video/whatif
 (the daily job), `video/whatif/QUEUE.md` (what goes next), `.claude/agents/viewer.md` and `manager.md`. If they disagree, this page wins; then correct the other one.
 When the owner gives a new rule or complains, add it here in the same piece of work.
 
+**Every new story is written after `RECIPE.md` (next to this page): the pattern of "Baraat to the Sun", which the owner called very good on 31 December 2026.**
+
 ## Do and don't, in short (owner, 31 December 2026: "part of skill and do and dont for git hub as well")
 "GitHub" in the last column: GitHub checks it by itself and does not make a video that breaks it. "Look": no machine can see it, so look and listen before the owner gets the video.
 
@@ -21,6 +23,7 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 | Understood by everybody | The first two scenes say what it is about AND the thing in everybody's own life it belongs to ("wireless", "mobile"); `"about": [two spoken words]` in the script | Names, machines or school words ("lehar", "governor") before a stranger knows why he should care | GitHub: both words are spoken in the first two scenes. Look: the stranger test (6k) |
 | Captions | Each person's words only while that person speaks; every person's caption ends with . ! or ? | Words of one person on another one's face, words nobody speaks | GitHub: enough endings. Look: the right words with the right person |
 | Voice | Ends with the last word, next voice after 0.1 to 0.15 s | Hiss after a word, cut words, long pauses | GitHub: hiss, pauses over 0.8 s, loudness |
+| Last word | The last word of every line is heard | A line whose last word is missing although the caption shows it ("kamre jaisi ... thandak", W42) | GitHub: listens for the last word of every line, twice. Look: listen to the whole video once with the captions |
 | Effects | At least 8, soft, short, one for a thing that happens | Rough, long or loud ones; `cheer` or `laugh` over somebody's words (only with `"after": true`) | GitHub: number, crowd voices. Look: does one disturb? |
 | Laughing public | A real public laughs after every punch line, 5 to 10 times a video: `{"is": "laugh", "on": N, "after": true}` in `fx`, `laughbig` for the two or three best jokes | Laughing over words, the same laugh twice in a row, laughing where nothing is funny | GitHub: every `punch` has its laugh, never over words. Look: is it at the right joke? |
 | Movement | Ease out, anticipation, overlap, stagger, at least 3 match cuts, a punch on the best joke | Frozen people, a long fast camera shake (it makes grey double outlines) | GitHub: cuts, punch, frozen or black picture. Look: the moving video |
@@ -127,6 +130,11 @@ When the check says no, repair the script or the engine; never switch a check of
 7. **Send the owner `OUT_DIR/final.mp4`**, never the stock copy: without names and ending it looks wrong to them.
 8. **Approve one**, chosen by the `manager` agent. After its time, check that it is public on all three, with names and ending. Then numbers after 2, 24 and 72 hours.
 
+## What runs by itself, and what waits for the owner (31 December 2026: "we make automatic videos using all these skills")
+- By itself, every day: one new story after `RECIPE.md` is written and checked, and pushed; GitHub (`make-stock.yml`) checks the rules, speaks, mixes, listens for hiss and for every last word, draws on 18 machines, checks the picture and keeps the video.
+- By a person or Claude: the look and the listening from start to end that no machine can do. Then the owner gets the finished video.
+- The owner's yes stays: nothing is posted without a clear yes to that very video. After it, uploading and posting on all three platforms run by themselves (`daily-video.yml`, `publish.yml`).
+
 ## The quick way: one video in about half an hour (30 December 2026)
 `.github/workflows/fast-video.yml` starts when `video/fast.json` is pushed on the work branch. Put `"hold": true` into the script first, or the stock makes the same video a second time.
 1. `{"step": "voice", "name": "W37-..."}`: 18 machines speak the lines. Fetch the files of the run, then `video/engine/tight.py`, then `voice_fun.py ... -1 0`: that gives the sound and the exact times.
@@ -191,6 +199,7 @@ The tests stop a script from W38 on without effects, a punch and three match cut
 | A giant mala hung in the sky while the spy held the same one, a second prayer wheel floated beside the first (W41) | One of each thing: larger in the hand (`holdSize`) and the person closer, not a second one in `props` |
 | A grey double outline around Mummy: the camera shook fast through the whole scene (W38) | One short soft shake (`player.js`) |
 | The boy's question stood on Dada's face (W38) | Captions follow the speaker (6e) |
+| "Thandak" was missing at 0:46 in Baraat to the Sun; the owner heard it, not I. The tool against hiss took the badly heard last word for noise, and "speech 0.76" looks at the whole, not at each line | `tail.py` cuts nothing when it did not hear the last word, the voice maker says such a line again, and `check_video.py sound` stops the video. A voice line put right later: only that scene's sound is mixed again and joined softly, the drawing stays |
 | People who saw the bell video (W39) did not understand it: the word "wireless" was never said, the phone came only in the second minute | The stranger test (6k), `about` in the script, GitHub checks it |
 | Known facts retold: hundreds of the same videos exist | Invent the situation; the fact is only the reason |
 

@@ -24,6 +24,10 @@ the `scene` really shows. You cannot hear sound; never claim you did.
 - **Tell a friend**: would I send it, and to whom, with which words?
 - **Not a class**: sums, big numbers, "maan lo", units, study names on screen take points away. More than two numbers in all: 4 or less.
 
+## Did they understand it? (real people did not understand a finished video, 31 December 2026)
+After the first two scenes ask Raju, Sunita and Dada ji: "What is this about, and what has it to do with your own life?" Write down their answers in their own words. One of them cannot say it: FIX, whatever the scores.
+Compare the script with `.claude/skills/gazab-video/RECIPE.md` scene by scene and say which part is missing.
+
 ## Seen it before?
 Run `python3 tools/unique.py` with the idea in Hinglish, in Hindi letters and in English. If somebody already made this idea or story: DROP, whatever the scores. Name the closest video.
 
