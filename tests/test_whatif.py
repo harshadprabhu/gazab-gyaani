@@ -156,7 +156,10 @@ class Stock(unittest.TestCase):
             w(); n = K.asset(r + "/A"); self.assertEqual(K.missing({}, r), ["A"]); self.assertEqual(K.missing({n: 1}, r), []); s["hold"] = "no"; w(); self.assertEqual(K.missing({}, r), []); del s["hold"]
             s["approved"] = True; w(); self.assertEqual(K.missing({n: 1}, r), [])  # approving keeps the finished video
             self.assertNotEqual(K.asset(r + "/A", K.STYLE - 1), n); self.assertEqual(K.asset(r + "/A", K.STYLE), n)
-            s["lines"][0]["hi"] = "y"; w(); self.assertEqual(K.missing({n: 1}, r), ["A"])
+            s["lines"][0]["hi"] = "y"; w(); self.assertEqual(K.missing({n: 1}, r), ["A"]); self.assertEqual(K.missing({}, r, {"A"}), [])  # uploaded already: never again
+
+    def test_one_video_at_a_time(self):  # the owner's rule: while the quick way draws a video, the stock makes nothing
+        f = open(".github/workflows/make-stock.yml").read(); self.assertIn('ONE_AT_A_TIME: "1"', f); self.assertIn("actions: read", f); self.assertIn("group: make-stock", f)
 
 
 class Names(unittest.TestCase):
