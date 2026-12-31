@@ -37,6 +37,7 @@ When the owner gives a new rule or complains, add it here in the same piece of w
     5. **Match cut**: at least two in every video. A cut goes from one shape to the same shape in the same spot: a face to a face, a thing to the same thing in another place.
        In the script: the last speaker of a line and the first of the next (`"match": true`), or `"match": "bhai"` when the narrator speaks first. Plan them while writing the story.
 6c. **Nobody appears twice** (owner, 31 December 2026). Never the same person twice in one picture, crowds included, and never two people with the same body in one video (Mummy and `girl`, `bhai` and `sabziwala`, Fufaji and `sardar`, `dabbawala` and `drummer`): they look like twins. In a crowd, name everybody in `who`. The tests stop a script that breaks this.
+6d. **Nothing disturbing in the sound** (owner, 31 December 2026: "What is that disturbing noise in between?"). The voice maker went on after the last word with hiss as loud as the voice, in 13 of 24 lines of Dadi on Mars; the check only listened for the words. `video/engine/tail.py` now ends each line after its last real word, and `tools/check_video.py` stops a video with hiss. Before sending a video, also look at the picture of the sound of every line (`tools/sound_picture.py`): after the last word it must be black.
 7. **All three names with their logos on the video from the first to the last frame**: YouTube @gazabgyani, Instagram @gazab_gyani, Facebook Gazab Gyani.
 8. **Every video ends with a character asking to follow and subscribe**, with the three buttons.
    Both 7 and 8 are added by `video/engine3d/handles.sh`. Stock files do not have them yet: that is right, they are added at upload.
@@ -90,7 +91,7 @@ Delete the pieces of a run once they are fetched.
 |---|---|
 | FFmpeg | cuts, joins, loudness, names and ending |
 | Whisper | hears every spoken line again before a video is sent |
-| Earshot (MIT) | real sound effects in every video: `"fx"` in the script line, sounds in `video/sounds/` (its README says how to add one), mixed by `video/engine/effects.py`; one for each thing that happens, none without a reason, at least 8 a video |
+| Earshot (MIT) | real sound effects in every video: `"fx"` in the script line, sounds in `video/sounds/` (its README says how to add one), mixed by `video/engine/effects.py`; one for each thing that happens, none without a reason, at least 8 a video, always soft and short (at most 2.5 s): never louder than a voice, no hiss, buzz or howling |
 | Remotion (free for up to 3 people) | not used in the videos so far: our own engine draws the titles too. Only for a flat graphic the engine cannot draw |
 | Openverse | free pictures and sounds; only CC0 or public domain, note where they come from. Nothing used so far: it limits our searches |
 | ShotCraft (Apache 2.0) | made for product adverts, so we take its camera ideas: `"cam": {"shot": "crane", "hold": true}` rises from the faces to the whole place (big arrivals), `"punch": N` in a scene jumps closer on spoken part N (0 is the first): the best joke, 1 to 3 a video |
