@@ -14,7 +14,7 @@ say("hook", [(F, "मेरे पेट से, सिग्नल जाएग
 L["hook"]["scene"]["big"] = [{"text": "PET SE SIGNAL?!", "at": .02, "end": .27, "size": 125}, {"text": "WIRELESS KI KAHAANI", "at": .74, "end": .99, "size": 105}]
 L["taar"] = {"id": "taar", "pops": [.2], "scene": {"place": "room", "look": "home", "cam": {"shot": "front", "d": 6, "on": [0, 1.3, 0]},
     "cast": [{"as": "dada", "at": [-.75, .3], "do": "talk", "face": 20}, {"as": "kid", "at": [.8, .55], "do": "talk", "face": -25, "hold": "phone"}],
-    "match": "kid", "big": [{"text": "TAAR KHATAM, BAAT KHATAM!", "at": .36, "end": .62, "size": 90}]}}
+    "props": [{"is": "landline", "at": [-.2, 0, -.5], "size": .8}], "match": "kid", "big": [{"text": "TAAR KHATAM, BAAT KHATAM!", "at": .36, "end": .62, "size": 90}]}}
 say("taar", [(K, "दादा! आपके टाइम पे, मोबाइल नहीं था?"), (D, "तार वाला था! बात करते करते, तार ख़त्म, तो बात ख़त्म!"), (N, "सच! एक सौ तीस साल पहले, दूर बात करनी हो, तो तार चाहिए था।")],
     "Dada! | Aapke time pe, | mobile nahi tha? | Taar waala tha! | Baat karte karte, | taar khatam, | toh baat khatam! | Sach! | 130 saal pehle, | door baat karni ho, | toh taar chahiye tha.",
     fx=[fx("ting", 0, -.1, .35), fx("laugh", 1, react="kid", face="doubt")], beat={"1": .1})
