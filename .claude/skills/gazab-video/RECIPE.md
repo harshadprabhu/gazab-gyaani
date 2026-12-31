@@ -5,7 +5,8 @@ Copy the PATTERN, never the story, the jokes or the lines. Rules and reasons: `S
 **Mad idea + a joke everybody already knows + true science with sources.**
 Mad idea: a wedding procession dances to the Sun. Known joke: Fufaji is angry again. Science: no ground on the Sun, and a probe that really flies past it behind a shield.
 
-## Choose the story in five sentences
+## Choose the story: the question and five sentences
+0. The what-if question that everybody wants answered: "Agar ..., toh ...?"
 1. Who wants what, and why is it mad? (one ordinary Indian situation in an impossible place or time)
 2. Which joke does all of India know about it? (angry Fufaji, "bas paanch minute", "khaana laga?", network nahi tha, Mummy's phone, damaad ji)
 3. Which true science fact makes it go wrong, and which one saves it or ends it?
@@ -18,7 +19,7 @@ If the five sentences are not funny when told aloud, choose another story. If a 
 ## Scene by scene (7 or 8 scenes, at most 56 seconds before the ending)
 | Scene | What it does | In W42 |
 |---|---|---|
-| 1. Hook, 0 to 7 s | A character says the mad or angry line within 2 seconds, laugh at once, the reason follows, second laugh | "Shaadi ka card, WhatsApp pe bheja?!" ... "Suraj par?! Cooler toh hai na?!" |
+| 1. Hook, 0 to 9 s | **"Agar ..., toh ...?"**, then a character answers with the mad or angry line, laugh at once, then one line that it is true and what it has to do with us | "Shaadi ka card, WhatsApp pe bheja?!" ... "Suraj par?! Cooler toh hai na?!" |
 | 2. The start | The known joke, then everybody sets off | "Fufaji naraaz ho gaye! Matlab, shaadi pakki!" |
 | 3. First trouble | A habit everybody has hits the first true number | "Bas, paanch minute!" against 34,000 years |
 | 4. Worse | Somebody wants to give up; another one uses a funny true fact on him | "Pluto ko list se nikaal diya, wo bhi itna naraaz nahi hua!" |
@@ -30,7 +31,7 @@ If the five sentences are not funny when told aloud, choose another story. If a 
 Then the ending with the three buttons.
 
 ## Numbers of a good script (GitHub checks most of them)
-- The first words belong to a character, at most about 40 letters. The narrator speaks at most half of the parts and only when a character cannot say it.
+- **The first line is the what-if question, "Agar ..., toh ...?"**, at most 75 letters, shown in the picture at the same moment; the first joke answers it, with a laugh before second 6 (W42 did not have the question yet: do not copy that). The narrator speaks at most half of the parts and only when a character cannot say it.
 - 16 to 20 spoken parts, about 800 letters together, each one short sentence or two; the funny word last, a beat before it.
 - 5 or 6 laughs, one or two big ones; in at least 3 of them the camera shows the face the joke hits (`react`).
 - At least 8 effects, 3 match cuts, one `punch`; two spoken words in `about`; at least 2 sources with links; `science` in one sentence.

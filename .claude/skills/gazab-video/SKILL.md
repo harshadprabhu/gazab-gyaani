@@ -38,7 +38,7 @@ When the check says no, repair the script or the engine; never switch a check of
 0. **The channel is funny SCIENCE stories** (owner, 30 December 2026, after "Bas Ghar Ke Log" had no science in it: "funny science stories are theme, not any random thing"). No science fact, no video.
    - Every video is built on one true, surprising science fact. The fact is what makes the story happen and what solves it, not a line stuck on at the end: take the fact away and the story must fall apart.
    - **What our reels are (owner, 31 December 2026): information, science facts and history facts, told as a drama or a funny skit, with the reasoning behind them. NOT family reels.** The family is only how we sometimes tell it. When looking for examples, search for that kind (history and science comedy), not for family drama.
-   - **Two people fight about the fact, and the fact is the joke** (from reels like ours that went far beyond their channel's size: Yamraj scolds Newton for inventing gravity, carbon and hydrogen as a serial, the months quarrel over their days). So: (1) the first words are a character's, in the quarrel, about the strangest true moment; the narrator comes after; (2) the place, year and names come after the first laugh; (3) one funny idea runs through the whole story and comes back at the end ("Main deewar hoon?!", W39); (4) "why" is one short comparison plus a joke; (5) the last line names exactly whom to send it to, and it comes from the story's own joke; (6) nothing that is only a lesson.
+   - **Two people fight about the fact, and the fact is the joke** (from reels like ours that went far beyond their channel's size: Yamraj scolds Newton for inventing gravity, carbon and hydrogen as a serial, the months quarrel over their days). So: (1) right after the what-if question (6h) a character speaks, in the quarrel, about the strangest true moment; (2) the place, year and names come after the first laugh; (3) one funny idea runs through the whole story and comes back at the end ("Main deewar hoon?!", W39); (4) "why" is one short comparison plus a joke; (5) the last line names exactly whom to send it to, and it comes from the story's own joke; (6) nothing that is only a lesson.
    - **The formula (owner, 31 December 2026): a mad idea + a joke everybody already knows + real science with its source.** Baraat to the Moon was exactly that.
      *Mad idea*: understood in one second, impossible, from everyday Indian life (a wedding on the Sun). *Known joke*: the kind people have laughed about for ten years, clean and relatable; it is the highlight and comes first
      (Fufaji is always angry, "card WhatsApp pe bheja?!", "bas paanch minute", "khaana kab lagega", "maine toh pehle hi kaha tha", he was a damaad once). Search for such jokes and memes for every new story.
@@ -74,7 +74,10 @@ When the check says no, repair the script or the engine; never switch a check of
 6f. **Nothing on screen without a reason.** Before a video is drawn, look at test pictures of every scene: no lump, floating or double thing that a viewer can't name. Camera shake only as one short, soft bump.
 6g. **The public laughs after every punch line** (owner, 31 December 2026: "add a public laughing sound whenever there are punches"). Like in a sitcom (Friends): people laugh because they hear others laugh, so the laughs must be long enough to laugh along (owner, 31 December 2026: "the laughs should be little longer"). The talk waits 1.7 seconds (2.6 after the best jokes), and people speak again while the last of the laugh fades softly. The laughs are real recordings (CC0, `video/sounds/README.md`).
 6h. **Think like a director, a comedy writer and an actor in one** (owner, 31 December 2026):
-   - **A funny line in the first 2 seconds, and the first laugh right after it.** A character says it ("Mere pet se, ghanti bajegi?!"), never the narrator.
+   - **Every video opens with its what-if question: "Agar ..., toh ...?"** (owner, 31 December 2026: "You have totally forgot the initial line of what if videos"). It opened our best video:
+     "Agar ek Indian baraat naachte naachte chaand tak jaaye, toh kitna time lagega?" One mad picture in one short sentence (at most 75 letters, 3 to 4 seconds), and the picture SHOWS it at once
+     (the signal rings go through his belly while it is asked). The title asks it too. History stories as well: "Agar signal, kisi ke pet ke aar paar jaaye, toh kya hoga?"
+   - **The first joke is the answer to it**: a character says it at once ("Mere pet se, signal jaayega?!"), and the public laughs before second 6.
    - **Setup, silence, punch.** The funny word stands LAST in its sentence. A small silence before it: `"beat": {"1": 0.35}` in the line (seconds before spoken part 1; .3 to .55).
    - **The face the joke hits**: while the public laughs, cut to the person it is about: `"react": "fufaji", "face": "angry"` in the laugh (faces: happy, laugh, scared, angry, sad, shocked, smug, doubt, tired). In 4 to 6 of the laughs.
    - **A topper**: after a good joke one more short line that is funnier ("Main, deewar hoon?!" "Ji sir! Sarkaari deewar!"). The big laugh belongs to the topper, not to both.
@@ -159,7 +162,7 @@ Delete the pieces of a run once they are fetched.
 The tests stop a script from W38 on without effects, a punch and three match cuts. Never say a tool is used when it is not.
 
 ## Before a video is approved or sent: every point must be yes
-- [ ] Something strange happens in the first second, and the first words are the hook
+- [ ] The first line is the "Agar ..., toh ...?" question, and the picture shows it in the first second
 - [ ] A second joke before second 10; no explanation before second 20
 - [ ] Under 60 seconds with the ending
 - [ ] Names and logos easy to read on every background, not touching the big text
@@ -205,6 +208,7 @@ The tests stop a script from W38 on without effects, a punch and three match cut
 | People who saw the bell video (W39) did not understand it: the word "wireless" was never said, the phone came only in the second minute | The stranger test (6k), `about` in the script, GitHub checks it |
 | The voices of Baraat (W42) were made a second time after it was uploaded, next to the bell video: the work branch still had its script | `tools/stock.py` leaves out every video that main has uploaded, and makes nothing while the quick way is at work. One video at a time |
 | The bell story (W39) took 1:43: "a little lengthy" | Under 60 seconds: 8 scenes, 18 spoken parts, about 800 letters, 5 laughs (`tools/batches/2026-12-31d.py` shows what was taken out) |
+| The "Agar ... toh?" question of the first videos got lost from W13 on | It is the first line of every video (6h); GitHub checks it |
 | Known facts retold: hundreds of the same videos exist | Invent the situation; the fact is only the reason |
 
 ## Changing the names or the ending

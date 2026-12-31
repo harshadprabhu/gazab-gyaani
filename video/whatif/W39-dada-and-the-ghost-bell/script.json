@@ -10,7 +10,7 @@
  "music": {
   "tune": 2
  },
- "title": "Mere Pet Se Signal Jaayega?! 😳📡😂",
+ "title": "Agar Signal Pet Ke Aar Paar Jaaye Toh?! 😳📡😂",
  "approved": false,
  "sources": [
   {
@@ -35,7 +35,7 @@
   }
  ],
  "post": {
-  "title": "Mere Pet Se Signal Jaayega?! Wireless Ki Sachchi Kahaani 😳📡😂 #shorts",
+  "title": "Agar Signal Pet Ke Aar Paar Jaaye Toh?! 😳📡😂 #shorts",
   "description": "Aapka mobile bina taar ke kaise chalta hai? Kahaani shuru hoti hai ek Governor sahab ke pet se! 😂📡\n\nSach mein hua tha: lagbhag 130 saal pehle Kolkata mein Jagadish Chandra Bose ne bina taar ke, teen deewaron ke paar, ghanti baja di. Aur signal Lieutenant Governor sahab ke bhi aar paar nikal gaya! 😲\n\nWajah: roshni deewar se ruk jaati hai, par radio ki lehar aar paar nikal jaati hai. Mobile aur WiFi aaj isi se chalte hain. 📱\n\nUs dost ko bhejo jo phone nahi uthaata aur kehta hai \"network nahi tha\" 😂👇",
   "hashtags": [
    "#Wireless",
@@ -58,8 +58,8 @@
   {
    "hands": 2,
    "id": "hook",
-   "hi": "मेरे पेट से, सिग्नल जाएगा?! जी सर! बिना तार के, आपके आर पार! ये सच में हुआ था! और इसी वायरलेस से, आज आपका मोबाइल चलता है!",
-   "cap": "Mere pet se, | signal jaayega?! | Ji sir! | Bina taar ke, | aapke aar paar! | Ye sach mein | hua tha! | Aur isi wireless se, | aaj aapka mobile | chalta hai!",
+   "hi": "अगर सिग्नल, किसी के पेट के आर पार जाए, तो क्या होगा? मेरे पेट से, सिग्नल जाएगा?! ये सच में हुआ था! और इसी वायरलेस से, आज आपका मोबाइल चलता है!",
+   "cap": "Agar signal, | kisi ke pet ke | aar paar jaaye, | toh kya hoga? | Mere pet se, | signal jaayega?! | Ye sach mein | hua tha! | Aur isi wireless se, | aaj aapka mobile | chalta hai!",
    "pops": [
     0.2
    ],
@@ -114,18 +114,28 @@
       ],
       "size": 0.95,
       "on": true
+     },
+     {
+      "is": "waves",
+      "at": [
+       0.62,
+       1.0,
+       -0.45
+      ],
+      "r": 2.2,
+      "color": 16761370
      }
     ],
     "big": [
      {
-      "text": "PET SE SIGNAL?!",
+      "text": "PET KE AAR PAAR?!",
       "at": 0.03,
-      "end": 0.38,
-      "size": 125
+      "end": 0.5,
+      "size": 115
      },
      {
       "text": "WIRELESS KI KAHAANI",
-      "at": 0.67,
+      "at": 0.7,
       "end": 0.99,
       "size": 105
      }
@@ -133,12 +143,12 @@
    },
    "say": [
     [
-     "fufaji",
-     "मेरे पेट से, सिग्नल जाएगा?!"
+     "narrator",
+     "अगर सिग्नल, किसी के पेट के आर पार जाए, तो क्या होगा?"
     ],
     [
-     "uncle",
-     "जी सर! बिना तार के, आपके आर पार!"
+     "fufaji",
+     "मेरे पेट से, सिग्नल जाएगा?!"
     ],
     [
      "narrator",
@@ -149,12 +159,18 @@
     {
      "is": "spark",
      "on": 0,
+     "plus": 0.3,
+     "vol": 0.4
+    },
+    {
+     "is": "boing",
+     "on": 1,
      "plus": -0.1,
      "vol": 0.4
     },
     {
      "is": "laugh",
-     "on": 0,
+     "on": 1,
      "after": true,
      "react": "uncle",
      "face": "smug"

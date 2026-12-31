@@ -122,7 +122,7 @@ jobs:
           d = json.load(open("video/fast.json")); assert re.fullmatch(r"[A-Za-z0-9-]+", d["name"])
           json.dump(d["bounds"], open("snd/bounds.json", "w")); json.dump(d["said"], open("snd/said.json", "w")); open("snd/seconds", "w").write(str(float(d["seconds"])))
           print(f"NAME={d['name']}\nSEC={float(d['seconds'])}\nIDS='" + " ".join(str(int(r["run"])) for r in d["runs"]) + "'")
-          print("DIRS='" + " ".join(f"p{int(r['run'])}" + ("=" + ",".join(f"{int(a)}:{int(b)}" for a, b in r["only"]) if r.get("only") else f"=@{float(r['seconds'])}@" + ",".join(f"{int(a)}:{int(b)}:{int(n)}" for a, b, n in r["moves"]) if r.get("moves") else "") for r in d["runs"]) + "'")
+          print("DIRS='" + " ".join(f"p{int(r['run'])}" + (lambda o: f"=@{float(r['seconds'])}{o and '/' + o}@" + ",".join(f"{int(a)}:{int(b)}:{int(n)}" for a, b, n in r["moves"]) if r.get("moves") else o and "=" + o)(",".join(f"{int(a)}:{int(b)}" for a, b in r.get("only") or [])) for r in d["runs"]) + "'")
           P
           source plan.env; for i in $IDS; do mkdir -p "p$i"; gh run download "$i" -R "$GITHUB_REPOSITORY" -p "piece-*" -D "p$i"; done
       - name: Put it together and keep it in stock
