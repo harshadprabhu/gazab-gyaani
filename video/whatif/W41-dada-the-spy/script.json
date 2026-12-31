@@ -526,22 +526,11 @@
       "do": "stand",
       "face": -30,
       "hold": "chakri",
-      "holdSize": 0.6,
+      "holdSize": 1.25,
       "then": {
        "at": 0.62,
        "do": "shock"
       }
-     }
-    ],
-    "props": [
-     {
-      "is": "chakri",
-      "at": [
-       0,
-       0.55,
-       0.3
-      ],
-      "size": 0.62
      }
     ],
     "big": [
