@@ -140,7 +140,7 @@
      "cut": 1.8
     },
     {
-     "is": "wind",
+     "is": "whoosh",
      "on": 0,
      "vol": 0.3,
      "cut": 4
@@ -674,14 +674,14 @@
    ],
    "fx": [
     {
-     "is": "boil",
+     "is": "bubbles",
      "on": 0,
      "plus": 0.5,
      "vol": 0.4,
      "cut": 3
     },
     {
-     "is": "boil",
+     "is": "bubbles",
      "on": 2,
      "plus": -0.1,
      "vol": 0.3,
@@ -917,7 +917,7 @@
    ],
    "fx": [
     {
-     "is": "coins",
+     "is": "ting",
      "on": 0,
      "plus": 0.8,
      "vol": 0.45
@@ -1068,7 +1068,7 @@
    ],
    "fx": [
     {
-     "is": "wind",
+     "is": "whoosh",
      "on": 0,
      "vol": 0.2,
      "cut": 3

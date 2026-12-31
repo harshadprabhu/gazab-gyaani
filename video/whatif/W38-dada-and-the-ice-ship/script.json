@@ -316,13 +316,13 @@
    ],
    "fx": [
     {
-     "is": "ice",
+     "is": "ting",
      "on": 0,
      "plus": 0.3,
      "vol": 0.4
     },
     {
-     "is": "coins",
+     "is": "ting",
      "on": 1,
      "plus": 0.6,
      "vol": 0.35
@@ -588,7 +588,7 @@
      "cut": 4.5
     },
     {
-     "is": "ice",
+     "is": "ting",
      "on": 1,
      "plus": -0.15,
      "vol": 0.4
