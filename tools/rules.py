@@ -1,0 +1,50 @@
+#!/usr/bin/env python3
+"""The owner's do and don't that a machine can check in a script, before GitHub spends an hour on it (rules: .claude/skills/gazab-video/SKILL.md).
+usage: rules.py NAME [NAME ...]     says what is wrong; exit code 1 when something is
+       rules.py pick < names.json   JSON list of the names that keep the rules; what is wrong with the others goes to the log
+Videos before W38 were made under older rules: for them only "nobody twice" (from W33 on) is checked."""
+import collections, glob, json, os, re, sys
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CROWD = {"cheer", "laugh"}  # voices of a crowd: never over somebody's words
+
+
+def bodies():
+    """Which body each person of cast.js has: two with the same one look like twins."""
+    src = open(ROOT + "/video/engine3d/cast.js", encoding="utf-8").read(); src = src[src.index("export const WHO = {"):src.index("export function named")]
+    return dict(re.findall(r"(\w+): \['([\w-]+)'", src))
+
+
+def problems(s, name, body=None):
+    n = re.match(r"W(\d+)", name); n = int(n[1]) if n else 0; body = body or bodies(); out = []; who = set()
+    if n < 33: return out
+    for l in s["lines"]:
+        sc = l.get("scene") or {}; crowd = sc.get("crowd") or {}; c = [a["as"] for a in sc.get("cast", [])] + crowd.get("who", []); who |= set(c); at = l["id"] + ": "
+        if len(c) != len({body.get(x, x) for x in c}): out.append(at + "the same person twice in one picture: " + ", ".join(c))
+        if crowd and len(crowd.get("who", [])) < crowd.get("n", 9): out.append(at + "name everybody in the crowd (\"who\")")
+        if n < 38: continue
+        parts = len(l.get("say") or [0]); ends = sum(bool(re.search(r"[.!?…]$", x.strip())) for x in l["cap"].split("|"))
+        if ends < parts: out.append(at + f"{parts} voices but only {ends} caption parts end with . ! or ?: words would stay on another face")
+        both = {a.get("hold") for a in sc.get("cast", [])} & {p["is"] for p in sc.get("props", [])}
+        if both: out.append(at + "in the hand and a second time in the picture: " + ", ".join(sorted(both)))
+        for x in l.get("fx", []):
+            if not os.path.exists(f"{ROOT}/video/sounds/{x['is']}.ogg"): out.append(at + f"no such sound: {x['is']}")
+            if x["is"] in CROWD and not x.get("after"): out.append(at + f"crowd voices ({x['is']}) over somebody's words")
+    twins = [b for b, k in collections.Counter(body.get(x, x) for x in who).items() if k > 1]
+    if twins: out.append("two people with the same body: " + ", ".join(sorted(x for x in who if body.get(x, x) in twins)))
+    if n < 38: return out
+    if not s.get("science"): out.append("no science fact (\"science\")")
+    if not s.get("sources") or not all(x.get("name") and x.get("url", "").startswith("https://") for x in s["sources"]): out.append("every source needs a name and an https link")
+    if sum(len(l.get("fx", [])) for l in s["lines"]) < 8: out.append("fewer than 8 sound effects")
+    if not any("punch" in (l.get("scene") or {}) for l in s["lines"]): out.append("no punch on the best joke")
+    if sum("match" in (l.get("scene") or {}) for l in s["lines"]) < 3: out.append("fewer than 3 match cuts")
+    return out
+
+
+def look(name): return problems(json.load(open(f"{ROOT}/video/whatif/{name}/script.json", encoding="utf-8")), name)
+
+
+if __name__ == "__main__":
+    names = json.load(sys.stdin) if sys.argv[1:] == ["pick"] else sys.argv[1:]; bad = {n: p for n in names if (p := look(n))}
+    for n, p in bad.items(): print(f"NOT MADE, it breaks a rule: {n}\n  - " + "\n  - ".join(p), file=sys.stderr)
+    if sys.argv[1:] == ["pick"]: print(json.dumps([n for n in names if n not in bad]))
+    else: print("Rules kept" if not bad else "PROBLEM"); sys.exit(bool(bad))

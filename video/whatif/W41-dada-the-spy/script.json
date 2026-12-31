@@ -49,7 +49,7 @@
   {
    "id": "hook",
    "hi": "इस माला में, एक राज़ छुपा है! ये आदमी, जासूस है! और इसका गुरु, मैं था! दादा! ये अठारह सौ पैंसठ की बात है! तो? मैं जल्दी उठता था!",
-   "cap": "Is mala mein, | ek raaz chhupa hai! | Ye aadmi, jasoos hai! | Aur iska guru, main tha! | Dada! | Ye 1865 ki baat hai! | Toh? | Main jaldi uthta tha!",
+   "cap": "Is mala mein, | ek raaz chhupa hai! | Ye aadmi, jasoos hai! | Aur iska guru, main tha! | Dada! | Ye 1865 ki baat hai! | Toh? Main jaldi uthta tha!",
    "pops": [
     0.3
    ],
@@ -69,10 +69,11 @@
       "as": "bhai",
       "at": [
        0,
-       -1.7
+       -0.9
       ],
-      "do": "walk",
-      "hold": "mala"
+      "do": "talk",
+      "hold": "mala",
+      "holdSize": 1.15
      },
      {
       "as": "dada",
@@ -91,17 +92,6 @@
       ],
       "do": "shock",
       "face": -25
-     }
-    ],
-    "props": [
-     {
-      "is": "mala",
-      "at": [
-       0,
-       2.95,
-       -0.4
-      ],
-      "size": 0.95
      }
     ],
     "big": [

@@ -1,6 +1,9 @@
 """Check one finished video before it may be approved. usage: check_video.py SCRIPT.json VIDEO.mp4 SHEET.jpg
 Prints what was measured, then OK or PROBLEM. Needs ffmpeg, and faster-whisper with the model in ~/.cache/gg/whisper-small (WHISPER=dir).
 A person or Claude must still look at the sheet: this can't see a wrong picture.
+GitHub uses two short forms by itself; exit code 1 stops the video:
+  check_video.py sound SOUND.m4a SAID.json   before the drawing: hiss, loudness, a pause that is too long
+  check_video.py picture VIDEO.mp4           before the stock: size, black or frozen parts
 """
 import difflib, json, os, re, subprocess, sys
 
@@ -23,6 +26,23 @@ def noise(video, sr=24000):
         if j - i >= 11: out.append(round(i * .02, 1))
         i = max(j, i + 1)
     return out
+
+
+def sound(f, said):
+    """What is wrong with a finished sound."""
+    out = []; h = noise(f); e = ff("-i", f, "-af", "ebur128", "-f", "null", "-"); loud = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", e)[-1])
+    if h: out.append("hiss or noise at " + ", ".join(map(str, h[:8])) + " s")
+    if not -17 <= loud <= -12: out.append(f"loudness {loud}")
+    v = sorted(json.load(open(said)), key=lambda x: x["a"])
+    return out + [f"a pause of {b['a'] - a['b']:.1f} s at {a['b'] + .3:.1f} s" for a, b in zip(v, v[1:]) if b["a"] - a["b"] > .8]
+
+
+def picture(f):
+    """What a machine can see wrong in a finished picture."""
+    v = json.loads(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=width,height,r_frame_rate", "-of", "json", f], capture_output=True, text=True, check=True).stdout)["streams"][0]
+    out = [] if (v["width"], v["height"], v["r_frame_rate"]) == (1080, 1920, "30/1") else [f"size {v['width']}x{v['height']}, {v['r_frame_rate']} pictures a second"]
+    e = ff("-i", f, "-an", "-vf", "scale=270:-1,blackdetect=d=0.3:pix_th=0.05,freezedetect=n=0.0005:d=1.5", "-f", "null", "-")
+    return out + [f"{w[:-6]} at {', '.join(t[:5])} s" for w in ("black_start", "freeze_start") if (t := re.findall(w + r":\s*([\d.]+)", e))]
 
 
 def main(script, video, sheet):
@@ -63,4 +83,7 @@ def main(script, video, sheet):
     return bool(bad)
 
 
-if __name__ == "__main__": sys.exit(main(*sys.argv[1:4]))
+if __name__ == "__main__":
+    if sys.argv[1] in ("sound", "picture"):
+        bad = {"sound": sound, "picture": picture}[sys.argv[1]](*sys.argv[2:]); print("STOP, it breaks a rule: " + "; ".join(bad) if bad else f"OK: {sys.argv[1]}"); sys.exit(bool(bad))
+    sys.exit(main(*sys.argv[1:4]))
