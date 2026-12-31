@@ -22,6 +22,7 @@ def last_word(words, text):
 
 def cut(x, at):
     """x ends just after second `at`: at the first quiet moment behind it, or very soon if noise follows at once."""
+    if len(x) / SR - at < .2: return x  # the word simply fades out
     e = np.array([np.sqrt(np.mean(x[i:i + H] ** 2)) for i in range(0, len(x), H)]); top = np.percentile(e, 90); a = int(at * 100); k = next((i for i in range(max(0, a - 3), min(len(e), a + 20)) if e[i] < top * .07), None)
     n = min(len(x), ((a + 6) if k is None else k + 2) * H); y = x[:n].astype(np.float32).copy(); m = min(n, 5 * H)
     if n < len(x): y[-m:] *= np.linspace(1, 0, m, dtype=np.float32) ** 1.5
