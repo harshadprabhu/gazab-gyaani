@@ -192,7 +192,7 @@ The tests stop a script from W38 on without effects, a punch and three match cut
 | A giant mala hung in the sky while the spy held the same one, a second prayer wheel floated beside the first (W41) | One of each thing: larger in the hand (`holdSize`) and the person closer, not a second one in `props` |
 | A grey double outline around Mummy: the camera shook fast through the whole scene (W38) | One short soft shake (`player.js`) |
 | The boy's question stood on Dada's face (W38) | Captions follow the speaker (6e) |
-| "Thandak" was missing at 0:46 in Baraat to the Sun; the owner heard it, not I. The tool against hiss took the badly heard last word for noise, and "speech 0.76" looks at the whole, not at each line |  cuts nothing when it did not hear the last word, the voice maker says such a line again, and  stops the video. A voice line put right later: only that scene's sound is mixed again and joined softly, the drawing stays |
+| "Thandak" was missing at 0:46 in Baraat to the Sun; the owner heard it, not I. The tool against hiss took the badly heard last word for noise, and "speech 0.76" looks at the whole, not at each line | `tail.py` cuts nothing when it did not hear the last word, the voice maker says such a line again, and `check_video.py sound` stops the video. A voice line put right later: only that scene's sound is mixed again and joined softly, the drawing stays |
 | People who saw the bell video (W39) did not understand it: the word "wireless" was never said, the phone came only in the second minute | The stranger test (6k), `about` in the script, GitHub checks it |
 | Known facts retold: hundreds of the same videos exist | Invent the situation; the fact is only the reason |
 
