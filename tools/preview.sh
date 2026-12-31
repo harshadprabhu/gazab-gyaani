@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# A finished video from stock, ready for the owner's eyes: fetched, measured, with our names and the ending, and a sheet of pictures.
-# usage: tools/preview.sh FOLDER_NAME OUT_DIR    makes OUT_DIR/stock.mp4 (as in stock, for tools/check_video.py), final.mp4 (send this one), sheet.jpg
+# A finished video from stock, ready for the owner's eyes: fetched, measured, with our name and the ending, and a sheet of pictures.
+# usage: tools/preview.sh FOLDER_NAME OUT_DIR    makes OUT_DIR/stock.mp4 (as in stock, for tools/check_video.py), final.mp4 (YouTube, send this one), instagram.mp4 and facebook.mp4 (the same video with their own name and button), sheet.jpg
 set -euo pipefail
 R=harshadprabhu/gazab-gyaani; O="$(mkdir -p "$2" && cd "$2" && pwd)"; H="$(cd "$(dirname "$0")/.." && pwd)"
 ID=$(gh api "repos/$R/releases" -q ".[]|select(.tag_name==\"video-stock\")|.assets|sort_by(.created_at)|reverse|.[]|select(.name|startswith(\"$1.\"))|select(.name|endswith(\".mp4\"))|.id" | head -n1)

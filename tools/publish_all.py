@@ -18,7 +18,8 @@ usage:
       Lists the finished Shorts whose ready copy can be cleared away.
 
 NAME is a folder in video/done/ or video/done_long/ (it holds script.json and uploaded.json).
-The video file itself is read from the ready-videos branch: ready/NAME.mp4 (checked out into ready/).
+The video file itself is read from the ready-videos branch: ready/NAME.instagram.mp4 and
+ready/NAME.facebook.mp4, each with only that platform's name on it, or one ready/NAME.mp4 for both (checked out into ready/).
 Writes video/done*/NAME/published.json with the links, so a video is never posted twice.
 """
 import json, os, sys, urllib.parse, urllib.request
@@ -26,10 +27,8 @@ import json, os, sys, urllib.parse, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import igpost  # noqa: E402
 
-YT_LINK = "youtube.com/@gazabgyani"
 IG_LINK = "instagram.com/gazab_gyani"
 FB_LINK = "facebook.com/1595789770277742"
-YT_SUBSCRIBE = f"https://www.{YT_LINK}?sub_confirmation=1"  # opens YouTube's own subscribe box
 REPO = os.environ.get("GITHUB_REPOSITORY", "harshadprabhu/gazab-gyaani")
 
 
@@ -39,6 +38,13 @@ def folder(name):
         if os.path.isdir(p):
             return p
     raise SystemExit(f"No finished video called {name}")
+
+
+def ready_copy(name, key):
+    """The file for this platform: its own copy, or the one copy both share (older videos). None when it isn't there."""
+    for n in (f"{name}.{key}.mp4", f"{name}.mp4"):
+        if os.path.exists(os.path.join("ready", "ready", n)):
+            return n
 
 
 def credits(s, with_urls):
@@ -79,10 +85,10 @@ def captions(s):
     soc = s.get("post_hi") or s["post"]
     d = soc["description"].strip()
     ytd = s["post"]["description"].strip()
-    # Instagram never makes web links in captions tappable, but it does link @names
-    ig = f"{d}\n\nFollow karein: @gazab_gyani\n\n{credits(s, False)}\n\nYouTube par aur videos: {YT_LINK}\nFacebook: Gazab Gyani\n\n{tags(s, False, True)}"
-    fb = (f"{d}\n\n{credits(s, False)}\n\nYouTube par subscribe karein: {YT_SUBSCRIBE}\nInstagram par follow karein: https://www.{IG_LINK}"
-          f"\n\n{tags(s, False, True)}")
+    # Instagram and Facebook: no link and no name of another platform (owner, 1 January 2027: Facebook says captions without links do best).
+    # Instagram makes @names tappable, never web links.
+    ig = f"{d}\n\nFollow karein: @gazab_gyani\n\n{credits(s, False)}\n\n{tags(s, False, True)}"
+    fb = f"{d}\n\nFollow karein: Gazab Gyani\n\n{credits(s, False)}\n\n{tags(s, False, True)}"
     yt = (f"{ytd}\n\n{credits(s, True)}\n\nFollow on Instagram: https://www.{IG_LINK}\nFollow on Facebook: https://www.{FB_LINK}"
           f"\n\n{tags(s, True)}")
     return {"youtube_title": yt_title(s), "youtube_description": yt[:4900],
@@ -171,7 +177,7 @@ def main(argv):
                     continue  # uploaded as private, then stopped by the owner
                 if not done and sj.get("not_before", "") > (os.environ.get("SLOT") or "9"):
                     continue  # the owner chose a time ("2027-01-01T19:00", India time): not at an earlier slot
-                has_copy = os.path.exists(os.path.join("ready", "ready", f"{n}.mp4"))
+                has_copy = ready_copy(n, "instagram") and ready_copy(n, "facebook")
                 if os.path.exists(os.path.join(f, "uploaded.json")) and (has_copy or wanted(f) == ("youtube",)):
                     names.append(n)
         # one new video per time slot, oldest upload first; a video that is only missing on some platform is finished at any time
@@ -202,8 +208,6 @@ def main(argv):
             results[name] = {"skipped": "nothing left to publish"}
             continue
         up = json.load(open(os.path.join(f, "uploaded.json")))
-        video = os.path.join("ready", "ready", f"{name}.mp4")
-        os.environ["GG_VIDEO_URL"] = f"https://raw.githubusercontent.com/{REPO}/ready-videos/ready/{name}.mp4"
         out = dict(done)
         if os.environ.get("SLOT") and not done:
             out["slot"] = os.environ["SLOT"]
@@ -215,6 +219,9 @@ def main(argv):
                 if key == "youtube":
                     out[key] = yt_public(up["video_id"], s, cap)
                 else:
+                    copy = ready_copy(name, key) or f"{name}.mp4"
+                    video = os.path.join("ready", "ready", copy)
+                    os.environ["GG_VIDEO_URL"] = f"https://raw.githubusercontent.com/{REPO}/ready-videos/ready/{copy}"
                     with open(tmp, "w", encoding="utf-8") as fh:
                         fh.write(cap[key])
                     if key == "instagram":

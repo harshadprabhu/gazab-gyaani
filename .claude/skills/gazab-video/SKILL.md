@@ -27,7 +27,7 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 | Effects | At least 8, soft, short, one for a thing that happens | Rough, long or loud ones; `cheer` or `laugh` over somebody's words (only with `"after": true`) | GitHub: number, crowd voices. Look: does one disturb? |
 | Laughing public | A real public laughs after every punch line, 5 to 10 times a video: `{"is": "laugh", "on": N, "after": true}` in `fx`, `laughbig` for the two or three best jokes | Laughing over words, the same laugh twice in a row, laughing where nothing is funny | GitHub: every `punch` has its laugh, never over words. Look: is it at the right joke? |
 | Movement | Ease out, anticipation, overlap, stagger, at least 3 match cuts, a punch on the best joke | Frozen people, a long fast camera shake (it makes grey double outlines) | GitHub: cuts, punch, frozen or black picture. Look: the moving video |
-| Names and ending | Three names with logos all the time; a character asks to follow and subscribe | Sending or posting the stock copy without them | GitHub (tests) |
+| Names and ending | Each platform's copy shows only its own name, logo and button, all the time; a character asks to follow and subscribe | Another platform's name, logo, button or link in the picture or the caption; sending or posting the stock copy without a name | GitHub (tests) |
 | Posting | One video at a time, sent to the owner in full, posted after a clear yes to that video | Posting without a yes, a file twice, naming a language, advertising AI | Look: ask, then `"approved": true` |
 
 Where GitHub checks: the script before anything is made (`tools/rules.py`), the sound before the drawing (`tools/sound.sh`), the picture before the stock (`tools/check_video.py picture`), both in `make-stock.yml` and `fast-video.yml`.
@@ -94,9 +94,11 @@ When the check says no, repair the script or the engine; never switch a check of
    - Then one funny scene of how life was BEFORE ("taar khatam, toh baat khatam!"), so that the invention means something.
    - One word for one thing from beginning to end, on screen too; at the big moment say what just happened ("Bhoot nahi! Wireless!"). The last line comes from the same topic ("network nahi tha!").
    - Before writing it up, read only the first two scenes and ask: would Mummy, Fufaji and a ten-year-old know what it is about? If one of them does not, write it again.
-7. **All three names with their logos on the video from the first to the last frame**: YouTube @gazabgyani, Instagram @gazab_gyani, Facebook Gazab Gyani.
-8. **Every video ends with a character asking to follow and subscribe**, with the three buttons.
-   Both 7 and 8 are added by `video/engine3d/handles.sh`. Stock files do not have them yet: that is right, they are added at upload.
+7. **One video, three copies, each only with the name and logo of its own platform, from the first to the last frame** (owner, 1 January 2027): YouTube @gazabgyani, Instagram @gazab_gyani, Facebook Gazab Gyani.
+   Why: Instagram does not recommend reels with logos of other apps (its head, Adam Mosseri: your own logo is fine), Facebook asks to avoid other companies' watermarks and says captions without links do best. YouTube has no such rule.
+   The story is drawn, checked and approved once; nothing of a platform is inside it. The captions for Instagram and Facebook name and link no other platform (`tools/publish_all.py`); the YouTube description may.
+8. **Every video ends with a character asking to follow and subscribe**, with one button: Subscribe on YouTube, Follow on Instagram and Facebook.
+   Both 7 and 8 are added by `video/engine3d/handles.sh`: it makes `video.mp4` (YouTube), `instagram.mp4` and `facebook.mp4`. Stock files do not have them yet: that is right, they are added at upload.
 
 **Sound**
 9. Natural, expressive, funny voices, a fitting one for each character (a boy sounds like a boy). Smooth, with no gaps or cut-off words.
@@ -131,9 +133,9 @@ When the check says no, repair the script or the engine; never switch a check of
 4. **Movement**: the five movement rules (6b), one by one, in `tools/clip.sh NAME 0 5 out.mp4` for every new prop, action or place. A still cannot show bad movement.
 5. **Tests**: `python3 -I tools/rules.py NAME` (the do and don't), then `python3 -W ignore -m unittest discover -s tests`. Commit, push. GitHub makes the waiting videos **one at a time, 18 machines on that one** (owner, 30 December 2026: "one video at a time"):
    voices, sound, drawing, stock, then it starts the next by itself (`make-stock.yml`). Never several side by side. What goes first: `"first": true`, then by number.
-6. **Finished video**: `tools/preview.sh NAME OUT_DIR` fetches it, measures it and adds the names and the ending. Then `tools/check_video.py` (every line heard?), and look at the sheet.
-7. **Send the owner `OUT_DIR/final.mp4`**, never the stock copy: without names and ending it looks wrong to them.
-8. **Approve one**, chosen by the `manager` agent. After its time, check that it is public on all three, with names and ending. Then numbers after 2, 24 and 72 hours.
+6. **Finished video**: `tools/preview.sh NAME OUT_DIR` fetches it, measures it and makes the three copies with name and ending. Then `tools/check_video.py` (every line heard?), and look at the sheet.
+7. **Send the owner `OUT_DIR/final.mp4`** (the YouTube copy; the other two differ only in name and button), never the stock copy: without names and ending it looks wrong to them.
+8. **Approve one**, chosen by the `manager` agent. After its time, check that it is public on all three, each with its own name and button only. Then numbers after 2, 24 and 72 hours.
 
 ## What runs by itself, and what waits for the owner (31 December 2026: "we make automatic videos using all these skills")
 - By itself, every day: one new story after `RECIPE.md` is written and checked, and pushed; GitHub (`make-stock.yml`) checks the rules, speaks, mixes, listens for hiss and for every last word, draws on 18 machines, checks the picture and keeps the video.
@@ -165,8 +167,8 @@ The tests stop a script from W38 on without effects, a punch and three match cut
 - [ ] The first line is the "Agar ..., toh ...?" question, and the picture shows it in the first second
 - [ ] A second joke before second 10; no explanation before second 20
 - [ ] Under 60 seconds with the ending
-- [ ] Names and logos easy to read on every background, not touching the big text
-- [ ] The ending is there: a character asks, three buttons, nothing covers a face
+- [ ] Each copy: only its own name and logo, easy to read on every background, not touching the big text
+- [ ] The ending is there: a character asks, one button (its own platform's), nothing covers a face
 - [ ] Every caption is spoken, by the right voice; no pause over about 0.35 seconds that is not a joke
 - [ ] Loudness about -14 LUFS, peak under -1 dB, 1080 x 1920, 30 frames a second, no missing, black or frozen frames
 - [ ] Faces visible, nothing cut off at the edges, no character through another or through a thing
@@ -178,6 +180,7 @@ The tests stop a script from W38 on without effects, a punch and three match cut
 | What went wrong | What to do |
 |---|---|
 | Names missing in a post and in previews | They are added only by `handles.sh`; a test checks that both ways to a post use it. Previews: `tools/preview.sh` |
+| All three names, logos and buttons in every copy, YouTube and Instagram links in the Facebook caption: that can cost reach on Instagram and Facebook (owner found it, 1 January 2027) | One copy for each platform (rule 7); tests check it |
 | Names were thin white text, lost on light walls | Dark band and bold letters: `tools/handles_png.py` |
 | Lines on screen that nobody spoke | What a character says goes in `say`, never only in `big` or `cap` |
 | Buttons over the heads | The camera goes close to whoever speaks; `"gaze": -0.02` in a scene puts that face lower |
@@ -212,5 +215,5 @@ The tests stop a script from W38 on without effects, a punch and three match cut
 | Known facts retold: hundreds of the same videos exist | Invent the situation; the fact is only the reason |
 
 ## Changing the names or the ending
-Names: `HANDLES` in `video/engine/watermark.py`, then `python3 tools/handles_png.py`. Ending: `tools/batches/outro.py`, `video/engine3d/make3d.sh`, `tools/cut_outro.sh`.
+Names: `HANDLES` in `video/engine/watermark.py`, then `python3 tools/handles_png.py`. Ending: `tools/batches/outro.py`, `video/engine3d/make3d.sh`, `tools/cut_outro.sh`, once for each platform (`video/outro/youtube`, `instagram`, `facebook`).
 There are four endings (Fufaji, Mummy, the boy, Dadi); each video gets one of them by its own content. Look at the result on a light and on a dark video.

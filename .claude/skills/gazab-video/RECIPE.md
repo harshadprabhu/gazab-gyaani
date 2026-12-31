@@ -28,7 +28,7 @@ If the five sentences are not funny when told aloud, choose another story. If a 
 | 7. The joke on the science | The proud one uses the science for his own comfort, a topper answers | Fufaji with tea behind the shield: "Daamaad hoon!" "Pichhli sadi mein the!" |
 | 8. The last blow | The fact nobody thought of, biggest laugh | "Zameen hi nahi hai!" "Toh mandap kahaan lagega?!" |
 | 9. End | To whom to send it, and the first joke comes back | "Bhejo! Par, WhatsApp pe nahi!" |
-Then the ending with the three buttons.
+Then the ending with the button of the platform (one video, three copies).
 
 ## Numbers of a good script (GitHub checks most of them)
 - **The first line is the what-if question, "Agar ..., toh ...?"**, at most 75 letters, shown in the picture at the same moment; the first joke answers it, with a laugh before second 6 (W42 did not have the question yet: do not copy that). The narrator speaks at most half of the parts and only when a character cannot say it.

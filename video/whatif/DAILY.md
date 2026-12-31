@@ -33,7 +33,7 @@ not even as a better copy. Mistakes are fixed in the next videos.**
    GitHub then makes the videos.
 6. **Check finished videos** in the draft release `video-stock` that aren't approved yet, with `tools/check_video.py`: length, no black or frozen parts, loudness, speech
    recognition against the script, a contact sheet. The `viewer` agent looks at the contact sheet too. A video that passes goes to the owner as `final.mp4` with the question; **only the owner's clear yes to that video gives `"approved": true`**. The rest get fixed.
-   `tools/preview.sh NAME OUT_DIR` fetches a video, measures it and makes `final.mp4` with the names and the ending. Send the owner only that one: stock files have neither yet.
+   `tools/preview.sh NAME OUT_DIR` fetches a video, measures it and makes `final.mp4` with our name and the ending. Send the owner only that one: stock files have neither yet.
 7. **One video at a time (the owner's rule, 29 December 2026).** The `manager` agent (`.claude/agents/manager.md`) looks at the real numbers of the last posts and picks the ONE (order: `QUEUE.md`)
    video that goes next. Never have more than one approved video waiting. The others stay unapproved in stock, so we never run out.
    The videos made on 29 December (W07 to W31) have topics others have done too: the owner knows, and they go out only one by one, watched, until our own invented ones are ready.
