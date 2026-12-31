@@ -48,7 +48,11 @@ def main(sec, sound, out, *dirs):
     P = plan(total, runs); cmd = ["ffmpeg", "-nostdin", "-y", "-loglevel", "error"]
     for f, _, _ in P: cmd += ["-i", f]
     g = "".join(f"[{i}:v]settb=1/30,setpts=N,trim=start_frame={a}:end_frame={z},setpts=PTS-STARTPTS[p{i}];" for i, (_, a, z) in enumerate(P)) + "".join(f"[p{i}]" for i in range(len(P))) + f"concat=n={len(P)}:v=1,settb=1/30,setpts=N,tpad=stop=3:stop_mode=clone,format=yuv420p[v]"  # older ffmpeg versions lose a frame without the padding, and with fps or a frame rate here
-    subprocess.run(cmd + ["-i", sound, "-filter_complex", g, "-map", "[v]", "-frames:v", str(total), "-vsync", "passthrough", "-map", f"{len(P)}:a", "-c:v", "libx264", "-preset", os.environ.get("PRESET", "medium"), "-b:v", "7000k", "-maxrate", "9500k", "-bufsize", "14000k", "-c:a", "copy", "-movflags", "+faststart", out], check=True)
+    pic = out + ".picture.mp4"  # the picture first, then the sound: in one step older ffmpeg versions stop the sound too early
+    subprocess.run(cmd + ["-filter_complex", g, "-map", "[v]", "-frames:v", str(total), "-vsync", "passthrough", "-c:v", "libx264", "-preset", os.environ.get("PRESET", "medium"), "-b:v", "7000k", "-maxrate", "9500k", "-bufsize", "14000k", pic], check=True)
+    subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", pic, "-i", sound, "-map", "0:v", "-map", "1:a", "-c", "copy", "-movflags", "+faststart", out], check=True); os.remove(pic)
+    packets = lambda f: subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "a", "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", f], capture_output=True, text=True, check=True).stdout.strip().strip(",")
+    if packets(out) != packets(sound): raise SystemExit("STOP: a part of the sound is missing")
     n = int(subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v", "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", out], capture_output=True, text=True, check=True).stdout.strip().strip(","))
     if n != total: raise SystemExit(f"STOP: {n} of {total} frames")
     print(f"Joined {len(P)} parts, {n} frames")
