@@ -8,6 +8,14 @@ class WhatIf(unittest.TestCase):
     def make(self, root, name, **s):
         d = os.path.join(root, name); os.makedirs(d); json.dump(s, open(d + "/script.json", "w")); open(d + "/scene.js", "w").close()
 
+    def test_captions_can_follow_the_speakers(self):
+        """player.js gives every voice its own caption pieces, so there must be enough of them, each voice ending with . ! or ?"""
+        import re
+        for p in glob.glob("video/whatif/W3[89]*/script.json") + glob.glob("video/whatif/W4*/script.json"):
+            for l in json.load(open(p))["lines"]:
+                ends = sum(bool(re.search(r"[.!?…]$", x.strip())) for x in l["cap"].split("|"))
+                self.assertGreaterEqual(ends, len(l.get("say") or [0]), (p, l["id"]))
+
     def test_sound_effects_and_camera(self):  # the owner's tools must really be used: from W38 on, real effects, a punch on a joke and a match cut in every video
         import glob, sys
         root = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); self.assertIn("effects.py", open(root + "/tools/sound.sh").read())
