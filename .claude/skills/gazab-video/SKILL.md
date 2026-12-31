@@ -18,6 +18,7 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 | Hands | Hang loosely, thumbs to the front; talk mostly with one hand | Bent inwards, always in front of the belly | Look, large |
 | Sitting | On the seat, back at the backrest, feet on the floor | Legs under the seat, a cushion through the body, sitting on air | GitHub: there is a seat. Engine: it fits. Look: from the side |
 | Things | One of each, gripped by closed fingers or standing on something, true size, easy to name | A thing floating near an open hand, a cup as big as a bathtub, a second one beside the hand, lumps | GitHub: only things a hand can really hold (`HOLD`), not twice. Look: every hand with a thing, large |
+| Understood by everybody | The first two scenes say what it is about AND the thing in everybody's own life it belongs to ("wireless", "mobile"); `"about": [two spoken words]` in the script | Names, machines or school words ("lehar", "governor") before a stranger knows why he should care | GitHub: both words are spoken in the first two scenes. Look: the stranger test (6k) |
 | Captions | Each person's words only while that person speaks; every person's caption ends with . ! or ? | Words of one person on another one's face, words nobody speaks | GitHub: enough endings. Look: the right words with the right person |
 | Voice | Ends with the last word, next voice after 0.1 to 0.15 s | Hiss after a word, cut words, long pauses | GitHub: hiss, pauses over 0.8 s, loudness |
 | Effects | At least 8, soft, short, one for a thing that happens | Rough, long or loud ones; `cheer` or `laugh` over somebody's words (only with `"after": true`) | GitHub: number, crowd voices. Look: does one disturb? |
@@ -81,6 +82,11 @@ When the check says no, repair the script or the engine; never switch a check of
     seat exactly under the legs, front edge at the back of the knees, backrest behind the back, feet on the floor. Never place a chair by eye and never raise a person to hit a seat. No sitting without a seat.
     Before a video is drawn, look at every sitting person and every held thing LARGE and **from the side**, not only from the front: the front view hid this fault in all earlier videos.
     A biscuit is held by its edge between fingers and thumb, not laid on the palm. **The ending is part of the video**: look at it as closely as at the rest.
+6k. **The stranger test** (owner, 31 December 2026: people who saw the bell video did not know the context; the owner did, being a science student). A viewer who never liked science must be able to say after 10 seconds: "this is about X, and I use X every day".
+   - The strange first joke uses a word everybody uses ("Mere pet se, SIGNAL jaayega?!", not "ghanti" or "lehar"). Right after it the topic is named, tied to the viewer's own life ("isi wireless se, aaj aapka mobile chalta hai").
+   - Then one funny scene of how life was BEFORE ("taar khatam, toh baat khatam!"), so that the invention means something.
+   - One word for one thing from beginning to end, on screen too; at the big moment say what just happened ("Bhoot nahi! Wireless!"). The last line comes from the same topic ("network nahi tha!").
+   - Before writing it up, read only the first two scenes and ask: would Mummy, Fufaji and a ten-year-old know what it is about? If one of them does not, write it again.
 7. **All three names with their logos on the video from the first to the last frame**: YouTube @gazabgyani, Instagram @gazab_gyani, Facebook Gazab Gyani.
 8. **Every video ends with a character asking to follow and subscribe**, with the three buttons.
    Both 7 and 8 are added by `video/engine3d/handles.sh`. Stock files do not have them yet: that is right, they are added at upload.
@@ -185,6 +191,7 @@ The tests stop a script from W38 on without effects, a punch and three match cut
 | A giant mala hung in the sky while the spy held the same one, a second prayer wheel floated beside the first (W41) | One of each thing: larger in the hand (`holdSize`) and the person closer, not a second one in `props` |
 | A grey double outline around Mummy: the camera shook fast through the whole scene (W38) | One short soft shake (`player.js`) |
 | The boy's question stood on Dada's face (W38) | Captions follow the speaker (6e) |
+| People who saw the bell video (W39) did not understand it: the word "wireless" was never said, the phone came only in the second minute | The stranger test (6k), `about` in the script, GitHub checks it |
 | Known facts retold: hundreds of the same videos exist | Invent the situation; the fact is only the reason |
 
 ## Changing the names or the ending

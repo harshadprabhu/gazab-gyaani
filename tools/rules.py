@@ -47,6 +47,10 @@ def problems(s, name, body=None):
     if twins: out.append("two people with the same body: " + ", ".join(sorted(x for x in who if body.get(x, x) in twins)))
     if n < 38: return out
     if not s.get("science"): out.append("no science fact (\"science\")")
+    if n >= 39:
+        early = " ".join(l.get("hi", "") for l in s["lines"][:2]); about = s.get("about") or []
+        if len(about) < 2: out.append("say in \"about\" what the story is about and the thing from everybody's life it belongs to (two words, as they are spoken)")
+        out += [f"nobody would know what it is about: \"{w}\" is not said in the first two scenes" for w in about if w not in early]
     if not s.get("sources") or not all(x.get("name") and x.get("url", "").startswith("https://") for x in s["sources"]): out.append("every source needs a name and an https link")
     if sum(len(l.get("fx", [])) for l in s["lines"]) < 8: out.append("fewer than 8 sound effects")
     if not any("punch" in (l.get("scene") or {}) for l in s["lines"]): out.append("no punch on the best joke")

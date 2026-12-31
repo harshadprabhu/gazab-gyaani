@@ -8,6 +8,12 @@ class WhatIf(unittest.TestCase):
     def make(self, root, name, **s):
         d = os.path.join(root, name); os.makedirs(d); json.dump(s, open(d + "/script.json", "w")); open(d + "/scene.js", "w").close()
 
+    def test_a_stranger_knows_early_what_the_story_is_about(self):
+        import copy; sys.path.insert(0, "tools"); import rules
+        s = json.load(open("video/whatif/W39-dada-and-the-ghost-bell/script.json", encoding="utf-8")); self.assertEqual(rules.problems(s, "W39-x"), [])
+        a = copy.deepcopy(s); del a["about"]; self.assertTrue(any("about" in p for p in rules.problems(a, "W39-x")))
+        a = copy.deepcopy(s); a["lines"] = a["lines"][2:]; self.assertTrue(any("first two scenes" in p for p in rules.problems(a, "W39-x")))
+
     def test_nobody_sits_on_nothing_and_the_seat_is_fitted(self):
         import rules
         s = {"lines": [{"id": "a", "cap": "Ek!", "scene": {"cast": [{"as": "dada", "at": [0, 0], "do": "sit"}]}}]}
@@ -43,7 +49,7 @@ class WhatIf(unittest.TestCase):
             n = os.path.basename(os.path.dirname(p))
             with self.subTest(n): self.assertEqual(R.problems(json.load(open(p, encoding="utf-8")), n), [])
         l = lambda k: {"id": f"l{k}", "cap": "Ek! | Do!", "say": [["dada", "x"], ["kid", "y"]], "fx": [{"is": "ting"}, {"is": "laugh", "on": 0, "after": True}], "scene": {"cast": [{"as": "dada", "hold": "mala"}, {"as": "kid"}], "match": True, "punch": 0}}
-        good = {"science": "x", "sources": [{"name": "NASA", "url": "https://nasa.gov"}], "lines": [l(k) for k in range(5)]}; self.assertEqual(R.problems(good, "W99"), [])
+        good = {"science": "x", "about": ["a", "b"], "sources": [{"name": "NASA", "url": "https://nasa.gov"}], "lines": [{**l(k), "hi": "a b"} for k in range(5)]}; self.assertEqual(R.problems(good, "W99"), [])
         def broken(change, word):
             s = copy.deepcopy(good); change(s, s["lines"][0]); got = R.problems(s, "W99-x"); self.assertTrue(any(word in x for x in got), (word, got))
         broken(lambda s, a: a["scene"]["cast"].append({"as": "kid"}), "twice"); broken(lambda s, a: a.update(cap="Ek | Do!"), "caption"); broken(lambda s, a: a["scene"].update(props=[{"is": "mala"}]), "second time")
