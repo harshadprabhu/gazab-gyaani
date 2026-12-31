@@ -13,7 +13,7 @@ function capTimes(k) { // each piece of the caption with its time; when several 
     const H = V.map(x => 2 + [...x.text].reduce((a, c) => a + (/[\u0905-\u0939\u0958-\u095f0-9]/.test(c) ? 1 : /[\u093e-\u094c]/.test(c) ? .55 : 0), 0)), h = H.reduce((a, b) => a + b, 0), at = P.map((_, i) => P.slice(0, i + 1).reduce((a, s) => a + len(s), 0) / all); let from = 0, share = 0;
     V.forEach((x, i) => { share += H[i] / h; const last = P.length - (V.length - i); let best = last, far = 9; if (i < V.length - 1) for (let q = from; q <= last; q++) { const d = Math.abs(at[q] - share) + (/[.!?…]$/.test(P[q]) ? 0 : .3); if (d < far) { far = d; best = q; } } groups.push([P.slice(from, best + 1), x.a + .3, x.b + .3, x.who !== 'narrator']); from = best + 1; });
   } else groups.push([P, ...VB[k], V.length === 1 && V[0].who !== 'narrator']);
-  groups.forEach(([Q, a, b, role], g) => { const n = Q.reduce((x, s) => x + len(s), 0), stop = groups[g + 1]?.[1]; let u = a; Q.forEach((s, i) => { const d = len(s) / n * (b - a), last = i === Q.length - 1; out.push({ s, a: u, b: u + d, from: u - (i || !g ? .04 : .1), till: !last ? u + d - .04 : stop ? stop - .1 : u + d + .25, role }); u += d; }); });
+  groups.forEach(([Q, a, b, role], g) => { const n = Q.reduce((x, s) => x + len(s), 0), stop = groups[g + 1]?.[1] - b < .8 ? groups[g + 1][1] : 0; let u = a; Q.forEach((s, i) => { const d = len(s) / n * (b - a), last = i === Q.length - 1; out.push({ s, a: u, b: u + d, from: u - (i || !g ? .04 : .1), till: !last ? u + d - .04 : stop ? stop - .1 : u + d + .55, role }); u += d; }); });
   return capMemo[k] = out;
 }
 const ST = [0, ...VB.slice(1).map(b => b[0] - .12), D.total];

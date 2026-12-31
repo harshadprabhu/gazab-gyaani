@@ -198,7 +198,7 @@ function mood(p, kind, H, t, w, talk) {
 
 // feelings a script can name for an actor: "mood": "scared", or [["happy"], ["scared", .6]] = from that part of the line on
 const FEEL = { happy: [.4, .1, 1, .05, .2], laugh: [.6, 0, 1.2, .45, .5], scared: [1.1, 1, -.7, 0, .3], angry: [-1.2, .25, -.9, .08, 0], sad: [.9, 0, -1.1, .3, 0], shocked: [1.3, 1.2, -.3, 0, .7], smug: [-.35, -.2, .9, .32, 0], doubt: [-.8, -.2, -.5, .36, 0], tired: [.1, 0, -.6, .5, .1], calm: [.1, 0, .35, 0, 0] };
-function moodAt(p, t) { const M = p.o.mood; if (!M) return null; if (typeof M === 'string') return [FEEL[M] || FEEL.calm, 1]; const u = t / (p.o.dur || 4); let i = 0; while (i < M.length - 1 && u >= (M[i + 1][1] || 0)) i++; const a = FEEL[M[i][0]] || FEEL.calm, z = i ? FEEL[M[i - 1][0]] || FEEL.calm : a, w = i ? smooth((u - M[i][1]) * (p.o.dur || 4) / .22) : 1; return [a.map((x, j) => lerp(z[j], x, w)), 1]; }
+function moodAt(p, t) { const r = (p.reacts || []).find(r => t > r.a - .45 && t < r.b + .2); if (r) return [FEEL[r.face] || FEEL.shocked, smooth((t - r.a + .45) / .25) * smooth((r.b + .2 - t) / .2)]; const M = p.o.mood; if (!M) return null; if (typeof M === 'string') return [FEEL[M] || FEEL.calm, 1]; const u = t / (p.o.dur || 4); let i = 0; while (i < M.length - 1 && u >= (M[i + 1][1] || 0)) i++; const a = FEEL[M[i][0]] || FEEL.calm, z = i ? FEEL[M[i - 1][0]] || FEEL.calm : a, w = i ? smooth((u - M[i][1]) * (p.o.dur || 4) / .22) : 1; return [a.map((x, j) => lerp(z[j], x, w)), 1]; }
 
 // ---------- who is who, and what they wear on their head ----------
 export const WHO = {

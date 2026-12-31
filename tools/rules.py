@@ -30,6 +30,8 @@ def problems(s, name, body=None):
         for x in l.get("fx", []):
             if not os.path.exists(f"{ROOT}/video/sounds/{x['is']}{1 if x['is'] in LAUGH else ''}.ogg"): out.append(at + f"no such sound: {x['is']}")
             if x["is"] in CROWD and not x.get("after"): out.append(at + f"crowd voices ({x['is']}) over somebody's words")
+        for x in l.get("fx", []):
+            if x.get("react") and (x["react"] not in [a["as"] for a in sc.get("cast", [])] or x["is"] not in LAUGH): out.append(at + f"{x['react']} cannot react: not in the picture, or no laugh there")
         if "punch" in sc and not any(x["is"] in LAUGH and x.get("on") == sc["punch"] for x in l.get("fx", [])): out.append(at + "a punch without the public laughing after it")
     twins = [b for b, k in collections.Counter(body.get(x, x) for x in who).items() if k > 1]
     if twins: out.append("two people with the same body: " + ", ".join(sorted(x for x in who if body.get(x, x) in twins)))

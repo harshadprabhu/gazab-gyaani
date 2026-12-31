@@ -9,7 +9,7 @@
  "music": {
   "tune": 2
  },
- "title": "Sir, Meri Lehar Aapke Andar Se Jaayegi! 😳🔔",
+ "title": "Sir, Aapke Pet Se Ghanti Bajegi! 😳🔔😂",
  "approved": false,
  "sources": [
   {
@@ -34,7 +34,7 @@
   }
  ],
  "post": {
-  "title": "Sir, Meri Lehar Aapke Andar Se Jaayegi! 😳🔔 #shorts",
+  "title": "Sir, Aapke Pet Se Ghanti Bajegi! 😳🔔😂 #shorts",
   "description": "Sach mein hua tha: 130 saal pehle Kolkata mein Jagadish Chandra Bose ne bina taar ke, teen deewaron ke paar, ghanti baja di. Aur lehar Lieutenant Governor sahab ke bhi aar paar nikal gayi! 😲\n\nWajah: roshni deewar se ruk jaati hai, par radio ki lehar aar paar nikal jaati hai. Isi se aaj aapka phone chalta hai. 📱\n\nUs dost ko bhejo jo TV ke saamne deewar bankar khada ho jaata hai 😂👇",
   "hashtags": [
    "#Radio",
@@ -44,7 +44,7 @@
   ]
  },
  "post_hi": {
-  "title": "Sir, Meri Lehar Aapke Andar Se Jaayegi! 😳🔔 #shorts",
+  "title": "Sir, Aapke Pet Se Ghanti Bajegi! 😳🔔😂 #shorts",
   "description": "Sach mein hua tha: 130 saal pehle Kolkata mein Jagadish Chandra Bose ne bina taar ke, teen deewaron ke paar, ghanti baja di. Aur lehar Lieutenant Governor sahab ke bhi aar paar nikal gayi! 😲\n\nWajah: roshni deewar se ruk jaati hai, par radio ki lehar aar paar nikal jaati hai. Isi se aaj aapka phone chalta hai. 📱\n\nUs dost ko bhejo jo TV ke saamne deewar bankar khada ho jaata hai 😂👇",
   "hashtags": [
    "#Radio",
@@ -57,8 +57,8 @@
   {
    "hands": 2,
    "id": "hook",
-   "hi": "सर, मेरी लहर, आपके अंदर से जाएगी! अंदर से?! अभी तो खाना खाया है! ये सच में हुआ था!",
-   "cap": "Sir, | meri lehar, | aapke andar se jaayegi! | Andar se?! | Abhi toh khaana | khaaya hai! | Ye sach mein | hua tha!",
+   "hi": "मेरे पेट से, घंटी बजेगी?! जी सर! लहर, आपके आर पार जाएगी! आर पार?! अभी तो, खाना खाया है! ये सच में हुआ था!",
+   "cap": "Mere pet se, | ghanti bajegi?! | Ji sir! | Lehar, | aapke aar paar jaayegi! | Aar paar?! | Abhi toh, | khaana khaaya hai! | Ye sach mein | hua tha!",
    "pops": [
     0.2
    ],
@@ -117,22 +117,26 @@
     ],
     "big": [
      {
-      "text": "ANDAR SE?!",
-      "at": 0.03,
-      "end": 0.55,
-      "size": 150
+      "text": "PET SE GHANTI?!",
+      "at": 0.02,
+      "end": 0.3,
+      "size": 125
      }
     ],
-    "punch": 1
+    "punch": 2
    },
    "say": [
     [
+     "fufaji",
+     "मेरे पेट से, घंटी बजेगी?!"
+    ],
+    [
      "uncle",
-     "सर, मेरी लहर, आपके अंदर से जाएगी!"
+     "जी सर! लहर, आपके आर पार जाएगी!"
     ],
     [
      "fufaji",
-     "अंदर से?! अभी तो खाना खाया है!"
+     "आर पार?! अभी तो, खाना खाया है!"
     ],
     [
      "narrator",
@@ -144,25 +148,32 @@
      "is": "spark",
      "on": 0,
      "plus": -0.1,
-     "vol": 0.45
+     "vol": 0.4
+    },
+    {
+     "is": "laugh",
+     "on": 0,
+     "after": true,
+     "react": "uncle",
+     "face": "smug"
     },
     {
      "is": "boing",
-     "on": 1,
+     "on": 2,
      "plus": -0.15,
      "vol": 0.4
     },
     {
      "is": "laugh",
-     "on": 1,
+     "on": 2,
      "after": true
     }
    ]
   },
   {
    "id": "bet",
-   "hi": "एक सौ तीस साल पहले, कोलकाता में, जगदीश चंद्र बोस का दावा था। बिना तार के घंटी? नामुमकिन! घंटी, तीन दीवारों के पार है। और चौथी दीवार, आप हैं, गवर्नर साहब! मैं, दीवार हूँ?!",
-   "cap": "130 saal pehle, | Kolkata mein, | Jagadish Chandra Bose | ka daava tha. | Bina taar ke ghanti? | Namumkin! | Ghanti, | teen deewaron | ke paar hai. | Aur chauthi deewar, | aap hain, | Governor sahab! | Main, | deewar hoon?!",
+   "hi": "एक सौ तीस साल पहले, कोलकाता में, जगदीश चंद्र बोस ने कहा, बिना तार के घंटी बजाऊँगा! घंटी, तीन दीवारों के पार है। और चौथी दीवार, आप हैं, गवर्नर साहब! मैं, दीवार हूँ?! जी सर! सरकारी दीवार!",
+   "cap": "130 saal pehle, | Kolkata mein, | Jagadish Chandra Bose ne kaha, | bina taar ke | ghanti bajaaunga! | Ghanti, | teen deewaron | ke paar hai. | Aur chauthi deewar, | aap hain, | Governor sahab! | Main, | deewar hoon?! | Ji sir! | Sarkaari deewar!",
    "pops": [],
    "scene": {
     "place": "room",
@@ -211,16 +222,13 @@
       ],
       "size": 1
      }
-    ]
+    ],
+    "punch": 3
    },
    "say": [
     [
      "narrator",
-     "एक सौ तीस साल पहले, कोलकाता में, जगदीश चंद्र बोस का दावा था।"
-    ],
-    [
-     "fufaji",
-     "बिना तार के घंटी? नामुमकिन!"
+     "एक सौ तीस साल पहले, कोलकाता में, जगदीश चंद्र बोस ने कहा, बिना तार के घंटी बजाऊँगा!"
     ],
     [
      "uncle",
@@ -229,6 +237,10 @@
     [
      "fufaji",
      "मैं, दीवार हूँ?!"
+    ],
+    [
+     "uncle",
+     "जी सर! सरकारी दीवार!"
     ]
    ],
    "fx": [
@@ -241,16 +253,21 @@
     },
     {
      "is": "knock",
-     "on": 2,
+     "on": 1,
      "plus": 0.9,
      "vol": 0.35
     },
     {
-     "is": "laugh",
+     "is": "laughbig",
      "on": 3,
-     "after": true
+     "after": true,
+     "react": "fufaji",
+     "face": "angry"
     }
-   ]
+   ],
+   "beat": {
+    "3": 0.35
+   }
   },
   {
    "id": "dada",
@@ -326,9 +343,14 @@
     {
      "is": "laugh",
      "on": 2,
-     "after": true
+     "after": true,
+     "react": "kid",
+     "face": "doubt"
     }
-   ]
+   ],
+   "beat": {
+    "2": 0.3
+   }
   },
   {
    "id": "press",
@@ -422,7 +444,10 @@
      "on": 1,
      "after": true
     }
-   ]
+   ],
+   "beat": {
+    "1": 0.55
+   }
   },
   {
    "id": "through",
@@ -584,8 +609,8 @@
   },
   {
    "id": "bang",
-   "hi": "उसी लहर ने, रखे हुए बारूद को भी उड़ा दिया। धड़ाम! साहब, घंटी ही काफ़ी थी!",
-   "cap": "Usi lehar ne, | rakhe hue baarood | ko bhi uda diya. | Dhadaam! | Sahab, | ghanti hi kaafi thi!",
+   "hi": "उसी लहर ने, रखे हुए बारूद को भी उड़ा दिया। धड़ाम! माफ़ करना! अभी तो, खाना खाया था!",
+   "cap": "Usi lehar ne, | rakhe hue baarood | ko bhi uda diya. | Dhadaam! | Maaf karna! | Abhi toh, | khaana khaaya tha!",
    "pops": [],
    "scene": {
     "place": "room",
@@ -601,17 +626,26 @@
     "look": "study",
     "cast": [
      {
+      "as": "fufaji",
+      "at": [
+       -0.72,
+       0.35
+      ],
+      "do": "shock",
+      "face": 20,
+      "then": {
+       "at": 0.6,
+       "do": "talk"
+      }
+     },
+     {
       "as": "dabbawala",
       "at": [
-       0.75,
-       0.3
+       0.78,
+       0.2
       ],
-      "do": "look",
-      "face": -20,
-      "then": {
-       "at": 0.55,
-       "do": "tired"
-      }
+      "do": "shock",
+      "face": -25
      }
     ],
     "match": "dabbawala",
@@ -619,9 +653,9 @@
      {
       "is": "dhamaka",
       "at": [
-       -0.7,
+       0,
        0.1,
-       -0.3
+       -1.5
       ],
       "size": 0.9,
       "len": 6,
@@ -630,9 +664,9 @@
      {
       "is": "bucket",
       "at": [
-       -0.7,
        0,
-       -0.4
+       0,
+       -1.5
       ],
       "size": 0.8
      }
@@ -645,7 +679,8 @@
       "end": 0.75,
       "size": 170
      }
-    ]
+    ],
+    "punch": 1
    },
    "say": [
     [
@@ -653,8 +688,8 @@
      "उसी लहर ने, रखे हुए बारूद को भी उड़ा दिया। धड़ाम!"
     ],
     [
-     "driver",
-     "साहब, घंटी ही काफ़ी थी!"
+     "fufaji",
+     "माफ़ करना! अभी तो, खाना खाया था!"
     ]
    ],
    "fx": [
@@ -668,9 +703,14 @@
     {
      "is": "laughbig",
      "on": 1,
-     "after": true
+     "after": true,
+     "react": "dabbawala",
+     "face": "shocked"
     }
-   ]
+   ],
+   "beat": {
+    "1": 0.55
+   }
   },
   {
    "id": "why",
@@ -754,14 +794,16 @@
     {
      "is": "laugh",
      "on": 2,
-     "after": true
+     "after": true,
+     "react": "kid",
+     "face": "happy"
     }
    ]
   },
   {
    "id": "nobel",
-   "hi": "बाद में, रेडियो के लिए नोबेल, मार्कोनी को मिला। बोस को पैसा नहीं, खोज प्यारी थी! और दीवार बनने का, मुझे क्या मिला?!",
-   "cap": "Baad mein, | radio ke liye Nobel, | Marconi ko mila. | Bose ko paisa nahi, | khoj pyaari thi! | Aur deewar banne ka, | mujhe kya mila?!",
+   "hi": "बाद में, रेडियो के लिए नोबेल, मार्कोनी को मिला। बोस को पैसा नहीं, खोज प्यारी थी! और दीवार बनने का, मुझे क्या मिला?! बढ़िया हाज़मा, सर!",
+   "cap": "Baad mein, | radio ke liye Nobel, | Marconi ko mila. | Bose ko paisa nahi, | khoj pyaari thi! | Aur deewar banne ka, | mujhe kya mila?! | Badhiya haazma, | sir!",
    "pops": [],
    "scene": {
     "place": "room",
@@ -812,7 +854,7 @@
       "size": 0.95
      }
     ],
-    "punch": 1
+    "punch": 2
    },
    "say": [
     [
@@ -822,6 +864,10 @@
     [
      "fufaji",
      "और दीवार बनने का, मुझे क्या मिला?!"
+    ],
+    [
+     "uncle",
+     "बढ़िया हाज़मा, सर!"
     ]
    ],
    "fx": [
@@ -833,10 +879,15 @@
     },
     {
      "is": "laughbig",
-     "on": 1,
-     "after": true
+     "on": 2,
+     "after": true,
+     "react": "fufaji",
+     "face": "angry"
     }
-   ]
+   ],
+   "beat": {
+    "2": 0.35
+   }
   },
   {
    "id": "end",
