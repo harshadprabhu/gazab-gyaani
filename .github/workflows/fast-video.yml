@@ -127,6 +127,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          source plan.env; for d in $DIRS; do o=""; [[ $d = *=* ]] && o="${d#*=}"; bash tools/piece.sh "$NAME" snd missing "${d%%=*}" "$o"; done   # draws what a failed machine left out
+          source plan.env; for d in $DIRS; do o=""; [[ $d = *=* ]] && o="${d#*=}"; [ -z "$o" ] && [ "$DIRS" != "$d" ] || bash tools/piece.sh "$NAME" snd missing "${d%%=*}" "$o"; done   # draws what a failed machine left out; with several runs the later ones hold what the first did not finish
           python3 -I tools/join.py "$SEC" video/fast.m4a video.mp4 $DIRS
           python3 -I tools/stock.py put "video/whatif/$NAME" video.mp4
