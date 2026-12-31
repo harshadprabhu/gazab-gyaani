@@ -32,6 +32,7 @@ jobs:
     timeout-minutes: 10
     permissions:
       contents: write
+      actions: read  # to see whether the quick way is at work
     outputs:
       name: ${{ steps.l.outputs.name }}
       left: ${{ steps.l.outputs.left }}
@@ -42,6 +43,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           SKIP: ${{ inputs.skip }}
+          ONE_AT_A_TIME: "1"
         run: |
           python3 -I tools/stock.py open
           python3 -I tools/stock.py missing 500 > waiting.json

@@ -202,6 +202,7 @@ The tests stop a script from W38 on without effects, a punch and three match cut
 | The boy's question stood on Dada's face (W38) | Captions follow the speaker (6e) |
 | "Thandak" was missing at 0:46 in Baraat to the Sun; the owner heard it, not I. The tool against hiss took the badly heard last word for noise, and "speech 0.76" looks at the whole, not at each line | `tail.py` cuts nothing when it did not hear the last word, the voice maker says such a line again, and `check_video.py sound` stops the video. A voice line put right later: only that scene's sound is mixed again and joined softly, the drawing stays |
 | People who saw the bell video (W39) did not understand it: the word "wireless" was never said, the phone came only in the second minute | The stranger test (6k), `about` in the script, GitHub checks it |
+| The voices of Baraat (W42) were made a second time after it was uploaded, next to the bell video: the work branch still had its script | `tools/stock.py` leaves out every video that main has uploaded, and makes nothing while the quick way is at work. One video at a time |
 | Known facts retold: hundreds of the same videos exist | Invent the situation; the fact is only the reason |
 
 ## Changing the names or the ending

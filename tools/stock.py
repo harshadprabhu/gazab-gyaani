@@ -51,9 +51,24 @@ def drop(i, wait=5):
     sys.exit(f"STOP: file {i} could not be deleted: {r.stderr.strip()[-400:]}")
 
 
-def missing(have, root="video/whatif"):
+def used(root="video"):
+    """Names of videos that were uploaded already, here or on main: a work branch often still has the script of a video that main has posted (W42, 31 December 2026)."""
+    n = {os.path.basename(x) for x in glob.glob(root + "/done*/*")}
+    for d in ("done", "done_long"):
+        r = subprocess.run(["gh", "api", f"repos/{REPO}/contents/video/{d}?ref=main", "--jq", ".[].name"], capture_output=True, text=True)
+        if not r.returncode: n |= set(r.stdout.split())
+    return n
+
+
+def busy():
+    """True while the quick way (fast-video.yml) works on a video: one video at a time (owner, 30 and 31 December 2026). The next timed run goes on."""
+    r = json.loads(run("gh", "api", f"repos/{REPO}/actions/workflows/fast-video.yml/runs?per_page=10"))["workflow_runs"]
+    return any(x["status"] != "completed" for x in r)
+
+
+def missing(have, root="video/whatif", used=()):
     d = sorted((not json.load(open(p)).get("first"), os.path.dirname(p)) for p in glob.glob(root + "/*/script.json") if not json.load(open(p)).get("hold"))  # those to be posted first are made first; "hold" = the viewers said no, so no machine time
-    return [os.path.basename(x) for _, x in d if asset(x) not in have]
+    return [os.path.basename(x) for _, x in d if asset(x) not in have and os.path.basename(x) not in used]
 
 
 def main(cmd, *a):
@@ -65,7 +80,10 @@ def main(cmd, *a):
             if got != b"test\x00\xff": sys.exit(f"STOP: the test file came back wrong ({len(got)} bytes)")
         print("The stock works")
     elif cmd == "missing":
-        print(json.dumps(missing(assets())[:int(a[0]) if a else 20]))
+        if os.environ.get("ONE_AT_A_TIME"):
+            time.sleep(15)  # a push can start both ways at once
+            if busy(): print("The quick way is at work on a video: nothing else is made now", file=sys.stderr); return print("[]")
+        print(json.dumps(missing(assets(), used=used())[:int(a[0]) if a else 20]))
     elif cmd == "put":
         d, f = a; i = json.loads(run("ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type,width,height", "-of", "json", f)); sec = float(i["format"]["duration"])
         if not 20 <= sec <= 175 or {s["codec_type"] for s in i["streams"]} != {"video", "audio"}: sys.exit(f"STOP: bad video ({sec:.0f} s)")
