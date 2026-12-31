@@ -137,15 +137,15 @@ class Slots(unittest.TestCase):
     def test_slots(self):
         import slots as L
         t = lambda h, m=0: datetime.datetime(2026, 12, 28, h, m)  # UTC; India is 5:30 ahead
-        self.assertEqual(L.pick(t(13), set()), ("2026-12-28T17:30", 0))              # 18:30: the 17:30 one is an hour late, post now
-        self.assertEqual(L.pick(t(13), {"2026-12-28T17:30"}), ("2026-12-28T21:30", 10800))
+        self.assertEqual(L.pick(t(14, 30), set()), ("2026-12-28T19:00", 0))          # 20:00: the 19:00 one is an hour late, post now
+        self.assertEqual(L.pick(t(14, 30), {"2026-12-28T19:00"}), ("2026-12-28T21:30", 5400))
         self.assertIsNone(L.pick(t(19), set()))                                       # 00:30 at night: nothing
         self.assertIsNone(L.pick(t(2), set()))                                        # 07:30: 13:00 is too far away
         day, taken = [], set()
         for k in range(24 * 6):
             r = L.pick(t(0) + datetime.timedelta(minutes=10 * k), taken)
             if r and r[0].startswith("2026-12-28") and r[1] == 0: taken.add(r[0]); day.append(r[0])
-        self.assertEqual(day, ["2026-12-28T13:00", "2026-12-28T17:30", "2026-12-28T21:30"])
+        self.assertEqual(day, ["2026-12-28T13:00", "2026-12-28T19:00", "2026-12-28T21:30"])
 
 
 class Stock(unittest.TestCase):

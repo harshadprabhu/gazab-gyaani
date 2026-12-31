@@ -2,11 +2,13 @@
   slots.py wait   finds the next free slot, waits for it (30 minutes before, it has the next video uploaded),
                   and prints slot=<name>; prints slot= when no slot is near
 GitHub starts scheduled jobs late, so a run that starts up to 5 hours early waits, and one up to 90 minutes late posts at once.
-The owner's rule (29 December 2026): 2 or 3 a day, one at a time, only at the best hours. 13:00 brought the best Instagram reel, 17:30 the best
-YouTube Short, and the evening is when India watches most. Change them only when our own numbers say so.
+The owner's rule (29 December 2026): 2 or 3 a day, one at a time, only at the best hours.
+19:00 is the main time for the best video of the day, on all three platforms (31 December 2026, the owner asked to compare the studies with our own history): it lies inside
+the evening that the largest study found best for Instagram, among the best three hours for Shorts, and 18:28 was the only hour at which one of our videos did well on all three.
+13:00 is for a second video, 21:30 for a third. The video matters far more than the hour; look again after two weeks of posts at 19:00.
 """
 import datetime as D, glob, json, os, subprocess, sys, time
-SLOTS = ("13:00", "17:30", "21:30"); IST = D.timedelta(hours=5, minutes=30)
+SLOTS = ("13:00", "19:00", "21:30"); IST = D.timedelta(hours=5, minutes=30)
 EARLY, LATE = D.timedelta(minutes=300), D.timedelta(minutes=90)
 
 
