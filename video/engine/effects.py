@@ -29,5 +29,5 @@ if __name__ == "__main__":
     for name, t, vol, cut in times(s["lines"], b, w):
         x = sound(name)[:int(min(cut or 2.5, 2.5) * sr)]; n = min(len(x), int(.12 * sr)); x[-n:] *= np.linspace(1, 0, n); m = int(.004 * sr); x[:m] *= np.linspace(0, 1, m)
         i = int(t * sr); e = min(len(fx), i + len(x)); fx[i:e] += x[:e - i] * vol
-    env = np.convolve(np.abs(y.mean(1)), np.ones(4800) / 4800, "same"); fx *= 1 - .45 * np.clip(env / .08, 0, 1)  # a little softer under a voice
+    env = np.convolve(np.abs(y.mean(1)), np.ones(4800) / 4800, "same"); fx *= 1 - .75 * np.clip(env / .05, 0, 1)  # well behind a voice
     y = y + (fx * level)[:, None]; sf.write(sys.argv[6], y / max(1, np.abs(y).max() / .98), sr); print("effects:", len(times(s["lines"], b, w)))
