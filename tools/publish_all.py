@@ -166,8 +166,11 @@ def main(argv):
                 done = json.load(open(pj)) if os.path.exists(pj) else {}
                 if finished(done, f):
                     continue
-                if not done and json.load(open(os.path.join(f, "script.json"), encoding="utf-8")).get("hold"):
+                sj = json.load(open(os.path.join(f, "script.json"), encoding="utf-8"))
+                if not done and sj.get("hold"):
                     continue  # uploaded as private, then stopped by the owner
+                if not done and sj.get("not_before", "") > (os.environ.get("SLOT") or "9"):
+                    continue  # the owner chose a time ("2027-01-01T19:00", India time): not at an earlier slot
                 has_copy = os.path.exists(os.path.join("ready", "ready", f"{n}.mp4"))
                 if os.path.exists(os.path.join(f, "uploaded.json")) and (has_copy or wanted(f) == ("youtube",)):
                     names.append(n)
