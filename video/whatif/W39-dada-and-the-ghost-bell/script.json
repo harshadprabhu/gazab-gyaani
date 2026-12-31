@@ -58,8 +58,8 @@
   {
    "hands": 2,
    "id": "hook",
-   "hi": "मेरे पेट से, सिग्नल जाएगा?! जी सर! बिना तार के, आपके आर पार! आर पार?! अभी तो, खाना खाया है! ये सच में हुआ था! और इसी वायरलेस से, आज आपका मोबाइल चलता है!",
-   "cap": "Mere pet se, | signal jaayega?! | Ji sir! | Bina taar ke, | aapke aar paar! | Aar paar?! | Abhi toh, | khaana khaaya hai! | Ye sach mein | hua tha! | Aur isi wireless se, | aaj aapka mobile | chalta hai!",
+   "hi": "मेरे पेट से, सिग्नल जाएगा?! जी सर! बिना तार के, आपके आर पार! ये सच में हुआ था! और इसी वायरलेस से, आज आपका मोबाइल चलता है!",
+   "cap": "Mere pet se, | signal jaayega?! | Ji sir! | Bina taar ke, | aapke aar paar! | Ye sach mein | hua tha! | Aur isi wireless se, | aaj aapka mobile | chalta hai!",
    "pops": [
     0.2
    ],
@@ -119,18 +119,17 @@
     "big": [
      {
       "text": "PET SE SIGNAL?!",
-      "at": 0.02,
-      "end": 0.27,
+      "at": 0.03,
+      "end": 0.38,
       "size": 125
      },
      {
       "text": "WIRELESS KI KAHAANI",
-      "at": 0.74,
+      "at": 0.67,
       "end": 0.99,
       "size": 105
      }
-    ],
-    "punch": 2
+    ]
    },
    "say": [
     [
@@ -140,10 +139,6 @@
     [
      "uncle",
      "जी सर! बिना तार के, आपके आर पार!"
-    ],
-    [
-     "fufaji",
-     "आर पार?! अभी तो, खाना खाया है!"
     ],
     [
      "narrator",
@@ -163,17 +158,6 @@
      "after": true,
      "react": "uncle",
      "face": "smug"
-    },
-    {
-     "is": "boing",
-     "on": 2,
-     "plus": -0.15,
-     "vol": 0.4
-    },
-    {
-     "is": "laugh",
-     "on": 2,
-     "after": true
     }
    ]
   },
@@ -219,8 +203,8 @@
     "big": [
      {
       "text": "TAAR KHATAM, BAAT KHATAM!",
-      "at": 0.36,
-      "end": 0.62,
+      "at": 0.71,
+      "end": 0.99,
       "size": 90
      }
     ],
@@ -244,14 +228,10 @@
     [
      "dada",
      "तार वाला था! बात करते करते, तार ख़त्म, तो बात ख़त्म!"
-    ],
-    [
-     "narrator",
-     "सच! एक सौ तीस साल पहले, दूर बात करनी हो, तो तार लगता था।"
     ]
    ],
-   "hi": "दादा! आपके टाइम पे, मोबाइल नहीं था? तार वाला था! बात करते करते, तार ख़त्म, तो बात ख़त्म! सच! एक सौ तीस साल पहले, दूर बात करनी हो, तो तार लगता था।",
-   "cap": "Dada! | Aapke time pe, | mobile nahi tha? | Taar waala tha! | Baat karte karte, | taar khatam, | toh baat khatam! | Sach! | 130 saal pehle, | door baat karni ho, | toh taar lagta tha.",
+   "hi": "दादा! आपके टाइम पे, मोबाइल नहीं था? तार वाला था! बात करते करते, तार ख़त्म, तो बात ख़त्म!",
+   "cap": "Dada! | Aapke time pe, | mobile nahi tha? | Taar waala tha! | Baat karte karte, | taar khatam, | toh baat khatam!",
    "fx": [
     {
      "is": "ting",
@@ -368,89 +348,6 @@
    ],
    "beat": {
     "3": 0.35
-   }
-  },
-  {
-   "id": "dada",
-   "hi": "दूसरे कमरे में, घंटी के पास, मैं खड़ा था! दादा! वो एक सौ तीस साल पुरानी बात है! तभी तो, अब सुनाई कम देता है!",
-   "cap": "Doosre kamre mein, | ghanti ke paas, | main khada tha! | Dada! | Wo 130 saal | puraani baat hai! | Tabhi toh, | ab sunaai kam deta hai!",
-   "pops": [],
-   "scene": {
-    "place": "room",
-    "look": "study",
-    "cam": {
-     "shot": "front",
-     "d": 6.2,
-     "on": [
-      0,
-      1.3,
-      0
-     ]
-    },
-    "cast": [
-     {
-      "as": "dada",
-      "at": [
-       -0.8,
-       0.3
-      ],
-      "do": "talk",
-      "face": 20
-     },
-     {
-      "as": "kid",
-      "at": [
-       0.8,
-       0.6
-      ],
-      "do": "shock",
-      "face": -25
-     }
-    ],
-    "props": [
-     {
-      "is": "ghanti",
-      "at": [
-       -0.68,
-       0,
-       -0.6
-      ],
-      "size": 0.8
-     }
-    ],
-    "match": "dada"
-   },
-   "say": [
-    [
-     "dada",
-     "दूसरे कमरे में, घंटी के पास, मैं खड़ा था!"
-    ],
-    [
-     "kid",
-     "दादा! वो एक सौ तीस साल पुरानी बात है!"
-    ],
-    [
-     "dada",
-     "तभी तो, अब सुनाई कम देता है!"
-    ]
-   ],
-   "fx": [
-    {
-     "is": "ting",
-     "on": 0,
-     "plus": 1,
-     "vol": 0.35
-    },
-    {
-     "is": "laugh",
-     "on": 2,
-     "after": true,
-     "react": "kid",
-     "face": "doubt"
-    }
-   ],
-   "beat": {
-    "2": 0.3
    }
   },
   {
@@ -722,114 +619,9 @@
    }
   },
   {
-   "id": "bang",
-   "hi": "उसी सिग्नल ने, रखे हुए बारूद को भी उड़ा दिया। धड़ाम! माफ़ करना! अभी तो, खाना खाया था!",
-   "cap": "Usi signal ne, | rakhe hue baarood | ko bhi uda diya. | Dhadaam! | Maaf karna! | Abhi toh, | khaana khaaya tha!",
-   "pops": [],
-   "scene": {
-    "place": "room",
-    "cam": {
-     "shot": "front",
-     "d": 6.2,
-     "on": [
-      0,
-      1.35,
-      0
-     ]
-    },
-    "look": "study",
-    "cast": [
-     {
-      "as": "fufaji",
-      "at": [
-       -0.72,
-       0.35
-      ],
-      "do": "shock",
-      "face": 20,
-      "then": {
-       "at": 0.6,
-       "do": "talk"
-      }
-     },
-     {
-      "as": "dabbawala",
-      "at": [
-       0.78,
-       0.2
-      ],
-      "do": "shock",
-      "face": -25
-     }
-    ],
-    "match": "dabbawala",
-    "props": [
-     {
-      "is": "dhamaka",
-      "at": [
-       0,
-       0.1,
-       -1.5
-      ],
-      "size": 0.9,
-      "len": 6,
-      "from": 0.5
-     },
-     {
-      "is": "bucket",
-      "at": [
-       0,
-       0,
-       -1.5
-      ],
-      "size": 0.8
-     }
-    ],
-    "shake": true,
-    "big": [
-     {
-      "text": "DHADAAM!",
-      "at": 0.52,
-      "end": 0.75,
-      "size": 170
-     }
-    ],
-    "punch": 1
-   },
-   "say": [
-    [
-     "narrator",
-     "उसी सिग्नल ने, रखे हुए बारूद को भी उड़ा दिया। धड़ाम!"
-    ],
-    [
-     "fufaji",
-     "माफ़ करना! अभी तो, खाना खाया था!"
-    ]
-   ],
-   "fx": [
-    {
-     "is": "boom",
-     "on": 0,
-     "plus": -0.75,
-     "vol": 0.75,
-     "after": true
-    },
-    {
-     "is": "laughbig",
-     "on": 1,
-     "after": true,
-     "react": "dabbawala",
-     "face": "shocked"
-    }
-   ],
-   "beat": {
-    "1": 0.55
-   }
-  },
-  {
    "id": "why",
-   "hi": "राज़? रेडियो की लहर! रोशनी, दीवार से रुक जाती है। पर ये, आर पार निकल जाती है! जैसे मेरे फ़ोन में? हाँ! मोबाइल, वाई फ़ाई, सब इसी से चलते हैं! इसीलिए, बंद कमरे में भी, मम्मी का फ़ोन आ जाता है!",
-   "cap": "Raaz? | Radio ki lehar! | Roshni, | deewar se ruk jaati hai. | Par ye, | aar paar | nikal jaati hai! | Jaise mere | phone mein? | Haan! | Mobile, WiFi, | sab isi se chalte hain! | Isiliye, | band kamre mein bhi, | Mummy ka phone | aa jaata hai!",
+   "hi": "राज़? रेडियो की लहर! रोशनी, दीवार से रुक जाती है। पर ये, आर पार निकल जाती है! जैसे मेरे फ़ोन में?",
+   "cap": "Raaz? | Radio ki lehar! | Roshni, | deewar se ruk jaati hai. | Par ye, | aar paar | nikal jaati hai! | Jaise mere | phone mein?",
    "pops": [],
    "scene": {
     "place": "room",
@@ -885,10 +677,6 @@
     [
      "kid",
      "जैसे मेरे फ़ोन में?"
-    ],
-    [
-     "dada",
-     "हाँ! मोबाइल, वाई फ़ाई, सब इसी से चलते हैं! इसीलिए, बंद कमरे में भी, मम्मी का फ़ोन आ जाता है!"
     ]
    ],
    "fx": [
@@ -897,116 +685,13 @@
      "on": 0,
      "plus": 3.2,
      "vol": 0.3
-    },
-    {
-     "is": "ting",
-     "on": 2,
-     "plus": 4.2,
-     "vol": 0.3,
-     "cut": 1.2
-    },
-    {
-     "is": "laugh",
-     "on": 2,
-     "after": true,
-     "react": "kid",
-     "face": "happy"
     }
    ]
   },
   {
-   "id": "nobel",
-   "hi": "बाद में, वायरलेस के लिए नोबेल, मार्कोनी को मिला। बोस को पैसा नहीं, खोज प्यारी थी! और दीवार बनने का, मुझे क्या मिला?! बढ़िया हाज़मा, सर!",
-   "cap": "Baad mein, | wireless ke liye Nobel, | Marconi ko mila. | Bose ko paisa nahi, | khoj pyaari thi! | Aur deewar banne ka, | mujhe kya mila?! | Badhiya haazma, | sir!",
-   "pops": [],
-   "scene": {
-    "place": "room",
-    "look": "study",
-    "cam": {
-     "shot": "front",
-     "d": 6.5,
-     "on": [
-      0,
-      1.35,
-      0
-     ]
-    },
-    "cast": [
-     {
-      "as": "uncle",
-      "at": [
-       -0.72,
-       0.2
-      ],
-      "do": "no",
-      "face": 20
-     },
-     {
-      "as": "fufaji",
-      "at": [
-       0.6,
-       0.3
-      ],
-      "do": "arms",
-      "face": -25,
-      "then": {
-       "at": 0.68,
-       "do": "talk"
-      },
-      "angry": true
-     }
-    ],
-    "match": "uncle",
-    "props": [
-     {
-      "is": "yantra",
-      "at": [
-       0,
-       0,
-       -1.4
-      ],
-      "size": 0.95
-     }
-    ],
-    "punch": 2
-   },
-   "say": [
-    [
-     "narrator",
-     "बाद में, वायरलेस के लिए नोबेल, मार्कोनी को मिला। बोस को पैसा नहीं, खोज प्यारी थी!"
-    ],
-    [
-     "fufaji",
-     "और दीवार बनने का, मुझे क्या मिला?!"
-    ],
-    [
-     "uncle",
-     "बढ़िया हाज़मा, सर!"
-    ]
-   ],
-   "fx": [
-    {
-     "is": "ting",
-     "on": 0,
-     "plus": 1.4,
-     "vol": 0.4
-    },
-    {
-     "is": "laughbig",
-     "on": 2,
-     "after": true,
-     "react": "fufaji",
-     "face": "angry"
-    }
-   ],
-   "beat": {
-    "2": 0.35
-   }
-  },
-  {
    "id": "end",
-   "hi": "उस दोस्त को भेजो, जो फ़ोन नहीं उठाता, और कहता है, नेटवर्क नहीं था! अगली बार सुनाऊँगा, जब मैं, दुनिया का पहला, हवाई डाकिया था!",
-   "cap": "Us dost ko bhejo, | jo phone nahi uthaata, | aur kehta hai, | network nahi tha! | Agli baar sunaaunga, | jab main, | duniya ka pehla, | hawaai daakiya tha!",
+   "hi": "उस दोस्त को भेजो, जो फ़ोन नहीं उठाता, और कहता है, नेटवर्क नहीं था!",
+   "cap": "Us dost ko bhejo, | jo phone nahi uthaata, | aur kehta hai, | network nahi tha!",
    "pops": [],
    "scene": {
     "place": "room",
@@ -1046,10 +731,6 @@
     [
      "narrator",
      "उस दोस्त को भेजो, जो फ़ोन नहीं उठाता, और कहता है, नेटवर्क नहीं था!"
-    ],
-    [
-     "dada",
-     "अगली बार सुनाऊँगा, जब मैं, दुनिया का पहला, हवाई डाकिया था!"
     ]
    ],
    "fx": [
