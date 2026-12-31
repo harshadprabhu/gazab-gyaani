@@ -46,7 +46,7 @@ When the check says no, repair the script or the engine; never switch a check of
    - A character says the fact out loud in plain words, so a viewer can tell it to a friend. The family, the jokes and the "madder step by step" are how it is told.
    - Write it in the script: `"science": "the fact in one sentence"`, and in `sources` the name and link of every place it was checked (a study, a museum, a university, NASA, ISRO; not only Wikipedia).
    - **The sources stand in the description of every video, on all three platforms** (name and link on YouTube, names on Instagram and Facebook; the posting job adds them from `sources`), with one line that tells the fact.
-   - **True history stories belong to the theme too** (owner, 30 December 2026, with a reel on the secret desert test of 1998: "I want to add such historical facts and a little lengthy videos as well").
+   - **True history stories belong to the theme too** (owner, 30 December 2026, with a reel on the secret desert test of 1998: "I want to add such historical facts and a little lengthy videos as well"; since 31 December under a minute like all others).
      Recipe, "Dada ke kisse" (`tools/batches/2026-12-30c.py`, W38 to W41): Dada says he was there, the grandchild catches every lie, but the fact itself is true and has science in it.
      A mystery in the first 3 seconds; then two to four tricks or steps, each with its name in big letters; one joke by a character after each; one scene pulls into the next;
      a line at the end that makes people wait for the next story. Not about religion, war dead or a living person. Nobody poor or in service is the fool of a joke: Dada is.
@@ -55,7 +55,8 @@ When the check says no, repair the script or the engine; never switch a check of
 1. Our own, unique idea. Not a known fact retold, not another channel's idea, lines, scenes or jokes. `tools/unique.py` must find nobody who made it.
 2. Funny and surprising, not a maths class: at most two numbers (three in a history story), no sums on screen. True science decides what happens, every fact checked at its source.
 3. Mixed topics: "what if", strange but true, animals, space, body, food, history. Never the same kind twice in a row.
-4. 45 to 65 seconds; history stories 75 to 110. Do not make them shorter.
+4. **Every video is under 60 seconds, the ending included, on all three platforms, history stories too** (owner, 31 December 2026: "keep it under a minute all around"; this replaces the older, longer lengths).
+   So the story has at most 56 seconds. Take out whole jokes or scenes, never speak faster and never cut the part that tells what it is about (6k). Keep the best joke, the wonder, one line of why, and whom to send it to. GitHub counts.
 
 **Picture**
 5. Real 3D, polished: soft light, full backgrounds, close faces. Nothing that looks drawn, flat, stiff or thrown together.
@@ -141,7 +142,7 @@ When the check says no, repair the script or the engine; never switch a check of
 1. `{"step": "voice", "name": "W37-..."}`: 18 machines speak the lines. Fetch the files of the run, then `video/engine/tight.py`, then `voice_fun.py ... -1 0`: that gives the sound and the exact times.
 2. `{"step": "draw", "name", "seconds", "bounds", "said"}`: 18 machines draw it, each four short parts from different places (`tools/piece.sh`), so no machine waits for a slow scene. Meanwhile mix voice, music and effects into `video/fast.m4a` and listen to every line with Whisper.
 3. Put it together with `tools/join.py` (a mistake in one place: draw only those frames again with `"only"`; a scene is on screen from 0.18 s after its line starts in `bounds` to 0.18 s after the next one starts, so frames `round((start + .18) * 30)`; then look at the pictures around both ends), add names and ending with `handles.sh`, look at it, send it to the owner.
-4. `{"step": "join", "name", "seconds", "runs"}` keeps exactly that video in stock. After the owner's "approved": script to main with `"approved": true`, `"first": true` and without `"hold"`.
+4. `{"step": "join", "name", "seconds", "runs"}` keeps exactly that video in stock. A video made shorter: draw only the changed scenes (`"only"`) and take the others from the first drawing with `"seconds"` (its length) and `"moves": [[first, last + 1, new first]]` in that run. After the owner's "approved": script to main with `"approved": true`, `"first": true` and without `"hold"`.
 Delete the pieces of a run once they are fetched.
 
 ## Tools the owner chose (30 December 2026)
@@ -160,7 +161,7 @@ The tests stop a script from W38 on without effects, a punch and three match cut
 ## Before a video is approved or sent: every point must be yes
 - [ ] Something strange happens in the first second, and the first words are the hook
 - [ ] A second joke before second 10; no explanation before second 20
-- [ ] 45 to 65 seconds without the ending
+- [ ] Under 60 seconds with the ending
 - [ ] Names and logos easy to read on every background, not touching the big text
 - [ ] The ending is there: a character asks, three buttons, nothing covers a face
 - [ ] Every caption is spoken, by the right voice; no pause over about 0.35 seconds that is not a joke
@@ -203,6 +204,7 @@ The tests stop a script from W38 on without effects, a punch and three match cut
 | "Thandak" was missing at 0:46 in Baraat to the Sun; the owner heard it, not I. The tool against hiss took the badly heard last word for noise, and "speech 0.76" looks at the whole, not at each line | `tail.py` cuts nothing when it did not hear the last word, the voice maker says such a line again, and `check_video.py sound` stops the video. A voice line put right later: only that scene's sound is mixed again and joined softly, the drawing stays |
 | People who saw the bell video (W39) did not understand it: the word "wireless" was never said, the phone came only in the second minute | The stranger test (6k), `about` in the script, GitHub checks it |
 | The voices of Baraat (W42) were made a second time after it was uploaded, next to the bell video: the work branch still had its script | `tools/stock.py` leaves out every video that main has uploaded, and makes nothing while the quick way is at work. One video at a time |
+| The bell story (W39) took 1:43: "a little lengthy" | Under 60 seconds: 8 scenes, 18 spoken parts, about 800 letters, 5 laughs (`tools/batches/2026-12-31d.py` shows what was taken out) |
 | Known facts retold: hundreds of the same videos exist | Invent the situation; the fact is only the reason |
 
 ## Changing the names or the ending
