@@ -54,6 +54,9 @@ def problems(s, name, body=None):
         if sum(p[0] == "narrator" for p in P) * 2 > len(P): out.append("the narrator speaks more than half: let the characters say it")
         if sum(bool(x.get("react")) for x in X) < 3: out.append("show the face the joke hits (\"react\") in at least 3 laughs")
         if sum(x["is"] == "laughbig" for x in X) > 3: out.append("more than 3 big laughs")
+    if n >= 39 and n != 42 and not s.get("hold"):  # under a minute, the ending of 3.5 s included (owner, 31 December 2026); measured on W39: 17.6 letters a second
+        P = [p for l in s["lines"] for p in l.get("say") or [["narrator", l.get("hi", "")]]]; laughs = sum({"laugh": 1.7, "laughbig": 2.6}.get(x["is"], 0) for l in s["lines"] for x in l.get("fx", []))
+        if (sec := sum(len(p[1]) for p in P) / 18 + laughs + .15 * len(P)) > 58: out.append(f"about {sec + 3.5:.0f} s: every video stays under 60 s, take out whole jokes or scenes (about 800 letters, 18 spoken parts, 5 or 6 laughs)")
     if n >= 39:
         early = " ".join(l.get("hi", "") for l in s["lines"][:2]); about = s.get("about") or []
         if len(about) < 2: out.append("say in \"about\" what the story is about and the thing from everybody's life it belongs to (two words, as they are spoken)")

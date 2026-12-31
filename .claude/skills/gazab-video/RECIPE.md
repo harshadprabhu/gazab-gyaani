@@ -13,7 +13,9 @@ Mad idea: a wedding procession dances to the Sun. Known joke: Fufaji is angry ag
 5. To whom does the viewer send it? ("Apne naraaz Fufaji ko")
 If the five sentences are not funny when told aloud, choose another story. If a ten-year-old does not know after two scenes what it is about, write it again (6k).
 
-## Scene by scene (8 to 11 scenes, 60 to 100 seconds)
+**W42 is 1:11 long; since then every video stays under 60 seconds, ending included (owner). So take 7 or 8 of these scenes: join 3 with 4, and leave out 5 or 7.**
+
+## Scene by scene (7 or 8 scenes, at most 56 seconds before the ending)
 | Scene | What it does | In W42 |
 |---|---|---|
 | 1. Hook, 0 to 7 s | A character says the mad or angry line within 2 seconds, laugh at once, the reason follows, second laugh | "Shaadi ka card, WhatsApp pe bheja?!" ... "Suraj par?! Cooler toh hai na?!" |
@@ -29,8 +31,8 @@ Then the ending with the three buttons.
 
 ## Numbers of a good script (GitHub checks most of them)
 - The first words belong to a character, at most about 40 letters. The narrator speaks at most half of the parts and only when a character cannot say it.
-- 18 to 30 spoken parts, each one short sentence or two; the funny word last, a beat before it.
-- 7 to 10 laughs, at most 3 big ones; in at least 3 of them the camera shows the face the joke hits (`react`).
+- 16 to 20 spoken parts, about 800 letters together, each one short sentence or two; the funny word last, a beat before it.
+- 5 or 6 laughs, one or two big ones; in at least 3 of them the camera shows the face the joke hits (`react`).
 - At least 8 effects, 3 match cuts, one `punch`; two spoken words in `about`; at least 2 sources with links; `science` in one sentence.
 - 4 to 6 people, all clearly different; things held in a real grip; everybody who sits has a seat.
 - A different place, look and first joke than the last three videos.

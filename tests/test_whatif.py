@@ -24,6 +24,7 @@ class WhatIf(unittest.TestCase):
     def test_a_stranger_knows_early_what_the_story_is_about(self):
         import copy; sys.path.insert(0, "tools"); import rules
         s = json.load(open("video/whatif/W39-dada-and-the-ghost-bell/script.json", encoding="utf-8")); self.assertEqual(rules.problems(s, "W39-x"), [])
+        a = copy.deepcopy(s); a.pop("hold", 0); self.assertEqual(rules.problems(a, "W39-x"), []); a["lines"] += a["lines"][2:5]; self.assertTrue(any("under 60 s" in p for p in rules.problems(a, "W39-x")))
         a = copy.deepcopy(s); del a["about"]; self.assertTrue(any("about" in p for p in rules.problems(a, "W39-x")))
         a = copy.deepcopy(s); a["lines"] = a["lines"][2:]; self.assertTrue(any("first two scenes" in p for p in rules.problems(a, "W39-x")))
 
@@ -204,6 +205,8 @@ class Scripts(unittest.TestCase):
         base = {p: f"a{p}" for p in range(72)}; again = {p: f"b{p}" for p in range(72)}
         got = J.plan(720, [(None, base), ([(20, 38), (100, 118)], again)]); seq = [(f, i) for f, a, z in got for i in range(a, z)]
         self.assertEqual(len(seq), 720); self.assertEqual([k for k, (f, _) in enumerate(seq) if f[0] == "b"], [*range(20, 38), *range(100, 118)]); self.assertEqual(seq[0], ("a0", 0)); self.assertEqual(seq[719], ("a71", 9))
+        cut = J.plan(300, [(J.frames("@24.0@100:200:0,400:450:100"), base), (J.frames("150:300"), again)])  # a shorter video from scenes of a longer one
+        seq = [(f, i) for f, a, z in cut for i in range(a, z)]; self.assertEqual((seq[0], seq[99], seq[100], seq[150]), (("a10", 0), ("a19", 9), ("a40", 0), ("b0", 0))); self.assertEqual(len(seq), 300)
         del base[5]
         with self.assertRaises(SystemExit): J.plan(720, [(None, base)])
 

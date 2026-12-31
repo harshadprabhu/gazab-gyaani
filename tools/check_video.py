@@ -33,6 +33,8 @@ def sound(f, said, script, voice):
     out = last_words(f, said); h = noise(voice); e = ff("-i", f, "-af", "ebur128", "-f", "null", "-"); loud = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", e)[-1])
     if h: out.append("hiss or noise at " + ", ".join(map(str, h[:8])) + " s")
     if not -17 <= loud <= -12: out.append(f"loudness {loud}")
+    sec = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True, check=True).stdout)
+    if sec > 56.4: out.append(f"too long: {sec:.1f} s and an ending of 3.5 s, every video stays under 60 s")
     v = sorted(json.load(open(said)), key=lambda x: x["a"])
     n = {}; most = []  # how long it may be quiet after each spoken part: longer only where the public laughs
     for x in v:

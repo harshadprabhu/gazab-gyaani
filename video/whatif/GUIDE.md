@@ -18,19 +18,19 @@ A changed script is made again. To have one video made again without changing it
 4. Somebody wants something and does it with their hands (`hold`). Faces close, something always moving. Nobody just stands and explains.
 5. End on a line for one certain person: "ye us dost ko bhejo jo ...". Never the same ending twice in a row.
 Do not write "follow" or "subscribe" in a script: a 3 to 4 second ending where one of our characters asks for it is put behind every video at upload (`video/engine3d/handles.sh`, `video/outro`).
-Length stays 45 to 65 seconds: the owner wants the watch time.
+Length: under 60 seconds with the ending (owner, 31 December 2026).
 
 ## Our own idea, always
 The situation is invented by us and passes `tools/unique.py` (see `DAILY.md`, step 2). A known fact retold is not enough, even with new pictures.
 
-## The story (10 to 13 lines, 45 to 65 seconds)
+## The story (7 to 9 lines, at most 56 seconds before the ending)
 1. Hook in the first 2 seconds: something impossible already happening in everyday Indian life.
 2. What it leads to, shown and not counted: at most two numbers in the whole video. Real numbers, with a link in `sources`; our own guesses say so in `notes`.
 3. "Pehli dikkat": it goes wrong. Then again, worse. The joke comes from real people: Mummy, Fufaji, auto driver.
 4. A twist: the thing everybody forgot.
 5. End on a new question that people can answer in the comments.
 
-## Rarely: a scientist's wrong guess, a mystery, an accident (9 or 10 lines, 45 to 60 seconds)
+## Rarely: a scientist's wrong guess, a mystery, an accident (7 to 9 lines, at most 56 seconds)
 Only when `tools/unique.py` finds nobody who told it. Few numbers, no sums. Newest examples: `W25` to `W31`.
 1. Hook: the strangest true sentence of the story ("Scientists ko space se signal mila. Wo kisi ka lunch nikla!").
 2. What everybody believed, played seriously by a character.
@@ -40,7 +40,7 @@ Only when `tools/unique.py` finds nobody who told it. Few numbers, no sums. Newe
 6. A last line that brings it home: Mummy, the balcony, the school teacher, or a question for the comments.
 Show the thing itself big in the picture (the animal, the machine). A new place at least every second line.
 
-## Another kind: a true story ("bad news" videos, 45 to 60 seconds)
+## Another kind: a true story ("bad news" videos, at most 56 seconds)
 Built on one real experiment or event that proves an everyday habit wrong. Mix these with the impossible questions.
 1. Speak to the viewer's habit, then "aapke liye ek buri khabar hai!"
 2. The rule everybody believes, and why it sounds right.

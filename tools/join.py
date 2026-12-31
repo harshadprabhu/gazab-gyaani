@@ -3,6 +3,7 @@
 usage: join.py SECONDS SOUND.m4a OUT.mp4 DIR[=142:283,1264:1418] [DIR=... ...]
        join.py parts SECONDS MACHINE|missing DIR [142:283,...]      says which parts (number, first frame, last + 1) that machine draws, for tools/piece.sh
 Each DIR holds the parts of one drawing run (x-00of72.mp4 to x-71of72.mp4), each =part the frames that run drew ("only" in video/fast.json).
+DIR=@99.47@701:1090:483,...  takes frames 701 to 1089 of a drawing that was 99.47 s long and puts them at frame 483: scenes kept when a video is made shorter.
 DIR may also be one finished video (.mp4), to change only some frames of it. A later DIR wins over an earlier one; a frame nobody drew stops the work. Needs ffmpeg."""
 import glob, os, re, subprocess, sys
 N = 72; MACHINES = 18
@@ -15,10 +16,16 @@ def spans(total, only=None):
 
 
 def plan(total, runs):
-    """runs: [(only, {piece number: file})]. Returns [(file, first frame inside it, last + 1)]."""
+    """runs: [(only, {piece number: file})], for a drawing of another length [((its frames, [(first, last + 1, new first)]), files)]. Returns [(file, first frame inside it, last + 1)]."""
     own = [None] * total
     for only, files in runs:
         if isinstance(files, str): own = [(files, f) for f in range(total)]; continue  # a whole finished video
+        if isinstance(only, tuple):
+            old = [None] * only[0]
+            for p, (a, z) in enumerate(spans(only[0])):
+                if p in files: old[a:z] = [(files[p], f - a) for f in range(a, z)]
+            for a, z, n in only[1]: own[n:n + z - a] = old[a:z]
+            continue
         for p, (a, z) in enumerate(spans(total, only)):
             if p in files:
                 for f in range(a, z): own[f] = (files[p], f - a)
@@ -31,7 +38,9 @@ def plan(total, runs):
     return [tuple(x) for x in out]
 
 
-def frames(o): return [tuple(map(int, x.split(":"))) for x in o.split(",")] if o else None
+def frames(o):
+    if o and o[0] == "@": _, sec, m = o.split("@"); return int(float(sec) * 30), [tuple(map(int, x.split(":"))) for x in m.split(",")]
+    return [tuple(map(int, x.split(":"))) for x in o.split(",")] if o else None
 def number(f): return int(re.search(r"-(\d+)of%d\.mp4$" % N, f)[1])
 def found(d): return {number(f): f for f in glob.glob(d + "/**/*of%d.mp4" % N, recursive=True)}
 
