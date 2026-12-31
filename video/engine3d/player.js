@@ -63,7 +63,7 @@ window.renderAt = (t, quality = .93) => {
   let k = 0; while (k < S.lines.length - 1 && t >= ST[k + 1]) k++; const seen = built[S.lines[k].id], sc = get(k), tl = t - ST[k], dur = ST[k + 1] - ST[k];
   if (!seen) for (let u = 0; u < tl - .05; u += .05) sc.update(u, dur, ST[k] + u); // a part of the video that starts in the middle of a scene: play it up to here first, so nobody jumps
   // motion blur: the frame is the average of D.sub moments inside half a frame's time
-  for (let i = 0; i < D.sub; i++) { R.shadowMap.autoUpdate = false; R.shadowMap.needsUpdate = i === 0; const j = SHIFT[i % SHIFT.length]; cam.setViewOffset(W, H, j[0], j[1], W, H); pose(k, sc, Math.min(t + i / D.sub * .5 / FPS, ST[k + 1] - .001)); c.globalAlpha = 1 / (i + 1); c.drawImage(gl, 0, 0, W, H); }
+  sc.cut = t - ST[k]; for (let i = 0; i < D.sub; i++) { R.shadowMap.autoUpdate = false; R.shadowMap.needsUpdate = i === 0; const j = SHIFT[i % SHIFT.length]; cam.setViewOffset(W, H, j[0], j[1], W, H); pose(k, sc, Math.min(t + i / D.sub * .5 / FPS, ST[k + 1] - .001)); c.globalAlpha = 1 / (i + 1); c.drawImage(gl, 0, 0, W, H); }
   c.globalAlpha = 1; bloom(); overlay(k, t, sc); if (S.style === 'outro') askFollow(t, k); subscribe(t);
   return out.toDataURL('image/jpeg', quality);
 };
