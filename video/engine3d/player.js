@@ -43,6 +43,7 @@ function bloom() { gc.filter = 'contrast(2.8) brightness(.62) blur(7px)'; gc.dra
 function pose(k, sc, t) { // one 3D picture: scene, then camera extras (hand-held drift, a push on each beat, a zoom at each cut)
   const tl = t - ST[k], dur = ST[k + 1] - ST[k]; cam.up.set(0, 1, 0); cam.fov = 50; const sh = sc.update(Math.max(0, tl), dur, t) || 0;
   if (k && !S.lines[k].scene?.match) cam.fov *= 1 + .07 * (1 - glide(tl / .5)); // a soft settle after each cut
+  const pu = S.lines[k].scene?.punch; if (pu !== undefined) { const w = (D.said || []).filter(x => x.line === k)[pu]; if (w) { const x = (tl + ST[k] - (w.a + .3 + (w.b - w.a) * .45)) / .2; if (x > 0) cam.fov *= 1 - .15 * (x < 1 ? 1.1 * x * x * (3 - 2 * x) : 1 + .1 * Math.exp(-(x - 1) * 2.2)); } } // "punch": the camera jumps closer in six pictures on the joke and settles back a little
   cam.rotateX(Math.sin(t * .9) * .002 + Math.sin(t * .37 + 2) * .003); cam.rotateY(Math.sin(t * .53) * .003); cam.rotateZ(Math.sin(t * .47 + 1) * .003); if (sh) { cam.position.x += Math.sin(t * 71) * sh; cam.position.y += Math.sin(t * 57 + 1) * sh; }
   cam.updateProjectionMatrix(); draw(sc.scene, cam, sc.focus?.[0] ?? cam.position.distanceTo(new T.Vector3(0, 1.4, 0)), sc.focus?.[1] ?? 3);
 }

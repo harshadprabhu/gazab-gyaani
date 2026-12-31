@@ -8,6 +8,20 @@ class WhatIf(unittest.TestCase):
     def make(self, root, name, **s):
         d = os.path.join(root, name); os.makedirs(d); json.dump(s, open(d + "/script.json", "w")); open(d + "/scene.js", "w").close()
 
+    def test_sound_effects_and_camera(self):  # the owner's tools must really be used: from W38 on, real effects, a punch on a joke and a match cut in every video
+        import glob, sys
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); self.assertIn("effects.py", open(root + "/tools/sound.sh").read())
+        for f in sorted(glob.glob(root + "/video/whatif/W*/script.json")):
+            s = json.load(open(f)); n = int(os.path.basename(os.path.dirname(f))[1:3])
+            for l in s["lines"]:
+                parts = len(l.get("say") or [1])
+                for x in l.get("fx", []):
+                    self.assertTrue(os.path.exists(f"{root}/video/sounds/{x['is']}.ogg"), x["is"]); self.assertLess(x.get("on", 0), parts); self.assertLessEqual(x.get("vol", .4), 1)
+                if "punch" in l["scene"]: self.assertLess(l["scene"]["punch"], parts)
+            if n < 38: continue
+            with self.subTest(f):
+                self.assertGreaterEqual(sum(len(l.get("fx", [])) for l in s["lines"]), 8, "sound effects"); self.assertTrue(any("punch" in l["scene"] for l in s["lines"]), "a punch on the best joke"); self.assertGreaterEqual(sum("match" in l["scene"] for l in s["lines"]), 3, "match cuts")
+
     def test_nobody_twice(self):
         """The owner's rule (31 December 2026): no person twice in a picture, and no two people with the same body in one video."""
         src = open(ROOT + "/video/engine3d/cast.js", encoding="utf-8").read(); src = src[src.index("export const WHO = {"):src.index("export function named")]

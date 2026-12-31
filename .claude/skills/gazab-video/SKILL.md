@@ -90,10 +90,13 @@ Delete the pieces of a run once they are fetched.
 |---|---|
 | FFmpeg | cuts, joins, loudness, names and ending |
 | Whisper | hears every spoken line again before a video is sent |
-| Earshot (MIT) | sound effects: `earshot make "a crowd cheering, 4 seconds" -o x.wav`; one for each thing that happens, none without a reason |
-| Remotion (free for up to 3 people) | animated titles and flat graphics; our 3D people are drawn by our own engine, which follows the same rules |
-| Openverse | free pictures and sounds; only CC0 or public domain, note where they come from |
-| ShotCraft, MotionMaxxing | camera moves and smooth movement: not installed yet; what they stand for is rule 6b |
+| Earshot (MIT) | real sound effects in every video: `"fx"` in the script line, sounds in `video/sounds/` (its README says how to add one), mixed by `video/engine/effects.py`; one for each thing that happens, none without a reason, at least 8 a video |
+| Remotion (free for up to 3 people) | not used in the videos so far: our own engine draws the titles too. Only for a flat graphic the engine cannot draw |
+| Openverse | free pictures and sounds; only CC0 or public domain, note where they come from. Nothing used so far: it limits our searches |
+| ShotCraft (Apache 2.0) | made for product adverts, so we take its camera ideas: `"cam": {"shot": "crane", "hold": true}` rises from the faces to the whole place (big arrivals), `"punch": N` in a scene jumps closer on spoken part N (0 is the first): the best joke, 1 to 3 a video |
+| MotionMaxxing (Apache 2.0) | measured numbers for movement: things land slowing down and leave speeding up, one bounce at most per picture, neighbours start 1 to 3 pictures apart, never a frozen picture |
+
+The tests stop a script from W38 on without effects, a punch and three match cuts. Never say a tool is used when it is not.
 
 ## Before a video is approved or sent: every point must be yes
 - [ ] Something strange happens in the first second, and the first words are the hook
