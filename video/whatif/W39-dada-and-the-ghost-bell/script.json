@@ -51,7 +51,7 @@
  },
  "lines": [
   {
-   "id": "hook",
+   "hands": 2, "id": "hook",
    "hi": "ना तार, ना किसी का हाथ। और घंटी, अपने आप बज गई! भूत! भूत! भूत नहीं! मैं था! दादा! ये एक सौ तीस साल पुरानी बात है! तभी तो, अब सुनाई कम देता है!",
    "cap": "Na taar, | na kisi ka haath. | Aur ghanti, | apne aap baj gayi! | Bhoot! Bhoot! | Bhoot nahi! Main tha! | Dada! | Ye 130 saal | puraani baat hai! | Tabhi toh, | ab sunaai kam deta hai!",
    "pops": [

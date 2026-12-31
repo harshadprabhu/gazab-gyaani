@@ -47,7 +47,7 @@
  },
  "lines": [
   {
-   "id": "hook",
+   "hands": 2, "id": "hook",
    "hi": "दुनिया की पहली सरकारी हवाई डाक, उतरी कहाँ? जेल के पास! हाथ ऊपर! कौन है?! डाकिया! दादा! उन्नीस सौ ग्यारह में, आप पैदा भी नहीं हुए थे! मैं पार्सल में था!",
    "cap": "Duniya ki pehli | sarkaari hawaai daak, | utri kahaan? | Jail ke paas! | Haath upar! Kaun hai?! | Daakiya! | Dada! 1911 mein, | aap paida bhi | nahi hue the! | Main parcel mein tha!",
    "pops": [
