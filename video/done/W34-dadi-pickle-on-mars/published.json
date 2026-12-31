@@ -1,0 +1,17 @@
+{
+ "slot": "2026-12-31T13:00",
+ "youtube": {
+  "ok": true,
+  "privacy": "public",
+  "url": "https://youtu.be/5LMgCIZwVmM"
+ },
+ "instagram": {
+  "ok": true,
+  "url": "https://www.instagram.com/reel/DhmsfSAoRr5/"
+ },
+ "facebook": {
+  "ok": true,
+  "url": "https://www.facebook.com/reel/1509930737132434/",
+  "kind": "reel"
+ }
+}
