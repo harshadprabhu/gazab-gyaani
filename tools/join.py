@@ -47,8 +47,8 @@ def main(sec, sound, out, *dirs):
         d, _, o = d.partition("="); runs.append((frames(o), found(d)))
     P = plan(total, runs); cmd = ["ffmpeg", "-nostdin", "-y", "-loglevel", "error"]
     for f, _, _ in P: cmd += ["-i", f]
-    g = "".join(f"[{i}:v]settb=1/30,setpts=N,trim=start_frame={a}:end_frame={z},setpts=PTS-STARTPTS[p{i}];" for i, (_, a, z) in enumerate(P)) + "".join(f"[p{i}]" for i in range(len(P))) + f"concat=n={len(P)}:v=1,settb=1/30,setpts=N,tpad=stop=3:stop_mode=clone,fps=30,format=yuv420p[v]"  # older ffmpeg versions lose the last frame without the padding
-    subprocess.run(cmd + ["-i", sound, "-filter_complex", g, "-map", "[v]", "-frames:v", str(total), "-map", f"{len(P)}:a", "-c:v", "libx264", "-preset", os.environ.get("PRESET", "medium"), "-b:v", "7000k", "-maxrate", "9500k", "-bufsize", "14000k", "-c:a", "copy", "-movflags", "+faststart", out], check=True)
+    g = "".join(f"[{i}:v]settb=1/30,setpts=N,trim=start_frame={a}:end_frame={z},setpts=PTS-STARTPTS[p{i}];" for i, (_, a, z) in enumerate(P)) + "".join(f"[p{i}]" for i in range(len(P))) + f"concat=n={len(P)}:v=1,settb=1/30,setpts=N,tpad=stop=3:stop_mode=clone,format=yuv420p[v]"  # older ffmpeg versions lose a frame without the padding, and with fps or a frame rate here
+    subprocess.run(cmd + ["-i", sound, "-filter_complex", g, "-map", "[v]", "-frames:v", str(total), "-vsync", "passthrough", "-map", f"{len(P)}:a", "-c:v", "libx264", "-preset", os.environ.get("PRESET", "medium"), "-b:v", "7000k", "-maxrate", "9500k", "-bufsize", "14000k", "-c:a", "copy", "-movflags", "+faststart", out], check=True)
     n = int(subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v", "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", out], capture_output=True, text=True, check=True).stdout.strip().strip(","))
     if n != total: raise SystemExit(f"STOP: {n} of {total} frames")
     print(f"Joined {len(P)} parts, {n} frames")
