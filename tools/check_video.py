@@ -11,6 +11,20 @@ def ff(*a): return subprocess.run(["ffmpeg", "-hide_banner", "-nostats", *a], ca
 def norm(t): return re.sub(r"[^\w\u0900-\u097f]", "", t.replace("़", "").replace("ँ", "ं").lower())
 
 
+def noise(video, sr=24000):
+    """Bursts of hiss about as loud as the voice, .22 s or longer: the voice maker's rubbish after a last word (video/engine/tail.py takes it away)."""
+    import numpy as np
+    x = np.frombuffer(subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-i", video, "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"], capture_output=True).stdout, np.float32); k = len(x) // 480 - 2; w = np.hanning(960); f = np.fft.rfftfreq(960, 1 / sr); b = (f > 300) & (f < 11000)
+    X = np.abs(np.fft.rfft(np.stack([x[i * 480:i * 480 + 960] * w for i in range(k)]))) ** 2 + 1e-12; ref = np.percentile(10 * np.log10(X.sum(1)), 80); bad = (np.exp(np.log(X[:, b]).mean(1)) / X[:, b].mean(1) > .18) & (10 * np.log10(X[:, f > 5000].sum(1)) > ref - 22); out = []; i = 0
+    while i < k:
+        if not bad[i]: i += 1; continue
+        j = i
+        while j < k and bad[j:j + 4].any(): j += 1
+        if j - i >= 11: out.append(round(i * .02, 1))
+        i = max(j, i + 1)
+    return out
+
+
 def main(script, video, sheet):
     s = json.load(open(script)); bad = []
     i = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type,width,height,r_frame_rate", "-of", "json", video], capture_output=True, text=True, check=True).stdout)
@@ -25,6 +39,8 @@ def main(script, video, sheet):
     for w in ("black_start", "freeze_start", "silence_start"):
         t = re.findall(w + r":\s*([\d.]+)", e)
         if t: bad.append(f"{w[:-6]} at {', '.join(t[:5])} s")
+    h = noise(video)
+    if h: bad.append("hiss or noise at " + ", ".join(map(str, h[:8])) + " s")
     if not -17 <= loud <= -12: bad.append(f"loudness {loud}")
     said = [{"id": l["id"] + (f"/{p[0]}{n}" if l.get("say") else ""), "hi": p[1] if l.get("say") else l["hi"]} for l in s["lines"] for n, p in enumerate(l.get("say") or [[None, l["hi"]]])]  # every voice by itself
     for l in said:  # how much of each line is heard, in order of its letters

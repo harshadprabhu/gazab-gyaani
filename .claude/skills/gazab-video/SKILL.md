@@ -36,6 +36,8 @@ When the owner gives a new rule or complains, add it here in the same piece of w
     4. **Stagger**: people and things start one after the other, never all at once (`late`; `"pop": true` in a crowd lets them jump in one by one).
     5. **Match cut**: at least two in every video. A cut goes from one shape to the same shape in the same spot: a face to a face, a thing to the same thing in another place.
        In the script: the last speaker of a line and the first of the next (`"match": true`), or `"match": "bhai"` when the narrator speaks first. Plan them while writing the story.
+6c. **Nobody appears twice** (owner, 31 December 2026). Never the same person twice in one picture, crowds included, and never two people with the same body in one video (Mummy and `girl`, `bhai` and `sabziwala`, Fufaji and `sardar`, `dabbawala` and `drummer`): they look like twins. In a crowd, name everybody in `who`. The tests stop a script that breaks this.
+6d. **Nothing disturbing in the sound** (owner, 31 December 2026: "What is that disturbing noise in between?"). The voice maker went on after the last word with hiss as loud as the voice, in 13 of 24 lines of Dadi on Mars; the check only listened for the words. `video/engine/tail.py` now ends each line after its last real word, and `tools/check_video.py` stops a video with hiss. Before sending a video, also look at the picture of the sound of every line (`tools/sound_picture.py`): after the last word it must be black.
 7. **All three names with their logos on the video from the first to the last frame**: YouTube @gazabgyani, Instagram @gazab_gyani, Facebook Gazab Gyani.
 8. **Every video ends with a character asking to follow and subscribe**, with the three buttons.
    Both 7 and 8 are added by `video/engine3d/handles.sh`. Stock files do not have them yet: that is right, they are added at upload.
@@ -89,10 +91,13 @@ Delete the pieces of a run once they are fetched.
 |---|---|
 | FFmpeg | cuts, joins, loudness, names and ending |
 | Whisper | hears every spoken line again before a video is sent |
-| Earshot (MIT) | sound effects: `earshot make "a crowd cheering, 4 seconds" -o x.wav`; one for each thing that happens, none without a reason |
-| Remotion (free for up to 3 people) | animated titles and flat graphics; our 3D people are drawn by our own engine, which follows the same rules |
-| Openverse | free pictures and sounds; only CC0 or public domain, note where they come from |
-| ShotCraft, MotionMaxxing | camera moves and smooth movement: not installed yet; what they stand for is rule 6b |
+| Earshot (MIT) | real sound effects in every video: `"fx"` in the script line, sounds in `video/sounds/` (its README says how to add one), mixed by `video/engine/effects.py`; one for each thing that happens, none without a reason, at least 8 a video, always soft and short (at most 2.5 s): never louder than a voice, no hiss, buzz or howling |
+| Remotion (free for up to 3 people) | not used in the videos so far: our own engine draws the titles too. Only for a flat graphic the engine cannot draw |
+| Openverse | free pictures and sounds; only CC0 or public domain, note where they come from. Nothing used so far: it limits our searches |
+| ShotCraft (Apache 2.0) | made for product adverts, so we take its camera ideas: `"cam": {"shot": "crane", "hold": true}` rises from the faces to the whole place (big arrivals), `"punch": N` in a scene jumps closer on spoken part N (0 is the first): the best joke, 1 to 3 a video |
+| MotionMaxxing (Apache 2.0) | measured numbers for movement: things land slowing down and leave speeding up, one bounce at most per picture, neighbours start 1 to 3 pictures apart, never a frozen picture |
+
+The tests stop a script from W38 on without effects, a punch and three match cuts. Never say a tool is used when it is not.
 
 ## Before a video is approved or sent: every point must be yes
 - [ ] Something strange happens in the first second, and the first words are the hook
@@ -118,7 +123,8 @@ Delete the pieces of a run once they are fetched.
 | "Night" rooms bright, deep sea like the moon, fur like a hedgehog | `"dark": true`; look at the stills beside a real photo |
 | One video took over two hours: a machine that got a whole forest scene ran out of time (W38) | Every machine draws four short parts from different places; one picture uses one processor, so four are drawn at once. Big scenes need about 3 GB each: never more than four |
 | A cup or bucket stuck to a waving wrist (W38) | Whoever holds something keeps that arm quiet (`grip` in `cast.js`), only the free hand moves; look at every held thing large, also in movement |
-| Steam from the pot covered the hero's face (W41) | Nobody stands behind steam, smoke or fire: put the pot to one side and the person on the other, and look at that scene large |
+| Steam covered the hero's face (W41, W34) | Nobody stands behind steam, smoke or fire: put the pot to one side and the person on the other, and look at that scene large |
+| Everybody's hands were turned the wrong way, bent at the wrist and always in front of the belly (all videos up to W41) | The hands are now measured on each body (`PAWS` in `cast.js`). Standing: arms hang loosely, thumbs to the front, fingers a little bent. Talking: a new gesture every one to two seconds, mostly one hand (`SAY`). Listening: the arms rest. A thing sits in the fist, the right way up. In every new video look at the hands LARGE, of each person: standing, talking, holding. A new body goes through the same look first |
 | An old script of the same name on `main` replaced a finished video in the stock (W34) | While a new version is on a work branch, the copy on `main` has `"hold": true` |
 | A changed engine did not remake a video in stock | Stock looks only at the script: raise `"take"` in its `voice` |
 | A post on YouTube but not on Instagram and Facebook | Check all three after each time; 0 to 5 views is a delivery problem, not a bad video |

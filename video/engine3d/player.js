@@ -43,6 +43,7 @@ function bloom() { gc.filter = 'contrast(2.8) brightness(.62) blur(7px)'; gc.dra
 function pose(k, sc, t) { // one 3D picture: scene, then camera extras (hand-held drift, a push on each beat, a zoom at each cut)
   const tl = t - ST[k], dur = ST[k + 1] - ST[k]; cam.up.set(0, 1, 0); cam.fov = 50; const sh = sc.update(Math.max(0, tl), dur, t) || 0;
   if (k && !S.lines[k].scene?.match) cam.fov *= 1 + .07 * (1 - glide(tl / .5)); // a soft settle after each cut
+  const pu = S.lines[k].scene?.punch; if (pu !== undefined) { const w = (D.said || []).filter(x => x.line === k)[pu]; if (w) { const x = (tl + ST[k] - (w.a + .3 + (w.b - w.a) * .45)) / .2; if (x > 0) cam.fov *= 1 - .15 * (x < 1 ? 1.1 * x * x * (3 - 2 * x) : 1 + .1 * Math.exp(-(x - 1) * 2.2)); } } // "punch": the camera jumps closer in six pictures on the joke and settles back a little
   cam.rotateX(Math.sin(t * .9) * .002 + Math.sin(t * .37 + 2) * .003); cam.rotateY(Math.sin(t * .53) * .003); cam.rotateZ(Math.sin(t * .47 + 1) * .003); if (sh) { cam.position.x += Math.sin(t * 71) * sh; cam.position.y += Math.sin(t * 57 + 1) * sh; }
   cam.updateProjectionMatrix(); draw(sc.scene, cam, sc.focus?.[0] ?? cam.position.distanceTo(new T.Vector3(0, 1.4, 0)), sc.focus?.[1] ?? 3);
 }
@@ -62,7 +63,7 @@ window.renderAt = (t, quality = .93) => {
   let k = 0; while (k < S.lines.length - 1 && t >= ST[k + 1]) k++; const seen = built[S.lines[k].id], sc = get(k), tl = t - ST[k], dur = ST[k + 1] - ST[k];
   if (!seen) for (let u = 0; u < tl - .05; u += .05) sc.update(u, dur, ST[k] + u); // a part of the video that starts in the middle of a scene: play it up to here first, so nobody jumps
   // motion blur: the frame is the average of D.sub moments inside half a frame's time
-  for (let i = 0; i < D.sub; i++) { R.shadowMap.autoUpdate = false; R.shadowMap.needsUpdate = i === 0; const j = SHIFT[i % SHIFT.length]; cam.setViewOffset(W, H, j[0], j[1], W, H); pose(k, sc, Math.min(t + i / D.sub * .5 / FPS, ST[k + 1] - .001)); c.globalAlpha = 1 / (i + 1); c.drawImage(gl, 0, 0, W, H); }
+  sc.cut = t - ST[k]; for (let i = 0; i < D.sub; i++) { R.shadowMap.autoUpdate = false; R.shadowMap.needsUpdate = i === 0; const j = SHIFT[i % SHIFT.length]; cam.setViewOffset(W, H, j[0], j[1], W, H); pose(k, sc, Math.min(t + i / D.sub * .5 / FPS, ST[k + 1] - .001)); c.globalAlpha = 1 / (i + 1); c.drawImage(gl, 0, 0, W, H); }
   c.globalAlpha = 1; bloom(); overlay(k, t, sc); if (S.style === 'outro') askFollow(t, k); subscribe(t);
   return out.toDataURL('image/jpeg', quality);
 };

@@ -18,6 +18,7 @@ if python3 -c "import json,sys;sys.exit(json.load(open(sys.argv[1])).get('voice'
   for f in config.json model.bin tokenizer.json vocabulary.txt; do get "Systran/faster-whisper-small/resolve/main/$f" "$WH/$f"; done
   VP="${VOICE_PYTHON:-python3}"  # one at a time: the voice model needs about 5 GB of memory
   "$VP" "$G/engine/voice_fun.py" "$MODEL" "$CB" "$WH" "$S" "$W/v.wav" 0 1 > "$W/voice" 2>&1 || { tail -n15 "$W/voice"; exit 4; }; grep "^line" "$W/voice"
+  "$VP" "$G/engine/tail.py" "$WH" "$S" "$W/v.wav"  # nothing after the last word of a line
   "$VP" "$G/engine/tight.py" "$W/v.wav"  # no long pauses inside a line, all voices equally loud
   "$VP" "$G/engine/voice_fun.py" "$MODEL" "$CB" "$WH" "$S" "$W/v.wav" -1 0
 else python3 "$G/engine/voice.py" "$MODEL" "$S" "$W/v.wav"; fi
@@ -30,6 +31,6 @@ ffmpeg -y -loglevel error -i "$W/v.wav" -ar 48000 "$W/v48.wav"
 python3 "$E/baraat_music.py" "$S" "$W/v.wav.bounds.json" "$T" "$W/music.wav" "$W/sfx.wav"
 python3 "$G/engine/mix.py" "$W/v48.wav" "$W/music.wav" "$T" "$W/raw.wav" "$W/sfx.wav"
 ffmpeg -y -loglevel error -i "$W/video.mp4" -i "$W/raw.wav" -map 0:v -map 1:a -af "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000" -c:v libx264 -preset medium -b:v 5500k -maxrate 8000k -bufsize 12000k -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart "$OUT/video.mp4"
-cp "$S" "$OUT/script.resolved.json"; python3 "$G/engine/post_text.py" "$S" > "$OUT/post.txt"
+cp "$W/v.wav.bounds.json" "$OUT/bounds.json"; cp "$S" "$OUT/script.resolved.json"; python3 "$G/engine/post_text.py" "$S" > "$OUT/post.txt"
 ffmpeg -y -loglevel error -ss 1 -i "$OUT/video.mp4" -frames:v 1 -q:v 2 "$OUT/cover.jpg"
 echo "DONE $OUT/video.mp4 ($(du -h "$OUT/video.mp4" | cut -f1), ${T}s)"
