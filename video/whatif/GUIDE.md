@@ -60,26 +60,32 @@ and no numbers without a source or a sum. Two videos in a row should not use the
 `id`, `hi` (what is said, in Hindi letters, numbers as words), `cap` (the same in Hinglish, pieces split by `|`),
 `pops` (seconds of the pop sounds), `after` (extra silence for a joke), `mute` (music stops), `scene`.
 For several voices use `say`: `[["narrator","भैया बोलेंगे।"],["driver","मीटर ख़राब है!"]]`.
+`dadi` speaks with the voice `aunty` (write "aunty" in `say`); when Aunty herself speaks in the same video, give her `"voice": "scientist"` and write "scientist" in `say`.
 Voices: narrator, driver, uncle, mummy, aunty, boy, girl, kid, dada, fufaji, scientist.
 
 ## A scene (`at`, `when`, `end`, `done` are parts of the line: 0 = start, 1 = end)
-- `place`: town, road, field, forest, stadium, room, sea, underwater, sky, space, moon (`"mars": true` for Mars). `time`: day, dusk, night.
+- `place`: town, road, field, forest, pahaad (dry high plain with snow mountains), ghat (wooden landing stage by the water), mela (fairground), stadium, room, sea (people stand on the water!), underwater, sky, space, moon (`"mars": true` for Mars). `time`: day, dusk, night.
   A room has a `look`: home, kitchen, shop, lab, class, study (old times), bedroom. Without it, it is guessed from what stands in the room.
 - `cast`: `{"as": "mummy", "at": [x, z], "do": "talk", "angry": true, "face": 30}`
   - There are no speech bubbles. Anything a character says goes in `say` of the line, so it is really spoken; that character must be in `cast`,
     and the camera goes close to whoever is speaking. Every character should speak at least once in a video.
+  - a person can speak with another voice: `"voice": "driver"` (the cop, when Fufaji speaks too)
   - as: uncle, aunty, mummy, boy, girl, kid, driver, dabbawala, sabziwala, fufaji, dada, dadi, chef, scientist (a woman), cop, batsman, sardar, drummer, kisaan, bhai
+    `sardar` is not used in new stories until we have a proper pagri. dabbawala and drummer share one body, so do sabziwala, bhai and batsman, also girl and mummy (a daughter), fufaji and sardar: only one of each group speaks in a video, girl and mummy excepted
   - do: stand, walk, bhangra, clap, nagin, jump, point, shock, sulk (sits on a chair or sofa, else folds arms), sleep, ride, dhol, look, talk, phone, arms, no, yes, tired, cry, cheer, angry, give,
     show, eat, drink, drive, sit, sitTalk, nod, floor, strut, carry, run, sprint, push, fall, faint, hit (gets hit and falls), throw, pick, work, water, dig, chop, float, swim,
     fly, flip, zombie, crawl. `then`: `{"at": 0.5, "do": "bhangra"}`
   - `hold`: a thing in the hand: `"hold": "bat"` (also phone, ball, broom, umbrella, cup, flask, biscuit, dhaniya, bucket, belan, tiffin, sign, microscope); `"left": true` for the other hand
   - `voice`: another voice for this character (`"as": "bhai", "voice": "uncle"`: a young Papa); `batEars`: true
 - `crowd`: `{"n": 12, "do": "bhangra", "z": -2, "wide": 4}`
+  `"who": ["girl", "cop"]` who they are (name as many different ones as `n`, so nobody appears twice), `"pop": true` they jump in one after the other, `"x"`, `"slant"`, `"gap"` for a queue (`"wide": 1`)
+- `match`: a match cut, at least two in every video. `true`: the first speaker's face starts just where the last speaker's face was. `"bhai"`: his face starts there although the narrator speaks, then the camera glides back
 - `props`: `{"is": "auto", "at": [x, y, z], "to": [x, y, z], "size": 1, "move": "bob"}`
   - is: auto, truck, car, cycle, train, tiffin, rocket, lift, tower, minar, roti, tawa, fire, cooker (`"off": true` no steam, `"crush": true`), belan, dhaniya, thela, ball, bat,
     light, signal, clock, sign, phone, globe, moonball, mars, sun, iss, horse, cow, waves, coin, note, stack, ring, cabin, plane, broom, monkey, thali, quasar, sofa, chair, bed, boat, tent,
     bus, scooter, bike, dog, donkey, crow, fridge, crate, alarm, tree, palm, house, farm, shop, hay, oven, table, mountains, cup, biscuit, fan, trolley, counter, umbrella, sat, cat, parrot, bucket, bags, rain, drop, pony, platypus, stork (`"arrow": true`), pigeon, eel, dish (radio telescope, `"turn": true`),
-    microwave (`"open": 0.5`), flask, microscope, desk, bench, scissors, tongue (`"map": true`), jar (of pickle), aam (mango slices on a cloth, `"boil"`, `"frost"`), kambal (furry blanket), patanga (moth), chulha (hot spring on the sea floor, `"pot": true`), chamgadar (bat), lander (Mars lander), dhool (blowing dust), spear (`ring` is a circle of cars in a jam)
+    microwave (`"open": 0.5`), flask, microscope, desk, bench, scissors, tongue (`"map": true`), jar (of pickle), aam (mango slices on a cloth, or on a table with `"high": 0.92`, `"boil"`, `"frost"`), mala (prayer beads), chakri (prayer wheel), baraf (ice blocks, `n`, `cols`, `burada` for sawdust, `melt`), jahaz (sailing ship), ghanti (big bell, `ring`), chitthi (letters, `n`, `bag`), biplane (old plane), jail (wall with a gate, `text`), dhamaka (bang with smoke, `from`), yantra (old radio machine, `on`), kambal (furry blanket), patanga (moth), chulha (hot spring on the sea floor, `"pot": true`), chamgadar (bat), lander (Mars lander), dhool (blowing dust), spear (`ring` is a circle of cars in a jam)
+  - list: a paper list of names that rolls out over the ground towards the camera, `"l"` how long, `"from"` how much is out at the start (0 to 1)
   - diary: a page with six days crossed out and one left, `"day": "SUNDAY"`, `"bad": true` = red. `"faces": false` in a scene: the camera does not go close to the speaker (when a thing must stay in the picture)
   - cow with a broom in its mouth: `"jhaadu": "back"` (scratches its back), `"belly"`, `"both"` (one after the other) or `"hold"`
   - animals move by themselves; `do`: eat, yes, no, sing, dance, jump, run

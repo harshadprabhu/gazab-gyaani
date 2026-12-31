@@ -8,6 +8,11 @@ class WhatIf(unittest.TestCase):
     def make(self, root, name, **s):
         d = os.path.join(root, name); os.makedirs(d); json.dump(s, open(d + "/script.json", "w")); open(d + "/scene.js", "w").close()
 
+    def test_no_science_source_no_video(self):
+        with tempfile.TemporaryDirectory() as r:
+            self.make(r, "W01", approved=True, kind="whatif", sources=[]); self.make(r, "W02", approved=True, kind="whatif", sources=[{"name": "NASA", "url": "https://nasa.gov"}])
+            self.assertEqual(P.next_folder(r), r + "/W02")
+
     def test_only_approved_and_in_order(self):
         with tempfile.TemporaryDirectory() as r:
             self.make(r, "W01", approved=False); self.make(r, "W03", approved=True); self.make(r, "W02", approved=True); self.make(r, "W00")
@@ -99,6 +104,9 @@ class Scripts(unittest.TestCase):
             s = json.load(open(f))
             with self.subTest(f):
                 self.assertEqual(s.get("kind"), "whatif"); self.assertIsInstance(s.get("approved"), bool)
+                if s["approved"]:  # the owner's rule: funny science stories, sources in every description
+                    self.assertTrue(s.get("science"), "say the science fact"); self.assertTrue(s.get("sources"), "a source is needed")
+                    for x in s["sources"]: self.assertTrue(x["name"]); self.assertTrue(x["url"].startswith("https://"))
                 self.assertLessEqual(len(s["post"]["title"]), 100); self.assertNotIn(s["title"], titles); titles.add(s["title"])
                 for l in s["lines"]:
                     self.assertTrue(l["hi"] and l["cap"])
@@ -110,6 +118,19 @@ class Scripts(unittest.TestCase):
                     for a in c.get("cast", []): self.assertRegex(people, r"\b%s: " % a["as"]); self.assertFalse([k for k in a if k.startswith("say")], "words on screen must be spoken: put them in say")
                     here = {a.get("voice") or a["as"] for a in c.get("cast", [])} | {"driver" for p in c.get("props", []) if p["is"] == "auto"}; here |= {other.get(a) for a in here}
                     for w, *_ in l.get("say", []): self.assertIn(w, here | {"narrator"}, l["id"] + ": this voice is not in the picture")
+
+    def test_join_takes_the_newest_frame_and_misses_none(self):
+        import join as J
+        base = {p: f"a{p}" for p in range(72)}; again = {p: f"b{p}" for p in range(72)}
+        got = J.plan(720, [(None, base), ([(20, 38), (100, 118)], again)]); seq = [(f, i) for f, a, z in got for i in range(a, z)]
+        self.assertEqual(len(seq), 720); self.assertEqual([k for k, (f, _) in enumerate(seq) if f[0] == "b"], [*range(20, 38), *range(100, 118)]); self.assertEqual(seq[0], ("a0", 0)); self.assertEqual(seq[719], ("a71", 9))
+        del base[5]
+        with self.assertRaises(SystemExit): J.plan(720, [(None, base)])
+
+    def test_the_18_machines_share_all_parts(self):
+        import join as J
+        got = sorted(x for m in range(18) for x in J.share(2181, str(m))); self.assertEqual([p for p, *_ in got], [*range(72)]); self.assertEqual([f for _, a, z in got for f in range(a, z)], [*range(2181)])
+        self.assertEqual([p for p, *_ in J.share(2181, "missing", {p: "" for p in range(72) if p not in (4, 22)})], [4, 22]); self.assertEqual(J.number("p/x-07of72.mp4"), 7)
 
 
 if __name__ == "__main__":

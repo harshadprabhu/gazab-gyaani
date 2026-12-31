@@ -9,6 +9,9 @@ export const box = (w, h, d, m, x, y, z) => mesh(new T.BoxGeometry(w, h, d), m, 
 export const cap = (r, l, m, x, y, z) => mesh(new T.CapsuleGeometry(r, l, 5, 12), m, x, y, z);
 export const grp = (...k) => { const g = new T.Group(); k.forEach(a => g.add(a)); return g; };
 export const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+// The five movement rules of every video: ease out, anticipation, overlap, stagger, match cut (SKILL.md, rule 6b)
+export const out = p => 1 - (1 - clamp(p)) ** 3; // ease out: starts quickly and settles softly
+export const wind = (p, k = .05) => { p = clamp(p); return p < .14 ? -k * Math.sin(p / .14 * Math.PI) : out((p - .14) / .86); }; // anticipation: a small step back first, then off, then it settles
 export const ease = p => { p = clamp(p); return p * p * (3 - 2 * p); };
 export const lerp = (a, b, p) => a + (b - a) * p;
 export const rng = s => () => (s = (s * 16807) % 2147483647) / 2147483647;

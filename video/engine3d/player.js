@@ -1,11 +1,11 @@
 // Plays a 3D "what if" video: picks the scene for each moment, draws it, then draws big numbers and captions on top.
-import { T, clamp, ease, lerp, loadLand } from 'kit';
+import { T, clamp, ease, lerp, loadLand, out as glide } from 'kit';
 import { loadCast } from './cast.js';
 import { loadThings } from './things.js';
 import { MODELS } from './sets.js';
 import { finish, studio } from './studio.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-const W = 1080, H = 1920, D = window.DATA, FPS = 30, S = D.script, VB = D.bounds.map(([a, b]) => [a + .3, b + .3]);
+const W = 1080, H = 1920, D = window.DATA, FPS = D.fps || 30, S = D.script, VB = D.bounds.map(([a, b]) => [a + .3, b + .3]);
 const ST = [0, ...VB.slice(1).map(b => b[0] - .12), D.total];
 const gl = document.createElement('canvas'), out = document.getElementById('c'), c = out.getContext('2d');
 const R = new T.WebGLRenderer({ canvas: gl, antialias: false, preserveDrawingBuffer: true });
@@ -42,7 +42,7 @@ const glow = document.createElement('canvas'); glow.width = 270; glow.height = 4
 function bloom() { gc.filter = 'contrast(2.8) brightness(.62) blur(7px)'; gc.drawImage(gl, 0, 0, 270, 480); c.save(); c.globalCompositeOperation = 'screen'; c.globalAlpha = .06; c.drawImage(glow, 0, 0, W, H); c.restore(); }
 function pose(k, sc, t) { // one 3D picture: scene, then camera extras (hand-held drift, a push on each beat, a zoom at each cut)
   const tl = t - ST[k], dur = ST[k + 1] - ST[k]; cam.up.set(0, 1, 0); cam.fov = 50; const sh = sc.update(Math.max(0, tl), dur, t) || 0;
-  if (k) cam.fov *= 1 + .07 * (1 - ease(tl / .45)); // a soft settle after each cut
+  if (k && !S.lines[k].scene?.match) cam.fov *= 1 + .07 * (1 - glide(tl / .5)); // a soft settle after each cut
   cam.rotateX(Math.sin(t * .9) * .002 + Math.sin(t * .37 + 2) * .003); cam.rotateY(Math.sin(t * .53) * .003); cam.rotateZ(Math.sin(t * .47 + 1) * .003); if (sh) { cam.position.x += Math.sin(t * 71) * sh; cam.position.y += Math.sin(t * 57 + 1) * sh; }
   cam.updateProjectionMatrix(); draw(sc.scene, cam, sc.focus?.[0] ?? cam.position.distanceTo(new T.Vector3(0, 1.4, 0)), sc.focus?.[1] ?? 3);
 }
@@ -59,7 +59,8 @@ const SHIFT = D.sub === 1 ? [[0, 0]] : D.sub === 2 ? [[-.25, -.25], [.25, .25]] 
 const built = {}; let mod;
 function get(k) { const id = S.lines[k].id; if (!built[id]) { for (const x in built) { built[x].scene.traverse(o => { o.geometry?.dispose(); }); delete built[x]; } built[id] = (mod.scenes ? x => mod.scenes[id](x) : x => mod.makeScene(S.lines[k], x))({ dur: ST[k + 1] - ST[k], cam, voice: VB[k][0] - ST[k], said: (D.said || []).filter(x => x.line === k).map(x => ({ ...x, a: x.a + .3 - ST[k], b: x.b + .3 - ST[k] })) }); } if (!built[id].plain) { built[id].plain = true; finish(built[id].scene); } built[id].scene.environment ||= sky; built[id].scene.environmentIntensity = built[id].scene.dark ? .13 : .5; return built[id]; }
 window.renderAt = (t, quality = .93) => {
-  let k = 0; while (k < S.lines.length - 1 && t >= ST[k + 1]) k++; const sc = get(k), tl = t - ST[k], dur = ST[k + 1] - ST[k];
+  let k = 0; while (k < S.lines.length - 1 && t >= ST[k + 1]) k++; const seen = built[S.lines[k].id], sc = get(k), tl = t - ST[k], dur = ST[k + 1] - ST[k];
+  if (!seen) for (let u = 0; u < tl - .05; u += .05) sc.update(u, dur, ST[k] + u); // a part of the video that starts in the middle of a scene: play it up to here first, so nobody jumps
   // motion blur: the frame is the average of D.sub moments inside half a frame's time
   for (let i = 0; i < D.sub; i++) { R.shadowMap.autoUpdate = false; R.shadowMap.needsUpdate = i === 0; const j = SHIFT[i % SHIFT.length]; cam.setViewOffset(W, H, j[0], j[1], W, H); pose(k, sc, Math.min(t + i / D.sub * .5 / FPS, ST[k + 1] - .001)); c.globalAlpha = 1 / (i + 1); c.drawImage(gl, 0, 0, W, H); }
   c.globalAlpha = 1; bloom(); overlay(k, t, sc); if (S.style === 'outro') askFollow(t, k); subscribe(t);

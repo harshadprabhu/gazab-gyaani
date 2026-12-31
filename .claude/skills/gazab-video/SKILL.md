@@ -15,11 +15,16 @@ When the owner gives a new rule or complains, add it here in the same piece of w
    - A character says the fact out loud in plain words, so a viewer can tell it to a friend. The family, the jokes and the "madder step by step" are how it is told.
    - Write it in the script: `"science": "the fact in one sentence"`, and in `sources` the name and link of every place it was checked (a study, a museum, a university, NASA, ISRO; not only Wikipedia).
    - **The sources stand in the description of every video, on all three platforms** (name and link on YouTube, names on Instagram and Facebook; the posting job adds them from `sources`), with one line that tells the fact.
+   - **True history stories belong to the theme too** (owner, 30 December 2026, with a reel on the secret desert test of 1998: "I want to add such historical facts and a little lengthy videos as well").
+     Recipe, "Dada ke kisse" (`tools/batches/2026-12-30c.py`, W38 to W41): Dada says he was there, the grandchild catches every lie, but the fact itself is true and has science in it.
+     A mystery in the first 3 seconds; then two to four tricks or steps, each with its name in big letters; one joke by a character after each; one scene pulls into the next;
+     a line at the end that makes people wait for the next story. Not about religion, war dead or a living person. Nobody poor or in service is the fool of a joke: Dada is.
+     Write "official", "about" or "as he wrote" where the source does. The fact may be known; the way we tell it must be ours.
    - When an idea is sent to the owner for a yes, the first line is the fact and its source, then the story.
 1. Our own, unique idea. Not a known fact retold, not another channel's idea, lines, scenes or jokes. `tools/unique.py` must find nobody who made it.
-2. Funny and surprising, not a maths class: at most two numbers, no sums on screen. True science decides what happens, every fact checked at its source.
+2. Funny and surprising, not a maths class: at most two numbers (three in a history story), no sums on screen. True science decides what happens, every fact checked at its source.
 3. Mixed topics: "what if", strange but true, animals, space, body, food, history. Never the same kind twice in a row.
-4. 45 to 65 seconds. Do not make them shorter.
+4. 45 to 65 seconds; history stories 75 to 110. Do not make them shorter.
 
 **Picture**
 5. Real 3D, polished: soft light, full backgrounds, close faces. Nothing that looks drawn, flat, stiff or thrown together.
@@ -65,7 +70,8 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 2. **Script**: a batch file in `tools/batches/` with `tools/whatif_write.py`, `approved: false`, with `"unique"` and `sources`. The viewer judges the finished script too.
 3. **Pictures**: `tools/whatif_stills.sh NAME out.jpg` and really look: anything cut off, hidden, empty, wrong size, wrong light?
 4. **Movement**: the five movement rules (6b), one by one, in `tools/clip.sh NAME 0 5 out.mp4` for every new prop, action or place. A still cannot show bad movement.
-5. **Tests**: `python3 -W ignore -m unittest discover -s tests`. Commit, push; GitHub makes the video (about 2 hours).
+5. **Tests**: `python3 -W ignore -m unittest discover -s tests`. Commit, push. GitHub makes the waiting videos **one at a time, 18 machines on that one** (owner, 30 December 2026: "one video at a time"):
+   voices, sound, drawing, stock, then it starts the next by itself (`make-stock.yml`). Never several side by side. What goes first: `"first": true`, then by number.
 6. **Finished video**: `tools/preview.sh NAME OUT_DIR` fetches it, measures it and adds the names and the ending. Then `tools/check_video.py` (every line heard?), and look at the sheet.
 7. **Send the owner `OUT_DIR/final.mp4`**, never the stock copy: without names and ending it looks wrong to them.
 8. **Approve one**, chosen by the `manager` agent. After its time, check that it is public on all three, with names and ending. Then numbers after 2, 24 and 72 hours.
@@ -73,7 +79,7 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 ## The quick way: one video in about half an hour (30 December 2026)
 `.github/workflows/fast-video.yml` starts when `video/fast.json` is pushed on the work branch. Put `"hold": true` into the script first, or the stock makes the same video a second time.
 1. `{"step": "voice", "name": "W37-..."}`: 18 machines speak the lines. Fetch the files of the run, then `video/engine/tight.py`, then `voice_fun.py ... -1 0`: that gives the sound and the exact times.
-2. `{"step": "draw", "name", "take": "a1", "seconds", "bounds", "said"}`: 18 machines draw it. Meanwhile mix voice, music and effects into `video/fast.m4a` and listen to every line with Whisper.
+2. `{"step": "draw", "name", "seconds", "bounds", "said"}`: 18 machines draw it, each four short parts from different places (`tools/piece.sh`), so no machine waits for a slow scene. Meanwhile mix voice, music and effects into `video/fast.m4a` and listen to every line with Whisper.
 3. Put it together with `tools/join.py` (a mistake in one place: draw only those frames again with `"only"`), add names and ending with `handles.sh`, look at it, send it to the owner.
 4. `{"step": "join", "name", "seconds", "runs"}` keeps exactly that video in stock. After the owner's "approved": script to main with `"approved": true`, `"first": true` and without `"hold"`.
 Delete the pieces of a run once they are fetched.
@@ -110,6 +116,10 @@ Delete the pieces of a run once they are fetched.
 | Buttons over the heads | The camera goes close to whoever speaks; `"gaze": -0.02` in a scene puts that face lower |
 | A few frames missing after a part of the drawing ran out of memory: lips late | Count the frames; draw at most 4 parts at once |
 | "Night" rooms bright, deep sea like the moon, fur like a hedgehog | `"dark": true`; look at the stills beside a real photo |
+| One video took over two hours: a machine that got a whole forest scene ran out of time (W38) | Every machine draws four short parts from different places; one picture uses one processor, so four are drawn at once. Big scenes need about 3 GB each: never more than four |
+| A cup or bucket stuck to a waving wrist (W38) | Whoever holds something keeps that arm quiet (`grip` in `cast.js`), only the free hand moves; look at every held thing large, also in movement |
+| Steam from the pot covered the hero's face (W41) | Nobody stands behind steam, smoke or fire: put the pot to one side and the person on the other, and look at that scene large |
+| An old script of the same name on `main` replaced a finished video in the stock (W34) | While a new version is on a work branch, the copy on `main` has `"hold": true` |
 | A changed engine did not remake a video in stock | Stock looks only at the script: raise `"take"` in its `voice` |
 | A post on YouTube but not on Instagram and Facebook | Check all three after each time; 0 to 5 views is a delivery problem, not a bad video |
 | Videos called failures after one day and removed | Judge a Short only after 7 days: some start hours late. A removed video can no longer be examined ("Shown in feed", "Viewed vs. swiped away"). Say this to the owner before removing anything |
