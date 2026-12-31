@@ -6,6 +6,16 @@ import { MODELS } from './sets.js';
 import { finish, studio } from './studio.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 const W = 1080, H = 1920, D = window.DATA, FPS = D.fps || 30, S = D.script, VB = D.bounds.map(([a, b]) => [a + .3, b + .3]);
+const capMemo = {};
+function capTimes(k) { // each piece of the caption with its time; when several people speak in a line, everybody's words stay inside their own speaking time
+  if (capMemo[k]) return capMemo[k]; const L = S.lines[k], P = L.cap.split('|').map(s => s.trim()), len = s => s.length + 3, all = P.reduce((a, s) => a + len(s), 0), V = (D.said || []).filter(x => x.line === k), out = [];
+  const groups = []; if (V.length > 1 && P.length >= V.length) { // where one voice ends: after the piece with . ! or ? nearest to that share of the spoken letters
+    const H = V.map(x => 2 + [...x.text].reduce((a, c) => a + (/[\u0905-\u0939\u0958-\u095f0-9]/.test(c) ? 1 : /[\u093e-\u094c]/.test(c) ? .55 : 0), 0)), h = H.reduce((a, b) => a + b, 0), at = P.map((_, i) => P.slice(0, i + 1).reduce((a, s) => a + len(s), 0) / all); let from = 0, share = 0;
+    V.forEach((x, i) => { share += H[i] / h; const last = P.length - (V.length - i); let best = last, far = 9; if (i < V.length - 1) for (let q = from; q <= last; q++) { const d = Math.abs(at[q] - share) + (/[.!?…]$/.test(P[q]) ? 0 : .3); if (d < far) { far = d; best = q; } } groups.push([P.slice(from, best + 1), x.a + .3, x.b + .3, x.who !== 'narrator']); from = best + 1; });
+  } else groups.push([P, ...VB[k], V.length === 1 && V[0].who !== 'narrator']);
+  groups.forEach(([Q, a, b, role], g) => { const n = Q.reduce((x, s) => x + len(s), 0), stop = groups[g + 1]?.[1]; let u = a; Q.forEach((s, i) => { const d = len(s) / n * (b - a), z = i === Q.length - 1 && stop ? Math.max(u + d, stop) : u + d; out.push({ s, a: u, b: z, end: g === groups.length - 1 && i === Q.length - 1, role }); u += d; }); });
+  return capMemo[k] = out;
+}
 const ST = [0, ...VB.slice(1).map(b => b[0] - .12), D.total];
 const gl = document.createElement('canvas'), out = document.getElementById('c'), c = out.getContext('2d');
 const R = new T.WebGLRenderer({ canvas: gl, antialias: false, preserveDrawingBuffer: true });
@@ -35,8 +45,7 @@ function overlay(k, t, sc) {
   }
   for (const b of sc.notes || []) if (tl >= (b.at || 0) && tl <= (b.end ?? 1e9)) text(b.text, W / 2, b.y || 1640, b.size || 34, 'Poppins', 'rgba(255,255,255,.92)', { a: clamp((tl - (b.at || 0)) * 5) });
   // captions: pieces between | timed by their length
-  const P = L.cap.split('|').map(s => s.trim()), n = P.reduce((a, s) => a + s.length + 3, 0), [a, b] = VB[k]; let u = a;
-  for (const s of P) { const d = (s.length + 3) / n * (b - a); if (t >= u - .04 && (t < u + d - .04 || (s === P[P.length - 1] && t < b + .25))) words(s, clamp((t - u) / d), lerp(.9, 1, ease((t - u + .04) / .18)), (D.said || []).some(x => x.line === k && x.who !== 'narrator' && t >= x.a + .24 && t < x.b + .36)); u += d; }
+  for (const { s, a, b, end, role } of capTimes(k)) if (t >= a - .04 && t < (end ? b + .25 : b - .04)) words(s, clamp((t - a) / (b - a)), lerp(.9, 1, ease((t - a + .04) / .18)), role);
 }
 const glow = document.createElement('canvas'); glow.width = 270; glow.height = 480; const gc = glow.getContext('2d'); // soft glow around bright lights
 function bloom() { gc.filter = 'contrast(2.8) brightness(.62) blur(7px)'; gc.drawImage(gl, 0, 0, 270, 480); c.save(); c.globalCompositeOperation = 'screen'; c.globalAlpha = .06; c.drawImage(glow, 0, 0, W, H); c.restore(); }
@@ -44,7 +53,7 @@ function pose(k, sc, t) { // one 3D picture: scene, then camera extras (hand-hel
   const tl = t - ST[k], dur = ST[k + 1] - ST[k]; cam.up.set(0, 1, 0); cam.fov = 50; const sh = sc.update(Math.max(0, tl), dur, t) || 0;
   if (k && !S.lines[k].scene?.match) cam.fov *= 1 + .07 * (1 - glide(tl / .5)); // a soft settle after each cut
   const pu = S.lines[k].scene?.punch; if (pu !== undefined) { const w = (D.said || []).filter(x => x.line === k)[pu]; if (w) { const x = (tl + ST[k] - (w.a + .3 + (w.b - w.a) * .45)) / .2; if (x > 0) cam.fov *= 1 - .15 * (x < 1 ? 1.1 * x * x * (3 - 2 * x) : 1 + .1 * Math.exp(-(x - 1) * 2.2)); } } // "punch": the camera jumps closer in six pictures on the joke and settles back a little
-  cam.rotateX(Math.sin(t * .9) * .002 + Math.sin(t * .37 + 2) * .003); cam.rotateY(Math.sin(t * .53) * .003); cam.rotateZ(Math.sin(t * .47 + 1) * .003); if (sh) { cam.position.x += Math.sin(t * 71) * sh; cam.position.y += Math.sin(t * 57 + 1) * sh; }
+  cam.rotateX(Math.sin(t * .9) * .002 + Math.sin(t * .37 + 2) * .003); cam.rotateY(Math.sin(t * .53) * .003); cam.rotateZ(Math.sin(t * .47 + 1) * .003); if (sh && tl < .7) { const q = sh * (1 - tl / .7) ** 2; cam.position.x += Math.sin(tl * 26) * q; cam.position.y += Math.sin(tl * 21 + 1) * q; } // one short, soft shake: a long, fast one doubles every edge
   cam.updateProjectionMatrix(); draw(sc.scene, cam, sc.focus?.[0] ?? cam.position.distanceTo(new T.Vector3(0, 1.4, 0)), sc.focus?.[1] ?? 3);
 }
 const BUTTONS = [['SUBSCRIBE', '#ff0033', '#d4002a', 'yt'], ['FOLLOW', '#f58529', '#c13584', 'ig'], ['FOLLOW', '#1f8bff', '#0a5fd8', 'fb']];

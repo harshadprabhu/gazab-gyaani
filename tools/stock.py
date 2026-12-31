@@ -6,7 +6,7 @@
   stock.py clean               drop videos that were already uploaded
 Needs the gh command and GH_TOKEN.
 """
-import glob, hashlib, json, os, subprocess, sys, tempfile
+import glob, hashlib, json, os, subprocess, sys, tempfile, time
 STYLE = 4  # add 1 after changing the voices or the animation code, so that every waiting video is made again
 TAG = "video-stock"; REPO = os.environ.get("GITHUB_REPOSITORY", "harshadprabhu/gazab-gyaani")
 
@@ -42,7 +42,13 @@ def upload(name, path):
     return json.loads(run("gh", "api", "-X", "POST", f"https://uploads.github.com/repos/{REPO}/releases/{release()['id']}/assets?name={name}", "-H", "Content-Type: video/mp4", "--input", path))["id"]
 
 
-def drop(i): run("gh", "api", "-X", "DELETE", f"repos/{REPO}/releases/assets/{i}")
+def drop(i, wait=5):
+    """Delete one file. GitHub sometimes answers with nothing although the file is gone, so look before trying again."""
+    for n in range(3):
+        r = subprocess.run(["gh", "api", "-X", "DELETE", f"repos/{REPO}/releases/assets/{i}"], capture_output=True, text=True)
+        if not r.returncode or i not in assets().values(): return
+        time.sleep(wait * (n + 1))
+    sys.exit(f"STOP: file {i} could not be deleted: {r.stderr.strip()[-400:]}")
 
 
 def missing(have, root="video/whatif"):

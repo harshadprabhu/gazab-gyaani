@@ -73,6 +73,11 @@ def main():
         np.save(f"{OUT}.{i}.{j}.npy", x); print(f"line {i + 1}.{j + 1} {who} {len(x) / SR:.1f}s clear {best[0]:.2f} tries {k + 1}", flush=True)
 
 
+def laugh(line, j):
+    """Seconds the talk waits after spoken part j, because the public laughs there: "fx": [{"is": "laugh", "on": j, "after": true}] or "laughbig"."""
+    return max([{"laugh": 1.0, "laughbig": 1.6}.get(x["is"], 0) for x in line.get("fx", []) if x.get("on") == j and x.get("after")] or [0])
+
+
 def mouth(x):  # loudness of the voice, 30 values a second, 0 = closed, 1 = wide open
     n = SR // 30; e = np.array([np.sqrt(np.mean(x[i:i + n] ** 2)) for i in range(0, len(x), n)]); e = np.clip((e / (np.percentile(e, 90) + 1e-6) - .12) / .95, 0, 1)
     e = np.maximum(e, np.r_[0, e[:-1]] * .5); e = np.convolve(np.pad(e, 1, mode='edge'), [.22, .56, .22], 'valid'); return [round(float(v), 2) for v in e]
@@ -84,8 +89,8 @@ def join():
         a = t; P = parts(l)
         for j in range(len(P)):
             x = np.load(f"{OUT}.{i}.{j}.npy"); out.append(x); said.append({"line": i, "who": P[j][0], "text": P[j][1], "a": round(t, 3), "b": round(t + len(x) / SR, 3), "open": mouth(x)}); t += len(x) / SR
-            if j < len(P) - 1: z = np.zeros(int(.1 * SR), np.float32); out.append(z); t += len(z) / SR
-        B.append([t0 := round(a, 3), round(t, 3)]); z = np.zeros(int(SR * ((GAP if i < n - 1 else .6) + float(l.get("after", 0)))), np.float32); out.append(z); t += len(z) / SR
+            if j < len(P) - 1: z = np.zeros(int(max(.1, laugh(l, j)) * SR), np.float32); out.append(z); t += len(z) / SR
+        B.append([t0 := round(a, 3), round(t, 3)]); z = np.zeros(int(SR * (max(GAP if i < n - 1 else .6, laugh(l, len(P) - 1)) + float(l.get("after", 0)))), np.float32); out.append(z); t += len(z) / SR
     sf.write(OUT, np.concatenate(out), SR); json.dump(B, open(OUT + ".bounds.json", "w")); json.dump(said, open(OUT + ".said.json", "w"), ensure_ascii=False); print("voice seconds", round(t, 2), "lines", n)
 
 

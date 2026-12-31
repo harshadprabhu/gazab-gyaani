@@ -8,6 +8,33 @@ class WhatIf(unittest.TestCase):
     def make(self, root, name, **s):
         d = os.path.join(root, name); os.makedirs(d); json.dump(s, open(d + "/script.json", "w")); open(d + "/scene.js", "w").close()
 
+    def test_empty_answer_when_deleting_from_stock(self):
+        """GitHub once answered with nothing although the file was gone: that must not stop the work, a file still there must"""
+        import types
+        from unittest import mock
+        import stock as K
+        bad = types.SimpleNamespace(returncode=1, stderr="unexpected end of JSON input", stdout="")
+        with mock.patch.object(K.subprocess, "run", return_value=bad) as r:
+            with mock.patch.object(K, "assets", return_value={"other": 2}): K.drop(1, 0)
+            self.assertEqual(r.call_count, 1)
+            with mock.patch.object(K, "assets", return_value={"x": 1}), self.assertRaises(SystemExit): K.drop(1, 0)
+
+    def test_do_and_dont(self):
+        """The owner's rules: every script keeps them, a broken one is found, and GitHub asks before it makes anything."""
+        import copy, rules as R
+        for p in sorted(glob.glob(ROOT + "/video/whatif/W*/script.json")):
+            n = os.path.basename(os.path.dirname(p))
+            with self.subTest(n): self.assertEqual(R.problems(json.load(open(p, encoding="utf-8")), n), [])
+        l = lambda k: {"id": f"l{k}", "cap": "Ek! | Do!", "say": [["dada", "x"], ["kid", "y"]], "fx": [{"is": "ting"}, {"is": "laugh", "on": 0, "after": True}], "scene": {"cast": [{"as": "dada", "hold": "mala"}, {"as": "kid"}], "match": True, "punch": 0}}
+        good = {"science": "x", "sources": [{"name": "NASA", "url": "https://nasa.gov"}], "lines": [l(k) for k in range(5)]}; self.assertEqual(R.problems(good, "W99"), [])
+        def broken(change, word):
+            s = copy.deepcopy(good); change(s, s["lines"][0]); got = R.problems(s, "W99-x"); self.assertTrue(any(word in x for x in got), (word, got))
+        broken(lambda s, a: a["scene"]["cast"].append({"as": "kid"}), "twice"); broken(lambda s, a: a.update(cap="Ek | Do!"), "caption"); broken(lambda s, a: a["scene"].update(props=[{"is": "mala"}]), "second time")
+        broken(lambda s, a: a["fx"].append({"is": "cheer"}), "crowd voices"); broken(lambda s, a: a["fx"].append({"is": "nope"}), "no such sound"); broken(lambda s, a: a["fx"].pop(), "without the public"); broken(lambda s, a: a["fx"][1].pop("after"), "crowd voices"); broken(lambda s, a: s.pop("science"), "science"); broken(lambda s, a: s.pop("sources"), "source")
+        stock = open(ROOT + "/.github/workflows/make-stock.yml").read(); fast = open(ROOT + "/.github/workflows/fast-video.yml").read()
+        self.assertIn("rules.py pick", stock); self.assertIn("rules.py", fast); self.assertIn("check_video.py\" sound", open(ROOT + "/tools/sound.sh").read())
+        for t in (stock, fast): self.assertEqual(t.count("check_video.py picture video.mp4\n"), t.count("stock.py put"))
+
     def test_sound_effects_and_camera(self):  # the owner's tools must really be used: from W38 on, real effects, a punch on a joke and a match cut in every video
         import glob, sys
         root = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); self.assertIn("effects.py", open(root + "/tools/sound.sh").read())
@@ -16,25 +43,11 @@ class WhatIf(unittest.TestCase):
             for l in s["lines"]:
                 parts = len(l.get("say") or [1])
                 for x in l.get("fx", []):
-                    self.assertTrue(os.path.exists(f"{root}/video/sounds/{x['is']}.ogg"), x["is"]); self.assertLess(x.get("on", 0), parts); self.assertLessEqual(x.get("vol", .4), 1)
+                    self.assertTrue(os.path.exists(f"{root}/video/sounds/{x['is']}{1 if x['is'].startswith('laugh') else ''}.ogg"), x["is"]); self.assertLess(x.get("on", 0), parts); self.assertLessEqual(x.get("vol", .4), 1)
                 if "punch" in l["scene"]: self.assertLess(l["scene"]["punch"], parts)
             if n < 38: continue
             with self.subTest(f):
                 self.assertGreaterEqual(sum(len(l.get("fx", [])) for l in s["lines"]), 8, "sound effects"); self.assertTrue(any("punch" in l["scene"] for l in s["lines"]), "a punch on the best joke"); self.assertGreaterEqual(sum("match" in l["scene"] for l in s["lines"]), 3, "match cuts")
-
-    def test_nobody_twice(self):
-        """The owner's rule (31 December 2026): no person twice in a picture, and no two people with the same body in one video."""
-        src = open(ROOT + "/video/engine3d/cast.js", encoding="utf-8").read(); src = src[src.index("export const WHO = {"):src.index("export function named")]
-        body = dict(re.findall(r"(\w+): \['([\w-]+)'", src)); self.assertGreater(len(body), 15)
-        for f in sorted(glob.glob(ROOT + "/video/whatif/W*/script.json")):
-            s = json.load(open(f, encoding="utf-8")); n = os.path.basename(os.path.dirname(f))
-            if int(n[1:3]) < 33: continue  # older ones: seen to before they are made again
-            who = set()
-            for l in s["lines"]:
-                sc = l.get("scene", {}); c = [a["as"] for a in sc.get("cast", [])] + (sc.get("crowd") or {}).get("who", []); who |= set(c)
-                self.assertEqual(len(c), len({body[x] for x in c}), f"{n}, {l['id']}: the same person twice: {c}")
-                if sc.get("crowd"): self.assertGreaterEqual(len(sc["crowd"].get("who", [])), sc["crowd"].get("n", 9), f"{n}, {l['id']}: name everybody in the crowd")
-            self.assertEqual(len(who), len({body[x] for x in who}), f"{n}: two people with the same body: {sorted(who, key=body.get)}")
 
     def test_no_science_source_no_video(self):
         with tempfile.TemporaryDirectory() as r:

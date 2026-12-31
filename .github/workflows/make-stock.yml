@@ -4,6 +4,8 @@ name: Make videos for stock
 #   list -> voice (18 machines) -> sound (voices, music, effects) -> draw (18 machines, 4 parts each) -> join (into the stock) -> next (starts the next video)
 # A part that failed is made again in the following step, so one slow machine does not spoil a video. A video that fails is
 # skipped until the next timed run. The stock is the draft release "video-stock": only people who can edit this repository see it.
+# The do and don't of .claude/skills/gazab-video/SKILL.md are checked on the way: the script before anything is made (tools/rules.py), the sound before the drawing
+# (tools/sound.sh: hiss, pauses, loudness), the picture before it goes into the stock (tools/check_video.py picture). Nobody can check taste: the owner still sees every video.
 # This never posts anything: the Daily video job takes approved videos from the stock.
 on:
   schedule:
@@ -42,7 +44,8 @@ jobs:
           SKIP: ${{ inputs.skip }}
         run: |
           python3 -I tools/stock.py open
-          python3 -I tools/stock.py missing 500 > missing.json
+          python3 -I tools/stock.py missing 500 > waiting.json
+          python3 -I tools/rules.py pick < waiting.json > missing.json   # a script that breaks a rule of the owner is not made; the log says why
           python3 -I - <<'P' >> "$GITHUB_OUTPUT"
           import json, os, re, sys
           skip = [x for x in os.environ["SKIP"].split(",") if re.fullmatch(r"[A-Za-z0-9-]+", x)]; have = json.load(open("missing.json"))
@@ -183,6 +186,7 @@ jobs:
         run: |
           mkdir -p pieces; bash tools/piece.sh "$NAME" snd missing pieces   # draws only what is not there
           python3 -I tools/join.py "$(cat snd/seconds)" snd/sound.m4a video.mp4 pieces
+          python3 tools/check_video.py picture video.mp4
           python3 -I tools/stock.py put "video/whatif/$NAME" video.mp4
       - name: Remove the pieces, they are not needed any more
         env:

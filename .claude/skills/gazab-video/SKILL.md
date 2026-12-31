@@ -8,6 +8,26 @@ This page holds the owner's rules and the way of working. Details: `video/whatif
 (the daily job), `video/whatif/QUEUE.md` (what goes next), `.claude/agents/viewer.md` and `manager.md`. If they disagree, this page wins; then correct the other one.
 When the owner gives a new rule or complains, add it here in the same piece of work.
 
+## Do and don't, in short (owner, 31 December 2026: "part of skill and do and dont for git hub as well")
+"GitHub" in the last column: GitHub checks it by itself and does not make a video that breaks it. "Look": no machine can see it, so look and listen before the owner gets the video.
+
+| | Do | Don't | Who checks |
+|---|---|---|---|
+| Story | One true science or history fact makes the story happen; `science` and `sources` in the script | Random stories, lectures, scientists explaining | GitHub: fact and sources are there. Look: is it funny? |
+| People | Everybody once, everybody clearly different, crowds by name | The same person twice in a picture, two with the same body in a video | GitHub |
+| Hands | Hang loosely, thumbs to the front; talk mostly with one hand | Bent inwards, always in front of the belly | Look, large |
+| Things | One of each, in a hand or standing on something, and easy to name | A second one floating beside the hand, lumps, home-made caps | GitHub: in the hand and again in the picture. Look: the rest |
+| Captions | Each person's words only while that person speaks; every person's caption ends with . ! or ? | Words of one person on another one's face, words nobody speaks | GitHub: enough endings. Look: the right words with the right person |
+| Voice | Ends with the last word, next voice after 0.1 to 0.15 s | Hiss after a word, cut words, long pauses | GitHub: hiss, pauses over 0.8 s, loudness |
+| Effects | At least 8, soft, short, one for a thing that happens | Rough, long or loud ones; `cheer` or `laugh` over somebody's words (only with `"after": true`) | GitHub: number, crowd voices. Look: does one disturb? |
+| Laughing public | A real public laughs after every punch line, 5 to 10 times a video: `{"is": "laugh", "on": N, "after": true}` in `fx`, `laughbig` for the two or three best jokes | Laughing over words, the same laugh twice in a row, laughing where nothing is funny | GitHub: every `punch` has its laugh, never over words. Look: is it at the right joke? |
+| Movement | Ease out, anticipation, overlap, stagger, at least 3 match cuts, a punch on the best joke | Frozen people, a long fast camera shake (it makes grey double outlines) | GitHub: cuts, punch, frozen or black picture. Look: the moving video |
+| Names and ending | Three names with logos all the time; a character asks to follow and subscribe | Sending or posting the stock copy without them | GitHub (tests) |
+| Posting | One video at a time, sent to the owner in full, posted after a clear yes to that video | Posting without a yes, a file twice, naming a language, advertising AI | Look: ask, then `"approved": true` |
+
+Where GitHub checks: the script before anything is made (`tools/rules.py`), the sound before the drawing (`tools/sound.sh`), the picture before the stock (`tools/check_video.py picture`), both in `make-stock.yml` and `fast-video.yml`.
+When the check says no, repair the script or the engine; never switch a check off to get a video through. **A new complaint of the owner becomes a line here and, if a machine can see it, a check in `tools/rules.py` or `tools/check_video.py` with a test, in the same piece of work.**
+
 ## The owner's rules (only the owner changes these)
 **Idea**
 0. **The channel is funny SCIENCE stories** (owner, 30 December 2026, after "Bas Ghar Ke Log" had no science in it: "funny science stories are theme, not any random thing"). No science fact, no video.
@@ -36,8 +56,11 @@ When the owner gives a new rule or complains, add it here in the same piece of w
     4. **Stagger**: people and things start one after the other, never all at once (`late`; `"pop": true` in a crowd lets them jump in one by one).
     5. **Match cut**: at least two in every video. A cut goes from one shape to the same shape in the same spot: a face to a face, a thing to the same thing in another place.
        In the script: the last speaker of a line and the first of the next (`"match": true`), or `"match": "bhai"` when the narrator speaks first. Plan them while writing the story.
-6c. **Nobody appears twice** (owner, 31 December 2026). Never the same person twice in one picture, crowds included, and never two people with the same body in one video (Mummy and `girl`, `bhai` and `sabziwala`, Fufaji and `sardar`, `dabbawala` and `drummer`): they look like twins. In a crowd, name everybody in `who`. The tests stop a script that breaks this.
+6c. **Nobody appears twice** (owner, 31 December 2026). Never the same person twice in one picture, crowds included, and never two people with the same body in one video (Mummy and `girl`, `bhai` and `sabziwala`, Fufaji and `sardar`, `dabbawala` and `drummer`): they look like twins. In a crowd, name everybody in `who`. `tools/rules.py` stops a script that breaks this.
 6d. **Nothing disturbing in the sound** (owner, 31 December 2026: "What is that disturbing noise in between?"). The voice maker went on after the last word with hiss as loud as the voice, in 13 of 24 lines of Dadi on Mars; the check only listened for the words. `video/engine/tail.py` now ends each line after its last real word, and `tools/check_video.py` stops a video with hiss. Before sending a video, also look at the picture of the sound of every line (`tools/sound_picture.py`): after the last word it must be black.
+6e. **Captions belong to the speaker.** Nobody's words stay on screen over another face: `capTimes` in `player.js` keeps each voice's words inside its own speaking time. End each person's caption with . ! or ? so it finds the place.
+6f. **Nothing on screen without a reason.** Before a video is drawn, look at test pictures of every scene: no lump, floating or double thing that a viewer can't name. Camera shake only as one short, soft bump.
+6g. **The public laughs after every punch line** (owner, 31 December 2026: "add a public laughing sound whenever there are punches"). The talk waits 1 second (1.6 for a big one) and goes on; the laugh fades out by itself. The length of the video grows by that much. The laughs are real recordings (CC0, `video/sounds/README.md`).
 7. **All three names with their logos on the video from the first to the last frame**: YouTube @gazabgyani, Instagram @gazab_gyani, Facebook Gazab Gyani.
 8. **Every video ends with a character asking to follow and subscribe**, with the three buttons.
    Both 7 and 8 are added by `video/engine3d/handles.sh`. Stock files do not have them yet: that is right, they are added at upload.
@@ -72,7 +95,7 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 2. **Script**: a batch file in `tools/batches/` with `tools/whatif_write.py`, `approved: false`, with `"unique"` and `sources`. The viewer judges the finished script too.
 3. **Pictures**: `tools/whatif_stills.sh NAME out.jpg` and really look: anything cut off, hidden, empty, wrong size, wrong light?
 4. **Movement**: the five movement rules (6b), one by one, in `tools/clip.sh NAME 0 5 out.mp4` for every new prop, action or place. A still cannot show bad movement.
-5. **Tests**: `python3 -W ignore -m unittest discover -s tests`. Commit, push. GitHub makes the waiting videos **one at a time, 18 machines on that one** (owner, 30 December 2026: "one video at a time"):
+5. **Tests**: `python3 -I tools/rules.py NAME` (the do and don't), then `python3 -W ignore -m unittest discover -s tests`. Commit, push. GitHub makes the waiting videos **one at a time, 18 machines on that one** (owner, 30 December 2026: "one video at a time"):
    voices, sound, drawing, stock, then it starts the next by itself (`make-stock.yml`). Never several side by side. What goes first: `"first": true`, then by number.
 6. **Finished video**: `tools/preview.sh NAME OUT_DIR` fetches it, measures it and adds the names and the ending. Then `tools/check_video.py` (every line heard?), and look at the sheet.
 7. **Send the owner `OUT_DIR/final.mp4`**, never the stock copy: without names and ending it looks wrong to them.
@@ -91,7 +114,7 @@ Delete the pieces of a run once they are fetched.
 |---|---|
 | FFmpeg | cuts, joins, loudness, names and ending |
 | Whisper | hears every spoken line again before a video is sent |
-| Earshot (MIT) | real sound effects in every video: `"fx"` in the script line, sounds in `video/sounds/` (its README says how to add one), mixed by `video/engine/effects.py`; one for each thing that happens, none without a reason, at least 8 a video, always soft and short (at most 2.5 s): never louder than a voice, no hiss, buzz or howling |
+| Earshot (MIT) | real sound effects in every video: `"fx"` in the script line, sounds in `video/sounds/` (its README says how to add one), mixed by `video/engine/effects.py`; one for each thing that happens, none without a reason, at least 8 a video, always soft and short (at most 2.5 s): never louder than a voice, no hiss, buzz or howling, no crowd voices (cheer, laugh) while someone speaks. After each joke the public laughs (6g) |
 | Remotion (free for up to 3 people) | not used in the videos so far: our own engine draws the titles too. Only for a flat graphic the engine cannot draw |
 | Openverse | free pictures and sounds; only CC0 or public domain, note where they come from. Nothing used so far: it limits our searches |
 | ShotCraft (Apache 2.0) | made for product adverts, so we take its camera ideas: `"cam": {"shot": "crane", "hold": true}` rises from the faces to the whole place (big arrivals), `"punch": N` in a scene jumps closer on spoken part N (0 is the first): the best joke, 1 to 3 a video |
@@ -137,6 +160,9 @@ The tests stop a script from W38 on without effects, a punch and three match cut
 | Owner, 30 December 2026: a blouse in loose pieces looks "torn", a stiff saree is not a saree | Clothes are whole garments in matching colours; a saree is real moving cloth (`video/blender/`, free). She must look like an Indian parent: saree, long plait, bindi, mangalsutra, bangles, jhumkas. The owner has no strong computer, so no Unreal; Blender Studio rigs are CC-BY: credit them in the description |
 | Owner, 30 December 2026: a beard down to the chest and up to the ears, all people alike, a man's shirt like a woman's: "are you doing any testing?" | Only small front pictures had been looked at. From the back every head had a hole. Build by `CHARACTERS.md`, look large and from all sides, and send nothing that fails |
 | Looking for one hidden fault behind near-zero Shorts | W02 and W06 were made, tagged and uploaded in the same way; one was hardly shown, the other was shown normally. Check blocks and settings once (`numbers.yml`, `limits`), then work on the opening and on watch time |
+| A giant mala hung in the sky while the spy held the same one, a second prayer wheel floated beside the first (W41) | One of each thing: larger in the hand (`holdSize`) and the person closer, not a second one in `props` |
+| A grey double outline around Mummy: the camera shook fast through the whole scene (W38) | One short soft shake (`player.js`) |
+| The boy's question stood on Dada's face (W38) | Captions follow the speaker (6e) |
 | Known facts retold: hundreds of the same videos exist | Invent the situation; the fact is only the reason |
 
 ## Changing the names or the ending
