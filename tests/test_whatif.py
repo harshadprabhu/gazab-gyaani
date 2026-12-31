@@ -8,6 +8,12 @@ class WhatIf(unittest.TestCase):
     def make(self, root, name, **s):
         d = os.path.join(root, name); os.makedirs(d); json.dump(s, open(d + "/script.json", "w")); open(d + "/scene.js", "w").close()
 
+    def test_the_last_word_of_every_line_must_be_heard(self):
+        sys.path.insert(0, "video/engine"); from tail import ended
+        t = "आगे, लोहा पिघलाने वाली गर्मी। पीछे, कमरे जैसी ठंडक!"
+        self.assertFalse(ended(t, "आगे लोहा पिग लाने वाली गर्मी पिच्छे कम्रे जैसी")); self.assertFalse(ended(t, "गर्मी पीछे कमडे जैसी अद")); self.assertTrue(ended(t, "लानेवाली गर्मी पीछे कमडे जैसी तन्दख."))
+        self.assertTrue(ended("आठ मिनट लगते हैं!", "आत मिनत लखते है")); self.assertFalse(ended("कूलर तो है ना?!", "")); self.assertTrue(ended("मेरा मेकअप!", "मेरा मेखाब"))
+
     def test_a_stranger_knows_early_what_the_story_is_about(self):
         import copy; sys.path.insert(0, "tools"); import rules
         s = json.load(open("video/whatif/W39-dada-and-the-ghost-bell/script.json", encoding="utf-8")); self.assertEqual(rules.problems(s, "W39-x"), [])
