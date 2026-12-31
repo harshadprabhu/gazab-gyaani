@@ -23,7 +23,7 @@ class WhatIf(unittest.TestCase):
 
     def test_a_stranger_knows_early_what_the_story_is_about(self):
         import copy; sys.path.insert(0, "tools"); import rules
-        s = json.load(open("video/whatif/W39-dada-and-the-ghost-bell/script.json", encoding="utf-8")); self.assertEqual(rules.problems(s, "W39-x"), [])
+        s = json.load(open(__import__("glob").glob("video/*/W39-dada-and-the-ghost-bell/script.json")[0], encoding="utf-8")); self.assertEqual(rules.problems(s, "W39-x"), [])
         a = copy.deepcopy(s); a.pop("hold", 0); self.assertEqual(rules.problems(a, "W39-x"), []); a["lines"] += a["lines"][2:5]; self.assertTrue(any("under 60 s" in p for p in rules.problems(a, "W39-x")))
         a = copy.deepcopy(s); a.pop("hold", 0); a["lines"][0]["say"] = a["lines"][0]["say"][1:]; self.assertTrue(any("Agar" in p for p in rules.problems(a, "W39-x")))
         a = copy.deepcopy(s); del a["about"]; self.assertTrue(any("about" in p for p in rules.problems(a, "W39-x")))
