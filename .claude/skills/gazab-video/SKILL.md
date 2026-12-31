@@ -125,7 +125,7 @@ When the check says no, repair the script or the engine; never switch a check of
 `.github/workflows/fast-video.yml` starts when `video/fast.json` is pushed on the work branch. Put `"hold": true` into the script first, or the stock makes the same video a second time.
 1. `{"step": "voice", "name": "W37-..."}`: 18 machines speak the lines. Fetch the files of the run, then `video/engine/tight.py`, then `voice_fun.py ... -1 0`: that gives the sound and the exact times.
 2. `{"step": "draw", "name", "seconds", "bounds", "said"}`: 18 machines draw it, each four short parts from different places (`tools/piece.sh`), so no machine waits for a slow scene. Meanwhile mix voice, music and effects into `video/fast.m4a` and listen to every line with Whisper.
-3. Put it together with `tools/join.py` (a mistake in one place: draw only those frames again with `"only"`), add names and ending with `handles.sh`, look at it, send it to the owner.
+3. Put it together with `tools/join.py` (a mistake in one place: draw only those frames again with `"only"`; a scene is on screen from 0.18 s after its line starts in `bounds` to 0.18 s after the next one starts, so frames `round((start + .18) * 30)`; then look at the pictures around both ends), add names and ending with `handles.sh`, look at it, send it to the owner.
 4. `{"step": "join", "name", "seconds", "runs"}` keeps exactly that video in stock. After the owner's "approved": script to main with `"approved": true`, `"first": true` and without `"hold"`.
 Delete the pieces of a run once they are fetched.
 
