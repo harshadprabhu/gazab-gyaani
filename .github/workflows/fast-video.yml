@@ -26,7 +26,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: s
-        run: python3 -I -c "import json;s=json.load(open('video/fast.json'))['step'];assert s in ('voice','draw','join');print('step='+s)" >> "$GITHUB_OUTPUT"
+        run: python3 -I -c "import json;s=json.load(open('video/fast.json'))['step'];assert s in ('voice','draw','join','sound');print('step='+s)" >> "$GITHUB_OUTPUT"
   voice:
     needs: what
     if: needs.what.outputs.step == 'voice'
@@ -129,4 +129,33 @@ jobs:
         run: |
           source plan.env; for d in $DIRS; do o=""; [[ $d = *=* ]] && o="${d#*=}"; [ -z "$o" ] && [ "$DIRS" != "$d" ] || bash tools/piece.sh "$NAME" snd missing "${d%%=*}" "$o"; done   # draws what a failed machine left out; with several runs the later ones hold what the first did not finish
           python3 -I tools/join.py "$SEC" video/fast.m4a video.mp4 $DIRS
+          python3 -I tools/stock.py put "video/whatif/$NAME" video.mp4
+  sound:
+    # {"step": "sound", "name", "seconds"}: the video in stock keeps its pictures and gets the sound of video/fast.m4a
+    needs: what
+    if: needs.what.outputs.step == 'sound'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: New sound for the video in stock
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          bash tools/get_ffmpeg.sh
+          python3 -I - <<'P' > plan.env
+          import json, re
+          d = json.load(open("video/fast.json")); assert re.fullmatch(r"[A-Za-z0-9-]+", d["name"]); print(f"NAME={d['name']}\nSEC={float(d['seconds'])}")
+          P
+          source plan.env
+          python3 - "$NAME" <<'P'
+          import subprocess, sys; sys.path.insert(0, "tools"); import stock
+          i = stock.assets()[stock.asset("video/whatif/" + sys.argv[1])]
+          with open("old.mp4", "wb") as f: subprocess.run(["gh", "api", "-H", "Accept: application/octet-stream", f"repos/{stock.REPO}/releases/assets/{i}"], check=True, stdout=f)
+          P
+          a=$(ffprobe -v error -show_entries format=duration -of csv=p=0 old.mp4); b=$(ffprobe -v error -show_entries format=duration -of csv=p=0 video/fast.m4a)
+          python3 -I -c "import sys; a, b, c = map(float, sys.argv[1:]); assert abs(a - b) < .15 and abs(a - c) < .15, ('lengths differ', a, b, c)" "$a" "$b" "$SEC"
+          ffmpeg -nostdin -y -loglevel error -i old.mp4 -i video/fast.m4a -map 0:v -map 1:a -c copy -movflags +faststart video.mp4
           python3 -I tools/stock.py put "video/whatif/$NAME" video.mp4
