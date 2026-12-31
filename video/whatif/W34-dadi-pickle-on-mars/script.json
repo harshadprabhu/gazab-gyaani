@@ -10,7 +10,8 @@
   "tune": 4
  },
  "title": "Dadi Ne Mars Par Aam Sukhaye, Ubla Bhi Aur Jama Bhi! 🥭🪐",
- "approved": false,
+ "approved": true,
+ "first": true,
  "sources": [
   {
    "name": "Exploratorium: on Mars, water can boil and freeze at the same time",
@@ -861,6 +862,5 @@
   "closest": "A 31 s Short 'Chaand par Dadi ka achaar' (the Moon) and a 17 s magic story of a grandmother bringing red soil from Mars; neither has the boiling and freezing, the salt or the pickle thief.",
   "checked": "2026-12-30"
  },
- "hold": true,
  "outro": 2
 }
