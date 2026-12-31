@@ -62,9 +62,6 @@ function askFollow(t, k) { // the short ending: three big buttons that pop in on
     c.save(); c.translate(-196, 0); c.fillStyle = '#fff'; c.strokeStyle = '#fff'; if (who === 'yt') { c.beginPath(); c.roundRect(-40, -28, 80, 56, 16); c.fill(); c.fillStyle = a; c.beginPath(); c.moveTo(-11, -15); c.lineTo(17, 0); c.lineTo(-11, 15); c.fill(); } else if (who === 'ig') { c.lineWidth = 7; c.beginPath(); c.roundRect(-30, -30, 60, 60, 17); c.stroke(); c.beginPath(); c.arc(0, 0, 13, 0, 7); c.stroke(); c.beginPath(); c.arc(17, -17, 4.5, 0, 7); c.fill(); } else { c.beginPath(); c.arc(0, 0, 33, 0, 7); c.fill(); c.fillStyle = b; c.font = '62px PoppinsX'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('f', 1, 6); } c.restore();
     c.fillStyle = '#fff'; c.font = '62px PoppinsX'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(s, 42, 5); c.restore(); });
 }
-function subscribe(t) { if (S.style === 'outro') return; // small Subscribe button in the last seconds
-  const a = clamp((t - (D.total - 3.1)) * 4) * clamp((D.total - t) * 8); if (a <= 0) return; c.save(); c.globalAlpha = a; c.translate(540, 1740); const k = 1 + .05 * Math.sin(t * 9); c.scale(k, k); c.fillStyle = '#e8112d'; c.beginPath(); c.roundRect(-190, -48, 380, 96, 48); c.fill(); c.fillStyle = '#fff'; c.font = '46px PoppinsX'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('SUBSCRIBE', 0, 4); c.restore();
-}
 const SHIFT = D.sub === 1 ? [[0, 0]] : D.sub === 2 ? [[-.25, -.25], [.25, .25]] : [[-.33, -.1], [.05, .33], [.28, -.23]]; // tiny shifts between the moments of one frame smooth the edges
 const built = {}; let mod;
 function get(k) { const id = S.lines[k].id; if (!built[id]) { for (const x in built) { built[x].scene.traverse(o => { o.geometry?.dispose(); }); delete built[x]; } built[id] = (mod.scenes ? x => mod.scenes[id](x) : x => mod.makeScene(S.lines[k], x))({ dur: ST[k + 1] - ST[k], cam, voice: VB[k][0] - ST[k], said: (D.said || []).filter(x => x.line === k).map(x => ({ ...x, a: x.a + .3 - ST[k], b: x.b + .3 - ST[k] })) }); } if (!built[id].plain) { built[id].plain = true; finish(built[id].scene); } built[id].scene.environment ||= sky; built[id].scene.environmentIntensity = built[id].scene.dark ? .13 : .5; return built[id]; }
@@ -73,7 +70,7 @@ window.renderAt = (t, quality = .93) => {
   if (!seen) for (let u = 0; u < tl - .05; u += .05) sc.update(u, dur, ST[k] + u); // a part of the video that starts in the middle of a scene: play it up to here first, so nobody jumps
   // motion blur: the frame is the average of D.sub moments inside half a frame's time
   sc.cut = t - ST[k]; for (let i = 0; i < D.sub; i++) { R.shadowMap.autoUpdate = false; R.shadowMap.needsUpdate = i === 0; const j = SHIFT[i % SHIFT.length]; cam.setViewOffset(W, H, j[0], j[1], W, H); pose(k, sc, Math.min(t + i / D.sub * .5 / FPS, ST[k + 1] - .001)); c.globalAlpha = 1 / (i + 1); c.drawImage(gl, 0, 0, W, H); }
-  c.globalAlpha = 1; bloom(); overlay(k, t, sc); if (S.style === 'outro') askFollow(t, k); subscribe(t);
+  c.globalAlpha = 1; bloom(); overlay(k, t, sc); if (S.style === 'outro') askFollow(t, k);
   return out.toDataURL('image/jpeg', quality);
 };
 window.renderFrame = i => window.renderAt(i / FPS);

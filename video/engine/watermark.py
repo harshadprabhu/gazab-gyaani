@@ -34,10 +34,10 @@ def _icon(kind, size):
         d.arc((s * 0.45, s * 0.17, s * 0.80, s * 0.52), 180, 300, fill=(255, 255, 255, 255), width=int(w * 1.25))  # top hook
     return im.resize((size, size), Image.LANCZOS)
 
-def strip(font_path, text_size=26, icon=32, gap=12, space=34, alpha=240):
+def strip(font_path, text_size=26, icon=32, gap=12, space=34, alpha=240, handles=None):
     f = ImageFont.truetype(font_path, text_size)
     parts = []
-    for kind, h in HANDLES:
+    for kind, h in handles or HANDLES:
         tw = int(f.getlength(h)); parts.append((kind, h, tw))
     width = sum(icon + gap + tw for _, _, tw in parts) + space * (len(parts) - 1) + 8
     hgt = max(icon, text_size + 12) + 8

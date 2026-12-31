@@ -94,7 +94,7 @@ jobs:
           # A Short is made twice from the same fact and clips: Hindi (Instagram and Facebook) and
           # English (YouTube, so its automatic dubbing reaches about 20 languages). A long video is English only.
           export CLIPS_DIR="$PWD/clips"
-          if [[ "${{ steps.pick.outputs.next }}" == video/whatif/* ]]; then   # 3D "what if": the same video goes to all three
+          if [[ "${{ steps.pick.outputs.next }}" == video/whatif/* ]]; then   # 3D "what if": the same video goes to all three, each copy with its own name (handles.sh)
             bash video/engine3d/make3d.sh "${{ steps.pick.outputs.next }}" out && bash video/engine3d/handles.sh out/video.mp4 && cp -r out out_hi
           elif [ "${{ steps.pick.outputs.done }}" = "video/done_long" ]; then
             VOICE_LANG=en bash video/make.sh "${{ steps.pick.outputs.next }}" out
@@ -145,17 +145,21 @@ jobs:
           NAME=$(basename "${{ steps.pick.outputs.next }}")
           # Instagram and Facebook get the Hindi version; a long video (English only) gets no copy here
           if [ ! -f out_hi/video.mp4 ]; then echo "Long video: YouTube only, no Instagram/Facebook copy"; exit 0; fi
-          SRC=out_hi/video.mp4
-          if [ "$(stat -c %s $SRC)" -gt 90000000 ]; then
-            ffmpeg -loglevel error -y -i $SRC -c:v libx264 -preset medium -crf 28 -maxrate 2500k -bufsize 5000k -c:a aac -b:a 128k out/ready.mp4 && SRC=out/ready.mp4
-          fi
-          if [ "$(stat -c %s $SRC)" -gt 95000000 ]; then echo "::warning::Copy is over 95 MB, so Instagram and Facebook can't fetch it"; exit 0; fi
+          # a 3D video has a copy for each, with only that platform's name on it (NAME.instagram.mp4, NAME.facebook.mp4); the older kinds have one for both (NAME.mp4)
+          mkdir -p copies
+          if [ -f out_hi/instagram.mp4 ]; then cp out_hi/instagram.mp4 "copies/$NAME.instagram.mp4"; cp out_hi/facebook.mp4 "copies/$NAME.facebook.mp4"; else cp out_hi/video.mp4 "copies/$NAME.mp4"; fi
+          for SRC in copies/*.mp4; do
+            if [ "$(stat -c %s "$SRC")" -gt 90000000 ]; then
+              ffmpeg -nostdin -loglevel error -y -i "$SRC" -c:v libx264 -preset medium -crf 28 -maxrate 2500k -bufsize 5000k -c:a aac -b:a 128k out/ready.mp4 && mv out/ready.mp4 "$SRC"
+            fi
+            if [ "$(stat -c %s "$SRC")" -gt 95000000 ]; then echo "::warning::Copy is over 95 MB, so Instagram and Facebook can't fetch it"; exit 0; fi
+          done
           rm -rf ready && git clone -q --depth 1 --branch ready-videos "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ready 2>/dev/null || (mkdir ready && cd ready && git init -q && git checkout -q -b ready-videos)
-          mkdir -p ready/ready && cp $SRC "ready/ready/$NAME.mp4"
+          mkdir -p ready/ready && rm -f "ready/ready/$NAME.mp4" "ready/ready/$NAME".*.mp4 && cp copies/*.mp4 ready/ready/
           # Drop copies already posted everywhere, and keep the branch as one commit: at about 20 MB a
           # video its history would otherwise grow by gigabytes a month.
           python -I tools/publish_all.py posted > posted.txt
-          while read -r n; do rm -f "ready/ready/$n.mp4"; done < posted.txt
+          while read -r n; do rm -f "ready/ready/$n.mp4" "ready/ready/$n.instagram.mp4" "ready/ready/$n.facebook.mp4"; done < posted.txt
           cd ready && git checkout -q --orphan fresh && git add -A && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Ready: $NAME"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:ready-videos
       - name: Move it to done and save

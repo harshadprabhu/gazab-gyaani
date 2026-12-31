@@ -98,7 +98,7 @@ def main(cmd, *a):
         if not i: sys.exit(1)
         os.makedirs(out, exist_ok=True)
         with open(out + "/video.mp4", "wb") as f: subprocess.run(["gh", "api", "-H", "Accept: application/octet-stream", f"repos/{REPO}/releases/assets/{i}"], check=True, stdout=f)
-        o = json.load(open(d + "/script.json")).get("outro"); run("bash", "video/engine3d/handles.sh", out + "/video.mp4", env={**os.environ, **({"OUTRO": str(int(o))} if o is not None else {})})  # our names on every video, also those made before this was added
+        o = json.load(open(d + "/script.json")).get("outro"); run("bash", "video/engine3d/handles.sh", out + "/video.mp4", env={**os.environ, **({"OUTRO": str(int(o))} if o is not None else {})})  # video.mp4 is for YouTube; instagram.mp4 and facebook.mp4 stand beside it, each with its own name only
         open(out + "/script.resolved.json", "w").write(open(d + "/script.json").read()); open(out + "/post.txt", "w").write(run(sys.executable, "video/engine/post_text.py", d + "/script.json"))
         run("ffmpeg", "-y", "-loglevel", "error", "-ss", "1", "-i", out + "/video.mp4", "-frames:v", "1", "-q:v", "2", out + "/cover.jpg"); print("From stock:", n)
     elif cmd == "clean":

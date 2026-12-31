@@ -1,5 +1,6 @@
 """The four short endings ("follow aur subscribe") that video/engine3d/handles.sh puts behind every 3D video.
-After a change: python3 tools/batches/outro.py, video/engine3d/make3d.sh video/outro OUT, then tools/cut_outro.sh OUT."""
+Each platform has its own four, with only its own button. After a change, for each of youtube, instagram, facebook: python3 tools/batches/outro.py PLATFORM,
+video/engine3d/make3d.sh video/outro OUT, then tools/cut_outro.sh OUT.mp4 BOUNDS.json PLATFORM."""
 import json, sys; sys.path.insert(0, "tools")
 from whatif_write import *
 R = lambda who, x=0, do="point", **k: {**scene("room", cam("push", 7.6, [0, 1.85, 0]), cast=[C(who, [x, .3], do, **k)]), "gaze": -.02}  # gaze: the speaker sits lower, below the buttons
@@ -11,4 +12,5 @@ lines = [
 ]
 post = {"title": "ending", "description": "ending", "hashtags": []}
 os.makedirs("video/outro", exist_ok=True)
-json.dump({"kind": "whatif", "style": "outro", "lang": "hi", "voice": {"engine": "fun", "gap_ms": 200}, "music": {"tune": 2}, "title": "ending", "post": post, "post_hi": post, "lines": lines}, open("video/outro/script.json", "w"), ensure_ascii=False, indent=1)
+only = {"youtube": "yt", "instagram": "ig", "facebook": "fb"}[(sys.argv[1:] or ["youtube"])[0]]
+json.dump({"kind": "whatif", "only": only, "style": "outro", "lang": "hi", "voice": {"engine": "fun", "gap_ms": 200}, "music": {"tune": 2}, "title": "ending", "post": post, "post_hi": post, "lines": lines}, open("video/outro/script.json", "w"), ensure_ascii=False, indent=1)
