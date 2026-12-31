@@ -152,7 +152,7 @@ jobs:
           source plan.env
           python3 - "$NAME" <<'P'
           import subprocess, sys; sys.path.insert(0, "tools"); import stock
-          i = stock.assets()[stock.asset("video/whatif/" + sys.argv[1])]
+          i = next(v for k, v in stock.assets().items() if k.rsplit(".", 2)[0] == sys.argv[1])  # also when only the effects in the script changed
           with open("old.mp4", "wb") as f: subprocess.run(["gh", "api", "-H", "Accept: application/octet-stream", f"repos/{stock.REPO}/releases/assets/{i}"], check=True, stdout=f)
           P
           a=$(ffprobe -v error -show_entries format=duration -of csv=p=0 old.mp4); b=$(ffprobe -v error -show_entries format=duration -of csv=p=0 video/fast.m4a)

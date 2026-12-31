@@ -91,7 +91,7 @@ Delete the pieces of a run once they are fetched.
 |---|---|
 | FFmpeg | cuts, joins, loudness, names and ending |
 | Whisper | hears every spoken line again before a video is sent |
-| Earshot (MIT) | real sound effects in every video: `"fx"` in the script line, sounds in `video/sounds/` (its README says how to add one), mixed by `video/engine/effects.py`; one for each thing that happens, none without a reason, at least 8 a video, always soft and short (at most 2.5 s): never louder than a voice, no hiss, buzz or howling |
+| Earshot (MIT) | real sound effects in every video: `"fx"` in the script line, sounds in `video/sounds/` (its README says how to add one), mixed by `video/engine/effects.py`; one for each thing that happens, none without a reason, at least 8 a video, always soft and short (at most 2.5 s): never louder than a voice, no hiss, buzz or howling, no crowd voices (cheer, laugh) while someone speaks |
 | Remotion (free for up to 3 people) | not used in the videos so far: our own engine draws the titles too. Only for a flat graphic the engine cannot draw |
 | Openverse | free pictures and sounds; only CC0 or public domain, note where they come from. Nothing used so far: it limits our searches |
 | ShotCraft (Apache 2.0) | made for product adverts, so we take its camera ideas: `"cam": {"shot": "crane", "hold": true}` rises from the faces to the whole place (big arrivals), `"punch": N` in a scene jumps closer on spoken part N (0 is the first): the best joke, 1 to 3 a video |
