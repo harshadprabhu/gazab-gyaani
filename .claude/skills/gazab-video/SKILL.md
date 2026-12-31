@@ -16,6 +16,7 @@ When the owner gives a new rule or complains, add it here in the same piece of w
 | Story | One true science or history fact makes the story happen; `science` and `sources` in the script | Random stories, lectures, scientists explaining | GitHub: fact and sources are there. Look: is it funny? |
 | People | Everybody once, everybody clearly different, crowds by name | The same person twice in a picture, two with the same body in a video | GitHub |
 | Hands | Hang loosely, thumbs to the front; talk mostly with one hand | Bent inwards, always in front of the belly | Look, large |
+| Sitting | On the seat, back at the backrest, feet on the floor | Legs under the seat, a cushion through the body, sitting on air | GitHub: there is a seat. Engine: it fits. Look: from the side |
 | Things | One of each, gripped by closed fingers or standing on something, true size, easy to name | A thing floating near an open hand, a cup as big as a bathtub, a second one beside the hand, lumps | GitHub: only things a hand can really hold (`HOLD`), not twice. Look: every hand with a thing, large |
 | Captions | Each person's words only while that person speaks; every person's caption ends with . ! or ? | Words of one person on another one's face, words nobody speaks | GitHub: enough endings. Look: the right words with the right person |
 | Voice | Ends with the last word, next voice after 0.1 to 0.15 s | Hiss after a word, cut words, long pauses | GitHub: hiss, pauses over 0.8 s, loudness |
@@ -76,6 +77,10 @@ When the check says no, repair the script or the engine; never switch a check of
    - At most three big laughs (`laughbig`); the biggest one near the end.
 6i. **Whoever holds something really holds it** (owner, 31 December 2026: "it is floating in the video"). The bodies have no finger bones: `fist` in `cast.js` bends the fingers round the thing, as thick as it is measured there, and puts the thumb on its other side; `HOLD` in `stage.js` lists every thing with its true size and the place where it is gripped.
     A cup goes to the lips and tips there (`"do": "drink"`), a bucket and a tiffin hang from their handles, a phone shows its screen to the viewer (`"do": "talk"`; only `"do": "phone"` puts it to the ear, where nobody sees it). A new thing: add it to `HOLD` and look at it large in the hand of a man, a woman and the child, from three sides.
+6j. **Whoever sits really sits on the seat** (owner, 31 December 2026: "he's under the chair and the chair is coming out of his body"). `seatUnder` in `stage.js` measures the person in the sitting pose and makes the chair or sofa fit:
+    seat exactly under the legs, front edge at the back of the knees, backrest behind the back, feet on the floor. Never place a chair by eye and never raise a person to hit a seat. No sitting without a seat.
+    Before a video is drawn, look at every sitting person and every held thing LARGE and **from the side**, not only from the front: the front view hid this fault in all earlier videos.
+    A biscuit is held by its edge between fingers and thumb, not laid on the palm. **The ending is part of the video**: look at it as closely as at the rest.
 7. **All three names with their logos on the video from the first to the last frame**: YouTube @gazabgyani, Instagram @gazab_gyani, Facebook Gazab Gyani.
 8. **Every video ends with a character asking to follow and subscribe**, with the three buttons.
    Both 7 and 8 are added by `video/engine3d/handles.sh`. Stock files do not have them yet: that is right, they are added at upload.
@@ -160,6 +165,7 @@ The tests stop a script from W38 on without effects, a punch and three match cut
 | A few frames missing after a part of the drawing ran out of memory: lips late | Count the frames; draw at most 4 parts at once |
 | "Night" rooms bright, deep sea like the moon, fur like a hedgehog | `"dark": true`; look at the stills beside a real photo |
 | One video took over two hours: a machine that got a whole forest scene ran out of time (W38) | Every machine draws four short parts from different places; one picture uses one processor, so four are drawn at once. Big scenes need about 3 GB each: never more than four |
+| The Governor sat inside his chair: the cushion came out at his waist (W39 and every chair before it) | The seat is fitted to the person (6j); side view before drawing |
 | Things floated beside open hands, the tea cup was 30 cm high (all videos up to W39) | The hand closes round the thing (6i) |
 | A cup or bucket stuck to a waving wrist (W38) | Whoever holds something keeps that arm quiet (`grip` in `cast.js`), only the free hand moves; look at every held thing large, also in movement |
 | Steam covered the hero's face (W41, W34) | Nobody stands behind steam, smoke or fire: put the pot to one side and the person on the other, and look at that scene large |

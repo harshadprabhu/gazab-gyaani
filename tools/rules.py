@@ -6,6 +6,7 @@ Videos before W38 were made under older rules: for them only "nobody twice" (fro
 import collections, glob, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CROWD = {"cheer", "laugh", "laughbig"}  # voices of a crowd: never over somebody's words
+SITTING = {"sit", "sitTalk", "nod"}; SEATS = {"chair", "sofa", "bed", "auto", "biplane"}  # stage.js fits chair and sofa to the person who sits there
 LAUGH = {"laugh", "laughbig"}  # the public after a joke: voice_fun.py leaves room for it, effects.py chooses which laugh
 
 
@@ -33,6 +34,8 @@ def problems(s, name, body=None):
         both = {a.get("hold") for a in sc.get("cast", [])} & {p["is"] for p in sc.get("props", [])}
         if both: out.append(at + "in the hand and a second time in the picture: " + ", ".join(sorted(both)))
         for a in sc.get("cast", []):
+            near = [p for p in sc.get("props", []) if p["is"] in SEATS and abs(p.get("at", [0, 0, 0])[0] - a["at"][0]) < 1.4]
+            if {a.get("do"), a.get("then", {}).get("do")} & SITTING and not near: out.append(at + f"{a['as']} sits on nothing: put a chair or a sofa there")
             if a.get("hold") and a["hold"] not in holdable(): out.append(at + f"nobody can hold this in a real grip yet: {a['hold']}")
         for x in l.get("fx", []):
             if not os.path.exists(f"{ROOT}/video/sounds/{x['is']}{1 if x['is'] in LAUGH else ''}.ogg"): out.append(at + f"no such sound: {x['is']}")

@@ -8,6 +8,12 @@ class WhatIf(unittest.TestCase):
     def make(self, root, name, **s):
         d = os.path.join(root, name); os.makedirs(d); json.dump(s, open(d + "/script.json", "w")); open(d + "/scene.js", "w").close()
 
+    def test_nobody_sits_on_nothing_and_the_seat_is_fitted(self):
+        import rules
+        s = {"lines": [{"id": "a", "cap": "Ek!", "scene": {"cast": [{"as": "dada", "at": [0, 0], "do": "sit"}]}}]}
+        self.assertTrue(any("sits on nothing" in x for x in rules.problems(s, "W99-x"))); s["lines"][0]["scene"]["props"] = [{"is": "chair", "at": [0, 0, 0]}]; self.assertFalse(any("sits on nothing" in x for x in rules.problems(s, "W99-x")))
+        self.assertIn("seatUnder(s, p, a, l[0]", open(os.path.join(ROOT, "video/engine3d/stage.js"), encoding="utf-8").read())
+
     def test_only_things_a_hand_can_grip_are_held(self):
         import rules
         self.assertTrue({"cup", "phone", "belan", "jar", "bucket", "tiffin", "microscope"} <= rules.holdable()); self.assertNotIn("umbrella", rules.holdable())
