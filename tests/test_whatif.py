@@ -8,6 +8,17 @@ class WhatIf(unittest.TestCase):
     def make(self, root, name, **s):
         d = os.path.join(root, name); os.makedirs(d); json.dump(s, open(d + "/script.json", "w")); open(d + "/scene.js", "w").close()
 
+    def test_empty_answer_when_deleting_from_stock(self):
+        """GitHub once answered with nothing although the file was gone: that must not stop the work, a file still there must"""
+        import types
+        from unittest import mock
+        import stock as K
+        bad = types.SimpleNamespace(returncode=1, stderr="unexpected end of JSON input", stdout="")
+        with mock.patch.object(K.subprocess, "run", return_value=bad) as r:
+            with mock.patch.object(K, "assets", return_value={"other": 2}): K.drop(1, 0)
+            self.assertEqual(r.call_count, 1)
+            with mock.patch.object(K, "assets", return_value={"x": 1}), self.assertRaises(SystemExit): K.drop(1, 0)
+
     def test_captions_can_follow_the_speakers(self):
         """player.js gives every voice its own caption pieces, so there must be enough of them, each voice ending with . ! or ?"""
         import re
