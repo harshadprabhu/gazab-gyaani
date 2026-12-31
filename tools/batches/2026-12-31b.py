@@ -31,7 +31,7 @@ lines = [
          big=[B("PLUTO", .3, end=.62, size=140)], punch=1), [.2], fx=[F("steps", 0, .1, .35), F("chime", 1, -.1, .3), ha(1, "fufaji", "shocked", True)], beat={"1": .2}),
  L("garmi", [("narrator", "सूरज के पास पहुँचे, तो गर्मी ही गर्मी!"), ("mummy", "हाय राम! मेरा मेकअप!")],
    "Suraj ke paas pahunche, | toh garmi hi garmi! | Haaye Ram! | Mera makeup!",
-   scene("space", cam("front", 6.6, [0, 1.4, 0]), cast=[C("mummy", [.62, .5], "shock", face=-12), C("bhai", [-.8, .3], "look", face=22)], props=[P("sun", at=[0, 6.5, -22], r=7)], match="mummy", bg="0x3a1206", earth=False), [.2],
+   scene("space", cam("front", 6.6, [0, 1.4, 0]), cast=[C("mummy", [.62, .5], "shock", face=-12), C("bhai", [-.8, .3], "stand", face=22)], props=[P("sun", at=[0, 6.5, -22], r=7)], match="mummy", bg="0x3a1206", earth=False), [.2],
    fx=[F("steam", 0, .6, .3), F("boing", 1, -.1, .35), ha(1, "bhai", "doubt")]),
  L("dhaal", [("narrator", "पर नासा का एक यान, सूरज के पास सच में जाता है। कैसे? एक ढाल! आगे, लोहा पिघलाने वाली गर्मी। पीछे, कमरे जैसी ठंडक!"), ("kid", "और पीछे, बैठा कौन है?")],
    "Par NASA ka ek yaan, | Suraj ke paas | sach mein jaata hai. | Kaise? | Ek dhaal! | Aage, | loha pighlaane waali garmi. | Peechhe, | kamre jaisi thandak! | Aur peechhe, | baitha kaun hai?",
