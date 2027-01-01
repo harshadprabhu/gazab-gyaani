@@ -32,7 +32,7 @@ Then the ending with the button of the platform (one video, three copies).
 
 ## Numbers of a good script (GitHub checks most of them)
 - **The first line is the what-if question, "Agar ..., toh ...?"**, at most 75 letters, shown in the picture at the same moment; the first joke answers it, with a laugh before second 6 (W42 did not have the question yet: do not copy that). The narrator speaks at most half of the parts and only when a character cannot say it.
-- 16 to 20 spoken parts, about 800 letters together, each one short sentence or two; the funny word last, a beat before it.
+- 16 to 20 spoken parts, about 800 letters together, each one short sentence or two; the funny word last, a beat before it. Short forms are written letter by letter, "ओ टी पी", not "ओटीपी" (W40: the first joke was heard as "ati bhi"); listen to the first joke yourself, a wrong word there costs the whole video.
 - 5 or 6 laughs, one or two big ones; in at least 3 of them the camera shows the face the joke hits (`react`).
 - At least 8 effects, 3 match cuts, one `punch`; two spoken words in `about`; at least 2 sources with links; `science` in one sentence.
 - 4 to 6 people, all clearly different; things held in a real grip; everybody who sits has a seat.
