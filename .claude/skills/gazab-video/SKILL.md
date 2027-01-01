@@ -212,6 +212,7 @@ The tests stop a script from W38 on without effects, a punch and three match cut
 | The voices of Baraat (W42) were made a second time after it was uploaded, next to the bell video: the work branch still had its script | `tools/stock.py` leaves out every video that main has uploaded, and makes nothing while the quick way is at work. One video at a time |
 | The bell story (W39) took 1:43: "a little lengthy" | Under 60 seconds: 8 scenes, 18 spoken parts, about 800 letters, 5 laughs (`tools/batches/2026-12-31d.py` shows what was taken out) |
 | The "Agar ... toh?" question of the first videos got lost from W13 on | It is the first line of every video (6h); GitHub checks it |
+| Dada's cap hid his face just in the best joke (W40, first version: `look` and `no` turn or bend the head) | At every joke the face of the speaker is seen from the front: `stand`, then `talk`. Look at the picture of every joke AND of its last word. A flying thing must leave the picture, never stop in the air |
 | Known facts retold: hundreds of the same videos exist | Invent the situation; the fact is only the reason |
 
 ## Changing the names or the ending

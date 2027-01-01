@@ -122,7 +122,7 @@ jobs:
         with:
           name: sound
           path: out/
-          retention-days: 1
+          retention-days: 3   # sound and exact times stay, so that single scenes can be drawn again (fast-video.yml) without new voices
   draw:
     needs: [list, sound]
     if: ${{ !cancelled() && needs.sound.result == 'success' }}
@@ -193,7 +193,7 @@ jobs:
       - name: Remove the pieces, they are not needed any more
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" -q '.artifacts[].id' | while read -r i; do gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/artifacts/$i" || true; done
+        run: gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" -q '.artifacts[]|select(.name!="sound")|.id' | while read -r i; do gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/artifacts/$i" || true; done
   next:
     needs: [list, join]
     if: ${{ !cancelled() && needs.list.outputs.name != '' && needs.list.outputs.left != '0' }}
