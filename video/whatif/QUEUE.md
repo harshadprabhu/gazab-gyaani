@@ -1,6 +1,6 @@
 # What goes out next
 
-**Since 31 December 2026: nothing goes out without the owner's yes to that very video.** Order: W39 (wireless bell, waits for the yes), then W40 (flying postman) and W41 (spy), both to be written again after
+**Since 31 December 2026: nothing goes out without the owner's yes to that very video.** Order: W39 (wireless bell, approved for 1 January 19:00), then W40 (flying postman, written again on 1 January as "Agar parcel udkar jail pahunch jaaye toh?", waits for the yes), then W41 (spy), still to be written again after
 `RECIPE.md`, then the new daily stories. Everything below is older: those videos were made before the recipe and are not used unless the owner asks for one.
 
 Chosen by the `manager` agent on 29 December 2026. ONE is approved at a time, then we look at the numbers. The manager may change the order.
