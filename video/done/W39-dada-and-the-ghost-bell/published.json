@@ -1,0 +1,17 @@
+{
+ "slot": "2027-01-01T19:00",
+ "youtube": {
+  "ok": true,
+  "privacy": "public",
+  "url": "https://youtu.be/NlVJDSZhcgA"
+ },
+ "instagram": {
+  "ok": true,
+  "url": "https://www.instagram.com/reel/Dhp6kBhMhty/"
+ },
+ "facebook": {
+  "ok": true,
+  "url": "https://www.facebook.com/reel/2130507554272925/",
+  "kind": "reel"
+ }
+}
