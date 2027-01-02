@@ -1,0 +1,32 @@
+name: Playlists
+
+# Groups our PUBLIC YouTube videos into playlists (tools/playlists.py), so one video leads into the next.
+# Run it by hand after new videos go public. It only adds public videos, reuses playlists that exist,
+# and never adds a video twice, so it is safe to run again and again.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: playlists
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the playlists
+        env:
+          GG_YT_CLIENT_ID: ${{ secrets.GG_YT_CLIENT_ID }}
+          GG_YT_CLIENT_SECRET: ${{ secrets.GG_YT_CLIENT_SECRET }}
+          GG_YT_REFRESH_TOKEN: ${{ secrets.GG_YT_REFRESH_TOKEN }}
+        run: python3 -I tools/playlists.py run
