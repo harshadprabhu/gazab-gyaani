@@ -7,7 +7,7 @@ A video is added only when it is already PUBLIC, so a private one never shows as
 Safe to run again: a playlist that exists is reused, and a video already in it is left alone.
 Needs GG_YT_CLIENT_ID, GG_YT_CLIENT_SECRET and GG_YT_REFRESH_TOKEN (the same login the Publish job uses).
 """
-import json, os, sys, glob, urllib.parse, urllib.request
+import json, os, sys, glob, urllib.parse, urllib.request, urllib.error
 
 # Each playlist: its title (shown on YouTube), one line of description, and our folders in the order we want them.
 # A video may sit in more than one list. A folder with no public video yet is simply skipped until it goes public.
@@ -72,7 +72,11 @@ def my_playlists(at):
 def items_in(at, pid):
     out, page = set(), None
     while True:
-        r = call("GET", "playlistItems", at, {"part": "contentDetails", "playlistId": pid, "maxResults": 50, **({"pageToken": page} if page else {})})
+        try:
+            r = call("GET", "playlistItems", at, {"part": "contentDetails", "playlistId": pid, "maxResults": 50, **({"pageToken": page} if page else {})})
+        except urllib.error.HTTPError as e:
+            if e.code == 404: return out  # a brand-new or empty playlist has no items yet
+            raise
         out |= {v["contentDetails"]["videoId"] for v in r.get("items", [])}
         page = r.get("nextPageToken")
         if not page: break
@@ -88,15 +92,15 @@ def main(cmd):
         return
     at = token(); have = my_playlists(at)
     for title, desc, vids in plan:
-        pid = have.get(title)
-        if not pid:
+        pid = have.get(title); fresh = not pid
+        if fresh:
             pid = call("POST", "playlists", at, {"part": "snippet,status"},
                        {"snippet": {"title": title, "description": desc}, "status": {"privacyStatus": "public"}})["id"]
             print("made playlist:", title, pid)
         else:
             print("playlist exists:", title, pid)
         want = [v for _, v in vids if v]
-        pub = public_ids(at, want); inside = items_in(at, pid)
+        pub = public_ids(at, want); inside = set() if fresh else items_in(at, pid)
         for v in want:
             if v not in pub: print("   skip (not public yet):", v); continue
             if v in inside: print("   already in:", v); continue
