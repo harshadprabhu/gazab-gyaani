@@ -375,8 +375,8 @@
   },
   {
    "id": "vigyan",
-   "hi": "पर अंतरिक्ष में, हवा ही नहीं है। आवाज़ को चलने के लिए, हवा चाहिए। हवा नहीं, तो आवाज़ नहीं। सीटी चाँद पर पहुँची, पर बिलकुल सन्नाटा!",
-   "cap": "Par antariksh mein, | hawa hi nahi hai. | Awaaz ko chalne ke liye, | hawa chahiye. | Hawa nahi, | to awaaz nahi. | Seeti chaand par pahunchi, | par bilkul sannata!",
+   "hi": "पर अंतरिक्ष में, हवा ही नहीं है। आवाज़ को चलने के लिए, हवा चाहिए। हवा नहीं, तो आवाज़ नहीं। सीटी चाँद तक पहुँची, पर वहाँ सन्नाटा!",
+   "cap": "Par antariksh mein, | hawa hi nahi hai. | Awaaz ko chalne ke liye, | hawa chahiye. | Hawa nahi, | to awaaz nahi. | Seeti chaand tak pahunchi, | par wahan sannata!",
    "pops": [
     0.25
    ],
@@ -447,7 +447,7 @@
     ],
     [
      "narrator",
-     "सीटी चाँद पर पहुँची, पर बिलकुल सन्नाटा!"
+     "सीटी चाँद तक पहुँची, पर वहाँ सन्नाटा!"
     ]
    ]
   },
