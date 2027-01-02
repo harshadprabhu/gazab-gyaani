@@ -1,0 +1,686 @@
+{
+ "kind": "whatif",
+ "style": "whatif",
+ "lang": "hi",
+ "voice": {
+  "engine": "fun",
+  "gap_ms": 200
+ },
+ "music": {
+  "tune": 2
+ },
+ "title": "Agar Cooker Ki Seeti Chaand Tak Pahunch Jaaye Toh?! 🚀🍲😂",
+ "approved": false,
+ "sources": [
+  {
+   "name": "Smithsonian National Air and Space Museum: how does sound travel through space?",
+   "url": "https://howthingsfly.si.edu/ask-an-explainer/how-does-sound-travel-through-space"
+  },
+  {
+   "name": "The Conversation: why isn't there any sound in space - an astronomer explains",
+   "url": "https://theconversation.com/why-isnt-there-any-sound-in-space-an-astronomer-explains-why-in-space-no-one-can-hear-you-scream-217885"
+  },
+  {
+   "name": "ScienceABC: how does a pressure cooker work (the whistle)",
+   "url": "https://www.scienceabc.com/innovation/pressure-cooker-work.html"
+  }
+ ],
+ "post": {
+  "title": "Agar Cooker Ki Seeti Chaand Tak Pahunch Jaaye Toh?! 🚀🍲😂 #shorts",
+  "description": "Mummy ki cooker ki seeti itni tez ki poori colony sun le... par kya wo chaand tak jaayegi? 🍲🌕\n\nSach: awaaz ek wave hai jise chalne ke liye hawa (ya koi cheez) chahiye. Space lagbhag khaali hai, isliye awaaz wahan chal hi nahi sakti. Seeti chaand tak \"pahunche\" bhi, to wahan bilkul sannata! 🤫🚀\n\nIsi liye space mein astronaut aapas mein radio se baat karte hain, awaaz se nahi.\n\nYe us dost ko bhejo jiski padosan har baat ki shikaayat karti hai 😂👇",
+  "hashtags": [
+   "#Cooker",
+   "#Space",
+   "#Chaand",
+   "#GazabGyani"
+  ]
+ },
+ "post_hi": {
+  "title": "Agar Cooker Ki Seeti Chaand Tak Pahunch Jaaye Toh?! 🚀🍲😂 #shorts",
+  "description": "Mummy ki cooker ki seeti itni tez ki poori colony sun le... par kya wo chaand tak jaayegi? 🍲🌕\n\nSach: awaaz ek wave hai jise chalne ke liye hawa (ya koi cheez) chahiye. Space lagbhag khaali hai, isliye awaaz wahan chal hi nahi sakti. Seeti chaand tak \"pahunche\" bhi, to wahan bilkul sannata! 🤫🚀\n\nIsi liye space mein astronaut aapas mein radio se baat karte hain, awaaz se nahi.\n\nYe us dost ko bhejo jiski padosan har baat ki shikaayat karti hai 😂👇",
+  "hashtags": [
+   "#Cooker",
+   "#Space",
+   "#Chaand",
+   "#GazabGyani"
+  ]
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "hi": "अगर कुकर की सीटी, चाँद तक पहुँच जाए, तो क्या होगा? तीन सीटी हो गईं! पूरी कॉलोनी ने सुन लीं! पर सच तो ये है, चाँद पर कोई नहीं सुनेगा!",
+   "cap": "Agar cooker ki seeti, | chaand tak pahunch jaaye, | toh kya hoga? | Teen seeti ho gayin! | Poori colony ne sun lin! | Par sach to ye hai, | chaand par koi nahi sunega!",
+   "pops": [
+    0.2
+   ],
+   "fx": [
+    {
+     "is": "steam",
+     "on": 0,
+     "plus": 0.2,
+     "vol": 0.4
+    },
+    {
+     "is": "ting",
+     "on": 1,
+     "plus": -0.1,
+     "vol": 0.4
+    },
+    {
+     "is": "laugh",
+     "on": 1,
+     "after": true,
+     "react": "mummy",
+     "face": "smug"
+    }
+   ],
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6.6,
+     "on": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       0.78,
+       0.4
+      ],
+      "do": "point",
+      "face": -20,
+      "then": {
+       "at": 0.78,
+       "do": "talk"
+      }
+     }
+    ],
+    "props": [
+     {
+      "is": "cooker",
+      "at": [
+       -0.55,
+       0,
+       -0.9
+      ],
+      "size": 0.95,
+      "move": "shake"
+     }
+    ],
+    "big": [
+     {
+      "text": "CHAAND TAK SEETI?!",
+      "at": 0.05,
+      "end": 0.42,
+      "size": 108
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "अगर कुकर की सीटी, चाँद तक पहुँच जाए, तो क्या होगा?"
+    ],
+    [
+     "mummy",
+     "तीन सीटी हो गईं! पूरी कॉलोनी ने सुन लीं!"
+    ],
+    [
+     "narrator",
+     "पर सच तो ये है, चाँद पर कोई नहीं सुनेगा!"
+    ]
+   ]
+  },
+  {
+   "id": "bhookh",
+   "hi": "कितनी सीटी हुईं? भूख लग रही है! चार! पूरे मोहल्ले ने गिन लीं!",
+   "cap": "Kitni seeti huin? | Bhookh lag rahi hai! | Chaar! | Poore mohalle ne gin lin!",
+   "pops": [
+    0.2
+   ],
+   "fx": [
+    {
+     "is": "switch",
+     "on": 0,
+     "plus": 0.1,
+     "vol": 0.3
+    },
+    {
+     "is": "laugh",
+     "on": 1,
+     "after": true,
+     "react": "fufaji",
+     "face": "tired"
+    }
+   ],
+   "beat": {
+    "1": 0.2
+   },
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6.2,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "match": true,
+    "cast": [
+     {
+      "as": "fufaji",
+      "at": [
+       -0.78,
+       0.35
+      ],
+      "do": "talk",
+      "face": 20
+     },
+     {
+      "as": "kid",
+      "at": [
+       0.82,
+       0.6
+      ],
+      "do": "talk",
+      "face": -20
+     }
+    ]
+   },
+   "say": [
+    [
+     "fufaji",
+     "कितनी सीटी हुईं? भूख लग रही है!"
+    ],
+    [
+     "kid",
+     "चार! पूरे मोहल्ले ने गिन लीं!"
+    ]
+   ]
+  },
+  {
+   "id": "rocket",
+   "hi": "ये कुकर नहीं, रॉकेट है! सीटी तो सीधी ऊपर जा रही है!",
+   "cap": "Ye cooker nahi, | rocket hai! | Seeti to seedhi, | upar jaa rahi hai!",
+   "pops": [
+    0.2
+   ],
+   "fx": [
+    {
+     "is": "boing",
+     "on": 0,
+     "plus": -0.1,
+     "vol": 0.3
+    },
+    {
+     "is": "whoosh",
+     "on": 1,
+     "plus": 0.2,
+     "vol": 0.38
+    },
+    {
+     "is": "laugh",
+     "on": 1,
+     "after": true,
+     "react": "kid",
+     "face": "laugh"
+    }
+   ],
+   "beat": {
+    "1": 0.25
+   },
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "low",
+     "d": 6.0,
+     "on": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "match": true,
+    "cast": [
+     {
+      "as": "mummy",
+      "at": [
+       0.8,
+       0.5
+      ],
+      "do": "point",
+      "face": -18
+     },
+     {
+      "as": "kid",
+      "at": [
+       -0.8,
+       0.55
+      ],
+      "do": "shock",
+      "face": 20
+     }
+    ],
+    "props": [
+     {
+      "is": "cooker",
+      "at": [
+       0,
+       0.2,
+       -1.0
+      ],
+      "size": 1.0,
+      "move": "shake"
+     }
+    ],
+    "big": [
+     {
+      "text": "COOKER YA ROCKET?!",
+      "at": 0.34,
+      "end": 0.55,
+      "size": 102
+     }
+    ],
+    "punch": 1
+   },
+   "say": [
+    [
+     "mummy",
+     "ये कुकर नहीं, रॉकेट है!"
+    ],
+    [
+     "kid",
+     "सीटी तो सीधी ऊपर जा रही है!"
+    ]
+   ]
+  },
+  {
+   "id": "udaan",
+   "hi": "सीटी उड़ी, हवा को चीरती हुई, चाँद की ओर!",
+   "cap": "Seeti udi, | hawa ko cheerti hui, | chaand ki or!",
+   "pops": [
+    0.2
+   ],
+   "fx": [
+    {
+     "is": "motor",
+     "on": 0,
+     "plus": 0,
+     "vol": 0.3,
+     "cut": 3.2
+    },
+    {
+     "is": "whoosh",
+     "on": 0,
+     "plus": 1.4,
+     "vol": 0.4
+    }
+   ],
+   "scene": {
+    "place": "sky",
+    "cam": {
+     "shot": "low",
+     "d": 6.8,
+     "on": [
+      0,
+      2.0,
+      0
+     ]
+    },
+    "faces": false,
+    "props": [
+     {
+      "is": "rocket",
+      "at": [
+       -0.4,
+       -0.5,
+       0
+      ],
+      "to": [
+       1.2,
+       4.2,
+       -3.0
+      ],
+      "done": 0.8,
+      "size": 0.6
+     },
+     {
+      "is": "moonball",
+      "at": [
+       3.0,
+       4.6,
+       -5.0
+      ],
+      "size": 0.8,
+      "off": true
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "सीटी उड़ी, हवा को चीरती हुई, चाँद की ओर!"
+    ]
+   ]
+  },
+  {
+   "id": "vigyan",
+   "hi": "पर अंतरिक्ष में, हवा ही नहीं है। आवाज़ को चलने के लिए, हवा चाहिए। हवा नहीं, तो आवाज़ नहीं। सीटी चाँद पर पहुँची, पर बिलकुल सन्नाटा!",
+   "cap": "Par antariksh mein, | hawa hi nahi hai. | Awaaz ko chalne ke liye, | hawa chahiye. | Hawa nahi, | to awaaz nahi. | Seeti chaand par pahunchi, | par bilkul sannata!",
+   "pops": [
+    0.25
+   ],
+   "fx": [
+    {
+     "is": "boom",
+     "on": 0,
+     "plus": 0.2,
+     "vol": 0.32,
+     "cut": 2.2
+    }
+   ],
+   "scene": {
+    "place": "moon",
+    "cam": {
+     "shot": "front",
+     "d": 6.6,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "faces": false,
+    "props": [
+     {
+      "is": "cooker",
+      "at": [
+       0.1,
+       0,
+       -0.6
+      ],
+      "size": 0.9,
+      "off": true
+     },
+     {
+      "is": "moonball",
+      "at": [
+       -2.6,
+       3.4,
+       -5.0
+      ],
+      "size": 0.7,
+      "off": true
+     }
+    ],
+    "big": [
+     {
+      "text": "SPACE MEIN SANNATA",
+      "at": 0.45,
+      "end": 0.72,
+      "size": 98
+     }
+    ]
+   },
+   "say": [
+    [
+     "narrator",
+     "पर अंतरिक्ष में, हवा ही नहीं है।"
+    ],
+    [
+     "narrator",
+     "आवाज़ को चलने के लिए, हवा चाहिए।"
+    ],
+    [
+     "narrator",
+     "हवा नहीं, तो आवाज़ नहीं।"
+    ],
+    [
+     "narrator",
+     "सीटी चाँद पर पहुँची, पर बिलकुल सन्नाटा!"
+    ]
+   ]
+  },
+  {
+   "id": "fayda",
+   "hi": "तो चाँद पर सीटी का, क्या फ़ायदा? वहाँ तो, पड़ोसन भी शिकायत नहीं करेगी!",
+   "cap": "To chaand par seeti ka, | kya fayda? | Wahan to, | padosan bhi | shikaayat nahi karegi!",
+   "pops": [
+    0.2
+   ],
+   "fx": [
+    {
+     "is": "ting",
+     "on": 0,
+     "plus": -0.1,
+     "vol": 0.4
+    },
+    {
+     "is": "laughbig",
+     "on": 1,
+     "after": true,
+     "react": "fufaji",
+     "face": "smug"
+    }
+   ],
+   "beat": {
+    "1": 0.3
+   },
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6.2,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "match": true,
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0.82,
+       0.6
+      ],
+      "do": "talk",
+      "face": -20
+     },
+     {
+      "as": "fufaji",
+      "at": [
+       -0.78,
+       0.35
+      ],
+      "do": "talk",
+      "face": 20,
+      "then": {
+       "at": 0.8,
+       "do": "arms"
+      }
+     }
+    ],
+    "punch": 1
+   },
+   "say": [
+    [
+     "kid",
+     "तो चाँद पर सीटी का, क्या फ़ायदा?"
+    ],
+    [
+     "fufaji",
+     "वहाँ तो, पड़ोसन भी शिकायत नहीं करेगी!"
+    ]
+   ]
+  },
+  {
+   "id": "padosan",
+   "hi": "भाभी! आपके कुकर की आवाज़, चाँद तक जा रही है! तो वहीं चली जाओ! वहाँ सुनाई नहीं देगा!",
+   "cap": "Bhabhi! Aapke cooker ki awaaz, | chaand tak jaa rahi hai! | To wahin chali jaao! | Wahan sunai nahi dega!",
+   "pops": [
+    0.2
+   ],
+   "fx": [
+    {
+     "is": "knock",
+     "on": 0,
+     "plus": -0.2,
+     "vol": 0.35
+    },
+    {
+     "is": "laughbig",
+     "on": 1,
+     "after": true,
+     "react": "aunty",
+     "face": "shocked"
+    }
+   ],
+   "beat": {
+    "1": 0.3
+   },
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6.2,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "match": true,
+    "cast": [
+     {
+      "as": "aunty",
+      "at": [
+       -0.8,
+       0.4
+      ],
+      "do": "talk",
+      "face": 18
+     },
+     {
+      "as": "mummy",
+      "at": [
+       0.82,
+       0.5
+      ],
+      "do": "talk",
+      "face": -20
+     }
+    ],
+    "punch": 1
+   },
+   "say": [
+    [
+     "aunty",
+     "भाभी! आपके कुकर की आवाज़, चाँद तक जा रही है!"
+    ],
+    [
+     "mummy",
+     "तो वहीं चली जाओ! वहाँ सुनाई नहीं देगा!"
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "hi": "ये उसे भेजो, जिसकी पड़ोसन हर बात की शिकायत करती है! पर गैस बंद करना, मत भूलना!",
+   "cap": "Ye use bhejo, | jiski padosan, | har baat ki shikaayat karti hai! | Par gas band karna, | mat bhoolna!",
+   "pops": [
+    0.2
+   ],
+   "fx": [
+    {
+     "is": "ting",
+     "on": 0,
+     "plus": -0.1,
+     "vol": 0.4
+    },
+    {
+     "is": "laugh",
+     "on": 1,
+     "after": true,
+     "react": "mummy",
+     "face": "happy"
+    }
+   ],
+   "beat": {
+    "1": 0.15
+   },
+   "scene": {
+    "place": "room",
+    "cam": {
+     "shot": "front",
+     "d": 6.0,
+     "on": [
+      0,
+      1.3,
+      0
+     ]
+    },
+    "look": "kitchen",
+    "match": true,
+    "cast": [
+     {
+      "as": "kid",
+      "at": [
+       0.78,
+       0.6
+      ],
+      "do": "talk",
+      "face": -18
+     },
+     {
+      "as": "mummy",
+      "at": [
+       -0.78,
+       0.45
+      ],
+      "do": "talk",
+      "face": 16
+     }
+    ]
+   },
+   "say": [
+    [
+     "kid",
+     "ये उसे भेजो, जिसकी पड़ोसन हर बात की शिकायत करती है!"
+    ],
+    [
+     "mummy",
+     "पर गैस बंद करना, मत भूलना!"
+    ]
+   ]
+  }
+ ],
+ "about": [
+  "कुकर",
+  "चाँद"
+ ],
+ "outro": 1,
+ "science": "Sound is a wave that needs a material such as air to travel through; space is almost empty (near-vacuum), so sound cannot travel in it - a whistle reaching the Moon would be completely silent, which is why astronauts talk to each other by radio, not voice.",
+ "unique": {
+  "searches": [
+   "agar cooker ki seeti chaand tak pahunch jaaye funny space silent no sound",
+   "कुकर की सीटी चाँद तक अंतरिक्ष में आवाज़ नहीं funny reel",
+   "pressure cooker whistle moon no sound in space vacuum comedy animation hindi"
+  ],
+  "closest": "Many clips state 'no sound in space' as a plain fact. Nobody builds it as an Indian kitchen comedy - the colony that hears every cooker, the hungry Fufaji counting seeti, and the neighbour who can finally be escaped on the Moon. All lines and scenes are ours.",
+  "checked": "2027-01-02"
+ }
+}

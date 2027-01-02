@@ -14,6 +14,7 @@ The first three new-look videos go out at 17:30, so that only the video changes 
 
 ## Our own invented stories (29 December 2026): these go ahead of the others once their videos are made and checked
 W32 (Mummy with bat ears), W34 (Dadi's pickle on Mars), W33 (Papa's cooker on the ocean floor). Not next to each other: put another kind between W32 and W33.
+2 January 2027: W43 (cooker ki seeti chaand tak - space mein koi awaaz nahi) written after RECIPE; the owner picked it as the next simple what-if. approved: false, building in stock; waiting for the owner's yes. A kitchen comedy, different kind and place from the last three (W38-W40 Dada history).
 
 Manager, 29 December: after W26 comes W32 (30 December, 17:30), then watch. Leave 13:00 and 21:30 empty for the first three new-look videos.
 
